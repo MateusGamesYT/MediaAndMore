@@ -25,8 +25,9 @@
         '<button class="linkish" type="button" id="notify-off">Turn it off</button>');
     document.getElementById('notify-off').addEventListener('click', function () {
       withOneSignal(function (OneSignal) {
-        OneSignal.User.PushSubscription.optOut();
-        showOff('Turned off. You won’t get a notification from this site.');
+        return Promise.resolve(OneSignal.User.PushSubscription.optOut()).then(function () {
+          showOff('Turned off. You won’t get a notification from this site.');
+        });
       });
     });
   }
@@ -38,24 +39,40 @@
   }
 
   // Loads OneSignal once, on the first tap or when the reader already said yes on an earlier visit.
-  var loading = false;
+  // If anything fails, the reason is shown under the button, so it can be fixed.
+  var ready = null;
+  function fail(e) {
+    btn.disabled = false;
+    var why = String((e && e.message) || e || 'unknown error').replace(/[<>&]/g, '');
+    say('Notifications couldn’t be switched on (' + why.slice(0, 160) + '). Please try again later.');
+  }
   function withOneSignal(fn) {
-    window.OneSignalDeferred = window.OneSignalDeferred || [];
-    window.OneSignalDeferred.push(fn);
-    if (loading) return;
-    loading = true;
-    window.OneSignalDeferred.unshift(function (OneSignal) {
-      return OneSignal.init({
-        appId: ONESIGNAL_APP_ID,
-        promptOptions: { slidedown: { prompts: [{ type: 'push', autoPrompt: false }] } },
-        welcomeNotification: { disable: true }
+    if (!ready) {
+      ready = new Promise(function (resolve, reject) {
+        window.OneSignalDeferred = window.OneSignalDeferred || [];
+        window.OneSignalDeferred.push(function (OneSignal) {
+          return new Promise(function (ok) { ok(OneSignal.init({
+            appId: ONESIGNAL_APP_ID,
+            promptOptions: { slidedown: { prompts: [{ type: 'push', autoPrompt: false }] } },
+            welcomeNotification: { disable: true }
+          })); }).then(function () { resolve(OneSignal); }, reject);
+        });
+        var s = document.createElement('script');
+        s.src = 'https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';
+        s.defer = true;
+        s.onerror = function () { reject(new Error('OneSignal didn’t load')); };
+        document.head.appendChild(s);
       });
-    });
-    var s = document.createElement('script');
-    s.src = 'https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';
-    s.defer = true;
-    s.onerror = function () { say('Notifications couldn’t load just now. Please try again later.'); };
-    document.head.appendChild(s);
+    }
+    ready.then(fn).catch(fail);
+  }
+
+  // OneSignal says yes before its server has the device; wait until it has an ID.
+  function whenSubscribed(OneSignal, done, tries) {
+    var sub = OneSignal.User.PushSubscription;
+    if (sub.optedIn && sub.id) return done(true);
+    if (tries <= 0) return done(false);
+    setTimeout(function () { whenSubscribed(OneSignal, done, tries - 1); }, 500);
   }
 
   function ask() {
@@ -81,14 +98,12 @@
     // OneSignal then signs this device up without asking again.
     var subscribe = function () {
       withOneSignal(function (OneSignal) {
-        var settle = function () {
-          btn.disabled = false;
-          if (OneSignal.User.PushSubscription.optedIn) showOn();
-        };
-        OneSignal.User.PushSubscription.addEventListener('change', settle);
-        OneSignal.User.PushSubscription.optIn().then(settle, function () {
-          btn.disabled = false;
-          say('Something went wrong turning notifications on. Please try again.');
+        return Promise.resolve(OneSignal.User.PushSubscription.optIn()).then(function () {
+          whenSubscribed(OneSignal, function (ok) {
+            btn.disabled = false;
+            if (ok) showOn();
+            else say('Your browser said yes, but OneSignal didn’t finish signing this device up. Please try again in a minute.');
+          }, 30);
         });
       });
     };
@@ -106,6 +121,8 @@
 
   // A reader who said yes on an earlier visit sees that it's on.
   if (ONESIGNAL_APP_ID && supported && Notification.permission === 'granted') {
-    withOneSignal(function (OneSignal) { if (OneSignal.User.PushSubscription.optedIn) showOn(); });
+    withOneSignal(function (OneSignal) {
+      whenSubscribed(OneSignal, function (ok) { if (ok) showOn(); }, 6);
+    });
   }
 })();
