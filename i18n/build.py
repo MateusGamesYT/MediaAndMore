@@ -18,6 +18,10 @@ HERE = os.path.join(ROOT, 'i18n')
 FORM = 'https://forms.gle/rHKkvXdayJEcjzMC9'
 CSS = '/assets/style.css?v=7'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
+# Cloudflare Web Analytics: counts visits, pages and countries without cookies. Also in privacy.html,
+# terms.html and credits.html.
+BEACON = ('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
+          'data-cf-beacon=\'{"token": "b642768c2a3b4302b341dcaefe886ded"}\'></script>')
 
 site = json.load(open(os.path.join(HERE, 'site.json'), encoding='utf-8'))
 LANGS = site['languages']  # [code, html lang, name, folder]
@@ -356,6 +360,7 @@ def page(code):
 <script src="/assets/explorer.js?v=3" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
 <script src="/assets/site.js?v=1" defer></script>
+{BEACON}
 </body>
 </html>
 '''
@@ -383,6 +388,7 @@ def not_found(code):
   <p style="margin:0;color:var(--text2)">{e(nf['text'])}</p>
   <p><a href="{home_url(folder)}">{e(nf['home'])}</a></p>
 </main>
+{BEACON}
 </body>
 </html>
 '''
@@ -458,6 +464,7 @@ def doc_page(code, doc):
   </div>
 </footer>
 <script src="/assets/site.js?v=1" defer></script>
+{BEACON}
 </body>
 </html>
 '''
