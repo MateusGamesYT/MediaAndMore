@@ -37,6 +37,10 @@ would need to subscribe again.
 Still to do: add a short section to the privacy policy saying what the button keeps (a suggested wording is
 below).
 
+Browsers keep files under `assets/` for up to a week (see `_headers`). So whenever you change a `.js` or
+`.css` file, raise the `?v=` number where the pages load it (for example `assets/notify.js?v=2` to `?v=3`),
+or visitors may keep the old copy.
+
 When the app is out: in OneSignal, **Messages › New Push**, send to **Subscribed Users**, with the Google
 Play address as the launch URL. Then the button can be swapped for the Google Play link.
 
