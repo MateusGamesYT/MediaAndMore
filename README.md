@@ -95,6 +95,7 @@ loses its styling, and the "Notify me" button needs extra OneSignal settings. Gi
 
 ## Closed test sign-ups
 
-The home page section `#test` ("Try it before everyone else") will link to a Google Form where people
-ask to join the closed test. Until the form exists it says "Tester sign-ups open soon". To switch it on,
-replace that span in index.html with the link shown in the comment above it.
+The home page section `#test` ("Try it before everyone else") has a "Sign up to test" button that opens
+the Google Form "Media&More! tester sign-up" (https://forms.gle/rHKkvXdayJEcjzMC9), owned by MateusGSM's
+Google account. The form collects verified emails, so people sign in with Google to answer. Answers are
+reviewed by hand, and approved people get the Google Play test link by email.

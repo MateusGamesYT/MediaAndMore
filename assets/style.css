@@ -68,6 +68,8 @@ svg.i { width: 20px; height: 20px; flex: none; }
   padding: 11px 16px; border-radius: 8px; border: 1px solid transparent; background: var(--accent); color: #fff; }
 .btn:hover { background: var(--accent-hover); }
 @media (prefers-color-scheme: dark) { .btn { color: #0B0B0D; } }
+a.btn, a.btn:hover { color: #fff; text-decoration: none; }
+@media (prefers-color-scheme: dark) { a.btn, a.btn:hover { color: #0B0B0D; } }
 
 .notify { margin-top: 28px; padding: 18px 20px; background: var(--soft); border-radius: 10px; }
 .notify-label { margin: 0 0 12px; font-weight: 500; }
