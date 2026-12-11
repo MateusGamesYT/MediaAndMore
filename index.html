@@ -18,81 +18,57 @@
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="topbar">
-  <nav class="bar glass" aria-label="Main">
+<header class="site-head">
+  <div class="wrap">
     <a class="brand" href="./"><img src="assets/img/icon-192.png" alt="" width="32" height="32"><span>Media&amp;More!</span></a>
-    <a class="nav-link wide" href="privacy.html">Privacy</a>
-    <!-- Google Play: the app isn't published yet. When it is, turn each "soon" badge into a link to
-         https://play.google.com/store/apps/details?id=com.localmediatools.app (see README.md). -->
-    <span class="btn btn-primary btn-sm soon">Coming soon</span>
-  </nav>
+    <nav aria-label="Main">
+      <a class="wide" href="#screens">Screens</a>
+      <a href="privacy.html">Privacy</a>
+      <!-- Google Play: the app isn't published yet. When it is, turn each "soon" badge into a link to
+           https://play.google.com/store/apps/details?id=com.localmediatools.app (see README.md). -->
+      <span class="soon">Coming soon</span>
+    </nav>
+  </div>
 </header>
 
 <main id="main">
 
-<section class="stage" aria-label="Media&amp;More!">
-  <div class="stage-grid wrap">
-    <div class="band" aria-hidden="true">
-    <div class="symbols" aria-hidden="true">
-      <span style="left:4%;  animation-duration:34s; animation-delay:-4s;  --r0:-14deg; --r1:20deg; --still:120px"><svg><use href="assets/icons.svg#wrench"/></svg></span>
-      <span style="left:16%; animation-duration:41s; animation-delay:-22s; --r0:10deg;  --r1:-16deg; --still:460px"><svg><use href="assets/icons.svg#ram"/></svg></span>
-      <span style="left:30%; animation-duration:37s; animation-delay:-12s; --r0:-8deg;  --r1:22deg; --still:300px"><svg><use href="assets/icons.svg#crop"/></svg></span>
-      <span style="left:44%; animation-duration:45s; animation-delay:-30s; --r0:16deg;  --r1:-10deg; --still:560px"><svg><use href="assets/icons.svg#tool_print"/></svg></span>
-      <span style="left:52%; animation-duration:39s; animation-delay:-6s;  --r0:-20deg; --r1:8deg; --still:80px"><svg><use href="assets/icons.svg#music"/></svg></span>
-      <span style="left:63%; animation-duration:43s; animation-delay:-26s; --r0:12deg;  --r1:-18deg; --still:380px"><svg><use href="assets/icons.svg#memory"/></svg></span>
-      <span style="left:74%; animation-duration:36s; animation-delay:-16s; --r0:-6deg;  --r1:24deg; --still:220px"><svg><use href="assets/icons.svg#camera"/></svg></span>
-      <span style="left:86%; animation-duration:40s; animation-delay:-34s; --r0:18deg;  --r1:-12deg; --still:520px"><svg><use href="assets/icons.svg#tool_stitch"/></svg></span>
-      <span style="left:94%; animation-duration:47s; animation-delay:-9s;  --r0:-16deg; --r1:14deg; --still:160px"><svg><use href="assets/icons.svg#wand"/></svg></span>
-      <span style="left:22%; animation-duration:50s; animation-delay:-40s; --r0:8deg;   --r1:-22deg; --still:640px"><svg><use href="assets/icons.svg#mic"/></svg></span>
-    </div>
-    </div>
+<div class="top wrap">
+  <div class="intro">
+    <h1>Media&amp;More!</h1>
+    <p class="lede">An Android app with 53 tools for your photos, videos, music and documents, all in one place.
+      Everything happens on your phone, so your files never get uploaded anywhere.</p>
 
-    <div class="intro">
-      <h1>Media&amp;More!</h1>
-      <p class="meta">
-        <span><svg class="i" aria-hidden="true"><use href="assets/icons.svg#grid"/></svg>53 tools</span>
-        <span><svg class="i" aria-hidden="true"><use href="assets/icons.svg#shield"/></svg>Fully local processing</span>
-      </p>
-      <p class="lede">Edit videos, clean up sound, find the people in your photos, read any document and print
-        to your Wi-Fi printer. It all runs on your phone, and your files are never uploaded.</p>
-      <!-- Launch notification: a "Notify me" button for browser notifications, sent with OneSignal's free
-           web push (setup in README.md). assets/notify.js does the work; nothing is asked until the tap. -->
-      <div class="notify" id="notify">
-        <p class="notify-label">Coming soon to Google Play.</p>
-        <button class="btn btn-light" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#bell"/></svg><span>Notify me when it's out</span></button>
-        <p class="note" id="notify-msg" role="status">Get one notification on this device when the app is out. <a href="privacy.html">Privacy policy</a></p>
+    <!-- Launch notification: a "Notify me" button for browser notifications, sent with OneSignal's free
+         web push (setup in README.md). assets/notify.js does the work; nothing is asked until the tap. -->
+    <div class="notify" id="notify">
+      <p class="notify-label">It's not on Google Play yet. Want to know when it is?</p>
+      <button class="btn" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#bell"/></svg><span>Notify me when it's out</span></button>
+      <p class="note" id="notify-msg" role="status">Your browser will show one notification when the app is out. That's it. <a href="privacy.html">Privacy policy</a></p>
+    </div>
+    <p class="small">Free, for Android 10 and up.</p>
+  </div>
+
+  <div class="explore" id="screens">
+    <h2>Have a look around</h2>
+    <p class="hint">These are real screens from the app. Pick one, then scroll inside the phone to see the rest of it.</p>
+      <div class="tabbar" role="group" aria-label="Parts of the app">
+        <button type="button" class="tab" data-tab="tools" aria-pressed="true">Tools</button>
+        <button type="button" class="tab" data-tab="gallery" aria-pressed="false">Gallery</button>
+        <button type="button" class="tab" data-tab="files" aria-pressed="false">Files</button>
+        <button type="button" class="tab" data-tab="phone" aria-pressed="false">Phone</button>
       </div>
-      <p class="note">Free, for Android 10 or newer.</p>
-    </div>
-
-    <figure class="device" aria-live="polite">
-      <div class="phone">
-        <div class="screen" tabindex="0" aria-label="Screenshot. Scroll to see the whole page.">
-          <img id="shot" src="assets/screens/home.webp" width="618" height="1804" alt="Screenshot of Tools: All 53 tools by category, with search and your pinned and recent tools.">
-        </div>
-      </div>
-    </figure>
-
-    <div class="explore" id="screens">
-      <h2 class="title">Look around the app</h2>
-      <p class="hint">Pick a tab, then a screen. You can scroll inside the phone.</p>
-      <nav class="tabbar glass" aria-label="Tabs of the app">
-        <button type="button" class="tab" data-tab="tools" aria-pressed="true"><span class="pill"><svg aria-hidden="true"><use href="assets/icons.svg#grid"/></svg></span>Tools</button>
-        <button type="button" class="tab" data-tab="gallery" aria-pressed="false"><span class="pill"><svg aria-hidden="true"><use href="assets/icons.svg#gallery"/></svg></span>Gallery</button>
-        <button type="button" class="tab" data-tab="files" aria-pressed="false"><span class="pill"><svg aria-hidden="true"><use href="assets/icons.svg#folder"/></svg></span>Files</button>
-        <button type="button" class="tab" data-tab="phone" aria-pressed="false"><span class="pill"><svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg></span>Phone</button>
-      </nav>
       <div class="panels">
         <div class="panel" data-panel="tools">
           <div class="groups" role="group" aria-label="Categories">
-            <button type="button" class="group sec-indigo" data-group="home" aria-pressed="true"><span class="squircle"><svg aria-hidden="true"><use href="assets/icons.svg#grid"/></svg></span>Home &amp; settings</button>
-            <button type="button" class="group sec-purple" data-group="edit" aria-pressed="false"><span class="squircle"><svg aria-hidden="true"><use href="assets/icons.svg#wand"/></svg></span>Edit &amp; AI</button>
-            <button type="button" class="group sec-teal" data-group="images" aria-pressed="false"><span class="squircle"><svg aria-hidden="true"><use href="assets/icons.svg#image"/></svg></span>Images</button>
-            <button type="button" class="group sec-orange" data-group="video" aria-pressed="false"><span class="squircle"><svg aria-hidden="true"><use href="assets/icons.svg#tool_video_editor"/></svg></span>Video &amp; GIF</button>
-            <button type="button" class="group sec-violet" data-group="audio" aria-pressed="false"><span class="squircle"><svg aria-hidden="true"><use href="assets/icons.svg#music"/></svg></span>Audio</button>
-            <button type="button" class="group sec-blue" data-group="docs" aria-pressed="false"><span class="squircle"><svg aria-hidden="true"><use href="assets/icons.svg#tool_reader"/></svg></span>Documents &amp; print</button>
-            <button type="button" class="group sec-green" data-group="privacy" aria-pressed="false"><span class="squircle"><svg aria-hidden="true"><use href="assets/icons.svg#shield"/></svg></span>Privacy</button>
-            <button type="button" class="group sec-cyan" data-group="stack" aria-pressed="false"><span class="squircle"><svg aria-hidden="true"><use href="assets/icons.svg#tool_stack"/></svg></span>Tool stack</button>
+            <button type="button" class="group" data-group="home" aria-pressed="true">Home &amp; settings</button>
+            <button type="button" class="group" data-group="edit" aria-pressed="false">Edit &amp; AI</button>
+            <button type="button" class="group" data-group="images" aria-pressed="false">Images</button>
+            <button type="button" class="group" data-group="video" aria-pressed="false">Video &amp; GIF</button>
+            <button type="button" class="group" data-group="audio" aria-pressed="false">Audio</button>
+            <button type="button" class="group" data-group="docs" aria-pressed="false">Documents &amp; print</button>
+            <button type="button" class="group" data-group="privacy" aria-pressed="false">Privacy</button>
+            <button type="button" class="group" data-group="stack" aria-pressed="false">Tool stack</button>
           </div>
           <div class="pages" data-pages="home" role="group" aria-label="Home &amp; settings">
               <button type="button" class="page" data-shot="home" data-title="Tools" data-desc="All 53 tools by category, with search and your pinned and recent tools." aria-pressed="true">Tools</button>
@@ -195,136 +171,117 @@
           <button type="button" class="round next" id="next" aria-label="Next screen"><svg aria-hidden="true"><use href="assets/icons.svg#chevron"/></svg></button>
         </div>
       </div>
-    </div>
   </div>
-</section>
+
+  <figure class="device" aria-live="polite">
+    <div class="screen" tabindex="0" aria-label="Screenshot. Scroll to see the whole page.">
+      <img id="shot" src="assets/screens/home.webp" width="618" height="1804" alt="Screenshot of Tools: All 53 tools by category, with search and your pinned and recent tools.">
+    </div>
+  </figure>
+</div>
 
 <section class="facts wrap" aria-labelledby="privacy-h">
-  <div class="facts-head sec-green">
-    <span class="squircle"><svg aria-hidden="true"><use href="assets/icons.svg#shield"/></svg></span>
-    <h2 id="privacy-h" class="title">Your files stay on your phone</h2>
-    <a class="more" href="privacy.html">Read the privacy policy</a>
-  </div>
+  <h2 id="privacy-h">Your files stay on your phone</h2>
   <ul>
-    <li><b>Processed on the phone.</b> Photos, videos, documents, recordings and chats are never uploaded by the app.</li>
-    <li><b>No account, no analytics, no tracking.</b> The developer runs no servers and collects no data about you.</li>
-    <li><b>Faces stay yours.</b> They are compared only with other faces in your own photos.</li>
-    <li><b>Online only when it has to be:</b> the ads in the Google Play version, AI models you choose to download, the Chat's web search if you turn it on, and your own printer.</li>
+    <li>Photos, videos, documents, recordings and chats are worked on right on the phone. The app never uploads them.</li>
+    <li>There's no account to make, and no analytics or tracking. The developer doesn't run servers or collect data about you.</li>
+    <li>Faces are only ever compared with other faces in your own photos.</li>
+    <li>It goes online only when it has to: for the ads in the Google Play version, for AI models you choose to download, for the Chat's web search if you turn it on, and to reach your printer.</li>
   </ul>
+  <p><a href="privacy.html">Read the full privacy policy</a></p>
 </section>
 
-<section class="wrap all-tools" id="tools">
+<section class="all-tools wrap" id="tools">
   <details>
-    <summary><span>See the list of all 53 tools</span><svg class="i" aria-hidden="true"><use href="assets/icons.svg#chevron"/></svg></summary>
+    <summary>All 53 tools</summary>
     <div class="cats">
-
-      <article class="pane cat sec-purple">
-        <div class="cat-head"><div class="squircle"><svg><use href="assets/icons.svg#wand"/></svg></div>
-          <div><h3>Edit &amp; AI</h3><p class="body2">Retouch, cut out and enhance with AI</p></div></div>
-        <ul class="tools">
-          <li><b>Photo editor</b><span>Crop, straighten, light, colour and looks</span></li>
-          <li><b>Video editor</b><span>Cut, join, frame, colour, texts and music</span></li>
-          <li><b>RAW developer</b><span>Fine-tune camera RAW photos, then edit them</span></li>
-          <li><b>HDR merge</b><span>Combine bracketed exposures: bright and dark both kept</span></li>
-          <li><b>HDR camera</b><span>Take a bracket and merge it into an HDR photo</span></li>
-          <li><b>Magic eraser</b><span>Brush away people and objects with AI</span></li>
-          <li><b>Background remover</b><span>Cut out the subject as a transparent PNG</span></li>
-          <li><b>Auto enhance</b><span>One tap: light, colour and detail by AI</span></li>
-          <li><b>Denoiser</b><span>Clean the grain from photos, RAW files and videos</span></li>
+      <div class="cat">
+        <h3>Edit &amp; AI</h3>
+        <ul>
+          <li><b>Photo editor</b> Crop, straighten, light, colour and looks</li>
+          <li><b>Video editor</b> Cut, join, frame, colour, texts and music</li>
+          <li><b>RAW developer</b> Fine-tune camera RAW photos, then edit them</li>
+          <li><b>HDR merge</b> Combine bracketed exposures: bright and dark both kept</li>
+          <li><b>HDR camera</b> Take a bracket and merge it into an HDR photo</li>
+          <li><b>Magic eraser</b> Brush away people and objects with AI</li>
+          <li><b>Background remover</b> Cut out the subject as a transparent PNG</li>
+          <li><b>Auto enhance</b> One tap: light, colour and detail by AI</li>
+          <li><b>Denoiser</b> Clean the grain from photos, RAW files and videos</li>
         </ul>
-      </article>
-
-      <article class="pane cat sec-teal">
-        <div class="cat-head"><div class="squircle"><svg><use href="assets/icons.svg#image"/></svg></div>
-          <div><h3>Images</h3><p class="body2">Compress, convert, combine and brand photos</p></div></div>
-        <ul class="tools">
-          <li><b>Image compressor</b><span>JPEG or WebP with quality and size limits</span></li>
-          <li><b>Lossless image optimizer</b><span>Smaller photos and screenshots, every pixel kept</span></li>
-          <li><b>Convert images</b><span>PNG, JPEG or WebP from most formats</span></li>
-          <li><b>Merge images</b><span>Stack, line up or pack images into one PNG</span></li>
-          <li><b>Multi-shot stitcher</b><span>Join overlapping photos into a panorama</span></li>
-          <li><b>Bulk watermark</b><span>Text or logo on every photo in a batch</span></li>
-          <li><b>Duplicate finder</b><span>Copies of photos, videos, music and files</span></li>
+      </div>
+      <div class="cat">
+        <h3>Images</h3>
+        <ul>
+          <li><b>Image compressor</b> JPEG or WebP with quality and size limits</li>
+          <li><b>Lossless image optimizer</b> Smaller photos and screenshots, every pixel kept</li>
+          <li><b>Convert images</b> PNG, JPEG or WebP from most formats</li>
+          <li><b>Merge images</b> Stack, line up or pack images into one PNG</li>
+          <li><b>Multi-shot stitcher</b> Join overlapping photos into a panorama</li>
+          <li><b>Bulk watermark</b> Text or logo on every photo in a batch</li>
+          <li><b>Duplicate finder</b> Copies of photos, videos, music and files</li>
         </ul>
-      </article>
-
-      <article class="pane cat sec-orange">
-        <div class="cat-head"><div class="squircle"><svg><use href="assets/icons.svg#tool_video_editor"/></svg></div>
-          <div><h3>Video &amp; GIF</h3><p class="body2">Edit, cut, shrink and turn videos into GIFs</p></div></div>
-        <ul class="tools">
-          <li><b>Auto reframe</b><span>Portrait or square, the subject kept in the picture</span></li>
-          <li><b>Auto subtitles</b><span>Subtitles from what's said, in 99 languages</span></li>
-          <li><b>Highlight video</b><span>Your best moments, cut to music, automatically</span></li>
-          <li><b>Split videos</b><span>Cut into equal-length parts without re-encoding</span></li>
-          <li><b>Trim &amp; rotate video</b><span>Cut the start and end, fix sideways videos</span></li>
-          <li><b>Lossless video optimizer</b><span>Repackage for fast start; quality untouched</span></li>
-          <li><b>Video compressor</b><span>Re-encode to smaller H.264 MP4 files</span></li>
-          <li><b>Merge videos</b><span>Join clips into one video, in your order</span></li>
-          <li><b>Speed &amp; timelapse</b><span>Slow motion, fast forward, timelapses</span></li>
-          <li><b>Remove video audio</b><span>Silent copies with the video untouched</span></li>
-          <li><b>Video → GIF</b><span>Animated GIFs with adaptive colours</span></li>
-          <li><b>GIF compressor</b><span>Smaller GIFs: size, frame rate, colours</span></li>
-          <li><b>GIF optimizer</b><span>Re-pack GIFs while keeping every pixel</span></li>
+      </div>
+      <div class="cat">
+        <h3>Video &amp; GIF</h3>
+        <ul>
+          <li><b>Auto reframe</b> Portrait or square, the subject kept in the picture</li>
+          <li><b>Auto subtitles</b> Subtitles from what's said, in 99 languages</li>
+          <li><b>Highlight video</b> Your best moments, cut to music, automatically</li>
+          <li><b>Split videos</b> Cut into equal-length parts without re-encoding</li>
+          <li><b>Trim &amp; rotate video</b> Cut the start and end, fix sideways videos</li>
+          <li><b>Lossless video optimizer</b> Repackage for fast start; quality untouched</li>
+          <li><b>Video compressor</b> Re-encode to smaller H.264 MP4 files</li>
+          <li><b>Merge videos</b> Join clips into one video, in your order</li>
+          <li><b>Speed &amp; timelapse</b> Slow motion, fast forward, timelapses</li>
+          <li><b>Remove video audio</b> Silent copies with the video untouched</li>
+          <li><b>Video → GIF</b> Animated GIFs with adaptive colours</li>
+          <li><b>GIF compressor</b> Smaller GIFs: size, frame rate, colours</li>
+          <li><b>GIF optimizer</b> Re-pack GIFs while keeping every pixel</li>
         </ul>
-      </article>
-
-      <article class="pane cat sec-violet">
-        <div class="cat-head"><div class="squircle"><svg><use href="assets/icons.svg#music"/></svg></div>
-          <div><h3>Audio</h3><p class="body2">Trim, join, convert and tune sound files</p></div></div>
-        <ul class="tools">
-          <li><b>Trim audio</b><span>Keep the part you want, with fades</span></li>
-          <li><b>Merge audio</b><span>Join sound files, with crossfades</span></li>
-          <li><b>Convert audio</b><span>MP3, M4A, Opus, FLAC or WAV</span></li>
-          <li><b>Volume &amp; normalize</b><span>Even loudness, louder or quieter</span></li>
-          <li><b>Speed &amp; pitch</b><span>Faster or slower, higher or lower</span></li>
-          <li><b>Split audio</b><span>Into parts, by length or at silences</span></li>
-          <li><b>Remove background noise</b><span>Clear voices; take out hiss, hum and noise</span></li>
-          <li><b>Remove silence</b><span>Trim silent starts, ends and long pauses</span></li>
-          <li><b>Speech to text</b><span>Write down recordings, voice notes and videos</span></li>
-          <li><b>Text to speech</b><span>Read text aloud: a realistic or a robot voice</span></li>
-          <li><b>Voice cloning</b><span>Make a realistic voice from a recording</span></li>
-          <li><b>Extract audio</b><span>Save the sound of videos</span></li>
+      </div>
+      <div class="cat">
+        <h3>Audio</h3>
+        <ul>
+          <li><b>Trim audio</b> Keep the part you want, with fades</li>
+          <li><b>Merge audio</b> Join sound files, with crossfades</li>
+          <li><b>Convert audio</b> MP3, M4A, Opus, FLAC or WAV</li>
+          <li><b>Volume &amp; normalize</b> Even loudness, louder or quieter</li>
+          <li><b>Speed &amp; pitch</b> Faster or slower, higher or lower</li>
+          <li><b>Split audio</b> Into parts, by length or at silences</li>
+          <li><b>Remove background noise</b> Clear voices; take out hiss, hum and noise</li>
+          <li><b>Remove silence</b> Trim silent starts, ends and long pauses</li>
+          <li><b>Speech to text</b> Write down recordings, voice notes and videos</li>
+          <li><b>Text to speech</b> Read text aloud: a realistic or a robot voice</li>
+          <li><b>Voice cloning</b> Make a realistic voice from a recording</li>
+          <li><b>Extract audio</b> Save the sound of videos</li>
         </ul>
-      </article>
-
-      <article class="pane cat sec-blue">
-        <div class="cat-head"><div class="squircle"><svg><use href="assets/icons.svg#tool_reader"/></svg></div>
-          <div><h3>Documents &amp; print</h3><p class="body2">Read, convert, scan and print documents</p></div></div>
-        <ul class="tools">
-          <li><b>PDF editor</b><span>Reorder, turn, sign, write on and fill in PDFs</span></li>
-          <li><b>PDF → images</b><span>Every page as a PNG or JPEG</span></li>
-          <li><b>Images → PDF</b><span>One A4 page per image, in your order</span></li>
-          <li><b>Merge PDFs</b><span>Combine PDFs, keeping text and links</span></li>
-          <li><b>Extract PDF pages</b><span>Pick pages into a new PDF or separate files</span></li>
-          <li><b>PDF scanner</b><span>Camera or gallery pages into a PDF</span></li>
-          <li><b>Print</b><span>Photos and PDFs on your Wi-Fi printer, no printer app</span></li>
+      </div>
+      <div class="cat">
+        <h3>Documents &amp; print</h3>
+        <ul>
+          <li><b>PDF editor</b> Reorder, turn, sign, write on and fill in PDFs</li>
+          <li><b>PDF → images</b> Every page as a PNG or JPEG</li>
+          <li><b>Images → PDF</b> One A4 page per image, in your order</li>
+          <li><b>Merge PDFs</b> Combine PDFs, keeping text and links</li>
+          <li><b>Extract PDF pages</b> Pick pages into a new PDF or separate files</li>
+          <li><b>PDF scanner</b> Camera or gallery pages into a PDF</li>
+          <li><b>Print</b> Photos and PDFs on your Wi-Fi printer, no printer app</li>
         </ul>
-      </article>
-
-      <article class="pane cat sec-green">
-        <div class="cat-head"><div class="squircle"><svg><use href="assets/icons.svg#shield"/></svg></div>
-          <div><h3>Privacy</h3><p class="body2">Hide faces and clean what files say about you</p></div></div>
-        <ul class="tools">
-          <li><b>Blur faces &amp; private info</b><span>Hide faces, number plates, private text and codes</span></li>
-          <li><b>Blur &amp; pixelate</b><span>Hide faces, plates and private details</span></li>
-          <li><b>Metadata viewer</b><span>See everything a file says about you, and change it</span></li>
-          <li><b>Remove metadata</b><span>Strip location, camera, author and date info from any file</span></li>
+      </div>
+      <div class="cat">
+        <h3>Privacy</h3>
+        <ul>
+          <li><b>Blur faces &amp; private info</b> Hide faces, number plates, private text and codes</li>
+          <li><b>Blur &amp; pixelate</b> Hide faces, plates and private details</li>
+          <li><b>Metadata viewer</b> See everything a file says about you, and change it</li>
+          <li><b>Remove metadata</b> Strip location, camera, author and date info from any file</li>
         </ul>
-      </article>
-
-      <article class="pane stack sec-cyan">
-        <div class="squircle"><svg><use href="assets/icons.svg#tool_stack"/></svg></div>
-        <div>
-          <h3 class="subtitle" style="font-size:18px;font-weight:600">Tool stack</h3>
-          <p class="body2" style="margin:2px 0 0">Chain tools: each works on the last one's results. Save a stack as a recipe to run the same steps again.</p>
-          <div class="chain" aria-label="For example">
-            <span class="chip">Blur faces &amp; private info</span><span class="arrow">→</span>
-            <span class="chip">Video compressor</span><span class="arrow">→</span>
-            <span class="chip">Video → GIF</span><span class="arrow">→</span>
-            <span class="chip">GIF optimizer</span>
-          </div>
-        </div>
-      </article>
+      </div>
+      <div class="cat">
+        <h3>Tool stack</h3>
+        <p>Chain tools together, so each one works on what the last one made, and save the chain to run again.
+          For example: blur the faces in a video, shrink it, turn it into a GIF, then make the GIF smaller.</p>
+      </div>
     </div>
   </details>
 </section>
@@ -333,14 +290,17 @@
 
 <footer>
   <div class="wrap">
-    <div class="row">
-      <a class="brand" href="./"><img src="assets/img/icon-192.png" alt="" width="28" height="28"><span>Media&amp;More! for Android</span></a>
+    <p class="row">
+      <span>Media&amp;More! is made by MateusGSM.</span>
       <a href="privacy.html">Privacy policy</a>
       <a href="credits.html">Photo credits</a>
       <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">Contact</a>
       <span>Google Play: coming soon</span>
-    </div>
-    <p class="fine">The screenshots come from the app's own tests. The photos, video and recordings in them are real and used under free licences, listed in the <a href="credits.html">photo credits</a>.</p>
+    </p>
+    <p class="fine" id="people-note"><span aria-hidden="true">*</span> The well-known people in the gallery screenshots have no connection to
+      Media&amp;More! and don't endorse it. Their photos come from openly licensed test sets and are only there to show
+      what the app can do. All the photos, videos and recordings in the screenshots are real and used under free
+      licences, listed in the <a href="credits.html">photo credits</a>.</p>
   </div>
 </footer>
 

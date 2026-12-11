@@ -1,5 +1,5 @@
-// The phone on the home page: the app's tabs pick a part of the app, the chips pick a screen,
-// and the screenshot swaps in the phone. Without scripts every chip still shows, with the home screen.
+// The screenshot on the home page: the tabs pick a part of the app, the buttons below pick a screen,
+// and the screenshot swaps. Without scripts every chip still shows, with the home screen.
 (function () {
   var root = document.querySelector('.explore');
   if (!root) return;
@@ -60,6 +60,14 @@
         var a = document.createElement('a');
         a.href = d.creditHref; a.textContent = 'See the credits';
         cap.credit.appendChild(a);
+      }
+      // Screens with photos of well-known people point to the note at the bottom of the page.
+      if (d.creditHref === 'credits.html#people') {
+        var star = document.createElement('a');
+        star.href = '#people-note'; star.className = 'star'; star.textContent = '*';
+        star.setAttribute('aria-label', 'About the people in these photos');
+        cap.credit.appendChild(document.createTextNode(' '));
+        cap.credit.appendChild(star);
       }
     } else cap.credit.hidden = true;
     if (opts.scroll) page.scrollIntoView({ block: 'nearest', inline: 'nearest' });

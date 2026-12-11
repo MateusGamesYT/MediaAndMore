@@ -18,8 +18,8 @@ To see it on your computer, run `python3 -m http.server` in this folder and open
 
 ## Still to fill in
 
-- **Google Play link**, once the app is published. For now the "Coming soon" badges (top bar on each page,
-  footer) are plain text, not links. Then turn each one into a link to
+- **Google Play link**, once the app is published. For now the "Coming soon" badge (header on each page) and the
+  "Google Play: coming soon" line in the home page's footer are plain text, not links. Then turn each one into a link to
   `https://play.google.com/store/apps/details?id=com.localmediatools.app`.
 
 ## Launch notifications
