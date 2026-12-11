@@ -3,7 +3,7 @@
 // Setup: README.md, "Launch notifications". Paste the OneSignal App ID here; until then the
 // button explains that notifications aren't switched on yet.
 (function () {
-  var ONESIGNAL_APP_ID = '';
+  var ONESIGNAL_APP_ID = 'ed24c9e2-63d4-4d7c-a539-955b61ac7cfe';
 
   var btn = document.getElementById('notify-btn');
   var msg = document.getElementById('notify-msg');

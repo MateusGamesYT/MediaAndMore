@@ -28,15 +28,14 @@ The home page has a "Notify me when it's out" button. A tap asks the browser's o
 question (never on page load). People who allow it get one notification when the app is out. The sending is
 done by OneSignal, whose web push is free up to 10,000 subscribers per message.
 
-Until it's set up, the button says that notifications aren't switched on yet. To switch them on, once the
-site is live (OneSignal needs its final address):
+Notifications are switched on. The OneSignal app is "Media&More!", its Site URL is
+`https://mediaandmore.mateusgsmdev.workers.dev`, and its App ID is in `assets/notify.js`
+(`ONESIGNAL_APP_ID`). If the site moves to another address, change the Site URL in the OneSignal dashboard
+(Settings › Push & In-App › Web) too, or the button stops working. People who subscribed on the old address
+would need to subscribe again.
 
-1. Create a free account at https://onesignal.com and add a new app: **Web**, then **Custom Code**.
-2. Site name: Media&More!. Site URL: the site's exact address, for example `https://<project-name>.pages.dev`.
-   Icon: `assets/img/icon-512.png`.
-3. Copy the **App ID** OneSignal shows and paste it into `assets/notify.js`, in
-   `var ONESIGNAL_APP_ID = '';` (between the quotes). Commit and push; the site updates by itself.
-4. Add a short section to the privacy policy saying what the button keeps (a suggested wording is below).
+Still to do: add a short section to the privacy policy saying what the button keeps (a suggested wording is
+below).
 
 When the app is out: in OneSignal, **Messages › New Push**, send to **Subscribed Users**, with the Google
 Play address as the launch URL. Then the button can be swapped for the Google Play link.
