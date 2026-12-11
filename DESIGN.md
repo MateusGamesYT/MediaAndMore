@@ -18,7 +18,8 @@ labels, nothing heavier than 600.
 across it, from `HomeBanner.kt`) runs across the top. On it, the words sit on the left and a phone on the
 right shows the app. Under the words is the app's own tab bar (Tools, Gallery, Files, Phone) with chips
 for each screen; picking one swaps the phone's screen and its caption. The page below is short: the
-privacy promise in four lines, then the full tool list, folded away.
+privacy promise in four lines, then the full tool list, folded away. Under the words, a "Notify me when
+it's out" button asks for browser notifications only when tapped.
 
 On a phone the order becomes words, the phone, then the tab bar floating at the bottom of the screen like
 the app's, so the screens can be tried without scrolling back up.

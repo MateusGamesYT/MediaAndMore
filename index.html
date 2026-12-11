@@ -11,6 +11,7 @@
 <meta property="og:image" content="assets/img/icon-512.png">
 <link rel="icon" href="assets/img/favicon-48.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -54,10 +55,14 @@
       </p>
       <p class="lede">Edit videos, clean up sound, find the people in your photos, read any document and print
         to your Wi-Fi printer. It all runs on your phone, and your files are never uploaded.</p>
-      <div class="ctas">
-        <span class="btn btn-light soon"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Coming soon to Google Play</span>
-        <span class="note">Free, for Android 10 or newer.</span>
+      <!-- Launch notification: a "Notify me" button for browser notifications, sent with OneSignal's free
+           web push (setup in README.md). assets/notify.js does the work; nothing is asked until the tap. -->
+      <div class="notify" id="notify">
+        <p class="notify-label">Coming soon to Google Play.</p>
+        <button class="btn btn-light" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#bell"/></svg><span>Notify me when it's out</span></button>
+        <p class="note" id="notify-msg" role="status">Get one notification on this device when the app is out. <a href="privacy.html">Privacy policy</a></p>
       </div>
+      <p class="note">Free, for Android 10 or newer.</p>
     </div>
 
     <figure class="device" aria-live="polite">
@@ -340,5 +345,6 @@
 </footer>
 
 <script src="assets/explorer.js" defer></script>
+<script src="assets/notify.js" defer></script>
 </body>
 </html>

@@ -8,6 +8,8 @@ no build step):
 - `privacy.html`: the privacy policy (the developer's own text, unchanged, only restyled).
 - `credits.html`: where every photo, video and recording in the screenshots comes from, and its licence.
 - `404.html`, and Cloudflare's `_headers`.
+- `assets/notify.js`, `OneSignalSDKWorker.js` and `manifest.webmanifest`: the "Notify me when it's out"
+  button (see "Launch notifications" below).
 
 How it looks and why: [DESIGN.md](DESIGN.md). The app's code lives in its own private repository; this one
 holds only the site.
@@ -20,6 +22,38 @@ To see it on your computer, run `python3 -m http.server` in this folder and open
 - **Google Play link**, once the app is published. For now each "Coming soon" badge (top bar, home page,
   footer, privacy page) is plain text, not a link. Then turn each one into a link to
   `https://play.google.com/store/apps/details?id=com.localmediatools.app`.
+
+## Launch notifications
+
+The home page has a "Notify me when it's out" button. A tap asks the browser's own "Allow notifications?"
+question (never on page load). People who allow it get one notification when the app is out. The sending is
+done by OneSignal, whose web push is free up to 10,000 subscribers per message.
+
+Until it's set up, the button says that notifications aren't switched on yet. To switch them on, once the
+site is live (OneSignal needs its final address):
+
+1. Create a free account at https://onesignal.com and add a new app: **Web**, then **Custom Code**.
+2. Site name: Media&More!. Site URL: the site's exact address, for example `https://<project-name>.pages.dev`.
+   Icon: `assets/img/icon-512.png`.
+3. Copy the **App ID** OneSignal shows and paste it into `assets/notify.js`, in
+   `var ONESIGNAL_APP_ID = '';` (between the quotes). Commit and push; the site updates by itself.
+4. Add a short section to the privacy policy saying what the button keeps (a suggested wording is below).
+
+When the app is out: in OneSignal, **Messages › New Push**, send to **Subscribed Users**, with the Google
+Play address as the launch URL. Then the button can be swapped for the Google Play link.
+
+Good to know:
+- iPhone and iPad (iOS 16.4 or newer) only allow website notifications once the site is added to the Home
+  Screen; the button tells people how. Android, Windows and Mac browsers work straight away.
+- Notifications don't work in private or incognito windows.
+
+Suggested privacy policy section (your wording to change as you like):
+
+> **Website notifications.** If you tap "Notify me when it's out" on this website and allow notifications,
+> your browser creates a notification address for your device. It is stored by OneSignal, the service that
+> sends the notification, with basic details such as your browser, language and time zone. It is used only
+> to tell you when Media&More! is out on Google Play. You can turn it off at any time on the website or in
+> your browser's settings. The Media&More! app itself is not affected and still collects no data.
 
 ## The screenshots
 
