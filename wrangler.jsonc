@@ -1,17 +1,8 @@
-// Cloudflare Worker for the Media&More! site.
-// Static files are served as they are. Only /api/* runs the code in src/worker.js
-// (the closed-test sign-up form).
+// Cloudflare Worker for the Media&More! site: static files only, served as they are.
 {
   "name": "mediaandmore",
-  "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
   "assets": {
-    "directory": ".",
-    "binding": "ASSETS",
-    "run_worker_first": ["/api/*"]
-  },
-  "kv_namespaces": [
-    // Closed-test sign-ups. Each key is "tester:<email>". See README.md, "Closed test sign-ups".
-    { "binding": "TESTERS", "id": "fe0e4d93717644a597334f8372438932" }
-  ]
+    "directory": "."
+  }
 }

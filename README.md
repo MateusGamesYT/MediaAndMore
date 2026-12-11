@@ -95,15 +95,6 @@ loses its styling, and the "Notify me" button needs extra OneSignal settings. Gi
 
 ## Closed test sign-ups
 
-The home page has a "Try it before everyone else" form (section `#test`). It posts to `/api/join-test`,
-which runs `src/worker.js` (the only code on the site; `wrangler.jsonc` sends just `/api/*` to it).
-Each sign-up is saved in the Cloudflare KV namespace **mediaandmore-testers** as a key
-`tester:<email>` with the first name and time. Spam protection: a hidden field, a minimum fill time,
-and at most 5 sign-ups per network per hour.
-
-To see the list: Cloudflare dashboard > Storage & databases > Workers KV > mediaandmore-testers.
-Copy the emails after `tester:` into Play Console > Test and release > Testing > Closed testing >
-Testers (email list), then send each person the opt-in link Play Console shows there.
-
-Sending an automatic email from the site needs a domain of your own on Cloudflare (Email Service
-can't send from workers.dev).
+The home page section `#test` ("Try it before everyone else") will link to a Google Form where people
+ask to join the closed test. Until the form exists it says "Tester sign-ups open soon". To switch it on,
+replace that span in index.html with the link shown in the comment above it.

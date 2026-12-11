@@ -183,17 +183,8 @@ footer .fine { margin: 16px 0 0; max-width: 760px; font-size: 13px; color: var(-
 .doc tr:last-child td { border-bottom: 0; }
 .doc th { color: var(--text2); font-weight: 500; background: var(--soft); }
 
-/* Closed-test sign-up */
+/* Closed-test sign-up (a Google Form) */
 .join { padding-top: 40px; }
 .join h2 { font-size: 22px; }
 .join > p { max-width: 720px; color: var(--text2); margin: 12px 0 0; }
-.join-form { margin-top: 18px; padding: 18px 20px; background: var(--soft); border-radius: 10px; max-width: 440px; }
-.join-form label { display: block; font-weight: 500; font-size: 15px; margin: 0 0 6px; }
-.join-form label + input { margin-bottom: 14px; }
-.join-form input { display: block; width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 10px 12px;
-  border: 1px solid var(--line2); border-radius: 8px; background: var(--bg); color: var(--text); }
-.join-form input:focus { outline: 2px solid #4F46E5; outline-offset: 1px; border-color: #4F46E5; }
-.join-form .opt { font-weight: 400; color: var(--text2); }
-.join-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-.join-form .btn[disabled] { opacity: .7; cursor: default; }
-.join-form .note { margin: 10px 0 0; font-size: 14px; color: var(--text2); line-height: 1.5; }
+.join .join-cta { margin-top: 16px; }
