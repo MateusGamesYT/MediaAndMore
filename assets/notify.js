@@ -91,24 +91,6 @@
     var r = ev.reason; logged.push(String((r && r.message) || r).slice(0, 200));
   });
 
-  // What the page knows about this device's sign-up, shown in small print when it fails.
-  function details(OneSignal) {
-    var sub = OneSignal.User.PushSubscription;
-    var parts = ['permission: ' + Notification.permission, 'opted in: ' + sub.optedIn,
-                 'token: ' + (sub.token ? 'yes' : 'no'), 'id: ' + (sub.id ? 'yes' : 'no')];
-    var swCheck = navigator.serviceWorker.getRegistrations().then(function (regs) {
-      parts.push('workers: ' + (regs.length ? regs.map(function (r) {
-        var w = r.active || r.waiting || r.installing;
-        return (w ? w.scriptURL.replace(location.origin, '') : '?') + ' (' + (r.active ? 'active' : 'not active') + ')';
-      }).join(', ') : 'none'));
-    }, function (e) { parts.push('workers: ' + e.message); });
-    var fileCheck = fetch('/OneSignalSDKWorker.js', { cache: 'no-store' }).then(function (r) {
-      parts.push('worker file: ' + r.status + ' ' + (r.headers.get('content-type') || ''));
-    }, function (e) { parts.push('worker file: ' + e.message); });
-    return Promise.all([swCheck, fileCheck]).then(function () {
-      return parts.concat(logged.length ? ['log: ' + logged.join(' | ')] : []).join('; ');
-    });
-  }
   function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
   // OneSignal says yes before its server has the device; wait until it has an ID.
@@ -153,9 +135,6 @@
                 btn.disabled = false;
                 if (ok2) return showOn();
                 say('Your browser said yes, but OneSignal didn’t finish signing this device up. Please try again in a minute.');
-                details(OneSignal).then(function (d) {
-                  msg.insertAdjacentHTML('beforeend', '<br><small style="word-break:break-word">' + esc(d).slice(0, 900) + '</small>');
-                });
               }, 40);
             });
           }, 10);
