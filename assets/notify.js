@@ -43,14 +43,16 @@
   var ready = null;
   function fail(e) {
     btn.disabled = false;
-    var why = String((e && e.message) || e || 'unknown error').replace(/[<>&]/g, '');
-    say('Notifications couldn’t be switched on (' + why.slice(0, 160) + '). Please try again later.');
+    var why = esc((e && e.message) || e || 'unknown error');
+    say('Notifications couldn’t be switched on (' + why.slice(0, 160) + '). Please try again later.' +
+        (logged.length ? '<br><small style="word-break:break-word">log: ' + esc(logged.join(' | ')).slice(0, 700) + '</small>' : ''));
   }
   function withOneSignal(fn) {
     if (!ready) {
       ready = new Promise(function (resolve, reject) {
         window.OneSignalDeferred = window.OneSignalDeferred || [];
         window.OneSignalDeferred.push(function (OneSignal) {
+          try { OneSignal.Debug.setLogLevel('warn'); } catch (e) { /* older SDK */ }
           return new Promise(function (ok) { ok(OneSignal.init({
             appId: ONESIGNAL_APP_ID,
             promptOptions: { slidedown: { prompts: [{ type: 'push', autoPrompt: false }] } },
@@ -66,6 +68,45 @@
     }
     ready.then(fn).catch(fail);
   }
+
+  // While signing up, keep what OneSignal logs as warnings or errors, so a failure can show its reason.
+  var logged = [];
+  ['warn', 'error'].forEach(function (k) {
+    var orig = console[k];
+    console[k] = function () {
+      try {
+        var line = [].slice.call(arguments).map(function (a) {
+          return a && a.message ? a.message : (typeof a === 'object' ? JSON.stringify(a) : String(a));
+        }).join(' ');
+        logged.push(line.slice(0, 200));
+        if (logged.length > 6) logged.shift();
+      } catch (e) { /* ignore */ }
+      return orig.apply(console, arguments);
+    };
+  });
+  window.addEventListener('unhandledrejection', function (ev) {
+    var r = ev.reason; logged.push(String((r && r.message) || r).slice(0, 200));
+  });
+
+  // What the page knows about this device's sign-up, shown in small print when it fails.
+  function details(OneSignal) {
+    var sub = OneSignal.User.PushSubscription;
+    var parts = ['permission: ' + Notification.permission, 'opted in: ' + sub.optedIn,
+                 'token: ' + (sub.token ? 'yes' : 'no'), 'id: ' + (sub.id ? 'yes' : 'no')];
+    var swCheck = navigator.serviceWorker.getRegistrations().then(function (regs) {
+      parts.push('workers: ' + (regs.length ? regs.map(function (r) {
+        var w = r.active || r.waiting || r.installing;
+        return (w ? w.scriptURL.replace(location.origin, '') : '?') + ' (' + (r.active ? 'active' : 'not active') + ')';
+      }).join(', ') : 'none'));
+    }, function (e) { parts.push('workers: ' + e.message); });
+    var fileCheck = fetch('/OneSignalSDKWorker.js', { cache: 'no-store' }).then(function (r) {
+      parts.push('worker file: ' + r.status + ' ' + (r.headers.get('content-type') || ''));
+    }, function (e) { parts.push('worker file: ' + e.message); });
+    return Promise.all([swCheck, fileCheck]).then(function () {
+      return parts.concat(logged.length ? ['log: ' + logged.join(' | ')] : []).join('; ');
+    });
+  }
+  function esc(t) { return String(t).replace(/[<>&]/g, ''); }
 
   // OneSignal says yes before its server has the device; wait until it has an ID.
   function whenSubscribed(OneSignal, done, tries) {
@@ -101,8 +142,11 @@
         return Promise.resolve(OneSignal.User.PushSubscription.optIn()).then(function () {
           whenSubscribed(OneSignal, function (ok) {
             btn.disabled = false;
-            if (ok) showOn();
-            else say('Your browser said yes, but OneSignal didn’t finish signing this device up. Please try again in a minute.');
+            if (ok) return showOn();
+            say('Your browser said yes, but OneSignal didn’t finish signing this device up. Please try again in a minute.');
+            details(OneSignal).then(function (d) {
+              msg.insertAdjacentHTML('beforeend', '<br><small style="word-break:break-word">' + esc(d).slice(0, 900) + '</small>');
+            });
           }, 30);
         });
       });
