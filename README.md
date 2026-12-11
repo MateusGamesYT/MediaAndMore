@@ -11,8 +11,8 @@ no build step):
 - `assets/notify.js`, `OneSignalSDKWorker.js` and `manifest.webmanifest`: the "Notify me when it's out"
   button (see "Launch notifications" below).
 
-How it looks and why: [DESIGN.md](DESIGN.md). The app's code lives in its own private repository; this one
-holds only the site.
+How it looks and why: [DESIGN.md](DESIGN.md). This repository, MateusGamesYT/MediaAndMore, holds only the
+site; the app's code lives in its own private repository.
 
 To see it on your computer, run `python3 -m http.server` in this folder and open http://localhost:8000.
 
@@ -65,11 +65,11 @@ list of screens in `index.html` (each `button.page` names its screenshot in `dat
 
 ## Publish it free
 
-### Cloudflare Pages (works while this repository is private)
+### Cloudflare Pages (recommended)
 
 1. Sign in or create a free account at https://dash.cloudflare.com.
-2. Go to **Workers & Pages › Create › Pages › Connect to Git**, connect GitHub and allow access to this
-   repository only.
+2. Go to **Workers & Pages › Create › Pages › Connect to Git**, connect GitHub and allow access to
+   **MateusGamesYT/MediaAndMore** only.
 3. Pick the repository and set:
    - Production branch: `main`
    - Framework preset: **None**
@@ -82,9 +82,10 @@ list of screens in `index.html` (each `button.page` names its screenshot in `dat
 Every pull request also gets its own preview address from Cloudflare, so changes can be checked before they
 go live.
 
-### GitHub Pages (needs the repository to be public)
+### GitHub Pages
 
-GitHub Pages is free only for public repositories. If you make this one public (**Settings › General ›
-Danger Zone › Change visibility**), turn on **Settings › Pages › Deploy from a branch**, branch `main`,
-folder `/ (root)`. The site is then at `https://<your-user>.github.io/<repository>/`. The `_headers` file
-only works on Cloudflare; GitHub Pages ignores it.
+Also free, since this repository is public: **Settings › Pages**, **Deploy from a branch**, branch `main`,
+folder `/ (root)`. The site is then at `https://mateusgamesyt.github.io/MediaAndMore/`. Two things work
+less well there, because the site sits in a sub-folder of that address rather than at its top: the 404 page
+loses its styling, and the "Notify me" button needs extra OneSignal settings. GitHub Pages also ignores
+`_headers`. Cloudflare Pages has none of these problems.
