@@ -1,24 +1,29 @@
 #!/usr/bin/env python3
-"""Builds the home page and the 404 page in every language the app supports.
+"""Builds the home page, the 404 page and the translated policies in every language the app supports.
 
     python3 i18n/build.py
 
 Reads i18n/site.json (what is the same in every language) and i18n/<code>.json (the words), and
-writes index.html and 404.html for English, and <code>/index.html and <code>/404.html for the others.
+writes index.html and 404.html for English, and <code>/index.html, <code>/404.html, <code>/privacy.html and
+<code>/terms.html for the others (from i18n/docs/). The English privacy.html and terms.html are hand-written.
 Edit the JSON files, not the generated pages. See README.md, "Languages".
 """
 import html
 import json
 import os
+import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.join(ROOT, 'i18n')
 FORM = 'https://forms.gle/rHKkvXdayJEcjzMC9'
-CSS = '/assets/style.css?v=6'
+CSS = '/assets/style.css?v=7'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
 
 site = json.load(open(os.path.join(HERE, 'site.json'), encoding='utf-8'))
 LANGS = site['languages']  # [code, html lang, name, folder]
+DOCS = ('privacy', 'terms')
+# The translated policies: i18n/docs/<code>/<doc>.html (the article, from its h1) and i18n/docs/meta.json.
+DOC_META = json.load(open(os.path.join(HERE, 'docs', 'meta.json'), encoding='utf-8'))
 
 
 def e(text):
@@ -33,12 +38,18 @@ def home_url(folder):
     return '/' + (folder + '/' if folder else '')
 
 
+def doc_url(folder, doc):
+    return home_url(folder) + doc + '.html'
+
+
 def lang_menu(cur_code, page):
-    """A plain menu of links, so it works without scripts. page is '' for home or '404'."""
+    """A plain menu of links, so it works without scripts. page is '' for home, or 'privacy' or 'terms'
+    for the same policy in each language."""
     items = []
     for code, hl, name, folder in LANGS:
         cur = ' aria-current="true"' if code == cur_code else ''
-        items.append(f'<li><a href="{home_url(folder)}" hreflang="{hl}" lang="{hl}" data-lang="{code}"{cur}>{e(name)}</a></li>')
+        href = doc_url(folder, page) if page in DOCS else home_url(folder)
+        items.append(f'<li><a href="{href}" hreflang="{hl}" lang="{hl}" data-lang="{code}"{cur}>{e(name)}</a></li>')
     return '\n'.join(items)
 
 
@@ -52,19 +63,20 @@ def icon(name):
     return f'<svg class="i" aria-hidden="true"><use href="/assets/icons.svg#{name}"/></svg>'
 
 
-def header(t, code, home=True):
+def header(t, code, home=True, doc=''):
     u = t['ui']
     cur = [l for l in LANGS if l[0] == code][0]
+    privacy_cur = ' aria-current="page"' if doc == 'privacy' else ''
     return f'''<header class="site-head{' on-band' if home else ''}">
   <div class="wrap">
     <a class="brand" href="{home_url(cur[3])}"><img src="/assets/img/icon-192.png" alt="" width="32" height="32"><span>Media&amp;More!</span></a>
     <nav aria-label="{e(u['navMain'])}">
       <a class="wide" href="{home_url(cur[3])}#screens">{e(u['navScreens'])}</a>
-      <a class="mid" href="/privacy.html">{e(u['navPrivacy'])}</a>
+      <a class="mid" href="{doc_url(cur[3], 'privacy')}"{privacy_cur}>{e(u['navPrivacy'])}</a>
       <details class="lang">
         <summary aria-label="{e(u['language'])}: {e(cur[2])}">{icon('globe')}<span>{code.upper()}</span></summary>
         <ul>
-{lang_menu(code, '')}
+{lang_menu(code, doc)}
         </ul>
       </details>
       <!-- Google Play: the app isn't published yet. When it is, turn each "soon" badge into a link to
@@ -152,10 +164,10 @@ def explorer(t, code):
 
 
 FEATURES = [  # chip colour, screenshot, its width and height, dark background
-    ('teal', '/assets/screens/gallery-search-describe.webp', 618, 1804, False),
+    ('teal', '/assets/screens/gallery-search-describe.webp', 618, 1372, False),
     ('blue', '/assets/img/chat.webp', 422, 936, True),
-    ('pink', '/assets/screens/video-editor.webp', 618, 1804, False),
-    ('violet', '/assets/screens/face-blur.webp', 618, 1804, False),
+    ('pink', '/assets/screens/video-editor.webp', 618, 1372, False),
+    ('violet', '/assets/screens/face-blur.webp', 618, 3169, False),
 ]
 
 
@@ -204,16 +216,16 @@ def footer(t, code):
     fo = t['footer']
     folder = [l for l in LANGS if l[0] == code][0][3]
     en_only = '' if code == 'en' else f' <span class="en-only">{e(fo["englishOnly"])}</span>'
-    # The policies and credits are in English only: they're the versions that count.
-    privacy, terms = '/privacy.html', '/terms.html'
+    # The policies are translated (the English text is the one that counts); the photo credits are in English only.
+    privacy, terms = doc_url(folder, 'privacy'), doc_url(folder, 'terms')
     people = e(fo['people']).replace('{link}', f'<a href="/credits.html">{e(fo["peopleLink"])}</a>{en_only}')
     machine = '' if code == 'en' else f'\n    <p class="fine machine">{e(t["ui"]["machine"])} <a href="/" hreflang="en" data-lang="en">English</a></p>'
     return f'''<footer>
   <div class="wrap">
     <p class="row">
       <span>{e(fo['madeBy'])}</span>
-      <a href="{privacy}">{e(fo['privacy'])}</a>{en_only}
-      <a href="{terms}">{e(fo['terms'])}</a>{en_only}
+      <a href="{privacy}">{e(fo['privacy'])}</a>
+      <a href="{terms}">{e(fo['terms'])}</a>
       <a href="/credits.html">{e(fo['credits'])}</a>{en_only}
       <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">{e(fo['contact'])}</a>
       <span>{e(fo['play'])}</span>
@@ -255,7 +267,7 @@ def page(code):
     folder = [l for l in LANGS if l[0] == code][0][3]
     redirect = REDIRECT % json.dumps([l[0] for l in LANGS if l[0] != 'en']) if code == 'en' else ''
     facts = '\n'.join(f'<li>{icon(ic)}<span>{e(item)}</span></li>' for ic, item in zip(FACT_ICONS, t['facts']['items']))
-    privacy = '/privacy.html'
+    privacy = doc_url(folder, 'privacy')
     return f'''<!doctype html>
 <html lang="{hl}">
 <head>
@@ -376,6 +388,81 @@ def not_found(code):
 '''
 
 
+FR_SPACE = re.compile(r' ([:;!?»])|(«) ')
+
+
+def fr_spaces(fragment):
+    """French puts a no-break space before : ; ! ? and inside « », so they never start a new line."""
+    parts = re.split(r'(<[^>]+>)', fragment)
+    return ''.join(p if p.startswith('<') else FR_SPACE.sub(lambda m: ' ' + m[1] if m[1] else m[2] + ' ', p)
+                   for p in parts)
+
+
+def doc_page(code, doc):
+    """A translated privacy policy or terms of use. The English pages (privacy.html, terms.html) are
+    hand-written, keep their addresses for the app, and stay the versions that count."""
+    t = load(code)
+    hl, folder = [(l[1], l[3]) for l in LANGS if l[0] == code][0]
+    meta = DOC_META[code]
+    fo, u = t['footer'], t['ui']
+    body = open(os.path.join(HERE, 'docs', code, doc + '.html'), encoding='utf-8').read().strip()
+    if code == 'fr':
+        body = fr_spaces(body)
+    title = html.unescape(re.search(r'<h1>(.*?)</h1>', body, re.S)[1])
+    # The notice goes right under the "Last updated" line.
+    english = '/' + doc + '.html'
+    notice = (f'<p class="notice">{e(meta["notice"])} <a href="{english}" hreflang="en" lang="en"'
+              f'>{e(meta["readEnglish"])}</a></p>')
+    body = re.sub(r'(<p class="meta">.*?</p>)', lambda m: m[1] + '\n' + notice, body, count=1, flags=re.S)
+    alts = '\n'.join(f'<link rel="alternate" hreflang="{h}" href="{SITE_URL}{doc_url(f, doc)}">' for c, h, n, f in LANGS)
+    alts += f'\n<link rel="alternate" hreflang="x-default" href="{SITE_URL}{english}">'
+    other = 'terms' if doc == 'privacy' else 'privacy'
+    en_only = f' <span class="en-only">{e(fo["englishOnly"])}</span>'
+    return f'''<!doctype html>
+<html lang="{hl}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(meta[doc + 'Desc'])}">
+<meta name="theme-color" content="#4F46E5">
+<link rel="canonical" href="{SITE_URL}{doc_url(folder, doc)}">
+{alts}
+<link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{CSS}">
+</head>
+<body>
+<a class="skip" href="#main">{e(u['skip'])}</a>
+
+{header(t, code, home=False, doc=doc)}
+
+<!-- Generated by i18n/build.py from i18n/docs/{code}/{doc}.html: a reviewed machine translation of /{doc}.html. -->
+<main id="main" class="doc">
+<article>
+{body}
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="row">
+      <span>{e(fo['madeBy'])}</span>
+      <a href="{home_url(folder)}">{e(meta['home'])}</a>
+      <a href="{doc_url(folder, other)}">{e(fo[other])}</a>
+      <a href="/credits.html">{e(fo['credits'])}</a>{en_only}
+      <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">{e(fo['contact'])}</a>
+    </p>
+  </div>
+</footer>
+<script src="/assets/site.js?v=1" defer></script>
+</body>
+</html>
+'''
+
+
 def main():
     for code, hl, name, folder in LANGS:
         if not os.path.exists(os.path.join(HERE, code + '.json')):
@@ -387,6 +474,10 @@ def main():
             f.write(page(code))
         with open(os.path.join(out, '404.html'), 'w', encoding='utf-8') as f:
             f.write(not_found(code))
+        if code != 'en':
+            for doc in DOCS:
+                with open(os.path.join(out, doc + '.html'), 'w', encoding='utf-8') as f:
+                    f.write(doc_page(code, doc))
         print('built', code)
 
 

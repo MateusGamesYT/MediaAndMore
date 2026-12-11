@@ -33,11 +33,17 @@ The words live in `i18n/`:
   `{Tool name}` and filled from the app's own translations.
 - `make_lang.py`: `python3 i18n/make_lang.py pt <app>/app/src/main/assets/i18n/pt.txt` merges `src/pt.json`
   with the app's Portuguese catalogue into `i18n/pt.json`.
-- `build.py`: `python3 i18n/build.py` writes every language's `index.html` and `404.html`.
+- `docs/<code>/privacy.html` and `docs/<code>/terms.html`: the translated policy and terms (the article only,
+  from its heading), and `docs/meta.json`: each language's page description and the note at the top.
+- `build.py`: `python3 i18n/build.py` writes every language's `index.html`, `404.html`, `privacy.html` and
+  `terms.html` (for example `/pt/privacy.html`).
 
 The tool names and descriptions are the app's own translations. Everything else in the other languages was
-machine-translated by Claude, and the pages say so in the footer. The privacy policy, terms and credits are
-in English only, at the same addresses for every language (the app links to `/privacy` and `/terms`).
+machine-translated by Claude, and the pages say so in the footer. The privacy policy and terms were
+machine-translated too, then checked against the English and corrected. Each translated page says so at the
+top and links the English, which stays at the same addresses (the app links to `/privacy` and `/terms`) and is
+the version that counts if the two differ. When you change the English policy or terms, change the
+translations in `i18n/docs/` too (or ask Claude to), then run `build.py`. The photo credits are in English only.
 
 ## Still to fill in
 
