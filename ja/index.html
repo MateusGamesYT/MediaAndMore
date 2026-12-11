@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Media&amp;More!（Android）：スマホの中で動く53のメディアツール</title>
+<meta name="description" content="写真、動画、音声、ドキュメント、ファイルのための53のツールに、人や物を見つけるギャラリー、ファイルビューア、Wi-Fiプリンターへの印刷まで。ファイルはスマホの中で処理され、アップロードされることはありません。">
+<meta name="theme-color" content="#0B0B10">
+<meta property="og:title" content="Media&amp;More!（Android）">
+<meta property="og:description" content="スマホの中で動く53のメディアツール。ファイルがアップロードされることはありません。">
+<meta property="og:image" content="https://mediaandmore.mateusgsmdev.workers.dev/assets/img/promo-poster.webp">
+<link rel="canonical" href="https://mediaandmore.mateusgsmdev.workers.dev/ja/">
+<link rel="alternate" hreflang="en" href="https://mediaandmore.mateusgsmdev.workers.dev/">
+<link rel="alternate" hreflang="pt-BR" href="https://mediaandmore.mateusgsmdev.workers.dev/pt/">
+<link rel="alternate" hreflang="es" href="https://mediaandmore.mateusgsmdev.workers.dev/es/">
+<link rel="alternate" hreflang="fr" href="https://mediaandmore.mateusgsmdev.workers.dev/fr/">
+<link rel="alternate" hreflang="de" href="https://mediaandmore.mateusgsmdev.workers.dev/de/">
+<link rel="alternate" hreflang="it" href="https://mediaandmore.mateusgsmdev.workers.dev/it/">
+<link rel="alternate" hreflang="ru" href="https://mediaandmore.mateusgsmdev.workers.dev/ru/">
+<link rel="alternate" hreflang="ja" href="https://mediaandmore.mateusgsmdev.workers.dev/ja/">
+<link rel="alternate" hreflang="ko" href="https://mediaandmore.mateusgsmdev.workers.dev/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://mediaandmore.mateusgsmdev.workers.dev/zh/">
+<link rel="alternate" hreflang="x-default" href="https://mediaandmore.mateusgsmdev.workers.dev/">
+<link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=6">
+
+</head>
+<body class="home">
+<a class="skip" href="#main">本文へスキップ</a>
+
+<div class="band">
+<header class="site-head on-band">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img src="/assets/img/icon-192.png" alt="" width="32" height="32"><span>Media&amp;More!</span></a>
+    <nav aria-label="メイン">
+      <a class="wide" href="/ja/#screens">画面</a>
+      <a class="mid" href="/privacy.html">プライバシー</a>
+      <details class="lang">
+        <summary aria-label="言語: 日本語"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#globe"/></svg><span>JA</span></summary>
+        <ul>
+<li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li>
+<li><a href="/pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a></li>
+<li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li>
+<li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+<li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+<li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+<li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li>
+<li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li>
+<li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+<li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li>
+        </ul>
+      </details>
+      <!-- Google Play: the app isn't published yet. When it is, turn each "soon" badge into a link to
+           https://play.google.com/store/apps/details?id=com.localmediatools.app (see README.md). -->
+      <span class="soon">近日公開</span>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero wrap" aria-labelledby="hero-h">
+  <div class="hero-text">
+    <p class="kicker">Androidアプリ · 無料</p>
+    <h1 id="hero-h">Media<span class="amp">&amp;</span>More!</h1>
+    <p class="tagline">すべてスマホの中で。 <span>クラウドなし。</span></p>
+    <p class="lede">写真、動画、音楽、ドキュメントのための53のツールをひとつにまとめたAndroidアプリです。処理はすべてスマホの中で行われるので、ファイルがどこかにアップロードされることはありません。</p>
+
+    <!-- Launch notification: a "Notify me" button for browser notifications, sent with OneSignal's free
+         web push (setup in README.md). assets/notify.js does the work; nothing is asked until the tap. -->
+    <div class="notify" id="notify">
+      <p class="notify-label">まだGoogle Playにはありません。公開されたら知りたいですか？</p>
+      <div class="actions">
+        <a class="btn" id="hero-test" href="https://forms.gle/rHKkvXdayJEcjzMC9" target="_blank" rel="noopener">テストに参加する</a>
+        <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>公開されたら知らせて</span></button>
+      </div>
+      <p class="note" id="notify-msg" role="status">アプリが公開されたとき、ブラウザに通知が1回届きます。それだけです。 <a href="/privacy.html">プライバシーポリシー</a></p>
+    </div>
+    <p class="small">無料、Android 10以降に対応。</p>
+  </div>
+
+  <figure class="trailer" id="video">
+    <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp" width="1920" height="1080" aria-label="Media&amp;More!のトレーラー">
+      <source src="/assets/video/promo.mp4" type="video/mp4">
+      お使いのブラウザではこの動画を再生できません。
+    </video>
+    <figcaption>トレーラー：1分11秒、音楽付き。</figcaption>
+  </figure>
+</section>
+</div>
+
+<section class="features wrap" id="features" aria-labelledby="features-h">
+  <h2 id="features-h">できること</h2>
+  <article class="feature">
+    <div class="feature-text">
+      <span class="chip chip-teal">ギャラリー</span>
+      <h3>どんな写真も、言葉で説明するだけで見つかる。</h3>
+      <p>「ビーチにいる犬」のような普段の言葉でギャラリーを検索できます。写真に写った顔を人ごとにまとめることもできます。</p>
+    </div>
+    <div class="feature-shot"><img src="/assets/screens/gallery-search-describe.webp" width="618" height="1804" alt="写っている内容ごとに写真がまとまったギャラリーの検索" loading="lazy" decoding="async"></div>
+  </article>
+  <article class="feature">
+    <div class="feature-text">
+      <span class="chip chip-blue">AIチャット</span>
+      <h3>ドキュメントに何でも質問</h3>
+      <p>PDFとチャットして、答えをスマホの中で受け取れます。チャットは写真を探したり、アプリのツールを開いたりもしてくれます。</p>
+    </div>
+    <div class="feature-shot dark"><img src="/assets/img/chat.webp" width="422" height="936" alt="旅行プランのPDFについての質問に答えるチャット" loading="lazy" decoding="async"></div>
+  </article>
+  <article class="feature">
+    <div class="feature-text">
+      <span class="chip chip-pink">動画</span>
+      <h3>本格的な動画エディター</h3>
+      <p>テキスト、字幕、音楽、オーバーレイを置けるタイムラインに、縦向きへのリフレームも。</p>
+    </div>
+    <div class="feature-shot"><img src="/assets/screens/video-editor.webp" width="618" height="1804" alt="タイムラインのある動画エディター" loading="lazy" decoding="async"></div>
+  </article>
+  <article class="feature">
+    <div class="feature-text">
+      <span class="chip chip-violet">プライバシー</span>
+      <h3>プライバシーツールを内蔵</h3>
+      <p>共有する前に顔やナンバープレートをぼかしたりモザイクをかけたりでき、ファイルのメタデータから何がわかるかも確認できます。</p>
+    </div>
+    <div class="feature-shot"><img src="/assets/screens/face-blur.webp" width="618" height="1804" alt="写真から見つかった顔と、顔や個人情報のぼかし" loading="lazy" decoding="async"></div>
+  </article>
+</section>
+
+<section class="explore-wrap wrap" id="screens" aria-labelledby="screens-h">
+  <div class="explore">
+    <h2 id="screens-h">画面を見てみよう</h2>
+    <p class="hint">アプリの実際の画面です。ひとつ選んで、スマホの中をスクロールすると続きが見られます。</p>
+    <div class="tabbar" role="group" aria-label="アプリの各部">
+<button type="button" class="tab" data-tab="tools" aria-pressed="true">ツール</button>
+<button type="button" class="tab" data-tab="gallery" aria-pressed="false">ギャラリー</button>
+<button type="button" class="tab" data-tab="files" aria-pressed="false">ファイル</button>
+<button type="button" class="tab" data-tab="phone" aria-pressed="false">端末</button>
+    </div>
+    <div class="panels">
+      <div class="panel" data-panel="tools">
+        <div class="groups" role="group" aria-label="カテゴリ">
+<button type="button" class="group" data-group="home" aria-pressed="true">ホームと設定</button>
+<button type="button" class="group" data-group="edit" aria-pressed="false">編集とAI</button>
+<button type="button" class="group" data-group="images" aria-pressed="false">画像</button>
+<button type="button" class="group" data-group="video" aria-pressed="false">動画と GIF</button>
+<button type="button" class="group" data-group="audio" aria-pressed="false">音声</button>
+<button type="button" class="group" data-group="docs" aria-pressed="false">書類と印刷</button>
+<button type="button" class="group" data-group="privacy" aria-pressed="false">プライバシー</button>
+<button type="button" class="group" data-group="stack" aria-pressed="false">ツールスタック</button>
+        </div>
+<div class="pages" data-pages="home" role="group" aria-label="ホームと設定">
+<button type="button" class="page" data-shot="home" data-title="ツール" data-desc="53のツールをカテゴリ別に。検索、ピン留め、最近使ったツールも。" aria-pressed="true">ツール</button>
+<button type="button" class="page" data-shot="home-dark" data-title="ツール（ダークテーマ）" data-desc="スマホをダークモードにしたときの同じ画面。" data-bg="dark" aria-pressed="false">ツール（ダークテーマ）</button>
+<button type="button" class="page" data-shot="home-pt-BR" data-title="ツール（ポルトガル語）" data-desc="アプリはスマホの言語に合わせて表示されます。" aria-pressed="false">ツール（ポルトガル語）</button>
+<button type="button" class="page" data-shot="home-zh-Hans" data-title="ツール（中国語）" data-desc="アプリはスマホの言語に合わせて表示されます。" aria-pressed="false">ツール（中国語）</button>
+<button type="button" class="page" data-shot="home-ja" data-title="ツール（日本語）" data-desc="アプリはスマホの言語に合わせて表示されます。" aria-pressed="false">ツール（日本語）</button>
+<button type="button" class="page" data-shot="home-ru" data-title="ツール（ロシア語）" data-desc="アプリはスマホの言語に合わせて表示されます。" aria-pressed="false">ツール（ロシア語）</button>
+<button type="button" class="page" data-shot="settings" data-title="設定" data-desc="テーマ、言語、スマート機能、ギャラリー、ストレージ、ライセンス。" aria-pressed="false">設定</button>
+<button type="button" class="page" data-shot="settings-dark" data-title="設定（ダークテーマ）" data-desc="スマホをダークモードにしたときの同じ画面。" data-bg="dark" aria-pressed="false">設定（ダークテーマ）</button>
+</div>
+<div class="pages" data-pages="edit" role="group" aria-label="編集とAI">
+<button type="button" class="page" data-shot="video-editor" data-title="動画エディター" data-desc="カット、結合、フレーム、色、テキスト、音楽。" data-credit="Global Lives Projectの動画（CC BY 3.0）とCC BY 2.0の写真。" data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">動画エディター</button>
+<button type="button" class="page" data-shot="video-editor-overlay" data-title="動画エディター：オーバーレイ" data-desc="動画の上に重ねた画像。グリーンバックは取り除かれています。" data-credit="Global Lives Projectの動画（CC BY 3.0）とCC BY 2.0の写真。" data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">動画エディター：オーバーレイ</button>
+<button type="button" class="page" data-shot="video-editor-captions" data-title="動画エディター：字幕" data-desc="クリップの中で話された言葉から作った字幕。" data-credit="Global Lives Projectの動画（CC BY 3.0）とCC BY 2.0の写真。" data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">動画エディター：字幕</button>
+<button type="button" class="page" data-shot="video-editor-reframe" data-title="動画エディター：フレーム" data-desc="揺れたクリップを安定させたり、縦向きにリフレームしたり。" data-credit="Global Lives Projectの動画（CC BY 3.0）とCC BY 2.0の写真。" data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">動画エディター：フレーム</button>
+<button type="button" class="page" data-shot="denoiser" data-title="ノイズ除去" data-desc="写真・RAWファイル・動画のざらつきをきれいに。" data-credit="SIDDデータセットのノイズのあるスマホ写真（MITライセンス）。" data-credit-href="/credits.html#denoise" aria-pressed="false">ノイズ除去</button>
+</div>
+<div class="pages" data-pages="images" role="group" aria-label="画像">
+<button type="button" class="page" data-shot="duplicates" data-title="重複検出" data-desc="写真、動画、音楽、ファイルのコピー。" data-credit="CC BY 2.0の写真。" data-credit-href="/credits.html#duplicates" aria-pressed="false">重複検出</button>
+<button type="button" class="page" data-shot="duplicates-review" data-title="重複検出：確認" data-desc="グループごとに、いちばん良いコピーを残します。" data-credit="CC BY 2.0の写真。" data-credit-href="/credits.html#duplicates" aria-pressed="false">重複検出：確認</button>
+<button type="button" class="page" data-shot="duplicates-videos" data-title="重複検出：動画" data-desc="もう一度保存された同じ動画。最初から最後まで同じです。" data-credit="テスト用の仮の数値とファイルで、実際のスマホのものではありません。" aria-pressed="false">重複検出：動画</button>
+</div>
+<div class="pages" data-pages="video" role="group" aria-label="動画と GIF">
+<button type="button" class="page" data-shot="highlight" data-title="ハイライト動画" data-desc="ベストな瞬間を、音楽に合わせて自動で編集。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" aria-pressed="false">ハイライト動画</button>
+<button type="button" class="page" data-shot="highlight-ai" data-title="ハイライト動画：AI編集" data-desc="AIに希望を伝えるか、AIに選んでもらいます。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" aria-pressed="false">ハイライト動画：AI編集</button>
+<button type="button" class="page" data-shot="highlight-ai-editor" data-title="ハイライト動画：編集結果" data-desc="AIの編集を動画エディターで開いて変更できます。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">ハイライト動画：編集結果</button>
+<button type="button" class="page" data-shot="auto-subtitles" data-title="自動字幕" data-desc="話された内容から作る字幕、99 言語対応。" aria-pressed="false">自動字幕</button>
+<button type="button" class="page" data-shot="speed" data-title="速度とタイムラプス" data-desc="スローモーション、早送り、タイムラプス。" aria-pressed="false">速度とタイムラプス</button>
+</div>
+<div class="pages" data-pages="audio" role="group" aria-label="音声">
+<button type="button" class="page" data-shot="trim-audio" data-title="音声をトリミング" data-desc="必要な部分を残して、フェードも追加。" data-credit="CC BY 3.0の音楽とCC BY 4.0の朗読。" data-credit-href="/credits.html#audio" aria-pressed="false">音声をトリミング</button>
+<button type="button" class="page" data-shot="remove-silence" data-title="無音を削除" data-desc="無音の開始・終了と長い間をトリミング。" data-credit="CC BY 3.0の音楽とCC BY 4.0の朗読。" data-credit-href="/credits.html#audio" aria-pressed="false">無音を削除</button>
+<button type="button" class="page" data-shot="volume" data-title="音量とノーマライズ" data-desc="ラウドネスをそろえる、大きく・小さく。" data-credit="CC BY 3.0の音楽とCC BY 4.0の朗読。" data-credit-href="/credits.html#audio" aria-pressed="false">音量とノーマライズ</button>
+<button type="button" class="page" data-shot="noise-remover" data-title="背景ノイズを除去" data-desc="声をはっきりと；ヒス音、ハム音、ノイズを除去。" data-credit="CC BY 3.0とCC BY 4.0の録音。" data-credit-href="/credits.html#audio" aria-pressed="false">背景ノイズを除去</button>
+<button type="button" class="page" data-shot="speech-to-text" data-title="音声からテキスト" data-desc="録音、ボイスメモ、動画を書き起こす。" aria-pressed="false">音声からテキスト</button>
+<button type="button" class="page" data-shot="text-to-speech" data-title="テキスト読み上げ" data-desc="テキストを読み上げます：リアルな声またはロボットの声で。" aria-pressed="false">テキスト読み上げ</button>
+</div>
+<div class="pages" data-pages="docs" role="group" aria-label="書類と印刷">
+<button type="button" class="page" data-shot="print" data-title="印刷" data-desc="プリンターアプリ不要で、Wi-Fiプリンターに写真やPDFを印刷。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" aria-pressed="false">印刷</button>
+<button type="button" class="page" data-shot="print-printers" data-title="印刷：プリンターを選ぶ" data-desc="Wi-Fiネットワーク上のプリンターが自動で表示されます。" data-bg="black" aria-pressed="false">印刷：プリンターを選ぶ</button>
+</div>
+<div class="pages" data-pages="privacy" role="group" aria-label="プライバシー">
+<button type="button" class="page" data-shot="face-blur" data-title="顔ぼかしと個人情報" data-desc="顔、ナンバープレート、テキスト内の個人情報、コードを隠す。" data-credit="CC BY 2.0の写真。" data-credit-href="/credits.html#privacy" aria-pressed="false">顔ぼかしと個人情報</button>
+<button type="button" class="page" data-shot="face-censor-looks" data-title="顔ぼかしと個人情報：人ごとの見た目" data-desc="ぼかし、モザイク、絵文字、画像を人ごとに選べます。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" aria-pressed="false">顔ぼかしと個人情報：人ごとの見た目</button>
+<button type="button" class="page" data-shot="face-censor-result" data-title="顔ぼかしと個人情報：保存した写真" data-desc="ひとりはモザイク、ひとりは絵文字、ひとりはぼかし。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" data-bg="black" aria-pressed="false">顔ぼかしと個人情報：保存した写真</button>
+<button type="button" class="page" data-shot="face-censor-lip-sync" data-title="顔ぼかしと個人情報：リップシンク" data-desc="口の動きに合わせて変わる2枚の画像で顔を隠します。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" aria-pressed="false">顔ぼかしと個人情報：リップシンク</button>
+<button type="button" class="page" data-shot="metadata" data-title="メタデータビューアー" data-desc="ファイルがあなたについて伝えることをすべて確認し、変更できます。" data-credit="アプリのために作ったテスト用ファイル。名前や場所は架空です。" data-credit-href="/credits.html#meta" aria-pressed="false">メタデータビューアー</button>
+<button type="button" class="page" data-shot="metadata-docx" data-title="メタデータビューアー：Wordファイル" data-desc="作成者、日付、ドキュメントの隠れたプロパティ。" data-credit="アプリのために作ったテスト用ファイル。名前や場所は架空です。" data-credit-href="/credits.html#meta" aria-pressed="false">メタデータビューアー：Wordファイル</button>
+<button type="button" class="page" data-shot="metadata-doc" data-title="メタデータビューアー：古いWordファイル" data-desc=".docファイルが作成者について他人に伝えること。" data-credit="NASA、USDA、EPAのパブリックドメイン文書。" data-credit-href="/credits.html#docs" aria-pressed="false">メタデータビューアー：古いWordファイル</button>
+</div>
+<div class="pages" data-pages="stack" role="group" aria-label="ツールスタック">
+<button type="button" class="page" data-shot="tool-stack" data-title="ツールスタック" data-desc="ツールをつなげて、それぞれが前の結果を処理します。" aria-pressed="false">ツールスタック</button>
+<button type="button" class="page" data-shot="stack-step" data-title="ツールスタック：ひとつのステップ" data-desc="スタックと一緒に保存される、ひとつのステップの設定。" aria-pressed="false">ツールスタック：ひとつのステップ</button>
+<button type="button" class="page" data-shot="stack-picker" data-title="ツールスタック：ステップを追加" data-desc="次のツールをどのカテゴリからでも選べます。" aria-pressed="false">ツールスタック：ステップを追加</button>
+</div>
+      </div>
+<div class="panel" data-panel="gallery">
+<div class="pages" data-pages="gallery" role="group" aria-label="ギャラリー">
+<button type="button" class="page" data-shot="gallery-photos" data-title="写真" data-desc="あなたの写真と動画を日ごとに。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" aria-pressed="false">写真</button>
+<button type="button" class="page" data-shot="gallery-people" data-title="人物" data-desc="写真に写った顔を人ごとにまとめて。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" aria-pressed="false">人物</button>
+<button type="button" class="page" data-shot="gallery-person" data-title="ひとりの人物" data-desc="名前を付けた人のすべての写真と動画。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" aria-pressed="false">ひとりの人物</button>
+<button type="button" class="page" data-shot="gallery-faces" data-title="すべての顔" data-desc="見つかったすべての顔。名前があってもなくても。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" aria-pressed="false">すべての顔</button>
+<button type="button" class="page" data-shot="name-people" data-title="人物に名前を付ける" data-desc="顔のグループに、ひとつずつ名前を付けます。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" aria-pressed="false">人物に名前を付ける</button>
+<button type="button" class="page" data-shot="gallery-things" data-title="もの" data-desc="写っている内容ごとにまとめた写真。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" aria-pressed="false">もの</button>
+<button type="button" class="page" data-shot="gallery-search" data-title="検索" data-desc="誰がどこで写っているかで探せます：ビーチのCaroline。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" aria-pressed="false">検索</button>
+<button type="button" class="page" data-shot="gallery-search-describe" data-title="説明で検索" data-desc="覚えている写真を自分の言葉で説明します。" data-credit="CC BY 2.0の写真。" data-credit-href="/credits.html#search" aria-pressed="false">説明で検索</button>
+<button type="button" class="page" data-shot="gallery-viewer" data-title="写真ビューア" data-desc="顔の上に名前、写真のためのツールも。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">写真ビューア</button>
+<button type="button" class="page" data-shot="gallery-video" data-title="動画ビューア" data-desc="動画の中で各人物が映っている場面。" data-credit="CC BY 2.0の人物写真。" data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">動画ビューア</button>
+</div>
+</div>
+<div class="panel" data-panel="files">
+<div class="pages" data-pages="files" role="group" aria-label="ファイル">
+<button type="button" class="page" data-shot="reader" data-title="ファイル" data-desc="どんなドキュメントも開けて、最近のものはすぐ手元に。" data-credit="NASA、USDA、EPAのパブリックドメイン文書。" data-credit-href="/credits.html#docs" aria-pressed="false">ファイル</button>
+<button type="button" class="page" data-shot="reader-search" data-title="ファイル内を検索" data-desc="中に書かれた言葉でドキュメントを探します。" data-credit="NASA、USDA、EPAのパブリックドメイン文書。" data-credit-href="/credits.html#docs" aria-pressed="false">ファイル内を検索</button>
+<button type="button" class="page" data-shot="reader-word" data-title="Word文書" data-desc="Word、OpenDocument、RTFファイルを読めます。" data-credit="NASA、USDA、EPAのパブリックドメイン文書。" data-credit-href="/credits.html#docs" aria-pressed="false">Word文書</button>
+<button type="button" class="page" data-shot="reader-sheet" data-title="スプレッドシート" data-desc="Excel、OpenDocument、CSVのシート。" data-credit="NASA、USDA、EPAのパブリックドメイン文書。" data-credit-href="/credits.html#docs" aria-pressed="false">スプレッドシート</button>
+<button type="button" class="page" data-shot="reader-slides" data-title="プレゼンテーション" data-desc="PowerPointとOpenDocumentのスライド。" data-credit="Apache POIのサンプルプレゼンテーション（Apache 2.0）。" data-credit-href="/credits.html#docs" aria-pressed="false">プレゼンテーション</button>
+<button type="button" class="page" data-shot="reader-pdf" data-title="PDF" data-desc="PDFの中の言葉をページごとに探します。" data-credit="NASA、USDA、EPAのパブリックドメイン文書。" data-credit-href="/credits.html#docs" aria-pressed="false">PDF</button>
+</div>
+</div>
+<div class="panel" data-panel="phone">
+<div class="pages" data-pages="phone" role="group" aria-label="端末">
+<button type="button" class="page" data-shot="phone" data-title="端末" data-desc="ストレージ、温度、メモリと、確認が必要なこと。" data-credit="テスト用の仮の数値とファイルで、実際のスマホのものではありません。" aria-pressed="false">端末</button>
+<button type="button" class="page" data-shot="phone-assistant" data-title="メンテナンスアシスタント" data-desc="スマホを快適に保つための提案。" data-credit="テスト用の仮の数値とファイルで、実際のスマホのものではありません。" aria-pressed="false">メンテナンスアシスタント</button>
+<button type="button" class="page" data-shot="phone-storage" data-title="ストレージ分析" data-desc="何が容量を使っていて、どこを空けられるか。" data-credit="テスト用の仮の数値とファイルで、実際のスマホのものではありません。" aria-pressed="false">ストレージ分析</button>
+<button type="button" class="page" data-shot="phone-large-files" data-title="大きいファイルの検索" data-desc="いちばん大きい動画、ダウンロード、ファイル。" data-credit="テスト用の仮の数値とファイルで、実際のスマホのものではありません。" aria-pressed="false">大きいファイルの検索</button>
+<button type="button" class="page" data-shot="phone-device" data-title="端末と温度" data-desc="バッテリー、プロセッサー、メモリをリアルタイムで。" data-credit="テスト用の仮の数値とファイルで、実際のスマホのものではありません。" aria-pressed="false">端末と温度</button>
+</div>
+</div>
+    </div>
+    <div class="caption-row">
+      <div class="caption" id="caption">
+        <h3 id="cap-title">ツール</h3>
+        <p id="cap-desc">53のツールをカテゴリ別に。検索、ピン留め、最近使ったツールも。</p>
+        <p id="cap-credit" class="credit" hidden></p>
+      </div>
+      <div class="stepper">
+        <button type="button" class="round" id="prev" aria-label="前の画面"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
+        <button type="button" class="round next" id="next" aria-label="次の画面"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <figure class="device" aria-live="polite">
+    <div class="screen" tabindex="0" aria-label="スクリーンショット。スクロールするとページ全体が見られます。" data-first="home-ja">
+      <img id="shot" src="/assets/screens/home-ja.webp" width="618" height="1804" alt="ツールのスクリーンショット：53のツールをカテゴリ別に。検索、ピン留め、最近使ったツールも。">
+    </div>
+  </figure>
+</section>
+
+<section class="join wrap" id="test" aria-labelledby="test-h">
+  <div class="join-card">
+    <h2 id="test-h">誰よりも先に試してみませんか</h2>
+    <p>Media&amp;More!は公開前にGoogle Playでクローズドテストを行います。数週間、自分の写真や動画、ファイルで実際に使ってみて、壊れているところ、わかりにくいところ、足りないところを教えてくれる人を探しています。</p>
+    <p class="join-cta"><a class="btn" id="join-link" href="https://forms.gle/rHKkvXdayJEcjzMC9" target="_blank" rel="noopener">テストに参加する</a></p>
+  </div>
+</section>
+
+<section class="facts wrap" aria-labelledby="privacy-h">
+  <h2 id="privacy-h">ファイルはスマホの中にとどまります</h2>
+  <ul>
+<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg><span>写真、動画、ドキュメント、録音、チャットはスマホの中で処理されます。アプリがそれらをアップロードすることはありません。</span></li>
+<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#shield"/></svg><span>アカウントの作成は不要で、分析やトラッキングもありません。開発者はサーバーを運営しておらず、あなたのデータを集めません。</span></li>
+<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#person"/></svg><span>顔は、あなた自身の写真に写っている他の顔とだけ比較されます。</span></li>
+<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#download"/></svg><span>インターネットにつなぐのは必要なときだけです：Google Play版の広告、ダウンロードを選んだAIモデル、オンにした場合のチャットのウェブ検索、そしてプリンターへの接続。</span></li>
+  </ul>
+  <p><a href="/privacy.html">プライバシーポリシーの全文を読む</a></p>
+</section>
+
+<section class="all-tools wrap" id="tools">
+  <details>
+    <summary>53のツールすべて</summary>
+    <div class="cats">
+<div class="cat">
+<h3>編集とAI</h3>
+<ul>
+<li><b>フォトエディター</b> トリミング、傾き補正、明るさ、色、フィルター</li>
+<li><b>動画エディター</b> カット、結合、フレーム、色、テキスト、音楽</li>
+<li><b>RAW 現像</b> カメラの RAW 写真を細かく調整してから編集</li>
+<li><b>HDR 合成</b> ブラケット露出を合成: 明るい所も暗い所も残します</li>
+<li><b>HDR カメラ</b> ブラケットを撮って HDR 写真に合成</li>
+<li><b>消しゴムマジック</b> AIで人物や物体をなぞって消す</li>
+<li><b>背景削除</b> 被写体を透過PNGとして切り抜き</li>
+<li><b>自動補正</b> ワンタップでAIが明るさ・色・ディテールを補正</li>
+<li><b>ノイズ除去</b> 写真・RAWファイル・動画のざらつきをきれいに</li>
+</ul>
+</div>
+<div class="cat">
+<h3>画像</h3>
+<ul>
+<li><b>画像圧縮</b> 画質とサイズを指定してJPEGまたはWebPに</li>
+<li><b>画像の可逆最適化</b> ピクセルを保ったまま写真とスクリーンショットを小さく</li>
+<li><b>画像変換</b> ほとんどの形式からPNG、JPEG、WebPへ</li>
+<li><b>画像結合</b> 画像を縦・横・敷き詰めで1枚のPNGに</li>
+<li><b>複数写真のつなぎ合わせ</b> 重なりのある写真をパノラマにつなぎ合わせ</li>
+<li><b>一括透かし</b> まとめて全写真にテキストまたはロゴを</li>
+<li><b>重複検出</b> 写真、動画、音楽、ファイルのコピー</li>
+</ul>
+</div>
+<div class="cat">
+<h3>動画と GIF</h3>
+<ul>
+<li><b>自動リフレーム</b> 縦または正方形で、被写体を画像に残します</li>
+<li><b>自動字幕</b> 話された内容から作る字幕、99 言語対応</li>
+<li><b>ハイライト動画</b> ベストな瞬間を、音楽に合わせて自動で編集</li>
+<li><b>動画分割</b> 再エンコードなしで、同じ長さに分割</li>
+<li><b>動画のトリミングと回転</b> 最初と最後をカットし、横向きの動画を修正</li>
+<li><b>動画の可逆最適化</b> ファストスタート用に再パッケージ。画質は変わりません</li>
+<li><b>動画圧縮</b> 再エンコードして、より小さなH.264 MP4に</li>
+<li><b>動画結合</b> クリップを好きな順に1本の動画に結合</li>
+<li><b>速度とタイムラプス</b> スローモーション、早送り、タイムラプス</li>
+<li><b>動画の音声削除</b> 映像はそのままの無音コピー</li>
+<li><b>動画→GIF</b> 適応型カラーのアニメーションGIF</li>
+<li><b>GIF圧縮</b> GIFを小さく：サイズ、フレームレート、色数</li>
+<li><b>GIF最適化</b> すべてのピクセルを保ったままGIFを再構成</li>
+</ul>
+</div>
+<div class="cat">
+<h3>音声</h3>
+<ul>
+<li><b>音声をトリミング</b> 必要な部分を残して、フェードも追加</li>
+<li><b>音声を結合</b> 音声ファイルを結合（クロスフェード付き）</li>
+<li><b>音声を変換</b> MP3、M4A、Opus、FLAC、WAV</li>
+<li><b>音量とノーマライズ</b> ラウドネスをそろえる、大きく・小さく</li>
+<li><b>速度とピッチ</b> 速く・遅く、高く・低く</li>
+<li><b>音声を分割</b> 長さ指定・無音の箇所で部分に分割</li>
+<li><b>背景ノイズを除去</b> 声をはっきりと；ヒス音、ハム音、ノイズを除去</li>
+<li><b>無音を削除</b> 無音の開始・終了と長い間をトリミング</li>
+<li><b>音声からテキスト</b> 録音、ボイスメモ、動画を書き起こす</li>
+<li><b>テキスト読み上げ</b> テキストを読み上げます：リアルな声またはロボットの声で</li>
+<li><b>音声クローン</b> 録音からリアルな音声を作る</li>
+<li><b>音声抽出</b> 動画の音声を保存</li>
+</ul>
+</div>
+<div class="cat">
+<h3>書類と印刷</h3>
+<ul>
+<li><b>PDF エディター</b> PDF の並べ替え、回転、署名、書き込み、フォーム入力</li>
+<li><b>PDF→画像</b> 各ページをPNGまたはJPEGに</li>
+<li><b>画像→PDF</b> 画像1枚につきA4を1ページ、好きな順に</li>
+<li><b>PDF結合</b> PDFを結合（テキストとリンクを保持）</li>
+<li><b>PDFページ抽出</b> ページを選んで新しいPDFまたは個別のファイルに</li>
+<li><b>PDFスキャナー</b> カメラやギャラリーのページをPDFに</li>
+<li><b>印刷</b> プリンターアプリ不要で、Wi-Fiプリンターに写真やPDFを印刷</li>
+</ul>
+</div>
+<div class="cat">
+<h3>プライバシー</h3>
+<ul>
+<li><b>顔ぼかしと個人情報</b> 顔、ナンバープレート、テキスト内の個人情報、コードを隠す</li>
+<li><b>ぼかしとモザイク</b> 顔、ナンバープレート、個人情報を隠す</li>
+<li><b>メタデータビューアー</b> ファイルがあなたについて伝えることをすべて確認し、変更できます</li>
+<li><b>メタデータ削除</b> どのファイルからも位置情報、カメラ、作成者、日付情報を削除</li>
+</ul>
+</div>
+<div class="cat">
+<h3>ツールスタック</h3>
+<p>ツールをつなげて、それぞれが前のツールの結果を処理するようにし、そのつながりを保存して何度でも使えます。たとえば、動画の顔をぼかし、小さくし、GIFにして、そのGIFをさらに小さくする、といった使い方です。</p>
+</div>
+    </div>
+  </details>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="row">
+      <span>Media&amp;More!はMateusGSMが作っています。</span>
+      <a href="/privacy.html">プライバシーポリシー</a> <span class="en-only">（英語）</span>
+      <a href="/terms.html">利用規約</a> <span class="en-only">（英語）</span>
+      <a href="/credits.html">写真のクレジット</a> <span class="en-only">（英語）</span>
+      <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">お問い合わせ</a>
+      <span>Google Play：近日公開</span>
+    </p>
+    <p class="fine" id="people-note"><span aria-hidden="true">*</span> ギャラリーのスクリーンショットに写っている著名人はMedia&amp;More!とは無関係で、推奨もしていません。写真はオープンライセンスのテスト用データセットのもので、アプリでできることを示すためだけに使っています。スクリーンショットの写真、動画、録音はすべて本物で、自由なライセンスのもとで使用しており、<a href="/credits.html">写真のクレジット</a> <span class="en-only">（英語）</span>に一覧があります。</p>
+    <p class="fine machine">このページは英語から自動翻訳されています。 <a href="/" hreflang="en" data-lang="en">English</a></p>
+  </div>
+</footer>
+
+<script type="application/json" id="strings">{"button": "公開されたら知らせて", "on": "通知が届きます", "done": "完了です。アプリが公開されたら、この端末に通知が1回届きます。", "off": "オフにする", "turnedOff": "オフにしました。このサイトから通知は届きません。", "failed": "通知をオンにできませんでした（{why}）。しばらくしてからもう一度お試しください。", "notYet": "このサイトの通知はまだオンになっていません。またあとで確認してください。", "ios": "iPhoneとiPadでは、通知を受け取るにはまずサイトをホーム画面に追加する必要があります。共有をタップし、<strong>ホーム画面に追加<\/strong>を選んで、そこからMedia&amp;More!を開き、もう一度このボタンをタップしてください。", "unsupported": "このブラウザはウェブサイトの通知を表示できません。Chrome、Firefox、Edge、Safariをお試しください。", "blocked": "このサイトの通知はブロックされています。ブラウザのサイト設定で許可してから、もう一度タップしてください。", "stuck": "ブラウザは許可しましたが、OneSignalがこの端末の登録を完了できませんでした。1分ほどしてからもう一度お試しください。", "noProblem": "大丈夫です。何もオンになっていません。", "alt": "{title}のスクリーンショット：{desc}", "seeCredits": "クレジットを見る", "aboutPeople": "これらの写真に写っている人について"}</script>
+<script src="/assets/explorer.js?v=3" defer></script>
+<script src="/assets/notify.js?v=7" defer></script>
+<script src="/assets/site.js?v=1" defer></script>
+</body>
+</html>

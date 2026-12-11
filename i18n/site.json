@@ -1,0 +1,430 @@
+{
+ "languages": [
+  [
+   "en",
+   "en",
+   "English",
+   ""
+  ],
+  [
+   "pt",
+   "pt-BR",
+   "Português",
+   "pt"
+  ],
+  [
+   "es",
+   "es",
+   "Español",
+   "es"
+  ],
+  [
+   "fr",
+   "fr",
+   "Français",
+   "fr"
+  ],
+  [
+   "de",
+   "de",
+   "Deutsch",
+   "de"
+  ],
+  [
+   "it",
+   "it",
+   "Italiano",
+   "it"
+  ],
+  [
+   "ru",
+   "ru",
+   "Русский",
+   "ru"
+  ],
+  [
+   "ja",
+   "ja",
+   "日本語",
+   "ja"
+  ],
+  [
+   "ko",
+   "ko",
+   "한국어",
+   "ko"
+  ],
+  [
+   "zh",
+   "zh-Hans",
+   "简体中文",
+   "zh"
+  ]
+ ],
+ "homeShot": {
+  "pt": "home-pt-BR",
+  "zh": "home-zh-Hans",
+  "ja": "home-ja",
+  "ru": "home-ru"
+ },
+ "tabs": [
+  "tools",
+  "gallery",
+  "files",
+  "phone"
+ ],
+ "groups": [
+  "home",
+  "edit",
+  "images",
+  "video",
+  "audio",
+  "docs",
+  "privacy",
+  "stack"
+ ],
+ "screens": [
+  {
+   "shot": "home",
+   "group": "home"
+  },
+  {
+   "shot": "home-dark",
+   "group": "home",
+   "bg": "dark"
+  },
+  {
+   "shot": "home-pt-BR",
+   "group": "home"
+  },
+  {
+   "shot": "home-zh-Hans",
+   "group": "home"
+  },
+  {
+   "shot": "home-ja",
+   "group": "home"
+  },
+  {
+   "shot": "home-ru",
+   "group": "home"
+  },
+  {
+   "shot": "settings",
+   "group": "home"
+  },
+  {
+   "shot": "settings-dark",
+   "group": "home",
+   "bg": "dark"
+  },
+  {
+   "shot": "video-editor",
+   "group": "edit",
+   "credit": "video",
+   "href": "video",
+   "bg": "dark"
+  },
+  {
+   "shot": "video-editor-overlay",
+   "group": "edit",
+   "credit": "video",
+   "href": "video",
+   "bg": "dark"
+  },
+  {
+   "shot": "video-editor-captions",
+   "group": "edit",
+   "credit": "video",
+   "href": "video",
+   "bg": "dark"
+  },
+  {
+   "shot": "video-editor-reframe",
+   "group": "edit",
+   "credit": "video",
+   "href": "video",
+   "bg": "dark"
+  },
+  {
+   "shot": "denoiser",
+   "group": "edit",
+   "credit": "denoise",
+   "href": "denoise"
+  },
+  {
+   "shot": "duplicates",
+   "group": "images",
+   "credit": "photos",
+   "href": "duplicates"
+  },
+  {
+   "shot": "duplicates-review",
+   "group": "images",
+   "credit": "photos",
+   "href": "duplicates"
+  },
+  {
+   "shot": "duplicates-videos",
+   "group": "images",
+   "credit": "standin"
+  },
+  {
+   "shot": "highlight",
+   "group": "video",
+   "credit": "people",
+   "href": "people"
+  },
+  {
+   "shot": "highlight-ai",
+   "group": "video",
+   "credit": "people",
+   "href": "people"
+  },
+  {
+   "shot": "highlight-ai-editor",
+   "group": "video",
+   "credit": "people",
+   "href": "people",
+   "bg": "dark"
+  },
+  {
+   "shot": "auto-subtitles",
+   "group": "video"
+  },
+  {
+   "shot": "speed",
+   "group": "video"
+  },
+  {
+   "shot": "trim-audio",
+   "group": "audio",
+   "credit": "music",
+   "href": "audio"
+  },
+  {
+   "shot": "remove-silence",
+   "group": "audio",
+   "credit": "music",
+   "href": "audio"
+  },
+  {
+   "shot": "volume",
+   "group": "audio",
+   "credit": "music",
+   "href": "audio"
+  },
+  {
+   "shot": "noise-remover",
+   "group": "audio",
+   "credit": "recordings",
+   "href": "audio"
+  },
+  {
+   "shot": "speech-to-text",
+   "group": "audio"
+  },
+  {
+   "shot": "text-to-speech",
+   "group": "audio"
+  },
+  {
+   "shot": "print",
+   "group": "docs",
+   "credit": "people",
+   "href": "people"
+  },
+  {
+   "shot": "print-printers",
+   "group": "docs",
+   "bg": "black"
+  },
+  {
+   "shot": "face-blur",
+   "group": "privacy",
+   "credit": "photos",
+   "href": "privacy"
+  },
+  {
+   "shot": "face-censor-looks",
+   "group": "privacy",
+   "credit": "people",
+   "href": "people"
+  },
+  {
+   "shot": "face-censor-result",
+   "group": "privacy",
+   "credit": "people",
+   "href": "people",
+   "bg": "black"
+  },
+  {
+   "shot": "face-censor-lip-sync",
+   "group": "privacy",
+   "credit": "people",
+   "href": "people"
+  },
+  {
+   "shot": "metadata",
+   "group": "privacy",
+   "credit": "meta",
+   "href": "meta"
+  },
+  {
+   "shot": "metadata-docx",
+   "group": "privacy",
+   "credit": "meta",
+   "href": "meta"
+  },
+  {
+   "shot": "metadata-doc",
+   "group": "privacy",
+   "credit": "docs",
+   "href": "docs"
+  },
+  {
+   "shot": "tool-stack",
+   "group": "stack"
+  },
+  {
+   "shot": "stack-step",
+   "group": "stack"
+  },
+  {
+   "shot": "stack-picker",
+   "group": "stack"
+  },
+  {
+   "shot": "gallery-photos",
+   "group": "gallery",
+   "credit": "people",
+   "href": "people"
+  },
+  {
+   "shot": "gallery-people",
+   "group": "gallery",
+   "credit": "people",
+   "href": "people"
+  },
+  {
+   "shot": "gallery-person",
+   "group": "gallery",
+   "credit": "people",
+   "href": "people"
+  },
+  {
+   "shot": "gallery-faces",
+   "group": "gallery",
+   "credit": "people",
+   "href": "people"
+  },
+  {
+   "shot": "name-people",
+   "group": "gallery",
+   "credit": "people",
+   "href": "people"
+  },
+  {
+   "shot": "gallery-things",
+   "group": "gallery",
+   "credit": "people",
+   "href": "people"
+  },
+  {
+   "shot": "gallery-search",
+   "group": "gallery",
+   "credit": "people",
+   "href": "people"
+  },
+  {
+   "shot": "gallery-search-describe",
+   "group": "gallery",
+   "credit": "photos",
+   "href": "search"
+  },
+  {
+   "shot": "gallery-viewer",
+   "group": "gallery",
+   "credit": "people",
+   "href": "people",
+   "bg": "dark"
+  },
+  {
+   "shot": "gallery-video",
+   "group": "gallery",
+   "credit": "people",
+   "href": "people",
+   "bg": "dark"
+  },
+  {
+   "shot": "reader",
+   "group": "files",
+   "credit": "docs",
+   "href": "docs"
+  },
+  {
+   "shot": "reader-search",
+   "group": "files",
+   "credit": "docs",
+   "href": "docs"
+  },
+  {
+   "shot": "reader-word",
+   "group": "files",
+   "credit": "docs",
+   "href": "docs"
+  },
+  {
+   "shot": "reader-sheet",
+   "group": "files",
+   "credit": "docs",
+   "href": "docs"
+  },
+  {
+   "shot": "reader-slides",
+   "group": "files",
+   "credit": "slides",
+   "href": "docs"
+  },
+  {
+   "shot": "reader-pdf",
+   "group": "files",
+   "credit": "docs",
+   "href": "docs"
+  },
+  {
+   "shot": "phone",
+   "group": "phone",
+   "credit": "standin"
+  },
+  {
+   "shot": "phone-assistant",
+   "group": "phone",
+   "credit": "standin"
+  },
+  {
+   "shot": "phone-storage",
+   "group": "phone",
+   "credit": "standin"
+  },
+  {
+   "shot": "phone-large-files",
+   "group": "phone",
+   "credit": "standin"
+  },
+  {
+   "shot": "phone-device",
+   "group": "phone",
+   "credit": "standin"
+  }
+ ],
+ "toolCounts": [
+  9,
+  7,
+  13,
+  12,
+  7,
+  4,
+  0
+ ]
+}

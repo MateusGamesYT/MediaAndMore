@@ -13,6 +13,12 @@
   var pages = [].slice.call(root.querySelectorAll('.page'));
   var current = pages[0];
   document.documentElement.classList.add('js');
+  // The page's words, in its language (see i18n/); English if they're missing.
+  var words = {};
+  try { words = JSON.parse(document.getElementById('strings').textContent); } catch (e) { /* English */ }
+  function word(key, fallback) { return words[key] || fallback; }
+  // A few languages have their own home screen, shown first.
+  var firstShot = screen.dataset.first || 'home';
 
   function press(list, on) { list.forEach(function (b) { b.setAttribute('aria-pressed', b === on ? 'true' : 'false'); }); }
   function panelOf(page) { return page.closest('.panel'); }
@@ -35,7 +41,7 @@
     reveal(page);
     press(pages, page);
     var d = page.dataset;
-    var src = 'assets/screens/' + d.shot + '.webp';
+    var src = '/assets/screens/' + d.shot + '.webp';
     if (shot.getAttribute('src') !== src) {
       shot.classList.add('swap');
       var next = new Image();
@@ -49,7 +55,7 @@
       };
       next.src = src;
     }
-    shot.alt = 'Screenshot of ' + d.title + ': ' + d.desc;
+    shot.alt = word('alt', 'Screenshot of {title}: {desc}').replace('{title}', d.title).replace('{desc}', d.desc);
     screen.dataset.bg = d.bg || '';
     cap.title.textContent = d.title;
     cap.desc.textContent = d.desc;
@@ -58,14 +64,14 @@
       cap.credit.textContent = d.credit + ' ';
       if (d.creditHref) {
         var a = document.createElement('a');
-        a.href = d.creditHref; a.textContent = 'See the credits';
+        a.href = d.creditHref; a.textContent = word('seeCredits', 'See the credits');
         cap.credit.appendChild(a);
       }
       // Screens with photos of well-known people point to the note at the bottom of the page.
-      if (d.creditHref === 'credits.html#people') {
+      if (/#people$/.test(d.creditHref)) {
         var star = document.createElement('a');
         star.href = '#people-note'; star.className = 'star'; star.textContent = '*';
-        star.setAttribute('aria-label', 'About the people in these photos');
+        star.setAttribute('aria-label', word('aboutPeople', 'About the people in these photos'));
         cap.credit.appendChild(document.createTextNode(' '));
         cap.credit.appendChild(star);
       }
@@ -106,7 +112,8 @@
 
   var start = location.hash.slice(1);
   var first = start && pages.filter(function (p) { return p.dataset.shot === start; })[0];
-  show(first || pages[0], { hash: !!first });
+  var home = pages.filter(function (p) { return p.dataset.shot === firstShot; })[0];
+  show(first || home || pages[0], { hash: !!first });
   shot.addEventListener('load', edge);
   edge();
 })();

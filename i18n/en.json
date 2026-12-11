@@ -1,0 +1,639 @@
+{
+ "meta": {
+  "title": "Media&More! for Android: 53 media tools that work on your phone",
+  "description": "53 tools for photos, videos, audio, documents and files, a Gallery that finds people and things, a file reader and printing to Wi-Fi printers. Your files are processed on your phone and never uploaded.",
+  "ogTitle": "Media&More! for Android",
+  "ogDescription": "53 media tools that do their work on your phone. Your files are never uploaded."
+ },
+ "ui": {
+  "skip": "Skip to content",
+  "navMain": "Main",
+  "navVideo": "Video",
+  "navScreens": "Screens",
+  "navPrivacy": "Privacy",
+  "soon": "Coming soon",
+  "language": "Language",
+  "machine": "This page was translated automatically from English."
+ },
+ "hero": {
+  "kicker": "Android app · Free",
+  "tagline": "All on your phone.",
+  "taglineAccent": "No cloud.",
+  "lede": "An Android app with 53 tools for your photos, videos, music and documents, all in one place. Everything happens on your phone, so your files never get uploaded anywhere.",
+  "test": "Sign up to test",
+  "small": "Free, for Android 10 and up."
+ },
+ "notify": {
+  "label": "It's not on Google Play yet. Want to know when it is?",
+  "button": "Notify me when it's out",
+  "note": "Your browser will show one notification when the app is out. That's it.",
+  "policy": "Privacy policy",
+  "on": "You'll get a notification",
+  "done": "Done. You'll get one notification on this device when the app is out.",
+  "off": "Turn it off",
+  "turnedOff": "Turned off. You won't get a notification from this site.",
+  "failed": "Notifications couldn't be switched on ({why}). Please try again later.",
+  "notYet": "Notifications aren't switched on for this site yet. Please check back soon.",
+  "ios": "On iPhone and iPad, notifications need the site on your Home Screen first: tap Share, then <strong>Add to Home Screen</strong>, open Media&amp;More! from there and tap this button again.",
+  "unsupported": "This browser can't show notifications from websites. Try Chrome, Firefox, Edge or Safari.",
+  "blocked": "Notifications are blocked for this site. You can allow them in your browser's site settings, then tap again.",
+  "stuck": "Your browser said yes, but OneSignal didn't finish signing this device up. Please try again in a minute.",
+  "noProblem": "No problem, nothing was turned on."
+ },
+ "video": {
+  "label": "The Media&More! trailer",
+  "caption": "The trailer: 1 minute 11 seconds, with music.",
+  "fallback": "Your browser can't play this video."
+ },
+ "features": {
+  "heading": "What it does",
+  "items": [
+   {
+    "chip": "Gallery",
+    "title": "Find any photo. Just describe it.",
+    "text": "Search your gallery in plain words, like “dog on the beach”. It also groups the faces in your photos by person.",
+    "alt": "The Gallery's search, with photos grouped by what is in them"
+   },
+   {
+    "chip": "AI chat",
+    "title": "Ask your documents anything",
+    "text": "Chat with a PDF and get the answer on your phone. The Chat can also find your photos and open the app's tools for you.",
+    "alt": "The Chat answering a question about a travel plan PDF"
+   },
+   {
+    "chip": "Video",
+    "title": "A real video editor",
+    "text": "A timeline with text, captions, music and overlays, and reframing for portrait.",
+    "alt": "The video editor with its timeline"
+   },
+   {
+    "chip": "Privacy",
+    "title": "Privacy tools built in",
+    "text": "Blur or pixelate faces and number plates before you share, and see what a file's metadata says about you.",
+    "alt": "Blur faces and private info, with faces found in a photo"
+   }
+  ]
+ },
+ "explore": {
+  "heading": "Have a look around",
+  "hint": "These are real screens from the app. Pick one, then scroll inside the phone to see the rest of it.",
+  "tabsLabel": "Parts of the app",
+  "groupsLabel": "Categories",
+  "tabs": [
+   "Tools",
+   "Gallery",
+   "Files",
+   "Phone"
+  ],
+  "groups": [
+   "Home & settings",
+   "Edit & AI",
+   "Images",
+   "Video & GIF",
+   "Audio",
+   "Documents & print",
+   "Privacy",
+   "Tool stack"
+  ],
+  "prev": "Previous screen",
+  "next": "Next screen",
+  "screenLabel": "Screenshot. Scroll to see the whole page.",
+  "alt": "Screenshot of {title}: {desc}",
+  "seeCredits": "See the credits",
+  "aboutPeople": "About the people in these photos",
+  "screens": {
+   "home": [
+    "Tools",
+    "All 53 tools by category, with search and your pinned and recent tools."
+   ],
+   "home-dark": [
+    "Tools, dark theme",
+    "The same screen when the phone is set to dark."
+   ],
+   "home-pt-BR": [
+    "Tools in Portuguese",
+    "The app follows the language of your phone."
+   ],
+   "home-zh-Hans": [
+    "Tools in Chinese",
+    "The app follows the language of your phone."
+   ],
+   "home-ja": [
+    "Tools in Japanese",
+    "The app follows the language of your phone."
+   ],
+   "home-ru": [
+    "Tools in Russian",
+    "The app follows the language of your phone."
+   ],
+   "settings": [
+    "Settings",
+    "Theme, language, smart features, gallery, storage and licences."
+   ],
+   "settings-dark": [
+    "Settings, dark theme",
+    "The same screen when the phone is set to dark."
+   ],
+   "video-editor": [
+    "Video editor",
+    "Cut, join, frame, colour, texts and music."
+   ],
+   "video-editor-overlay": [
+    "Video editor: overlay",
+    "A picture on top of the video, with its green screen removed."
+   ],
+   "video-editor-captions": [
+    "Video editor: captions",
+    "Captions written from what is said in the clips."
+   ],
+   "video-editor-reframe": [
+    "Video editor: frame",
+    "Steady shaky clips, or reframe them for portrait."
+   ],
+   "denoiser": [
+    "Denoiser",
+    "Clean the grain from photos, RAW files and videos."
+   ],
+   "duplicates": [
+    "Duplicate finder",
+    "Copies of photos, videos, music and files."
+   ],
+   "duplicates-review": [
+    "Duplicate finder: review",
+    "Keep the best copy, one group at a time."
+   ],
+   "duplicates-videos": [
+    "Duplicate finder: videos",
+    "The same video saved again, alike from start to end."
+   ],
+   "highlight": [
+    "Highlight video",
+    "Your best moments, cut to music, automatically."
+   ],
+   "highlight-ai": [
+    "Highlight video: AI editing",
+    "Tell the AI what you want, or let it choose."
+   ],
+   "highlight-ai-editor": [
+    "Highlight video: the edit",
+    "Open the AI's edit in the video editor to change it."
+   ],
+   "auto-subtitles": [
+    "Auto subtitles",
+    "Subtitles from what's said, in 99 languages."
+   ],
+   "speed": [
+    "Speed & timelapse",
+    "Slow motion, fast forward, timelapses."
+   ],
+   "trim-audio": [
+    "Trim audio",
+    "Keep the part you want, with fades."
+   ],
+   "remove-silence": [
+    "Remove silence",
+    "Trim silent starts, ends and long pauses."
+   ],
+   "volume": [
+    "Volume & normalize",
+    "Even loudness, louder or quieter."
+   ],
+   "noise-remover": [
+    "Remove background noise",
+    "Clear voices; take out hiss, hum and noise."
+   ],
+   "speech-to-text": [
+    "Speech to text",
+    "Write down recordings, voice notes and videos."
+   ],
+   "text-to-speech": [
+    "Text to speech",
+    "Read text aloud: a realistic or a robot voice."
+   ],
+   "print": [
+    "Print",
+    "Photos and PDFs on your Wi-Fi printer, no printer app."
+   ],
+   "print-printers": [
+    "Print: choose a printer",
+    "Printers on your Wi-Fi network show up by themselves."
+   ],
+   "face-blur": [
+    "Blur faces & private info",
+    "Hide faces, number plates, private text and codes."
+   ],
+   "face-censor-looks": [
+    "Blur faces: a look for each person",
+    "Blur, pixelate, an emoji or a picture, chosen per person."
+   ],
+   "face-censor-result": [
+    "Blur faces: the saved photo",
+    "One person pixelated, one under an emoji, one blurred."
+   ],
+   "face-censor-lip-sync": [
+    "Blur faces: lip sync",
+    "Cover a face with two pictures that follow the mouth."
+   ],
+   "metadata": [
+    "Metadata viewer",
+    "See everything a file says about you, and change it."
+   ],
+   "metadata-docx": [
+    "Metadata viewer: a Word file",
+    "Authors, dates and the hidden properties of a document."
+   ],
+   "metadata-doc": [
+    "Metadata viewer: an older Word file",
+    "What a .doc file tells others about who wrote it."
+   ],
+   "tool-stack": [
+    "Tool stack",
+    "Chain tools: each works on the last one's results."
+   ],
+   "stack-step": [
+    "Tool stack: one step",
+    "The settings of one step, kept with the stack."
+   ],
+   "stack-picker": [
+    "Tool stack: add a step",
+    "Pick the next tool from any category."
+   ],
+   "gallery-photos": [
+    "Photos",
+    "Your photos and videos, day by day."
+   ],
+   "gallery-people": [
+    "People",
+    "The faces in your photos, grouped by person."
+   ],
+   "gallery-person": [
+    "One person",
+    "Every photo and video of someone you named."
+   ],
+   "gallery-faces": [
+    "All faces",
+    "Every face found, named or not."
+   ],
+   "name-people": [
+    "Name people",
+    "Name the groups of faces, one after another."
+   ],
+   "gallery-things": [
+    "Things",
+    "Photos grouped by what is in them."
+   ],
+   "gallery-search": [
+    "Search",
+    "Find photos by who and where: Caroline at the beach."
+   ],
+   "gallery-search-describe": [
+    "Search by description",
+    "Describe the photo you remember in your own words."
+   ],
+   "gallery-viewer": [
+    "Photo viewer",
+    "Names on the faces, and tools for the photo."
+   ],
+   "gallery-video": [
+    "Video viewer",
+    "When each person is seen in a video."
+   ],
+   "reader": [
+    "Files",
+    "Open any document; recent ones stay at hand."
+   ],
+   "reader-search": [
+    "Search in files",
+    "Find documents by the words inside them."
+   ],
+   "reader-word": [
+    "Word document",
+    "Read Word, OpenDocument and RTF files."
+   ],
+   "reader-sheet": [
+    "Spreadsheet",
+    "Excel, OpenDocument and CSV sheets."
+   ],
+   "reader-slides": [
+    "Presentation",
+    "PowerPoint and OpenDocument slides."
+   ],
+   "reader-pdf": [
+    "PDF",
+    "Find a word in a PDF, page by page."
+   ],
+   "phone": [
+    "Phone",
+    "Storage, temperature and memory, and what needs a look."
+   ],
+   "phone-assistant": [
+    "Maintenance assistant",
+    "Suggestions to keep the phone running well."
+   ],
+   "phone-storage": [
+    "Storage analyzer",
+    "What takes space, and where to free it."
+   ],
+   "phone-large-files": [
+    "Large file finder",
+    "The biggest videos, downloads and files."
+   ],
+   "phone-device": [
+    "Device and temperature",
+    "Battery, processor and memory, live."
+   ]
+  }
+ },
+ "credits": {
+  "video": "A Global Lives Project video (CC BY 3.0) and photos under CC BY 2.0.",
+  "denoise": "A noisy phone photo from the SIDD dataset (MIT licence).",
+  "slides": "A sample presentation from Apache POI (Apache 2.0).",
+  "music": "Music under CC BY 3.0 and a reading under CC BY 4.0.",
+  "people": "Photos of people under CC BY 2.0.",
+  "photos": "Photos under CC BY 2.0.",
+  "docs": "Public-domain documents from NASA, the USDA and the EPA.",
+  "recordings": "Recordings under CC BY 3.0 and CC BY 4.0.",
+  "meta": "Test files made for the app; the names and places are invented.",
+  "standin": "The test's stand-in readings and files, not a real phone's."
+ },
+ "join": {
+  "heading": "Try it before everyone else",
+  "text": "Media&More! is getting a closed test on Google Play before it launches. I'm looking for people who will really use it on their own photos, videos and files for a couple of weeks, and tell me what's broken, confusing or missing.",
+  "button": "Sign up to test"
+ },
+ "facts": {
+  "heading": "Your files stay on your phone",
+  "items": [
+   "Photos, videos, documents, recordings and chats are worked on right on the phone. The app never uploads them.",
+   "There's no account to make, and no analytics or tracking. The developer doesn't run servers or collect data about you.",
+   "Faces are only ever compared with other faces in your own photos.",
+   "It goes online only when it has to: for the ads in the Google Play version, for AI models you choose to download, for the Chat's web search if you turn it on, and to reach your printer."
+  ],
+  "link": "Read the full privacy policy"
+ },
+ "tools": {
+  "summary": "All 53 tools",
+  "cats": [
+   {
+    "name": "Edit & AI",
+    "items": [
+     [
+      "Photo editor",
+      "Crop, straighten, light, colour and looks"
+     ],
+     [
+      "Video editor",
+      "Cut, join, frame, colour, texts and music"
+     ],
+     [
+      "RAW developer",
+      "Fine-tune camera RAW photos, then edit them"
+     ],
+     [
+      "HDR merge",
+      "Combine bracketed exposures: bright and dark both kept"
+     ],
+     [
+      "HDR camera",
+      "Take a bracket and merge it into an HDR photo"
+     ],
+     [
+      "Magic eraser",
+      "Brush away people and objects with AI"
+     ],
+     [
+      "Background remover",
+      "Cut out the subject as a transparent PNG"
+     ],
+     [
+      "Auto enhance",
+      "One tap: light, colour and detail by AI"
+     ],
+     [
+      "Denoiser",
+      "Clean the grain from photos, RAW files and videos"
+     ]
+    ]
+   },
+   {
+    "name": "Images",
+    "items": [
+     [
+      "Image compressor",
+      "JPEG or WebP with quality and size limits"
+     ],
+     [
+      "Lossless image optimizer",
+      "Smaller photos and screenshots, every pixel kept"
+     ],
+     [
+      "Convert images",
+      "PNG, JPEG or WebP from most formats"
+     ],
+     [
+      "Merge images",
+      "Stack, line up or pack images into one PNG"
+     ],
+     [
+      "Multi-shot stitcher",
+      "Join overlapping photos into a panorama"
+     ],
+     [
+      "Bulk watermark",
+      "Text or logo on every photo in a batch"
+     ],
+     [
+      "Duplicate finder",
+      "Copies of photos, videos, music and files"
+     ]
+    ]
+   },
+   {
+    "name": "Video & GIF",
+    "items": [
+     [
+      "Auto reframe",
+      "Portrait or square, the subject kept in the picture"
+     ],
+     [
+      "Auto subtitles",
+      "Subtitles from what's said, in 99 languages"
+     ],
+     [
+      "Highlight video",
+      "Your best moments, cut to music, automatically"
+     ],
+     [
+      "Split videos",
+      "Cut into equal-length parts without re-encoding"
+     ],
+     [
+      "Trim & rotate video",
+      "Cut the start and end, fix sideways videos"
+     ],
+     [
+      "Lossless video optimizer",
+      "Repackage for fast start; quality untouched"
+     ],
+     [
+      "Video compressor",
+      "Re-encode to smaller H.264 MP4 files"
+     ],
+     [
+      "Merge videos",
+      "Join clips into one video, in your order"
+     ],
+     [
+      "Speed & timelapse",
+      "Slow motion, fast forward, timelapses"
+     ],
+     [
+      "Remove video audio",
+      "Silent copies with the video untouched"
+     ],
+     [
+      "Video → GIF",
+      "Animated GIFs with adaptive colours"
+     ],
+     [
+      "GIF compressor",
+      "Smaller GIFs: size, frame rate, colours"
+     ],
+     [
+      "GIF optimizer",
+      "Re-pack GIFs while keeping every pixel"
+     ]
+    ]
+   },
+   {
+    "name": "Audio",
+    "items": [
+     [
+      "Trim audio",
+      "Keep the part you want, with fades"
+     ],
+     [
+      "Merge audio",
+      "Join sound files, with crossfades"
+     ],
+     [
+      "Convert audio",
+      "MP3, M4A, Opus, FLAC or WAV"
+     ],
+     [
+      "Volume & normalize",
+      "Even loudness, louder or quieter"
+     ],
+     [
+      "Speed & pitch",
+      "Faster or slower, higher or lower"
+     ],
+     [
+      "Split audio",
+      "Into parts, by length or at silences"
+     ],
+     [
+      "Remove background noise",
+      "Clear voices; take out hiss, hum and noise"
+     ],
+     [
+      "Remove silence",
+      "Trim silent starts, ends and long pauses"
+     ],
+     [
+      "Speech to text",
+      "Write down recordings, voice notes and videos"
+     ],
+     [
+      "Text to speech",
+      "Read text aloud: a realistic or a robot voice"
+     ],
+     [
+      "Voice cloning",
+      "Make a realistic voice from a recording"
+     ],
+     [
+      "Extract audio",
+      "Save the sound of videos"
+     ]
+    ]
+   },
+   {
+    "name": "Documents & print",
+    "items": [
+     [
+      "PDF editor",
+      "Reorder, turn, sign, write on and fill in PDFs"
+     ],
+     [
+      "PDF → images",
+      "Every page as a PNG or JPEG"
+     ],
+     [
+      "Images → PDF",
+      "One A4 page per image, in your order"
+     ],
+     [
+      "Merge PDFs",
+      "Combine PDFs, keeping text and links"
+     ],
+     [
+      "Extract PDF pages",
+      "Pick pages into a new PDF or separate files"
+     ],
+     [
+      "PDF scanner",
+      "Camera or gallery pages into a PDF"
+     ],
+     [
+      "Print",
+      "Photos and PDFs on your Wi-Fi printer, no printer app"
+     ]
+    ]
+   },
+   {
+    "name": "Privacy",
+    "items": [
+     [
+      "Blur faces & private info",
+      "Hide faces, number plates, private text and codes"
+     ],
+     [
+      "Blur & pixelate",
+      "Hide faces, plates and private details"
+     ],
+     [
+      "Metadata viewer",
+      "See everything a file says about you, and change it"
+     ],
+     [
+      "Remove metadata",
+      "Strip location, camera, author and date info from any file"
+     ]
+    ]
+   },
+   {
+    "name": "Tool stack",
+    "items": [],
+    "text": "Chain tools together, so each one works on what the last one made, and save the chain to run again. For example: blur the faces in a video, shrink it, turn it into a GIF, then make the GIF smaller."
+   }
+  ]
+ },
+ "footer": {
+  "madeBy": "Media&More! is made by MateusGSM.",
+  "privacy": "Privacy policy",
+  "terms": "Terms of use",
+  "credits": "Photo credits",
+  "contact": "Contact",
+  "play": "Google Play: coming soon",
+  "people": "The well-known people in the gallery screenshots have no connection to Media&More! and don't endorse it. Their photos come from openly licensed test sets and are only there to show what the app can do. All the photos, videos and recordings in the screenshots are real and used under free licences, listed in the {link}.",
+  "peopleLink": "photo credits",
+  "englishOnly": "(in English)"
+ },
+ "notFound": {
+  "title": "Page not found",
+  "heading": "Nothing here",
+  "text": "This page doesn't exist, or it moved.",
+  "home": "Go to the home page"
+ }
+}

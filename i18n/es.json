@@ -1,0 +1,639 @@
+{
+ "meta": {
+  "title": "Media&More! para Android: 53 herramientas multimedia que funcionan en tu teléfono",
+  "description": "53 herramientas para fotos, vídeos, audio, documentos y archivos, una Galería que encuentra personas y cosas, un lector de archivos e impresión en impresoras Wi-Fi. Tus archivos se procesan en tu teléfono y nunca se suben.",
+  "ogTitle": "Media&More! para Android",
+  "ogDescription": "53 herramientas multimedia que trabajan en tu teléfono. Tus archivos nunca se suben."
+ },
+ "ui": {
+  "skip": "Saltar al contenido",
+  "navMain": "Principal",
+  "navVideo": "Vídeo",
+  "navScreens": "Pantallas",
+  "navPrivacy": "Privacidad",
+  "soon": "Próximamente",
+  "language": "Idioma",
+  "machine": "Esta página se tradujo automáticamente del inglés."
+ },
+ "hero": {
+  "kicker": "App para Android · Gratis",
+  "tagline": "Todo en tu teléfono.",
+  "taglineAccent": "Sin nube.",
+  "lede": "Una app para Android con 53 herramientas para tus fotos, vídeos, música y documentos, todo en un mismo sitio. Todo ocurre en tu teléfono, así que tus archivos nunca se suben a ninguna parte.",
+  "test": "Quiero probarla",
+  "small": "Gratis, para Android 10 o posterior."
+ },
+ "notify": {
+  "label": "Aún no está en Google Play. ¿Quieres saber cuándo llegue?",
+  "button": "Avísame cuando salga",
+  "note": "Tu navegador mostrará una notificación cuando salga la app. Nada más.",
+  "policy": "Política de privacidad",
+  "on": "Recibirás una notificación",
+  "done": "Listo. Recibirás una notificación en este dispositivo cuando salga la app.",
+  "off": "Desactivar",
+  "turnedOff": "Desactivado. No recibirás notificaciones de este sitio.",
+  "failed": "No se pudieron activar las notificaciones ({why}). Inténtalo más tarde.",
+  "notYet": "Las notificaciones aún no están activadas en este sitio. Vuelve pronto.",
+  "ios": "En iPhone y iPad, las notificaciones necesitan el sitio en la pantalla de inicio: toca Compartir, luego <strong>Añadir a pantalla de inicio</strong>, abre Media&amp;More! desde allí y vuelve a tocar este botón.",
+  "unsupported": "Este navegador no puede mostrar notificaciones de sitios web. Prueba con Chrome, Firefox, Edge o Safari.",
+  "blocked": "Las notificaciones están bloqueadas para este sitio. Puedes permitirlas en los ajustes del sitio de tu navegador y volver a tocar.",
+  "stuck": "Tu navegador dijo que sí, pero OneSignal no terminó de registrar este dispositivo. Inténtalo de nuevo en un minuto.",
+  "noProblem": "Sin problema, no se activó nada."
+ },
+ "video": {
+  "label": "El tráiler de Media&More!",
+  "caption": "El tráiler: 1 minuto y 11 segundos, con música.",
+  "fallback": "Tu navegador no puede reproducir este vídeo."
+ },
+ "features": {
+  "heading": "Qué hace",
+  "items": [
+   {
+    "chip": "Galería",
+    "title": "Encuentra cualquier foto. Solo descríbela.",
+    "text": "Busca en tu galería con palabras normales, como «perro en la playa». También agrupa por persona las caras de tus fotos.",
+    "alt": "La búsqueda de la Galería, con fotos agrupadas por lo que aparece en ellas"
+   },
+   {
+    "chip": "Chat con IA",
+    "title": "Pregúntale lo que quieras a tus documentos",
+    "text": "Chatea con un PDF y obtén la respuesta en tu teléfono. El Chat también encuentra tus fotos y abre las herramientas de la app por ti.",
+    "alt": "El Chat respondiendo a una pregunta sobre un PDF con un plan de viaje"
+   },
+   {
+    "chip": "Vídeo",
+    "title": "Un editor de vídeo de verdad",
+    "text": "Una línea de tiempo con textos, subtítulos, música y superposiciones, y reencuadre para formato vertical.",
+    "alt": "El editor de vídeo con su línea de tiempo"
+   },
+   {
+    "chip": "Privacidad",
+    "title": "Herramientas de privacidad incluidas",
+    "text": "Difumina o pixela caras y matrículas antes de compartir, y mira lo que los metadatos de un archivo dicen de ti.",
+    "alt": "Difuminar caras e información privada, con caras encontradas en una foto"
+   }
+  ]
+ },
+ "explore": {
+  "heading": "Echa un vistazo",
+  "hint": "Son pantallas reales de la app. Elige una y desplázate dentro del teléfono para ver el resto.",
+  "tabsLabel": "Partes de la app",
+  "groupsLabel": "Categorías",
+  "groups": [
+   "Inicio y ajustes",
+   "Edición e IA",
+   "Imágenes",
+   "Vídeo y GIF",
+   "Audio",
+   "Documentos e impresión",
+   "Privacidad",
+   "Cadena de herramientas"
+  ],
+  "prev": "Pantalla anterior",
+  "next": "Pantalla siguiente",
+  "screenLabel": "Captura de pantalla. Desplázate para ver la página entera.",
+  "alt": "Captura de {title}: {desc}",
+  "seeCredits": "Ver los créditos",
+  "aboutPeople": "Sobre las personas de estas fotos",
+  "screens": {
+   "home": [
+    "Herramientas",
+    "Las 53 herramientas por categoría, con búsqueda y tus herramientas fijadas y recientes."
+   ],
+   "home-dark": [
+    "Herramientas, tema oscuro",
+    "La misma pantalla con el teléfono en modo oscuro."
+   ],
+   "home-pt-BR": [
+    "Herramientas en portugués",
+    "La app sigue el idioma de tu teléfono."
+   ],
+   "home-zh-Hans": [
+    "Herramientas en chino",
+    "La app sigue el idioma de tu teléfono."
+   ],
+   "home-ja": [
+    "Herramientas en japonés",
+    "La app sigue el idioma de tu teléfono."
+   ],
+   "home-ru": [
+    "Herramientas en ruso",
+    "La app sigue el idioma de tu teléfono."
+   ],
+   "settings": [
+    "Ajustes",
+    "Tema, idioma, funciones inteligentes, galería, almacenamiento y licencias."
+   ],
+   "settings-dark": [
+    "Ajustes, tema oscuro",
+    "La misma pantalla con el teléfono en modo oscuro."
+   ],
+   "video-editor": [
+    "Editor de vídeo",
+    "Cortar, unir, encuadrar, color, textos y música."
+   ],
+   "video-editor-overlay": [
+    "Editor de vídeo: superposición",
+    "Una imagen sobre el vídeo, sin su fondo verde."
+   ],
+   "video-editor-captions": [
+    "Editor de vídeo: subtítulos",
+    "Subtítulos escritos a partir de lo que se dice en los clips."
+   ],
+   "video-editor-reframe": [
+    "Editor de vídeo: encuadre",
+    "Estabiliza clips movidos o reencuádralos en vertical."
+   ],
+   "denoiser": [
+    "Eliminador de ruido",
+    "Limpia el grano de fotos, archivos RAW y vídeos."
+   ],
+   "duplicates": [
+    "Buscador de duplicados",
+    "Copias de fotos, vídeos, música y archivos."
+   ],
+   "duplicates-review": [
+    "Buscador de duplicados: revisión",
+    "Quédate con la mejor copia, un grupo cada vez."
+   ],
+   "duplicates-videos": [
+    "Buscador de duplicados: vídeos",
+    "El mismo vídeo guardado otra vez, igual de principio a fin."
+   ],
+   "highlight": [
+    "Vídeo destacado",
+    "Tus mejores momentos, cortados al ritmo de la música, automáticamente."
+   ],
+   "highlight-ai": [
+    "Vídeo destacado: edición con IA",
+    "Dile a la IA lo que quieres, o deja que elija ella."
+   ],
+   "highlight-ai-editor": [
+    "Vídeo destacado: la edición",
+    "Abre la edición de la IA en el editor de vídeo para cambiarla."
+   ],
+   "auto-subtitles": [
+    "Subtítulos automáticos",
+    "Subtítulos de lo que se dice, en 99 idiomas."
+   ],
+   "speed": [
+    "Velocidad y timelapse",
+    "Cámara lenta, avance rápido, timelapses."
+   ],
+   "trim-audio": [
+    "Recortar audio",
+    "Conserva el fragmento que quieras, con fundidos."
+   ],
+   "remove-silence": [
+    "Quitar silencio",
+    "Recorta silencios al inicio, al final y pausas largas."
+   ],
+   "volume": [
+    "Volumen y normalización",
+    "Misma sonoridad, más alto o más bajo."
+   ],
+   "noise-remover": [
+    "Quitar ruido de fondo",
+    "Voces claras; quita siseo, zumbido y ruido."
+   ],
+   "speech-to-text": [
+    "Voz a texto",
+    "Transcribe grabaciones, notas de voz y vídeos."
+   ],
+   "text-to-speech": [
+    "Texto a voz",
+    "Lee el texto en voz alta: con voz realista o de robot."
+   ],
+   "print": [
+    "Imprimir",
+    "Fotos y PDF en tu impresora Wi-Fi, sin app de impresora."
+   ],
+   "print-printers": [
+    "Imprimir: elegir impresora",
+    "Las impresoras de tu red Wi-Fi aparecen solas."
+   ],
+   "face-blur": [
+    "Desenfocar caras y datos privados",
+    "Ocultar caras, matrículas, datos privados en textos y códigos."
+   ],
+   "face-censor-looks": [
+    "Desenfocar caras y datos privados: un estilo por persona",
+    "Difuminado, pixelado, un emoji o una imagen, elegido para cada persona."
+   ],
+   "face-censor-result": [
+    "Desenfocar caras y datos privados: la foto guardada",
+    "Una persona pixelada, otra bajo un emoji y otra difuminada."
+   ],
+   "face-censor-lip-sync": [
+    "Desenfocar caras y datos privados: sincronía labial",
+    "Cubre una cara con dos imágenes que siguen la boca."
+   ],
+   "metadata": [
+    "Visor de metadatos",
+    "Mira todo lo que un archivo dice de ti, y cámbialo."
+   ],
+   "metadata-docx": [
+    "Visor de metadatos: un archivo de Word",
+    "Autores, fechas y las propiedades ocultas de un documento."
+   ],
+   "metadata-doc": [
+    "Visor de metadatos: un archivo antiguo de Word",
+    "Lo que un archivo .doc cuenta a otros sobre quién lo escribió."
+   ],
+   "tool-stack": [
+    "Cadena de herramientas",
+    "Encadena herramientas: cada una trabaja sobre el resultado de la anterior."
+   ],
+   "stack-step": [
+    "Cadena de herramientas: un paso",
+    "Los ajustes de un paso, guardados con la cadena."
+   ],
+   "stack-picker": [
+    "Cadena de herramientas: añadir un paso",
+    "Elige la siguiente herramienta de cualquier categoría."
+   ],
+   "gallery-photos": [
+    "Fotos",
+    "Tus fotos y vídeos, día a día."
+   ],
+   "gallery-people": [
+    "Personas",
+    "Las caras de tus fotos, agrupadas por persona."
+   ],
+   "gallery-person": [
+    "Una persona",
+    "Todas las fotos y vídeos de alguien a quien pusiste nombre."
+   ],
+   "gallery-faces": [
+    "Todas las caras",
+    "Todas las caras encontradas, con nombre o sin él."
+   ],
+   "name-people": [
+    "Poner nombre a las personas",
+    "Pon nombre a los grupos de caras, uno tras otro."
+   ],
+   "gallery-things": [
+    "Cosas",
+    "Fotos agrupadas por lo que aparece en ellas."
+   ],
+   "gallery-search": [
+    "Buscar",
+    "Encuentra fotos por quién y dónde: Caroline en la playa."
+   ],
+   "gallery-search-describe": [
+    "Búsqueda por descripción",
+    "Describe con tus palabras la foto que recuerdas."
+   ],
+   "gallery-viewer": [
+    "Visor de fotos",
+    "Nombres sobre las caras y herramientas para la foto."
+   ],
+   "gallery-video": [
+    "Visor de vídeos",
+    "Cuándo aparece cada persona en un vídeo."
+   ],
+   "reader": [
+    "Archivos",
+    "Abre cualquier documento; los recientes quedan a mano."
+   ],
+   "reader-search": [
+    "Búsqueda en archivos",
+    "Encuentra documentos por las palabras que contienen."
+   ],
+   "reader-word": [
+    "Documento de Word",
+    "Lee archivos de Word, OpenDocument y RTF."
+   ],
+   "reader-sheet": [
+    "Hoja de cálculo",
+    "Hojas de Excel, OpenDocument y CSV."
+   ],
+   "reader-slides": [
+    "Presentación",
+    "Diapositivas de PowerPoint y OpenDocument."
+   ],
+   "reader-pdf": [
+    "PDF",
+    "Encuentra una palabra en un PDF, página a página."
+   ],
+   "phone": [
+    "Teléfono",
+    "Almacenamiento, temperatura y memoria, y lo que necesita atención."
+   ],
+   "phone-assistant": [
+    "Asistente de mantenimiento",
+    "Sugerencias para que el teléfono siga funcionando bien."
+   ],
+   "phone-storage": [
+    "Analizador de almacenamiento",
+    "Qué ocupa espacio y dónde liberarlo."
+   ],
+   "phone-large-files": [
+    "Buscador de archivos grandes",
+    "Los vídeos, descargas y archivos más grandes."
+   ],
+   "phone-device": [
+    "Dispositivo y temperatura",
+    "Batería, procesador y memoria, en directo."
+   ]
+  },
+  "tabs": [
+   "Herramientas",
+   "Galería",
+   "Archivos",
+   "Teléfono"
+  ]
+ },
+ "credits": {
+  "video": "Un vídeo del Global Lives Project (CC BY 3.0) y fotos con licencia CC BY 2.0.",
+  "denoise": "Una foto de móvil con ruido del conjunto de datos SIDD (licencia MIT).",
+  "slides": "Una presentación de ejemplo de Apache POI (Apache 2.0).",
+  "music": "Música con licencia CC BY 3.0 y una lectura con CC BY 4.0.",
+  "people": "Fotos de personas con licencia CC BY 2.0.",
+  "photos": "Fotos con licencia CC BY 2.0.",
+  "docs": "Documentos de dominio público de la NASA, el USDA y la EPA.",
+  "recordings": "Grabaciones con licencia CC BY 3.0 y CC BY 4.0.",
+  "meta": "Archivos de prueba hechos para la app; los nombres y lugares son inventados.",
+  "standin": "Lecturas y archivos de ejemplo de la prueba, no de un teléfono real."
+ },
+ "join": {
+  "heading": "Pruébala antes que nadie",
+  "text": "Media&More! tendrá una prueba cerrada en Google Play antes del lanzamiento. Busco personas que de verdad la usen con sus propias fotos, vídeos y archivos durante un par de semanas, y me cuenten qué falla, qué confunde o qué falta.",
+  "button": "Quiero probarla"
+ },
+ "facts": {
+  "heading": "Tus archivos se quedan en tu teléfono",
+  "items": [
+   "Las fotos, vídeos, documentos, grabaciones y chats se procesan en el propio teléfono. La app nunca los sube.",
+   "No hay que crear cuenta, ni hay analíticas ni rastreo. El desarrollador no tiene servidores ni recoge datos sobre ti.",
+   "Las caras solo se comparan con otras caras de tus propias fotos.",
+   "Solo se conecta a internet cuando lo necesita: para los anuncios de la versión de Google Play, para los modelos de IA que elijas descargar, para la búsqueda web del Chat si la activas y para llegar a tu impresora."
+  ],
+  "link": "Leer la política de privacidad completa"
+ },
+ "tools": {
+  "summary": "Las 53 herramientas",
+  "cats": [
+   {
+    "name": "Edición e IA",
+    "items": [
+     [
+      "Editor de fotos",
+      "Recorta, endereza, luz, color y filtros"
+     ],
+     [
+      "Editor de vídeo",
+      "Cortar, unir, encuadrar, color, textos y música"
+     ],
+     [
+      "Revelador RAW",
+      "Ajusta con precisión fotos RAW y luego edítalas"
+     ],
+     [
+      "Fusión HDR",
+      "Combina exposiciones horquilladas: se conservan luces y sombras"
+     ],
+     [
+      "Cámara HDR",
+      "Toma un horquillado y fusiónalo en una foto HDR"
+     ],
+     [
+      "Borrador mágico",
+      "Borra personas y objetos con IA"
+     ],
+     [
+      "Eliminador de fondo",
+      "Recorta el sujeto como un PNG transparente"
+     ],
+     [
+      "Mejora automática",
+      "Un toque: luz, color y detalle con IA"
+     ],
+     [
+      "Eliminador de ruido",
+      "Limpia el grano de fotos, archivos RAW y vídeos"
+     ]
+    ]
+   },
+   {
+    "name": "Imágenes",
+    "items": [
+     [
+      "Compresor de imágenes",
+      "JPEG o WebP con límites de calidad y tamaño"
+     ],
+     [
+      "Optimizador de imágenes sin pérdida",
+      "Fotos y capturas de pantalla más pequeñas, con cada píxel conservado"
+     ],
+     [
+      "Convertir imágenes",
+      "PNG, JPEG o WebP desde casi cualquier formato"
+     ],
+     [
+      "Unir imágenes",
+      "Apila, alinea o empaqueta imágenes en un solo PNG"
+     ],
+     [
+      "Ensamblador de fotos",
+      "Une fotos solapadas en una panorámica"
+     ],
+     [
+      "Marca de agua en lote",
+      "Texto o logotipo en todas las fotos de un lote"
+     ],
+     [
+      "Buscador de duplicados",
+      "Copias de fotos, vídeos, música y archivos"
+     ]
+    ]
+   },
+   {
+    "name": "Vídeo y GIF",
+    "items": [
+     [
+      "Reencuadre automático",
+      "Vertical o cuadrado, con el sujeto dentro de la imagen"
+     ],
+     [
+      "Subtítulos automáticos",
+      "Subtítulos de lo que se dice, en 99 idiomas"
+     ],
+     [
+      "Vídeo destacado",
+      "Tus mejores momentos, cortados al ritmo de la música, automáticamente"
+     ],
+     [
+      "Dividir vídeos",
+      "Corta en partes de igual duración sin recodificar"
+     ],
+     [
+      "Recortar y girar vídeo",
+      "Quita el principio y el final, corrige vídeos grabados de lado"
+     ],
+     [
+      "Optimizador de vídeo sin pérdida",
+      "Reempaqueta para un inicio rápido; calidad intacta"
+     ],
+     [
+      "Compresor de vídeo",
+      "Recodifica a archivos MP4 H.264 más pequeños"
+     ],
+     [
+      "Unir vídeos",
+      "Une clips en un solo vídeo, en tu orden"
+     ],
+     [
+      "Velocidad y timelapse",
+      "Cámara lenta, avance rápido, timelapses"
+     ],
+     [
+      "Quitar audio del vídeo",
+      "Copias silenciosas con el vídeo intacto"
+     ],
+     [
+      "Vídeo → GIF",
+      "GIF animados con colores adaptativos"
+     ],
+     [
+      "Compresor de GIF",
+      "GIF más pequeños: tamaño, velocidad de fotogramas, colores"
+     ],
+     [
+      "Optimizador de GIF",
+      "Reempaqueta GIF conservando cada píxel"
+     ]
+    ]
+   },
+   {
+    "name": "Audio",
+    "items": [
+     [
+      "Recortar audio",
+      "Conserva el fragmento que quieras, con fundidos"
+     ],
+     [
+      "Unir audio",
+      "Une archivos de audio, con fundidos cruzados"
+     ],
+     [
+      "Convertir audio",
+      "MP3, M4A, Opus, FLAC o WAV"
+     ],
+     [
+      "Volumen y normalización",
+      "Misma sonoridad, más alto o más bajo"
+     ],
+     [
+      "Velocidad y tono",
+      "Más rápido o más lento, más agudo o más grave"
+     ],
+     [
+      "Dividir audio",
+      "En partes, por duración o en los silencios"
+     ],
+     [
+      "Quitar ruido de fondo",
+      "Voces claras; quita siseo, zumbido y ruido"
+     ],
+     [
+      "Quitar silencio",
+      "Recorta silencios al inicio, al final y pausas largas"
+     ],
+     [
+      "Voz a texto",
+      "Transcribe grabaciones, notas de voz y vídeos"
+     ],
+     [
+      "Texto a voz",
+      "Lee el texto en voz alta: con voz realista o de robot"
+     ],
+     [
+      "Clonación de voz",
+      "Crea una voz realista a partir de una grabación"
+     ],
+     [
+      "Extraer audio",
+      "Guardar el sonido de vídeos"
+     ]
+    ]
+   },
+   {
+    "name": "Documentos e impresión",
+    "items": [
+     [
+      "Editor de PDF",
+      "Reordena, gira, firma, escribe y rellena PDF"
+     ],
+     [
+      "PDF → imágenes",
+      "Cada página como PNG o JPEG"
+     ],
+     [
+      "Imágenes → PDF",
+      "Una página A4 por imagen, en tu orden"
+     ],
+     [
+      "Unir PDF",
+      "Unir PDF conservando texto y enlaces"
+     ],
+     [
+      "Extraer páginas de PDF",
+      "Elige páginas para un PDF nuevo o archivos separados"
+     ],
+     [
+      "Escáner de PDF",
+      "Páginas de la cámara o la galería a un PDF"
+     ],
+     [
+      "Imprimir",
+      "Fotos y PDF en tu impresora Wi-Fi, sin app de impresora"
+     ]
+    ]
+   },
+   {
+    "name": "Privacidad",
+    "items": [
+     [
+      "Desenfocar caras y datos privados",
+      "Ocultar caras, matrículas, datos privados en textos y códigos"
+     ],
+     [
+      "Desenfocar y pixelar",
+      "Oculta caras, matrículas y detalles privados"
+     ],
+     [
+      "Visor de metadatos",
+      "Mira todo lo que un archivo dice de ti, y cámbialo"
+     ],
+     [
+      "Quitar metadatos",
+      "Quitar la ubicación, la cámara, el autor y los datos de fecha de cualquier archivo"
+     ]
+    ]
+   },
+   {
+    "name": "Cadena de herramientas",
+    "items": [],
+    "text": "Encadena herramientas para que cada una trabaje con lo que hizo la anterior, y guarda la cadena para usarla otra vez. Por ejemplo: difumina las caras de un vídeo, redúcelo, conviértelo en GIF y luego haz el GIF más pequeño."
+   }
+  ]
+ },
+ "footer": {
+  "madeBy": "Media&More! está hecha por MateusGSM.",
+  "privacy": "Política de privacidad",
+  "terms": "Términos de uso",
+  "credits": "Créditos de las fotos",
+  "contact": "Contacto",
+  "play": "Google Play: próximamente",
+  "people": "Las personas conocidas de las capturas de la galería no tienen relación con Media&More! ni la respaldan. Sus fotos vienen de conjuntos de prueba con licencia abierta y solo están ahí para mostrar lo que hace la app. Todas las fotos, vídeos y grabaciones de las capturas son reales y se usan con licencias libres, listadas en los {link}.",
+  "peopleLink": "créditos de las fotos",
+  "englishOnly": "(en inglés)"
+ },
+ "notFound": {
+  "title": "Página no encontrada",
+  "heading": "Aquí no hay nada",
+  "text": "Esta página no existe o se ha movido.",
+  "home": "Ir a la página de inicio"
+ }
+}

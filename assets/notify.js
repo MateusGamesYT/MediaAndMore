@@ -10,6 +10,10 @@
   if (!btn || !msg) return;
   var label = btn.querySelector('span');
   var intro = msg.innerHTML;
+  // The page's words, in its language (see i18n/); English if they're missing.
+  var words = {};
+  try { words = JSON.parse(document.getElementById('strings').textContent); } catch (e) { /* English */ }
+  function t(key, english) { return esc(words[key] || english); }
 
   var ua = navigator.userAgent;
   var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
@@ -20,13 +24,13 @@
 
   function showOn() {
     btn.setAttribute('aria-pressed', 'true');
-    label.textContent = "You'll get a notification";
-    say("Done. You'll get one notification on this device when the app is out. " +
-        '<button class="linkish" type="button" id="notify-off">Turn it off</button>');
+    label.textContent = words.on || "You'll get a notification";
+    say(t('done', "Done. You'll get one notification on this device when the app is out.") + ' ' +
+        '<button class="linkish" type="button" id="notify-off">' + t('off', 'Turn it off') + '</button>');
     document.getElementById('notify-off').addEventListener('click', function () {
       withOneSignal(function (OneSignal) {
         return Promise.resolve(OneSignal.User.PushSubscription.optOut()).then(function () {
-          showOff('Turned off. You won’t get a notification from this site.');
+          showOff(t('turnedOff', 'Turned off. You won’t get a notification from this site.'));
         });
       });
     });
@@ -34,7 +38,7 @@
 
   function showOff(text) {
     btn.removeAttribute('aria-pressed');
-    label.textContent = "Notify me when it's out";
+    label.textContent = words.button || "Notify me when it's out";
     say(text || intro);
   }
 
@@ -44,7 +48,7 @@
   function fail(e) {
     btn.disabled = false;
     var why = esc((e && e.message) || e || 'unknown error');
-    say('Notifications couldn’t be switched on (' + why.slice(0, 160) + '). Please try again later.' +
+    say(t('failed', 'Notifications couldn’t be switched on ({why}). Please try again later.').replace('{why}', why.slice(0, 160)) +
         (logged.length ? '<br><small style="word-break:break-word">log: ' + esc(logged.join(' | ')).slice(0, 700) + '</small>' : ''));
   }
   function withOneSignal(fn) {
@@ -103,20 +107,21 @@
 
   function ask() {
     if (!ONESIGNAL_APP_ID) {
-      say('Notifications aren’t switched on for this site yet. Please check back soon.');
+      say(t('notYet', 'Notifications aren’t switched on for this site yet. Please check back soon.'));
       return;
     }
     if (isIOS && !standalone) {
-      say('On iPhone and iPad, notifications need the site on your Home Screen first: tap Share, then ' +
+      // This one has bold words in it, so it's written as HTML in the JSON files.
+      say(words.ios || 'On iPhone and iPad, notifications need the site on your Home Screen first: tap Share, then ' +
           '<strong>Add to Home Screen</strong>, open Media&amp;More! from there and tap this button again.');
       return;
     }
     if (!supported) {
-      say('This browser can’t show notifications from websites. Try Chrome, Firefox, Edge or Safari.');
+      say(t('unsupported', 'This browser can’t show notifications from websites. Try Chrome, Firefox, Edge or Safari.'));
       return;
     }
     if (Notification.permission === 'denied') {
-      say('Notifications are blocked for this site. You can allow them in your browser’s site settings, then tap again.');
+      say(t('blocked', 'Notifications are blocked for this site. You can allow them in your browser’s site settings, then tap again.'));
       return;
     }
     btn.disabled = true;
@@ -134,7 +139,7 @@
               whenSubscribed(OneSignal, function (ok2) {
                 btn.disabled = false;
                 if (ok2) return showOn();
-                say('Your browser said yes, but OneSignal didn’t finish signing this device up. Please try again in a minute.');
+                say(t('stuck', 'Your browser said yes, but OneSignal didn’t finish signing this device up. Please try again in a minute.'));
               }, 40);
             });
           }, 10);
@@ -144,7 +149,7 @@
     if (Notification.permission === 'granted') { subscribe(); return; }
     Promise.resolve(Notification.requestPermission()).then(function (answer) {
       if (answer === 'granted') subscribe();
-      else { btn.disabled = false; showOff('No problem, nothing was turned on.'); }
+      else { btn.disabled = false; showOff(t('noProblem', 'No problem, nothing was turned on.')); }
     });
   }
 

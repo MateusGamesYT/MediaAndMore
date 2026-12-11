@@ -3,6 +3,8 @@
   "name": "mediaandmore",
   "compatibility_date": "2026-12-01",
   "assets": {
-    "directory": "."
+    "directory": ".",
+    // Missing pages get the nearest 404.html: /pt/... gets pt/404.html, everything else the English one.
+    "not_found_handling": "404-page"
   }
 }

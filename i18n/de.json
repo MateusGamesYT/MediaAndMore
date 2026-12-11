@@ -1,0 +1,639 @@
+{
+ "meta": {
+  "title": "Media&More! für Android: 53 Medien-Tools, die auf deinem Handy arbeiten",
+  "description": "53 Tools für Fotos, Videos, Audio, Dokumente und Dateien, eine Galerie, die Personen und Dinge findet, ein Dateibetrachter und Drucken auf WLAN-Druckern. Deine Dateien werden auf deinem Handy verarbeitet und nie hochgeladen.",
+  "ogTitle": "Media&More! für Android",
+  "ogDescription": "53 Medien-Tools, die auf deinem Handy arbeiten. Deine Dateien werden nie hochgeladen."
+ },
+ "ui": {
+  "skip": "Zum Inhalt springen",
+  "navMain": "Hauptmenü",
+  "navVideo": "Video",
+  "navScreens": "Bildschirme",
+  "navPrivacy": "Datenschutz",
+  "soon": "Bald verfügbar",
+  "language": "Sprache",
+  "machine": "Diese Seite wurde automatisch aus dem Englischen übersetzt."
+ },
+ "hero": {
+  "kicker": "Android-App · Kostenlos",
+  "tagline": "Alles auf deinem Handy.",
+  "taglineAccent": "Keine Cloud.",
+  "lede": "Eine Android-App mit 53 Tools für deine Fotos, Videos, Musik und Dokumente, alles an einem Ort. Alles passiert auf deinem Handy, deine Dateien werden also nirgendwohin hochgeladen.",
+  "test": "Zum Test anmelden",
+  "small": "Kostenlos, für Android 10 und neuer."
+ },
+ "notify": {
+  "label": "Noch nicht bei Google Play. Willst du wissen, wann sie da ist?",
+  "button": "Sag mir Bescheid",
+  "note": "Dein Browser zeigt eine Benachrichtigung, wenn die App erscheint. Das ist alles.",
+  "policy": "Datenschutzerklärung",
+  "on": "Du bekommst eine Benachrichtigung",
+  "done": "Erledigt. Du bekommst auf diesem Gerät eine Benachrichtigung, wenn die App erscheint.",
+  "off": "Ausschalten",
+  "turnedOff": "Ausgeschaltet. Du bekommst keine Benachrichtigung von dieser Website.",
+  "failed": "Benachrichtigungen konnten nicht eingeschaltet werden ({why}). Bitte versuch es später noch einmal.",
+  "notYet": "Benachrichtigungen sind für diese Website noch nicht eingeschaltet. Schau bald wieder vorbei.",
+  "ios": "Auf iPhone und iPad brauchen Benachrichtigungen die Website zuerst auf dem Home-Bildschirm: Tippe auf Teilen, dann auf <strong>Zum Home-Bildschirm</strong>, öffne Media&amp;More! von dort und tippe noch einmal auf diesen Button.",
+  "unsupported": "Dieser Browser kann keine Benachrichtigungen von Websites zeigen. Probier Chrome, Firefox, Edge oder Safari.",
+  "blocked": "Benachrichtigungen sind für diese Website blockiert. Du kannst sie in den Website-Einstellungen deines Browsers erlauben und dann noch einmal tippen.",
+  "stuck": "Dein Browser hat Ja gesagt, aber OneSignal hat dieses Gerät nicht fertig angemeldet. Bitte versuch es in einer Minute noch einmal.",
+  "noProblem": "Kein Problem, es wurde nichts eingeschaltet."
+ },
+ "video": {
+  "label": "Der Trailer zu Media&More!",
+  "caption": "Der Trailer: 1 Minute 11 Sekunden, mit Musik.",
+  "fallback": "Dein Browser kann dieses Video nicht abspielen."
+ },
+ "features": {
+  "heading": "Was sie kann",
+  "items": [
+   {
+    "chip": "Galerie",
+    "title": "Finde jedes Foto. Beschreib es einfach.",
+    "text": "Durchsuche deine Galerie mit einfachen Worten, etwa „Hund am Strand“. Sie ordnet auch die Gesichter in deinen Fotos nach Person.",
+    "alt": "Die Suche der Galerie, mit Fotos sortiert nach dem, was darauf ist"
+   },
+   {
+    "chip": "KI-Chat",
+    "title": "Frag deine Dokumente, was du willst",
+    "text": "Chatte mit einer PDF und bekomm die Antwort auf deinem Handy. Der Chat findet auch deine Fotos und öffnet die Tools der App für dich.",
+    "alt": "Der Chat beantwortet eine Frage zu einer Reiseplan-PDF"
+   },
+   {
+    "chip": "Video",
+    "title": "Ein echter Videoeditor",
+    "text": "Eine Zeitleiste mit Texten, Untertiteln, Musik und Overlays, und Zuschnitt fürs Hochformat.",
+    "alt": "Der Videoeditor mit seiner Zeitleiste"
+   },
+   {
+    "chip": "Datenschutz",
+    "title": "Datenschutz-Tools eingebaut",
+    "text": "Verpixle oder verwisch Gesichter und Kennzeichen, bevor du teilst, und sieh, was die Metadaten einer Datei über dich verraten.",
+    "alt": "Gesichter und private Infos verwischen, mit den in einem Foto gefundenen Gesichtern"
+   }
+  ]
+ },
+ "explore": {
+  "heading": "Schau dich um",
+  "hint": "Das sind echte Bildschirme der App. Wähl einen aus und scroll im Handy, um den Rest zu sehen.",
+  "tabsLabel": "Teile der App",
+  "groupsLabel": "Kategorien",
+  "groups": [
+   "Start und Einstellungen",
+   "Bearbeiten & KI",
+   "Bilder",
+   "Video & GIF",
+   "Audio",
+   "Dokumente & Drucken",
+   "Datenschutz",
+   "Werkzeugkette"
+  ],
+  "prev": "Vorheriger Bildschirm",
+  "next": "Nächster Bildschirm",
+  "screenLabel": "Screenshot. Scroll, um die ganze Seite zu sehen.",
+  "alt": "Screenshot von {title}: {desc}",
+  "seeCredits": "Zu den Quellen",
+  "aboutPeople": "Über die Personen auf diesen Fotos",
+  "screens": {
+   "home": [
+    "Werkzeuge",
+    "Alle 53 Tools nach Kategorie, mit Suche und deinen angehefteten und zuletzt genutzten Tools."
+   ],
+   "home-dark": [
+    "Werkzeuge, dunkles Design",
+    "Derselbe Bildschirm, wenn das Handy auf dunkel steht."
+   ],
+   "home-pt-BR": [
+    "Werkzeuge auf Portugiesisch",
+    "Die App folgt der Sprache deines Handys."
+   ],
+   "home-zh-Hans": [
+    "Werkzeuge auf Chinesisch",
+    "Die App folgt der Sprache deines Handys."
+   ],
+   "home-ja": [
+    "Werkzeuge auf Japanisch",
+    "Die App folgt der Sprache deines Handys."
+   ],
+   "home-ru": [
+    "Werkzeuge auf Russisch",
+    "Die App folgt der Sprache deines Handys."
+   ],
+   "settings": [
+    "Einstellungen",
+    "Design, Sprache, smarte Funktionen, Galerie, Speicher und Lizenzen."
+   ],
+   "settings-dark": [
+    "Einstellungen, dunkles Design",
+    "Derselbe Bildschirm, wenn das Handy auf dunkel steht."
+   ],
+   "video-editor": [
+    "Videoeditor",
+    "Schneiden, zusammenfügen, Bildausschnitt, Farbe, Texte und Musik."
+   ],
+   "video-editor-overlay": [
+    "Videoeditor: Overlay",
+    "Ein Bild über dem Video, ohne seinen Greenscreen."
+   ],
+   "video-editor-captions": [
+    "Videoeditor: Untertitel",
+    "Untertitel, geschrieben aus dem, was in den Clips gesagt wird."
+   ],
+   "video-editor-reframe": [
+    "Videoeditor: Bildausschnitt",
+    "Wacklige Clips stabilisieren oder fürs Hochformat neu zuschneiden."
+   ],
+   "denoiser": [
+    "Rauschen entfernen",
+    "Körnung aus Fotos, RAW-Dateien und Videos entfernen."
+   ],
+   "duplicates": [
+    "Duplikatsuche",
+    "Kopien von Fotos, Videos, Musik und Dateien."
+   ],
+   "duplicates-review": [
+    "Duplikatsuche: Prüfen",
+    "Behalte die beste Kopie, eine Gruppe nach der anderen."
+   ],
+   "duplicates-videos": [
+    "Duplikatsuche: Videos",
+    "Dasselbe Video noch einmal gespeichert, von Anfang bis Ende gleich."
+   ],
+   "highlight": [
+    "Highlight-Video",
+    "Deine besten Momente, automatisch zu Musik geschnitten."
+   ],
+   "highlight-ai": [
+    "Highlight-Video: KI-Schnitt",
+    "Sag der KI, was du willst, oder lass sie wählen."
+   ],
+   "highlight-ai-editor": [
+    "Highlight-Video: der Schnitt",
+    "Öffne den Schnitt der KI im Videoeditor, um ihn zu ändern."
+   ],
+   "auto-subtitles": [
+    "Automatische Untertitel",
+    "Untertitel aus dem Gesagten, in 99 Sprachen."
+   ],
+   "speed": [
+    "Tempo & Zeitraffer",
+    "Zeitlupe, schneller Vorlauf, Zeitraffer."
+   ],
+   "trim-audio": [
+    "Audio kürzen",
+    "Behalte den gewünschten Teil, mit Ein- und Ausblendungen."
+   ],
+   "remove-silence": [
+    "Stille entfernen",
+    "Stille am Anfang und Ende sowie lange Pausen kürzen."
+   ],
+   "volume": [
+    "Lautstärke & Normalisierung",
+    "Gleiche Lautheit, lauter oder leiser."
+   ],
+   "noise-remover": [
+    "Hintergrundrauschen entfernen",
+    "Klare Stimmen; Zischen, Brummen und Rauschen entfernen."
+   ],
+   "speech-to-text": [
+    "Sprache zu Text",
+    "Aufnahmen, Sprachnotizen und Videos transkribieren."
+   ],
+   "text-to-speech": [
+    "Sprachausgabe",
+    "Text vorlesen: mit realistischer oder Roboterstimme."
+   ],
+   "print": [
+    "Drucken",
+    "Fotos und PDFs auf deinem WLAN-Drucker, ohne Drucker-App."
+   ],
+   "print-printers": [
+    "Drucken: Drucker wählen",
+    "Drucker in deinem WLAN erscheinen von selbst."
+   ],
+   "face-blur": [
+    "Gesichter und private Angaben weichzeichnen",
+    "Gesichter, Kennzeichen, private Texte und Codes ausblenden."
+   ],
+   "face-censor-looks": [
+    "Gesichter und private Angaben weichzeichnen: ein Look pro Person",
+    "Weichzeichnen, Verpixeln, ein Emoji oder ein Bild, für jede Person gewählt."
+   ],
+   "face-censor-result": [
+    "Gesichter und private Angaben weichzeichnen: das gespeicherte Foto",
+    "Eine Person verpixelt, eine unter einem Emoji, eine weichgezeichnet."
+   ],
+   "face-censor-lip-sync": [
+    "Gesichter und private Angaben weichzeichnen: Lippensynchron",
+    "Verdecke ein Gesicht mit zwei Bildern, die dem Mund folgen."
+   ],
+   "metadata": [
+    "Metadaten-Anzeige",
+    "Sieh alles, was eine Datei über dich verrät, und ändere es."
+   ],
+   "metadata-docx": [
+    "Metadaten-Anzeige: eine Word-Datei",
+    "Autoren, Daten und die versteckten Eigenschaften eines Dokuments."
+   ],
+   "metadata-doc": [
+    "Metadaten-Anzeige: eine ältere Word-Datei",
+    "Was eine .doc-Datei anderen darüber verrät, wer sie geschrieben hat."
+   ],
+   "tool-stack": [
+    "Werkzeugkette",
+    "Tools verketten: Jedes arbeitet mit dem Ergebnis des vorigen."
+   ],
+   "stack-step": [
+    "Werkzeugkette: ein Schritt",
+    "Die Einstellungen eines Schritts, gespeichert mit der Kette."
+   ],
+   "stack-picker": [
+    "Werkzeugkette: Schritt hinzufügen",
+    "Wähl das nächste Tool aus einer beliebigen Kategorie."
+   ],
+   "gallery-photos": [
+    "Fotos",
+    "Deine Fotos und Videos, Tag für Tag."
+   ],
+   "gallery-people": [
+    "Personen",
+    "Die Gesichter in deinen Fotos, nach Person gruppiert."
+   ],
+   "gallery-person": [
+    "Eine Person",
+    "Jedes Foto und Video von jemandem, den du benannt hast."
+   ],
+   "gallery-faces": [
+    "Alle Gesichter",
+    "Jedes gefundene Gesicht, benannt oder nicht."
+   ],
+   "name-people": [
+    "Personen benennen",
+    "Benenne die Gesichtergruppen, eine nach der anderen."
+   ],
+   "gallery-things": [
+    "Dinge",
+    "Fotos, gruppiert nach dem, was darauf ist."
+   ],
+   "gallery-search": [
+    "Suchen",
+    "Finde Fotos nach wer und wo: Caroline am Strand."
+   ],
+   "gallery-search-describe": [
+    "Suche per Beschreibung",
+    "Beschreib das Foto, an das du dich erinnerst, in deinen eigenen Worten."
+   ],
+   "gallery-viewer": [
+    "Fotobetrachter",
+    "Namen auf den Gesichtern und Tools für das Foto."
+   ],
+   "gallery-video": [
+    "Videobetrachter",
+    "Wann jede Person in einem Video zu sehen ist."
+   ],
+   "reader": [
+    "Dateien",
+    "Öffne jedes Dokument; die letzten bleiben griffbereit."
+   ],
+   "reader-search": [
+    "Suche in Dateien",
+    "Finde Dokumente anhand der Wörter darin."
+   ],
+   "reader-word": [
+    "Word-Dokument",
+    "Lies Word-, OpenDocument- und RTF-Dateien."
+   ],
+   "reader-sheet": [
+    "Tabelle",
+    "Excel-, OpenDocument- und CSV-Tabellen."
+   ],
+   "reader-slides": [
+    "Präsentation",
+    "PowerPoint- und OpenDocument-Folien."
+   ],
+   "reader-pdf": [
+    "PDF",
+    "Finde ein Wort in einer PDF, Seite für Seite."
+   ],
+   "phone": [
+    "Telefon",
+    "Speicher, Temperatur und Arbeitsspeicher, und was einen Blick braucht."
+   ],
+   "phone-assistant": [
+    "Wartungsassistent",
+    "Vorschläge, damit das Handy gut läuft."
+   ],
+   "phone-storage": [
+    "Speicheranalyse",
+    "Was Platz belegt und wo du ihn freigeben kannst."
+   ],
+   "phone-large-files": [
+    "Suche großer Dateien",
+    "Die größten Videos, Downloads und Dateien."
+   ],
+   "phone-device": [
+    "Gerät und Temperatur",
+    "Akku, Prozessor und Arbeitsspeicher, live."
+   ]
+  },
+  "tabs": [
+   "Werkzeuge",
+   "Galerie",
+   "Dateien",
+   "Telefon"
+  ]
+ },
+ "credits": {
+  "video": "Ein Video des Global Lives Project (CC BY 3.0) und Fotos unter CC BY 2.0.",
+  "denoise": "Ein verrauschtes Handyfoto aus dem SIDD-Datensatz (MIT-Lizenz).",
+  "slides": "Eine Beispielpräsentation von Apache POI (Apache 2.0).",
+  "music": "Musik unter CC BY 3.0 und eine Lesung unter CC BY 4.0.",
+  "people": "Fotos von Personen unter CC BY 2.0.",
+  "photos": "Fotos unter CC BY 2.0.",
+  "docs": "Gemeinfreie Dokumente von NASA, USDA und EPA.",
+  "recordings": "Aufnahmen unter CC BY 3.0 und CC BY 4.0.",
+  "meta": "Für die App erstellte Testdateien; die Namen und Orte sind erfunden.",
+  "standin": "Platzhalterwerte und -dateien des Tests, nicht die eines echten Handys."
+ },
+ "join": {
+  "heading": "Probier sie vor allen anderen aus",
+  "text": "Media&More! bekommt vor dem Start einen geschlossenen Test bei Google Play. Ich suche Leute, die sie ein paar Wochen lang wirklich mit ihren eigenen Fotos, Videos und Dateien nutzen und mir sagen, was kaputt, verwirrend oder fehlt.",
+  "button": "Zum Test anmelden"
+ },
+ "facts": {
+  "heading": "Deine Dateien bleiben auf deinem Handy",
+  "items": [
+   "Fotos, Videos, Dokumente, Aufnahmen und Chats werden direkt auf dem Handy bearbeitet. Die App lädt sie nie hoch.",
+   "Kein Konto nötig, keine Analysen, kein Tracking. Der Entwickler betreibt keine Server und sammelt keine Daten über dich.",
+   "Gesichter werden nur mit anderen Gesichtern in deinen eigenen Fotos verglichen.",
+   "Sie geht nur online, wenn es nötig ist: für die Werbung in der Google-Play-Version, für KI-Modelle, die du herunterladen willst, für die Websuche des Chats, wenn du sie einschaltest, und um deinen Drucker zu erreichen."
+  ],
+  "link": "Die ganze Datenschutzerklärung lesen"
+ },
+ "tools": {
+  "summary": "Alle 53 Tools",
+  "cats": [
+   {
+    "name": "Bearbeiten & KI",
+    "items": [
+     [
+      "Foto-Editor",
+      "Zuschneiden, begradigen, Licht, Farbe und Looks"
+     ],
+     [
+      "Videoeditor",
+      "Schneiden, zusammenfügen, Bildausschnitt, Farbe, Texte und Musik"
+     ],
+     [
+      "RAW-Entwickler",
+      "Kamera-RAW-Fotos fein abstimmen, dann bearbeiten"
+     ],
+     [
+      "HDR-Zusammenführung",
+      "Belichtungsreihen kombinieren: Helles und Dunkles bleiben erhalten"
+     ],
+     [
+      "HDR-Kamera",
+      "Nimm eine Belichtungsreihe auf und führe sie zu einem HDR-Foto zusammen"
+     ],
+     [
+      "Zauberradierer",
+      "Personen und Objekte mit KI wegradieren"
+     ],
+     [
+      "Hintergrund entfernen",
+      "Das Motiv als transparentes PNG freistellen"
+     ],
+     [
+      "Automatisch verbessern",
+      "Ein Tipp: Licht, Farbe und Details per KI"
+     ],
+     [
+      "Rauschen entfernen",
+      "Körnung aus Fotos, RAW-Dateien und Videos entfernen"
+     ]
+    ]
+   },
+   {
+    "name": "Bilder",
+    "items": [
+     [
+      "Bildkomprimierer",
+      "JPEG oder WebP mit Qualitäts- und Größenlimits"
+     ],
+     [
+      "Verlustfreier Bildoptimierer",
+      "Kleinere Fotos und Screenshots, jedes Pixel bleibt erhalten"
+     ],
+     [
+      "Bilder konvertieren",
+      "PNG, JPEG oder WebP aus den meisten Formaten"
+     ],
+     [
+      "Bilder zusammenführen",
+      "Bilder stapeln, ausrichten oder platzsparend in einem PNG anordnen"
+     ],
+     [
+      "Foto-Stitcher",
+      "Überlappende Fotos zu einem Panorama verbinden"
+     ],
+     [
+      "Wasserzeichen im Stapel",
+      "Text oder Logo auf jedem Foto eines Stapels"
+     ],
+     [
+      "Duplikatsuche",
+      "Kopien von Fotos, Videos, Musik und Dateien"
+     ]
+    ]
+   },
+   {
+    "name": "Video & GIF",
+    "items": [
+     [
+      "Auto-Zuschnitt",
+      "Hochformat oder quadratisch, das Motiv bleibt im Bild"
+     ],
+     [
+      "Automatische Untertitel",
+      "Untertitel aus dem Gesagten, in 99 Sprachen"
+     ],
+     [
+      "Highlight-Video",
+      "Deine besten Momente, automatisch zu Musik geschnitten"
+     ],
+     [
+      "Videos aufteilen",
+      "In gleich lange Teile schneiden, ohne neu zu codieren"
+     ],
+     [
+      "Video kürzen & drehen",
+      "Anfang und Ende abschneiden, seitlich aufgenommene Videos korrigieren"
+     ],
+     [
+      "Verlustfreier Videooptimierer",
+      "Für schnellen Start neu verpacken; Qualität unberührt"
+     ],
+     [
+      "Videokomprimierer",
+      "In kleinere H.264-MP4-Dateien neu codieren"
+     ],
+     [
+      "Videos zusammenführen",
+      "Clips in deiner Reihenfolge zu einem Video verbinden"
+     ],
+     [
+      "Tempo & Zeitraffer",
+      "Zeitlupe, schneller Vorlauf, Zeitraffer"
+     ],
+     [
+      "Video-Ton entfernen",
+      "Stumme Kopien, Video unberührt"
+     ],
+     [
+      "Video → GIF",
+      "Animierte GIFs mit adaptiven Farben"
+     ],
+     [
+      "GIF-Komprimierer",
+      "Kleinere GIFs: Größe, Bildrate, Farben"
+     ],
+     [
+      "GIF-Optimierer",
+      "GIFs neu verpacken und dabei jedes Pixel behalten"
+     ]
+    ]
+   },
+   {
+    "name": "Audio",
+    "items": [
+     [
+      "Audio kürzen",
+      "Behalte den gewünschten Teil, mit Ein- und Ausblendungen"
+     ],
+     [
+      "Audio zusammenführen",
+      "Audiodateien verbinden, mit Überblendungen"
+     ],
+     [
+      "Audio konvertieren",
+      "MP3, M4A, Opus, FLAC oder WAV"
+     ],
+     [
+      "Lautstärke & Normalisierung",
+      "Gleiche Lautheit, lauter oder leiser"
+     ],
+     [
+      "Tempo & Tonhöhe",
+      "Schneller oder langsamer, höher oder tiefer"
+     ],
+     [
+      "Audio aufteilen",
+      "In Teile, nach Länge oder an Stellen mit Stille"
+     ],
+     [
+      "Hintergrundrauschen entfernen",
+      "Klare Stimmen; Zischen, Brummen und Rauschen entfernen"
+     ],
+     [
+      "Stille entfernen",
+      "Stille am Anfang und Ende sowie lange Pausen kürzen"
+     ],
+     [
+      "Sprache zu Text",
+      "Aufnahmen, Sprachnotizen und Videos transkribieren"
+     ],
+     [
+      "Sprachausgabe",
+      "Text vorlesen: mit realistischer oder Roboterstimme"
+     ],
+     [
+      "Stimmklonen",
+      "Eine realistische Stimme aus einer Aufnahme erstellen"
+     ],
+     [
+      "Audio extrahieren",
+      "Ton aus Videos speichern"
+     ]
+    ]
+   },
+   {
+    "name": "Dokumente & Drucken",
+    "items": [
+     [
+      "PDF-Editor",
+      "PDFs sortieren, drehen, unterschreiben, beschriften und ausfüllen"
+     ],
+     [
+      "PDF → Bilder",
+      "Jede Seite als PNG oder JPEG"
+     ],
+     [
+      "Bilder → PDF",
+      "Eine A4-Seite pro Bild, in deiner Reihenfolge"
+     ],
+     [
+      "PDFs zusammenführen",
+      "PDFs zusammenführen, Text und Links behalten"
+     ],
+     [
+      "PDF-Seiten extrahieren",
+      "Seiten in ein neues PDF oder einzelne Dateien übernehmen"
+     ],
+     [
+      "PDF-Scanner",
+      "Seiten aus Kamera oder Galerie in ein PDF"
+     ],
+     [
+      "Drucken",
+      "Fotos und PDFs auf deinem WLAN-Drucker, ohne Drucker-App"
+     ]
+    ]
+   },
+   {
+    "name": "Datenschutz",
+    "items": [
+     [
+      "Gesichter und private Angaben weichzeichnen",
+      "Gesichter, Kennzeichen, private Texte und Codes ausblenden"
+     ],
+     [
+      "Weichzeichnen & Verpixeln",
+      "Gesichter, Kennzeichen und private Details verbergen"
+     ],
+     [
+      "Metadaten-Anzeige",
+      "Sieh alles, was eine Datei über dich verrät, und ändere es"
+     ],
+     [
+      "Metadaten entfernen",
+      "Standort, Kamera, Autor und Datumsangaben aus jeder Datei entfernen"
+     ]
+    ]
+   },
+   {
+    "name": "Werkzeugkette",
+    "items": [],
+    "text": "Verkette Tools, sodass jedes mit dem arbeitet, was das vorige gemacht hat, und speichere die Kette, um sie wieder zu nutzen. Zum Beispiel: Gesichter in einem Video verwischen, es verkleinern, ein GIF daraus machen und das GIF dann noch kleiner machen."
+   }
+  ]
+ },
+ "footer": {
+  "madeBy": "Media&More! wird von MateusGSM entwickelt.",
+  "privacy": "Datenschutzerklärung",
+  "terms": "Nutzungsbedingungen",
+  "credits": "Bildnachweise",
+  "contact": "Kontakt",
+  "play": "Google Play: bald verfügbar",
+  "people": "Die bekannten Personen in den Galerie-Screenshots haben nichts mit Media&More! zu tun und empfehlen sie nicht. Ihre Fotos stammen aus frei lizenzierten Testsets und zeigen nur, was die App kann. Alle Fotos, Videos und Aufnahmen in den Screenshots sind echt und stehen unter freien Lizenzen, aufgeführt in den {link}.",
+  "peopleLink": "Bildnachweisen",
+  "englishOnly": "(auf Englisch)"
+ },
+ "notFound": {
+  "title": "Seite nicht gefunden",
+  "heading": "Hier ist nichts",
+  "text": "Diese Seite gibt es nicht, oder sie ist umgezogen.",
+  "home": "Zur Startseite"
+ }
+}

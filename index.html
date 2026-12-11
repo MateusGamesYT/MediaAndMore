@@ -5,25 +5,66 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Media&amp;More! for Android: 53 media tools that work on your phone</title>
 <meta name="description" content="53 tools for photos, videos, audio, documents and files, a Gallery that finds people and things, a file reader and printing to Wi-Fi printers. Your files are processed on your phone and never uploaded.">
-<meta name="theme-color" content="#4F46E5">
+<meta name="theme-color" content="#0B0B10">
 <meta property="og:title" content="Media&amp;More! for Android">
 <meta property="og:description" content="53 media tools that do their work on your phone. Your files are never uploaded.">
-<meta property="og:image" content="assets/img/icon-512.png">
-<link rel="icon" href="assets/img/favicon-48.png" type="image/png">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="preload" href="assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=5">
+<meta property="og:image" content="https://mediaandmore.mateusgsmdev.workers.dev/assets/img/promo-poster.webp">
+<link rel="canonical" href="https://mediaandmore.mateusgsmdev.workers.dev/">
+<link rel="alternate" hreflang="en" href="https://mediaandmore.mateusgsmdev.workers.dev/">
+<link rel="alternate" hreflang="pt-BR" href="https://mediaandmore.mateusgsmdev.workers.dev/pt/">
+<link rel="alternate" hreflang="es" href="https://mediaandmore.mateusgsmdev.workers.dev/es/">
+<link rel="alternate" hreflang="fr" href="https://mediaandmore.mateusgsmdev.workers.dev/fr/">
+<link rel="alternate" hreflang="de" href="https://mediaandmore.mateusgsmdev.workers.dev/de/">
+<link rel="alternate" hreflang="it" href="https://mediaandmore.mateusgsmdev.workers.dev/it/">
+<link rel="alternate" hreflang="ru" href="https://mediaandmore.mateusgsmdev.workers.dev/ru/">
+<link rel="alternate" hreflang="ja" href="https://mediaandmore.mateusgsmdev.workers.dev/ja/">
+<link rel="alternate" hreflang="ko" href="https://mediaandmore.mateusgsmdev.workers.dev/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://mediaandmore.mateusgsmdev.workers.dev/zh/">
+<link rel="alternate" hreflang="x-default" href="https://mediaandmore.mateusgsmdev.workers.dev/">
+<link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=6">
+<script>
+(function () {
+  try {
+    if (localStorage.getItem('lang')) return;
+    var have = ["pt", "es", "fr", "de", "it", "ru", "ja", "ko", "zh"];
+    var want = (navigator.languages || [navigator.language || '']).map(function (l) { return String(l).toLowerCase().split('-')[0]; });
+    for (var i = 0; i < want.length; i++) {
+      if (want[i] === 'en') return;
+      if (have.indexOf(want[i]) >= 0) { location.replace('/' + want[i] + '/' + location.hash); return; }
+    }
+  } catch (e) {}
+})();
+</script>
 </head>
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site-head">
+<div class="band">
+<header class="site-head on-band">
   <div class="wrap">
-    <a class="brand" href="./"><img src="assets/img/icon-192.png" alt="" width="32" height="32"><span>Media&amp;More!</span></a>
+    <a class="brand" href="/"><img src="/assets/img/icon-192.png" alt="" width="32" height="32"><span>Media&amp;More!</span></a>
     <nav aria-label="Main">
-      <a class="wide" href="#screens">Screens</a>
-      <a href="privacy.html">Privacy</a>
+      <a class="wide" href="/#screens">Screens</a>
+      <a class="mid" href="/privacy.html">Privacy</a>
+      <details class="lang">
+        <summary aria-label="Language: English"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#globe"/></svg><span>EN</span></summary>
+        <ul>
+<li><a href="/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li>
+<li><a href="/pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a></li>
+<li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li>
+<li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+<li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+<li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+<li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li>
+<li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+<li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+<li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li>
+        </ul>
+      </details>
       <!-- Google Play: the app isn't published yet. When it is, turn each "soon" badge into a link to
            https://play.google.com/store/apps/details?id=com.localmediatools.app (see README.md). -->
       <span class="soon">Coming soon</span>
@@ -32,264 +73,312 @@
 </header>
 
 <main id="main">
-
-<div class="top wrap">
-  <div class="intro">
-    <h1>Media&amp;More!</h1>
-    <p class="lede">An Android app with 53 tools for your photos, videos, music and documents, all in one place.
-      Everything happens on your phone, so your files never get uploaded anywhere.</p>
+<section class="hero wrap" aria-labelledby="hero-h">
+  <div class="hero-text">
+    <p class="kicker">Android app · Free</p>
+    <h1 id="hero-h">Media<span class="amp">&amp;</span>More!</h1>
+    <p class="tagline">All on your phone. <span>No cloud.</span></p>
+    <p class="lede">An Android app with 53 tools for your photos, videos, music and documents, all in one place. Everything happens on your phone, so your files never get uploaded anywhere.</p>
 
     <!-- Launch notification: a "Notify me" button for browser notifications, sent with OneSignal's free
          web push (setup in README.md). assets/notify.js does the work; nothing is asked until the tap. -->
     <div class="notify" id="notify">
-      <p class="notify-label">It's not on Google Play yet. Want to know when it is?</p>
-      <button class="btn" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#bell"/></svg><span>Notify me when it's out</span></button>
-      <p class="note" id="notify-msg" role="status">Your browser will show one notification when the app is out. That's it. <a href="privacy.html">Privacy policy</a></p>
+      <p class="notify-label">It&#x27;s not on Google Play yet. Want to know when it is?</p>
+      <div class="actions">
+        <a class="btn" id="hero-test" href="https://forms.gle/rHKkvXdayJEcjzMC9" target="_blank" rel="noopener">Sign up to test</a>
+        <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>Notify me when it&#x27;s out</span></button>
+      </div>
+      <p class="note" id="notify-msg" role="status">Your browser will show one notification when the app is out. That&#x27;s it. <a href="/privacy.html">Privacy policy</a></p>
     </div>
     <p class="small">Free, for Android 10 and up.</p>
   </div>
 
-  <div class="explore" id="screens">
-    <h2>Have a look around</h2>
-    <p class="hint">These are real screens from the app. Pick one, then scroll inside the phone to see the rest of it.</p>
-      <div class="tabbar" role="group" aria-label="Parts of the app">
-        <button type="button" class="tab" data-tab="tools" aria-pressed="true">Tools</button>
-        <button type="button" class="tab" data-tab="gallery" aria-pressed="false">Gallery</button>
-        <button type="button" class="tab" data-tab="files" aria-pressed="false">Files</button>
-        <button type="button" class="tab" data-tab="phone" aria-pressed="false">Phone</button>
-      </div>
-      <div class="panels">
-        <div class="panel" data-panel="tools">
-          <div class="groups" role="group" aria-label="Categories">
-            <button type="button" class="group" data-group="home" aria-pressed="true">Home &amp; settings</button>
-            <button type="button" class="group" data-group="edit" aria-pressed="false">Edit &amp; AI</button>
-            <button type="button" class="group" data-group="images" aria-pressed="false">Images</button>
-            <button type="button" class="group" data-group="video" aria-pressed="false">Video &amp; GIF</button>
-            <button type="button" class="group" data-group="audio" aria-pressed="false">Audio</button>
-            <button type="button" class="group" data-group="docs" aria-pressed="false">Documents &amp; print</button>
-            <button type="button" class="group" data-group="privacy" aria-pressed="false">Privacy</button>
-            <button type="button" class="group" data-group="stack" aria-pressed="false">Tool stack</button>
-          </div>
-          <div class="pages" data-pages="home" role="group" aria-label="Home &amp; settings">
-              <button type="button" class="page" data-shot="home" data-title="Tools" data-desc="All 53 tools by category, with search and your pinned and recent tools." aria-pressed="true">Tools</button>
-              <button type="button" class="page" data-shot="home-dark" data-title="Tools, dark theme" data-desc="The same screen when the phone is set to dark." data-bg="dark" aria-pressed="false">Tools, dark theme</button>
-              <button type="button" class="page" data-shot="home-pt-BR" data-title="Tools in Portuguese" data-desc="The app follows the language of your phone." aria-pressed="false">Tools in Portuguese</button>
-              <button type="button" class="page" data-shot="home-zh-Hans" data-title="Tools in Chinese" data-desc="The app follows the language of your phone." aria-pressed="false">Tools in Chinese</button>
-              <button type="button" class="page" data-shot="home-ja" data-title="Tools in Japanese" data-desc="The app follows the language of your phone." aria-pressed="false">Tools in Japanese</button>
-              <button type="button" class="page" data-shot="home-ru" data-title="Tools in Russian" data-desc="The app follows the language of your phone." aria-pressed="false">Tools in Russian</button>
-              <button type="button" class="page" data-shot="settings" data-title="Settings" data-desc="Theme, language, smart features, gallery, storage and licences." aria-pressed="false">Settings</button>
-              <button type="button" class="page" data-shot="settings-dark" data-title="Settings, dark theme" data-desc="The same screen when the phone is set to dark." data-bg="dark" aria-pressed="false">Settings, dark theme</button>
-          </div>
-          <div class="pages" data-pages="edit" role="group" aria-label="Edit &amp; AI">
-              <button type="button" class="page" data-shot="video-editor" data-title="Video editor" data-desc="Cut, join, frame, colour, texts and music." data-credit="A Global Lives Project video (CC BY 3.0) and photos under CC BY 2.0." data-credit-href="credits.html#video" data-bg="dark" aria-pressed="false">Video editor</button>
-              <button type="button" class="page" data-shot="video-editor-overlay" data-title="Video editor: overlay" data-desc="A picture on top of the video, with its green screen removed." data-credit="A Global Lives Project video (CC BY 3.0) and photos under CC BY 2.0." data-credit-href="credits.html#video" data-bg="dark" aria-pressed="false">Video editor: overlay</button>
-              <button type="button" class="page" data-shot="video-editor-captions" data-title="Video editor: captions" data-desc="Captions written from what is said in the clips." data-credit="A Global Lives Project video (CC BY 3.0) and photos under CC BY 2.0." data-credit-href="credits.html#video" data-bg="dark" aria-pressed="false">Video editor: captions</button>
-              <button type="button" class="page" data-shot="video-editor-reframe" data-title="Video editor: frame" data-desc="Steady shaky clips, or reframe them for portrait." data-credit="A Global Lives Project video (CC BY 3.0) and photos under CC BY 2.0." data-credit-href="credits.html#video" data-bg="dark" aria-pressed="false">Video editor: frame</button>
-              <button type="button" class="page" data-shot="denoiser" data-title="Denoiser" data-desc="Clean the grain from photos, RAW files and videos." data-credit="A noisy phone photo from the SIDD dataset (MIT licence)." data-credit-href="credits.html#denoise" aria-pressed="false">Denoiser</button>
-          </div>
-          <div class="pages" data-pages="images" role="group" aria-label="Images">
-              <button type="button" class="page" data-shot="duplicates" data-title="Duplicate finder" data-desc="Copies of photos, videos, music and files." data-credit="Photos under CC BY 2.0." data-credit-href="credits.html#duplicates" aria-pressed="false">Duplicate finder</button>
-              <button type="button" class="page" data-shot="duplicates-review" data-title="Duplicate finder: review" data-desc="Keep the best copy, one group at a time." data-credit="Photos under CC BY 2.0." data-credit-href="credits.html#duplicates" aria-pressed="false">Duplicate finder: review</button>
-              <button type="button" class="page" data-shot="duplicates-videos" data-title="Duplicate finder: videos" data-desc="The same video saved again, alike from start to end." data-credit="The test&#x27;s stand-in readings and files, not a real phone&#x27;s." aria-pressed="false">Duplicate finder: videos</button>
-          </div>
-          <div class="pages" data-pages="video" role="group" aria-label="Video &amp; GIF">
-              <button type="button" class="page" data-shot="highlight" data-title="Highlight video" data-desc="Your best moments, cut to music, automatically." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" aria-pressed="false">Highlight video</button>
-              <button type="button" class="page" data-shot="highlight-ai" data-title="Highlight video: AI editing" data-desc="Tell the AI what you want, or let it choose." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" aria-pressed="false">Highlight video: AI editing</button>
-              <button type="button" class="page" data-shot="highlight-ai-editor" data-title="Highlight video: the edit" data-desc="Open the AI&#x27;s edit in the video editor to change it." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" data-bg="dark" aria-pressed="false">Highlight video: the edit</button>
-              <button type="button" class="page" data-shot="auto-subtitles" data-title="Auto subtitles" data-desc="Subtitles from what&#x27;s said, in 99 languages." aria-pressed="false">Auto subtitles</button>
-              <button type="button" class="page" data-shot="speed" data-title="Speed &amp; timelapse" data-desc="Slow motion, fast forward, timelapses." aria-pressed="false">Speed &amp; timelapse</button>
-          </div>
-          <div class="pages" data-pages="audio" role="group" aria-label="Audio">
-              <button type="button" class="page" data-shot="trim-audio" data-title="Trim audio" data-desc="Keep the part you want, with fades." data-credit="Music under CC BY 3.0 and a reading under CC BY 4.0." data-credit-href="credits.html#audio" aria-pressed="false">Trim audio</button>
-              <button type="button" class="page" data-shot="remove-silence" data-title="Remove silence" data-desc="Trim silent starts, ends and long pauses." data-credit="Music under CC BY 3.0 and a reading under CC BY 4.0." data-credit-href="credits.html#audio" aria-pressed="false">Remove silence</button>
-              <button type="button" class="page" data-shot="volume" data-title="Volume &amp; normalize" data-desc="Even loudness, louder or quieter." data-credit="Music under CC BY 3.0 and a reading under CC BY 4.0." data-credit-href="credits.html#audio" aria-pressed="false">Volume &amp; normalize</button>
-              <button type="button" class="page" data-shot="noise-remover" data-title="Remove background noise" data-desc="Clear voices; take out hiss, hum and noise." data-credit="Recordings under CC BY 3.0 and CC BY 4.0." data-credit-href="credits.html#audio" aria-pressed="false">Remove background noise</button>
-              <button type="button" class="page" data-shot="speech-to-text" data-title="Speech to text" data-desc="Write down recordings, voice notes and videos." aria-pressed="false">Speech to text</button>
-              <button type="button" class="page" data-shot="text-to-speech" data-title="Text to speech" data-desc="Read text aloud: a realistic or a robot voice." aria-pressed="false">Text to speech</button>
-          </div>
-          <div class="pages" data-pages="docs" role="group" aria-label="Documents &amp; print">
-              <button type="button" class="page" data-shot="print" data-title="Print" data-desc="Photos and PDFs on your Wi-Fi printer, no printer app." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" aria-pressed="false">Print</button>
-              <button type="button" class="page" data-shot="print-printers" data-title="Print: choose a printer" data-desc="Printers on your Wi-Fi network show up by themselves." data-bg="black" aria-pressed="false">Print: choose a printer</button>
-          </div>
-          <div class="pages" data-pages="privacy" role="group" aria-label="Privacy">
-              <button type="button" class="page" data-shot="face-blur" data-title="Blur faces &amp; private info" data-desc="Hide faces, number plates, private text and codes." data-credit="Photos under CC BY 2.0." data-credit-href="credits.html#privacy" aria-pressed="false">Blur faces &amp; private info</button>
-              <button type="button" class="page" data-shot="face-censor-looks" data-title="Blur faces: a look for each person" data-desc="Blur, pixelate, an emoji or a picture, chosen per person." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" aria-pressed="false">Blur faces: a look for each person</button>
-              <button type="button" class="page" data-shot="face-censor-result" data-title="Blur faces: the saved photo" data-desc="One person pixelated, one under an emoji, one blurred." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" data-bg="black" aria-pressed="false">Blur faces: the saved photo</button>
-              <button type="button" class="page" data-shot="face-censor-lip-sync" data-title="Blur faces: lip sync" data-desc="Cover a face with two pictures that follow the mouth." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" aria-pressed="false">Blur faces: lip sync</button>
-              <button type="button" class="page" data-shot="metadata" data-title="Metadata viewer" data-desc="See everything a file says about you, and change it." data-credit="Test files made for the app; the names and places are invented." data-credit-href="credits.html#meta" aria-pressed="false">Metadata viewer</button>
-              <button type="button" class="page" data-shot="metadata-docx" data-title="Metadata viewer: a Word file" data-desc="Authors, dates and the hidden properties of a document." data-credit="Test files made for the app; the names and places are invented." data-credit-href="credits.html#meta" aria-pressed="false">Metadata viewer: a Word file</button>
-              <button type="button" class="page" data-shot="metadata-doc" data-title="Metadata viewer: an older Word file" data-desc="What a .doc file tells others about who wrote it." data-credit="Public-domain documents from NASA, the USDA and the EPA." data-credit-href="credits.html#docs" aria-pressed="false">Metadata viewer: an older Word file</button>
-          </div>
-          <div class="pages" data-pages="stack" role="group" aria-label="Tool stack">
-              <button type="button" class="page" data-shot="tool-stack" data-title="Tool stack" data-desc="Chain tools: each works on the last one&#x27;s results." aria-pressed="false">Tool stack</button>
-              <button type="button" class="page" data-shot="stack-step" data-title="Tool stack: one step" data-desc="The settings of one step, kept with the stack." aria-pressed="false">Tool stack: one step</button>
-              <button type="button" class="page" data-shot="stack-picker" data-title="Tool stack: add a step" data-desc="Pick the next tool from any category." aria-pressed="false">Tool stack: add a step</button>
-          </div>
-        </div>
-        <div class="panel" data-panel="gallery">
-          <div class="pages" data-pages="gallery" role="group" aria-label="Gallery">
-              <button type="button" class="page" data-shot="gallery-photos" data-title="Photos" data-desc="Your photos and videos, day by day." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" aria-pressed="false">Photos</button>
-              <button type="button" class="page" data-shot="gallery-people" data-title="People" data-desc="The faces in your photos, grouped by person." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" aria-pressed="false">People</button>
-              <button type="button" class="page" data-shot="gallery-person" data-title="One person" data-desc="Every photo and video of someone you named." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" aria-pressed="false">One person</button>
-              <button type="button" class="page" data-shot="gallery-faces" data-title="All faces" data-desc="Every face found, named or not." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" aria-pressed="false">All faces</button>
-              <button type="button" class="page" data-shot="name-people" data-title="Name people" data-desc="Name the groups of faces, one after another." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" aria-pressed="false">Name people</button>
-              <button type="button" class="page" data-shot="gallery-things" data-title="Things" data-desc="Photos grouped by what is in them." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" aria-pressed="false">Things</button>
-              <button type="button" class="page" data-shot="gallery-search" data-title="Search" data-desc="Find photos by who and where: Caroline at the beach." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" aria-pressed="false">Search</button>
-              <button type="button" class="page" data-shot="gallery-search-describe" data-title="Search by description" data-desc="Describe the photo you remember in your own words." data-credit="Photos under CC BY 2.0." data-credit-href="credits.html#search" aria-pressed="false">Search by description</button>
-              <button type="button" class="page" data-shot="gallery-viewer" data-title="Photo viewer" data-desc="Names on the faces, and tools for the photo." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" data-bg="dark" aria-pressed="false">Photo viewer</button>
-              <button type="button" class="page" data-shot="gallery-video" data-title="Video viewer" data-desc="When each person is seen in a video." data-credit="Photos of people under CC BY 2.0." data-credit-href="credits.html#people" data-bg="dark" aria-pressed="false">Video viewer</button>
-          </div>
-        </div>
-        <div class="panel" data-panel="files">
-          <div class="pages" data-pages="files" role="group" aria-label="Files">
-              <button type="button" class="page" data-shot="reader" data-title="Files" data-desc="Open any document; recent ones stay at hand." data-credit="Public-domain documents from NASA, the USDA and the EPA." data-credit-href="credits.html#docs" aria-pressed="false">Files</button>
-              <button type="button" class="page" data-shot="reader-search" data-title="Search in files" data-desc="Find documents by the words inside them." data-credit="Public-domain documents from NASA, the USDA and the EPA." data-credit-href="credits.html#docs" aria-pressed="false">Search in files</button>
-              <button type="button" class="page" data-shot="reader-word" data-title="Word document" data-desc="Read Word, OpenDocument and RTF files." data-credit="Public-domain documents from NASA, the USDA and the EPA." data-credit-href="credits.html#docs" aria-pressed="false">Word document</button>
-              <button type="button" class="page" data-shot="reader-sheet" data-title="Spreadsheet" data-desc="Excel, OpenDocument and CSV sheets." data-credit="Public-domain documents from NASA, the USDA and the EPA." data-credit-href="credits.html#docs" aria-pressed="false">Spreadsheet</button>
-              <button type="button" class="page" data-shot="reader-slides" data-title="Presentation" data-desc="PowerPoint and OpenDocument slides." data-credit="A sample presentation from Apache POI (Apache 2.0)." data-credit-href="credits.html#docs" aria-pressed="false">Presentation</button>
-              <button type="button" class="page" data-shot="reader-pdf" data-title="PDF" data-desc="Find a word in a PDF, page by page." data-credit="Public-domain documents from NASA, the USDA and the EPA." data-credit-href="credits.html#docs" aria-pressed="false">PDF</button>
-          </div>
-        </div>
-        <div class="panel" data-panel="phone">
-          <div class="pages" data-pages="phone" role="group" aria-label="Phone">
-              <button type="button" class="page" data-shot="phone" data-title="Phone" data-desc="Storage, temperature and memory, and what needs a look." data-credit="The test&#x27;s stand-in readings and files, not a real phone&#x27;s." aria-pressed="false">Phone</button>
-              <button type="button" class="page" data-shot="phone-assistant" data-title="Maintenance assistant" data-desc="Suggestions to keep the phone running well." data-credit="The test&#x27;s stand-in readings and files, not a real phone&#x27;s." aria-pressed="false">Maintenance assistant</button>
-              <button type="button" class="page" data-shot="phone-storage" data-title="Storage analyzer" data-desc="What takes space, and where to free it." data-credit="The test&#x27;s stand-in readings and files, not a real phone&#x27;s." aria-pressed="false">Storage analyzer</button>
-              <button type="button" class="page" data-shot="phone-large-files" data-title="Large file finder" data-desc="The biggest videos, downloads and files." data-credit="The test&#x27;s stand-in readings and files, not a real phone&#x27;s." aria-pressed="false">Large file finder</button>
-              <button type="button" class="page" data-shot="phone-device" data-title="Device and temperature" data-desc="Battery, processor and memory, live." data-credit="The test&#x27;s stand-in readings and files, not a real phone&#x27;s." aria-pressed="false">Device and temperature</button>
-          </div>
-        </div>
-      </div>
-      <div class="caption-row">
-        <div class="caption" id="caption">
-          <h3 id="cap-title">Tools</h3>
-          <p id="cap-desc">All 53 tools by category, with search and your pinned and recent tools.</p>
-          <p id="cap-credit" class="credit" hidden></p>
-        </div>
-        <div class="stepper">
-          <button type="button" class="round" id="prev" aria-label="Previous screen"><svg aria-hidden="true"><use href="assets/icons.svg#chevron"/></svg></button>
-          <button type="button" class="round next" id="next" aria-label="Next screen"><svg aria-hidden="true"><use href="assets/icons.svg#chevron"/></svg></button>
-        </div>
-      </div>
-  </div>
-
-  <figure class="device" aria-live="polite">
-    <div class="screen" tabindex="0" aria-label="Screenshot. Scroll to see the whole page.">
-      <img id="shot" src="assets/screens/home.webp" width="618" height="1804" alt="Screenshot of Tools: All 53 tools by category, with search and your pinned and recent tools.">
-    </div>
+  <figure class="trailer" id="video">
+    <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp" width="1920" height="1080" aria-label="The Media&amp;More! trailer">
+      <source src="/assets/video/promo.mp4" type="video/mp4">
+      Your browser can&#x27;t play this video.
+    </video>
+    <figcaption>The trailer: 1 minute 11 seconds, with music.</figcaption>
   </figure>
+</section>
 </div>
 
+<section class="features wrap" id="features" aria-labelledby="features-h">
+  <h2 id="features-h">What it does</h2>
+  <article class="feature">
+    <div class="feature-text">
+      <span class="chip chip-teal">Gallery</span>
+      <h3>Find any photo. Just describe it.</h3>
+      <p>Search your gallery in plain words, like “dog on the beach”. It also groups the faces in your photos by person.</p>
+    </div>
+    <div class="feature-shot"><img src="/assets/screens/gallery-search-describe.webp" width="618" height="1804" alt="The Gallery&#x27;s search, with photos grouped by what is in them" loading="lazy" decoding="async"></div>
+  </article>
+  <article class="feature">
+    <div class="feature-text">
+      <span class="chip chip-blue">AI chat</span>
+      <h3>Ask your documents anything</h3>
+      <p>Chat with a PDF and get the answer on your phone. The Chat can also find your photos and open the app&#x27;s tools for you.</p>
+    </div>
+    <div class="feature-shot dark"><img src="/assets/img/chat.webp" width="422" height="936" alt="The Chat answering a question about a travel plan PDF" loading="lazy" decoding="async"></div>
+  </article>
+  <article class="feature">
+    <div class="feature-text">
+      <span class="chip chip-pink">Video</span>
+      <h3>A real video editor</h3>
+      <p>A timeline with text, captions, music and overlays, and reframing for portrait.</p>
+    </div>
+    <div class="feature-shot"><img src="/assets/screens/video-editor.webp" width="618" height="1804" alt="The video editor with its timeline" loading="lazy" decoding="async"></div>
+  </article>
+  <article class="feature">
+    <div class="feature-text">
+      <span class="chip chip-violet">Privacy</span>
+      <h3>Privacy tools built in</h3>
+      <p>Blur or pixelate faces and number plates before you share, and see what a file&#x27;s metadata says about you.</p>
+    </div>
+    <div class="feature-shot"><img src="/assets/screens/face-blur.webp" width="618" height="1804" alt="Blur faces and private info, with faces found in a photo" loading="lazy" decoding="async"></div>
+  </article>
+</section>
+
+<section class="explore-wrap wrap" id="screens" aria-labelledby="screens-h">
+  <div class="explore">
+    <h2 id="screens-h">Have a look around</h2>
+    <p class="hint">These are real screens from the app. Pick one, then scroll inside the phone to see the rest of it.</p>
+    <div class="tabbar" role="group" aria-label="Parts of the app">
+<button type="button" class="tab" data-tab="tools" aria-pressed="true">Tools</button>
+<button type="button" class="tab" data-tab="gallery" aria-pressed="false">Gallery</button>
+<button type="button" class="tab" data-tab="files" aria-pressed="false">Files</button>
+<button type="button" class="tab" data-tab="phone" aria-pressed="false">Phone</button>
+    </div>
+    <div class="panels">
+      <div class="panel" data-panel="tools">
+        <div class="groups" role="group" aria-label="Categories">
+<button type="button" class="group" data-group="home" aria-pressed="true">Home &amp; settings</button>
+<button type="button" class="group" data-group="edit" aria-pressed="false">Edit &amp; AI</button>
+<button type="button" class="group" data-group="images" aria-pressed="false">Images</button>
+<button type="button" class="group" data-group="video" aria-pressed="false">Video &amp; GIF</button>
+<button type="button" class="group" data-group="audio" aria-pressed="false">Audio</button>
+<button type="button" class="group" data-group="docs" aria-pressed="false">Documents &amp; print</button>
+<button type="button" class="group" data-group="privacy" aria-pressed="false">Privacy</button>
+<button type="button" class="group" data-group="stack" aria-pressed="false">Tool stack</button>
+        </div>
+<div class="pages" data-pages="home" role="group" aria-label="Home &amp; settings">
+<button type="button" class="page" data-shot="home" data-title="Tools" data-desc="All 53 tools by category, with search and your pinned and recent tools." aria-pressed="true">Tools</button>
+<button type="button" class="page" data-shot="home-dark" data-title="Tools, dark theme" data-desc="The same screen when the phone is set to dark." data-bg="dark" aria-pressed="false">Tools, dark theme</button>
+<button type="button" class="page" data-shot="home-pt-BR" data-title="Tools in Portuguese" data-desc="The app follows the language of your phone." aria-pressed="false">Tools in Portuguese</button>
+<button type="button" class="page" data-shot="home-zh-Hans" data-title="Tools in Chinese" data-desc="The app follows the language of your phone." aria-pressed="false">Tools in Chinese</button>
+<button type="button" class="page" data-shot="home-ja" data-title="Tools in Japanese" data-desc="The app follows the language of your phone." aria-pressed="false">Tools in Japanese</button>
+<button type="button" class="page" data-shot="home-ru" data-title="Tools in Russian" data-desc="The app follows the language of your phone." aria-pressed="false">Tools in Russian</button>
+<button type="button" class="page" data-shot="settings" data-title="Settings" data-desc="Theme, language, smart features, gallery, storage and licences." aria-pressed="false">Settings</button>
+<button type="button" class="page" data-shot="settings-dark" data-title="Settings, dark theme" data-desc="The same screen when the phone is set to dark." data-bg="dark" aria-pressed="false">Settings, dark theme</button>
+</div>
+<div class="pages" data-pages="edit" role="group" aria-label="Edit &amp; AI">
+<button type="button" class="page" data-shot="video-editor" data-title="Video editor" data-desc="Cut, join, frame, colour, texts and music." data-credit="A Global Lives Project video (CC BY 3.0) and photos under CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">Video editor</button>
+<button type="button" class="page" data-shot="video-editor-overlay" data-title="Video editor: overlay" data-desc="A picture on top of the video, with its green screen removed." data-credit="A Global Lives Project video (CC BY 3.0) and photos under CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">Video editor: overlay</button>
+<button type="button" class="page" data-shot="video-editor-captions" data-title="Video editor: captions" data-desc="Captions written from what is said in the clips." data-credit="A Global Lives Project video (CC BY 3.0) and photos under CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">Video editor: captions</button>
+<button type="button" class="page" data-shot="video-editor-reframe" data-title="Video editor: frame" data-desc="Steady shaky clips, or reframe them for portrait." data-credit="A Global Lives Project video (CC BY 3.0) and photos under CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">Video editor: frame</button>
+<button type="button" class="page" data-shot="denoiser" data-title="Denoiser" data-desc="Clean the grain from photos, RAW files and videos." data-credit="A noisy phone photo from the SIDD dataset (MIT licence)." data-credit-href="/credits.html#denoise" aria-pressed="false">Denoiser</button>
+</div>
+<div class="pages" data-pages="images" role="group" aria-label="Images">
+<button type="button" class="page" data-shot="duplicates" data-title="Duplicate finder" data-desc="Copies of photos, videos, music and files." data-credit="Photos under CC BY 2.0." data-credit-href="/credits.html#duplicates" aria-pressed="false">Duplicate finder</button>
+<button type="button" class="page" data-shot="duplicates-review" data-title="Duplicate finder: review" data-desc="Keep the best copy, one group at a time." data-credit="Photos under CC BY 2.0." data-credit-href="/credits.html#duplicates" aria-pressed="false">Duplicate finder: review</button>
+<button type="button" class="page" data-shot="duplicates-videos" data-title="Duplicate finder: videos" data-desc="The same video saved again, alike from start to end." data-credit="The test&#x27;s stand-in readings and files, not a real phone&#x27;s." aria-pressed="false">Duplicate finder: videos</button>
+</div>
+<div class="pages" data-pages="video" role="group" aria-label="Video &amp; GIF">
+<button type="button" class="page" data-shot="highlight" data-title="Highlight video" data-desc="Your best moments, cut to music, automatically." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Highlight video</button>
+<button type="button" class="page" data-shot="highlight-ai" data-title="Highlight video: AI editing" data-desc="Tell the AI what you want, or let it choose." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Highlight video: AI editing</button>
+<button type="button" class="page" data-shot="highlight-ai-editor" data-title="Highlight video: the edit" data-desc="Open the AI&#x27;s edit in the video editor to change it." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">Highlight video: the edit</button>
+<button type="button" class="page" data-shot="auto-subtitles" data-title="Auto subtitles" data-desc="Subtitles from what&#x27;s said, in 99 languages." aria-pressed="false">Auto subtitles</button>
+<button type="button" class="page" data-shot="speed" data-title="Speed &amp; timelapse" data-desc="Slow motion, fast forward, timelapses." aria-pressed="false">Speed &amp; timelapse</button>
+</div>
+<div class="pages" data-pages="audio" role="group" aria-label="Audio">
+<button type="button" class="page" data-shot="trim-audio" data-title="Trim audio" data-desc="Keep the part you want, with fades." data-credit="Music under CC BY 3.0 and a reading under CC BY 4.0." data-credit-href="/credits.html#audio" aria-pressed="false">Trim audio</button>
+<button type="button" class="page" data-shot="remove-silence" data-title="Remove silence" data-desc="Trim silent starts, ends and long pauses." data-credit="Music under CC BY 3.0 and a reading under CC BY 4.0." data-credit-href="/credits.html#audio" aria-pressed="false">Remove silence</button>
+<button type="button" class="page" data-shot="volume" data-title="Volume &amp; normalize" data-desc="Even loudness, louder or quieter." data-credit="Music under CC BY 3.0 and a reading under CC BY 4.0." data-credit-href="/credits.html#audio" aria-pressed="false">Volume &amp; normalize</button>
+<button type="button" class="page" data-shot="noise-remover" data-title="Remove background noise" data-desc="Clear voices; take out hiss, hum and noise." data-credit="Recordings under CC BY 3.0 and CC BY 4.0." data-credit-href="/credits.html#audio" aria-pressed="false">Remove background noise</button>
+<button type="button" class="page" data-shot="speech-to-text" data-title="Speech to text" data-desc="Write down recordings, voice notes and videos." aria-pressed="false">Speech to text</button>
+<button type="button" class="page" data-shot="text-to-speech" data-title="Text to speech" data-desc="Read text aloud: a realistic or a robot voice." aria-pressed="false">Text to speech</button>
+</div>
+<div class="pages" data-pages="docs" role="group" aria-label="Documents &amp; print">
+<button type="button" class="page" data-shot="print" data-title="Print" data-desc="Photos and PDFs on your Wi-Fi printer, no printer app." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Print</button>
+<button type="button" class="page" data-shot="print-printers" data-title="Print: choose a printer" data-desc="Printers on your Wi-Fi network show up by themselves." data-bg="black" aria-pressed="false">Print: choose a printer</button>
+</div>
+<div class="pages" data-pages="privacy" role="group" aria-label="Privacy">
+<button type="button" class="page" data-shot="face-blur" data-title="Blur faces &amp; private info" data-desc="Hide faces, number plates, private text and codes." data-credit="Photos under CC BY 2.0." data-credit-href="/credits.html#privacy" aria-pressed="false">Blur faces &amp; private info</button>
+<button type="button" class="page" data-shot="face-censor-looks" data-title="Blur faces: a look for each person" data-desc="Blur, pixelate, an emoji or a picture, chosen per person." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Blur faces: a look for each person</button>
+<button type="button" class="page" data-shot="face-censor-result" data-title="Blur faces: the saved photo" data-desc="One person pixelated, one under an emoji, one blurred." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" data-bg="black" aria-pressed="false">Blur faces: the saved photo</button>
+<button type="button" class="page" data-shot="face-censor-lip-sync" data-title="Blur faces: lip sync" data-desc="Cover a face with two pictures that follow the mouth." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Blur faces: lip sync</button>
+<button type="button" class="page" data-shot="metadata" data-title="Metadata viewer" data-desc="See everything a file says about you, and change it." data-credit="Test files made for the app; the names and places are invented." data-credit-href="/credits.html#meta" aria-pressed="false">Metadata viewer</button>
+<button type="button" class="page" data-shot="metadata-docx" data-title="Metadata viewer: a Word file" data-desc="Authors, dates and the hidden properties of a document." data-credit="Test files made for the app; the names and places are invented." data-credit-href="/credits.html#meta" aria-pressed="false">Metadata viewer: a Word file</button>
+<button type="button" class="page" data-shot="metadata-doc" data-title="Metadata viewer: an older Word file" data-desc="What a .doc file tells others about who wrote it." data-credit="Public-domain documents from NASA, the USDA and the EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Metadata viewer: an older Word file</button>
+</div>
+<div class="pages" data-pages="stack" role="group" aria-label="Tool stack">
+<button type="button" class="page" data-shot="tool-stack" data-title="Tool stack" data-desc="Chain tools: each works on the last one&#x27;s results." aria-pressed="false">Tool stack</button>
+<button type="button" class="page" data-shot="stack-step" data-title="Tool stack: one step" data-desc="The settings of one step, kept with the stack." aria-pressed="false">Tool stack: one step</button>
+<button type="button" class="page" data-shot="stack-picker" data-title="Tool stack: add a step" data-desc="Pick the next tool from any category." aria-pressed="false">Tool stack: add a step</button>
+</div>
+      </div>
+<div class="panel" data-panel="gallery">
+<div class="pages" data-pages="gallery" role="group" aria-label="Gallery">
+<button type="button" class="page" data-shot="gallery-photos" data-title="Photos" data-desc="Your photos and videos, day by day." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Photos</button>
+<button type="button" class="page" data-shot="gallery-people" data-title="People" data-desc="The faces in your photos, grouped by person." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">People</button>
+<button type="button" class="page" data-shot="gallery-person" data-title="One person" data-desc="Every photo and video of someone you named." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">One person</button>
+<button type="button" class="page" data-shot="gallery-faces" data-title="All faces" data-desc="Every face found, named or not." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">All faces</button>
+<button type="button" class="page" data-shot="name-people" data-title="Name people" data-desc="Name the groups of faces, one after another." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Name people</button>
+<button type="button" class="page" data-shot="gallery-things" data-title="Things" data-desc="Photos grouped by what is in them." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Things</button>
+<button type="button" class="page" data-shot="gallery-search" data-title="Search" data-desc="Find photos by who and where: Caroline at the beach." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Search</button>
+<button type="button" class="page" data-shot="gallery-search-describe" data-title="Search by description" data-desc="Describe the photo you remember in your own words." data-credit="Photos under CC BY 2.0." data-credit-href="/credits.html#search" aria-pressed="false">Search by description</button>
+<button type="button" class="page" data-shot="gallery-viewer" data-title="Photo viewer" data-desc="Names on the faces, and tools for the photo." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">Photo viewer</button>
+<button type="button" class="page" data-shot="gallery-video" data-title="Video viewer" data-desc="When each person is seen in a video." data-credit="Photos of people under CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">Video viewer</button>
+</div>
+</div>
+<div class="panel" data-panel="files">
+<div class="pages" data-pages="files" role="group" aria-label="Files">
+<button type="button" class="page" data-shot="reader" data-title="Files" data-desc="Open any document; recent ones stay at hand." data-credit="Public-domain documents from NASA, the USDA and the EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Files</button>
+<button type="button" class="page" data-shot="reader-search" data-title="Search in files" data-desc="Find documents by the words inside them." data-credit="Public-domain documents from NASA, the USDA and the EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Search in files</button>
+<button type="button" class="page" data-shot="reader-word" data-title="Word document" data-desc="Read Word, OpenDocument and RTF files." data-credit="Public-domain documents from NASA, the USDA and the EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Word document</button>
+<button type="button" class="page" data-shot="reader-sheet" data-title="Spreadsheet" data-desc="Excel, OpenDocument and CSV sheets." data-credit="Public-domain documents from NASA, the USDA and the EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Spreadsheet</button>
+<button type="button" class="page" data-shot="reader-slides" data-title="Presentation" data-desc="PowerPoint and OpenDocument slides." data-credit="A sample presentation from Apache POI (Apache 2.0)." data-credit-href="/credits.html#docs" aria-pressed="false">Presentation</button>
+<button type="button" class="page" data-shot="reader-pdf" data-title="PDF" data-desc="Find a word in a PDF, page by page." data-credit="Public-domain documents from NASA, the USDA and the EPA." data-credit-href="/credits.html#docs" aria-pressed="false">PDF</button>
+</div>
+</div>
+<div class="panel" data-panel="phone">
+<div class="pages" data-pages="phone" role="group" aria-label="Phone">
+<button type="button" class="page" data-shot="phone" data-title="Phone" data-desc="Storage, temperature and memory, and what needs a look." data-credit="The test&#x27;s stand-in readings and files, not a real phone&#x27;s." aria-pressed="false">Phone</button>
+<button type="button" class="page" data-shot="phone-assistant" data-title="Maintenance assistant" data-desc="Suggestions to keep the phone running well." data-credit="The test&#x27;s stand-in readings and files, not a real phone&#x27;s." aria-pressed="false">Maintenance assistant</button>
+<button type="button" class="page" data-shot="phone-storage" data-title="Storage analyzer" data-desc="What takes space, and where to free it." data-credit="The test&#x27;s stand-in readings and files, not a real phone&#x27;s." aria-pressed="false">Storage analyzer</button>
+<button type="button" class="page" data-shot="phone-large-files" data-title="Large file finder" data-desc="The biggest videos, downloads and files." data-credit="The test&#x27;s stand-in readings and files, not a real phone&#x27;s." aria-pressed="false">Large file finder</button>
+<button type="button" class="page" data-shot="phone-device" data-title="Device and temperature" data-desc="Battery, processor and memory, live." data-credit="The test&#x27;s stand-in readings and files, not a real phone&#x27;s." aria-pressed="false">Device and temperature</button>
+</div>
+</div>
+    </div>
+    <div class="caption-row">
+      <div class="caption" id="caption">
+        <h3 id="cap-title">Tools</h3>
+        <p id="cap-desc">All 53 tools by category, with search and your pinned and recent tools.</p>
+        <p id="cap-credit" class="credit" hidden></p>
+      </div>
+      <div class="stepper">
+        <button type="button" class="round" id="prev" aria-label="Previous screen"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
+        <button type="button" class="round next" id="next" aria-label="Next screen"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <figure class="device" aria-live="polite">
+    <div class="screen" tabindex="0" aria-label="Screenshot. Scroll to see the whole page." data-first="home">
+      <img id="shot" src="/assets/screens/home.webp" width="618" height="1804" alt="Screenshot of Tools: All 53 tools by category, with search and your pinned and recent tools.">
+    </div>
+  </figure>
+</section>
+
 <section class="join wrap" id="test" aria-labelledby="test-h">
-  <h2 id="test-h">Try it before everyone else</h2>
-  <p>Media&amp;More! is getting a closed test on Google Play before it launches. I'm looking for people who will
-    really use it on their own photos, videos and files for a couple of weeks, and tell me what's broken,
-    confusing or missing.</p>
-  <p class="join-cta"><a class="btn" id="join-link" href="https://forms.gle/rHKkvXdayJEcjzMC9" target="_blank" rel="noopener">Sign up to test</a></p>
+  <div class="join-card">
+    <h2 id="test-h">Try it before everyone else</h2>
+    <p>Media&amp;More! is getting a closed test on Google Play before it launches. I&#x27;m looking for people who will really use it on their own photos, videos and files for a couple of weeks, and tell me what&#x27;s broken, confusing or missing.</p>
+    <p class="join-cta"><a class="btn" id="join-link" href="https://forms.gle/rHKkvXdayJEcjzMC9" target="_blank" rel="noopener">Sign up to test</a></p>
+  </div>
 </section>
 
 <section class="facts wrap" aria-labelledby="privacy-h">
   <h2 id="privacy-h">Your files stay on your phone</h2>
   <ul>
-    <li>Photos, videos, documents, recordings and chats are worked on right on the phone. The app never uploads them.</li>
-    <li>There's no account to make, and no analytics or tracking. The developer doesn't run servers or collect data about you.</li>
-    <li>Faces are only ever compared with other faces in your own photos.</li>
-    <li>It goes online only when it has to: for the ads in the Google Play version, for AI models you choose to download, for the Chat's web search if you turn it on, and to reach your printer.</li>
+<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg><span>Photos, videos, documents, recordings and chats are worked on right on the phone. The app never uploads them.</span></li>
+<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#shield"/></svg><span>There&#x27;s no account to make, and no analytics or tracking. The developer doesn&#x27;t run servers or collect data about you.</span></li>
+<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#person"/></svg><span>Faces are only ever compared with other faces in your own photos.</span></li>
+<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#download"/></svg><span>It goes online only when it has to: for the ads in the Google Play version, for AI models you choose to download, for the Chat&#x27;s web search if you turn it on, and to reach your printer.</span></li>
   </ul>
-  <p><a href="privacy.html">Read the full privacy policy</a></p>
+  <p><a href="/privacy.html">Read the full privacy policy</a></p>
 </section>
 
 <section class="all-tools wrap" id="tools">
   <details>
     <summary>All 53 tools</summary>
     <div class="cats">
-      <div class="cat">
-        <h3>Edit &amp; AI</h3>
-        <ul>
-          <li><b>Photo editor</b> Crop, straighten, light, colour and looks</li>
-          <li><b>Video editor</b> Cut, join, frame, colour, texts and music</li>
-          <li><b>RAW developer</b> Fine-tune camera RAW photos, then edit them</li>
-          <li><b>HDR merge</b> Combine bracketed exposures: bright and dark both kept</li>
-          <li><b>HDR camera</b> Take a bracket and merge it into an HDR photo</li>
-          <li><b>Magic eraser</b> Brush away people and objects with AI</li>
-          <li><b>Background remover</b> Cut out the subject as a transparent PNG</li>
-          <li><b>Auto enhance</b> One tap: light, colour and detail by AI</li>
-          <li><b>Denoiser</b> Clean the grain from photos, RAW files and videos</li>
-        </ul>
-      </div>
-      <div class="cat">
-        <h3>Images</h3>
-        <ul>
-          <li><b>Image compressor</b> JPEG or WebP with quality and size limits</li>
-          <li><b>Lossless image optimizer</b> Smaller photos and screenshots, every pixel kept</li>
-          <li><b>Convert images</b> PNG, JPEG or WebP from most formats</li>
-          <li><b>Merge images</b> Stack, line up or pack images into one PNG</li>
-          <li><b>Multi-shot stitcher</b> Join overlapping photos into a panorama</li>
-          <li><b>Bulk watermark</b> Text or logo on every photo in a batch</li>
-          <li><b>Duplicate finder</b> Copies of photos, videos, music and files</li>
-        </ul>
-      </div>
-      <div class="cat">
-        <h3>Video &amp; GIF</h3>
-        <ul>
-          <li><b>Auto reframe</b> Portrait or square, the subject kept in the picture</li>
-          <li><b>Auto subtitles</b> Subtitles from what's said, in 99 languages</li>
-          <li><b>Highlight video</b> Your best moments, cut to music, automatically</li>
-          <li><b>Split videos</b> Cut into equal-length parts without re-encoding</li>
-          <li><b>Trim &amp; rotate video</b> Cut the start and end, fix sideways videos</li>
-          <li><b>Lossless video optimizer</b> Repackage for fast start; quality untouched</li>
-          <li><b>Video compressor</b> Re-encode to smaller H.264 MP4 files</li>
-          <li><b>Merge videos</b> Join clips into one video, in your order</li>
-          <li><b>Speed &amp; timelapse</b> Slow motion, fast forward, timelapses</li>
-          <li><b>Remove video audio</b> Silent copies with the video untouched</li>
-          <li><b>Video → GIF</b> Animated GIFs with adaptive colours</li>
-          <li><b>GIF compressor</b> Smaller GIFs: size, frame rate, colours</li>
-          <li><b>GIF optimizer</b> Re-pack GIFs while keeping every pixel</li>
-        </ul>
-      </div>
-      <div class="cat">
-        <h3>Audio</h3>
-        <ul>
-          <li><b>Trim audio</b> Keep the part you want, with fades</li>
-          <li><b>Merge audio</b> Join sound files, with crossfades</li>
-          <li><b>Convert audio</b> MP3, M4A, Opus, FLAC or WAV</li>
-          <li><b>Volume &amp; normalize</b> Even loudness, louder or quieter</li>
-          <li><b>Speed &amp; pitch</b> Faster or slower, higher or lower</li>
-          <li><b>Split audio</b> Into parts, by length or at silences</li>
-          <li><b>Remove background noise</b> Clear voices; take out hiss, hum and noise</li>
-          <li><b>Remove silence</b> Trim silent starts, ends and long pauses</li>
-          <li><b>Speech to text</b> Write down recordings, voice notes and videos</li>
-          <li><b>Text to speech</b> Read text aloud: a realistic or a robot voice</li>
-          <li><b>Voice cloning</b> Make a realistic voice from a recording</li>
-          <li><b>Extract audio</b> Save the sound of videos</li>
-        </ul>
-      </div>
-      <div class="cat">
-        <h3>Documents &amp; print</h3>
-        <ul>
-          <li><b>PDF editor</b> Reorder, turn, sign, write on and fill in PDFs</li>
-          <li><b>PDF → images</b> Every page as a PNG or JPEG</li>
-          <li><b>Images → PDF</b> One A4 page per image, in your order</li>
-          <li><b>Merge PDFs</b> Combine PDFs, keeping text and links</li>
-          <li><b>Extract PDF pages</b> Pick pages into a new PDF or separate files</li>
-          <li><b>PDF scanner</b> Camera or gallery pages into a PDF</li>
-          <li><b>Print</b> Photos and PDFs on your Wi-Fi printer, no printer app</li>
-        </ul>
-      </div>
-      <div class="cat">
-        <h3>Privacy</h3>
-        <ul>
-          <li><b>Blur faces &amp; private info</b> Hide faces, number plates, private text and codes</li>
-          <li><b>Blur &amp; pixelate</b> Hide faces, plates and private details</li>
-          <li><b>Metadata viewer</b> See everything a file says about you, and change it</li>
-          <li><b>Remove metadata</b> Strip location, camera, author and date info from any file</li>
-        </ul>
-      </div>
-      <div class="cat">
-        <h3>Tool stack</h3>
-        <p>Chain tools together, so each one works on what the last one made, and save the chain to run again.
-          For example: blur the faces in a video, shrink it, turn it into a GIF, then make the GIF smaller.</p>
-      </div>
+<div class="cat">
+<h3>Edit &amp; AI</h3>
+<ul>
+<li><b>Photo editor</b> Crop, straighten, light, colour and looks</li>
+<li><b>Video editor</b> Cut, join, frame, colour, texts and music</li>
+<li><b>RAW developer</b> Fine-tune camera RAW photos, then edit them</li>
+<li><b>HDR merge</b> Combine bracketed exposures: bright and dark both kept</li>
+<li><b>HDR camera</b> Take a bracket and merge it into an HDR photo</li>
+<li><b>Magic eraser</b> Brush away people and objects with AI</li>
+<li><b>Background remover</b> Cut out the subject as a transparent PNG</li>
+<li><b>Auto enhance</b> One tap: light, colour and detail by AI</li>
+<li><b>Denoiser</b> Clean the grain from photos, RAW files and videos</li>
+</ul>
+</div>
+<div class="cat">
+<h3>Images</h3>
+<ul>
+<li><b>Image compressor</b> JPEG or WebP with quality and size limits</li>
+<li><b>Lossless image optimizer</b> Smaller photos and screenshots, every pixel kept</li>
+<li><b>Convert images</b> PNG, JPEG or WebP from most formats</li>
+<li><b>Merge images</b> Stack, line up or pack images into one PNG</li>
+<li><b>Multi-shot stitcher</b> Join overlapping photos into a panorama</li>
+<li><b>Bulk watermark</b> Text or logo on every photo in a batch</li>
+<li><b>Duplicate finder</b> Copies of photos, videos, music and files</li>
+</ul>
+</div>
+<div class="cat">
+<h3>Video &amp; GIF</h3>
+<ul>
+<li><b>Auto reframe</b> Portrait or square, the subject kept in the picture</li>
+<li><b>Auto subtitles</b> Subtitles from what&#x27;s said, in 99 languages</li>
+<li><b>Highlight video</b> Your best moments, cut to music, automatically</li>
+<li><b>Split videos</b> Cut into equal-length parts without re-encoding</li>
+<li><b>Trim &amp; rotate video</b> Cut the start and end, fix sideways videos</li>
+<li><b>Lossless video optimizer</b> Repackage for fast start; quality untouched</li>
+<li><b>Video compressor</b> Re-encode to smaller H.264 MP4 files</li>
+<li><b>Merge videos</b> Join clips into one video, in your order</li>
+<li><b>Speed &amp; timelapse</b> Slow motion, fast forward, timelapses</li>
+<li><b>Remove video audio</b> Silent copies with the video untouched</li>
+<li><b>Video → GIF</b> Animated GIFs with adaptive colours</li>
+<li><b>GIF compressor</b> Smaller GIFs: size, frame rate, colours</li>
+<li><b>GIF optimizer</b> Re-pack GIFs while keeping every pixel</li>
+</ul>
+</div>
+<div class="cat">
+<h3>Audio</h3>
+<ul>
+<li><b>Trim audio</b> Keep the part you want, with fades</li>
+<li><b>Merge audio</b> Join sound files, with crossfades</li>
+<li><b>Convert audio</b> MP3, M4A, Opus, FLAC or WAV</li>
+<li><b>Volume &amp; normalize</b> Even loudness, louder or quieter</li>
+<li><b>Speed &amp; pitch</b> Faster or slower, higher or lower</li>
+<li><b>Split audio</b> Into parts, by length or at silences</li>
+<li><b>Remove background noise</b> Clear voices; take out hiss, hum and noise</li>
+<li><b>Remove silence</b> Trim silent starts, ends and long pauses</li>
+<li><b>Speech to text</b> Write down recordings, voice notes and videos</li>
+<li><b>Text to speech</b> Read text aloud: a realistic or a robot voice</li>
+<li><b>Voice cloning</b> Make a realistic voice from a recording</li>
+<li><b>Extract audio</b> Save the sound of videos</li>
+</ul>
+</div>
+<div class="cat">
+<h3>Documents &amp; print</h3>
+<ul>
+<li><b>PDF editor</b> Reorder, turn, sign, write on and fill in PDFs</li>
+<li><b>PDF → images</b> Every page as a PNG or JPEG</li>
+<li><b>Images → PDF</b> One A4 page per image, in your order</li>
+<li><b>Merge PDFs</b> Combine PDFs, keeping text and links</li>
+<li><b>Extract PDF pages</b> Pick pages into a new PDF or separate files</li>
+<li><b>PDF scanner</b> Camera or gallery pages into a PDF</li>
+<li><b>Print</b> Photos and PDFs on your Wi-Fi printer, no printer app</li>
+</ul>
+</div>
+<div class="cat">
+<h3>Privacy</h3>
+<ul>
+<li><b>Blur faces &amp; private info</b> Hide faces, number plates, private text and codes</li>
+<li><b>Blur &amp; pixelate</b> Hide faces, plates and private details</li>
+<li><b>Metadata viewer</b> See everything a file says about you, and change it</li>
+<li><b>Remove metadata</b> Strip location, camera, author and date info from any file</li>
+</ul>
+</div>
+<div class="cat">
+<h3>Tool stack</h3>
+<p>Chain tools together, so each one works on what the last one made, and save the chain to run again. For example: blur the faces in a video, shrink it, turn it into a GIF, then make the GIF smaller.</p>
+</div>
     </div>
   </details>
 </section>
@@ -300,20 +389,19 @@
   <div class="wrap">
     <p class="row">
       <span>Media&amp;More! is made by MateusGSM.</span>
-      <a href="privacy.html">Privacy policy</a>
-      <a href="terms.html">Terms of use</a>
-      <a href="credits.html">Photo credits</a>
+      <a href="/privacy.html">Privacy policy</a>
+      <a href="/terms.html">Terms of use</a>
+      <a href="/credits.html">Photo credits</a>
       <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">Contact</a>
       <span>Google Play: coming soon</span>
     </p>
-    <p class="fine" id="people-note"><span aria-hidden="true">*</span> The well-known people in the gallery screenshots have no connection to
-      Media&amp;More! and don't endorse it. Their photos come from openly licensed test sets and are only there to show
-      what the app can do. All the photos, videos and recordings in the screenshots are real and used under free
-      licences, listed in the <a href="credits.html">photo credits</a>.</p>
+    <p class="fine" id="people-note"><span aria-hidden="true">*</span> The well-known people in the gallery screenshots have no connection to Media&amp;More! and don&#x27;t endorse it. Their photos come from openly licensed test sets and are only there to show what the app can do. All the photos, videos and recordings in the screenshots are real and used under free licences, listed in the <a href="/credits.html">photo credits</a>.</p>
   </div>
 </footer>
 
-<script src="assets/explorer.js?v=2" defer></script>
-<script src="assets/notify.js?v=6" defer></script>
+<script type="application/json" id="strings">{"button": "Notify me when it's out", "on": "You'll get a notification", "done": "Done. You'll get one notification on this device when the app is out.", "off": "Turn it off", "turnedOff": "Turned off. You won't get a notification from this site.", "failed": "Notifications couldn't be switched on ({why}). Please try again later.", "notYet": "Notifications aren't switched on for this site yet. Please check back soon.", "ios": "On iPhone and iPad, notifications need the site on your Home Screen first: tap Share, then <strong>Add to Home Screen<\/strong>, open Media&amp;More! from there and tap this button again.", "unsupported": "This browser can't show notifications from websites. Try Chrome, Firefox, Edge or Safari.", "blocked": "Notifications are blocked for this site. You can allow them in your browser's site settings, then tap again.", "stuck": "Your browser said yes, but OneSignal didn't finish signing this device up. Please try again in a minute.", "noProblem": "No problem, nothing was turned on.", "alt": "Screenshot of {title}: {desc}", "seeCredits": "See the credits", "aboutPeople": "About the people in these photos"}</script>
+<script src="/assets/explorer.js?v=3" defer></script>
+<script src="/assets/notify.js?v=7" defer></script>
+<script src="/assets/site.js?v=1" defer></script>
 </body>
 </html>
