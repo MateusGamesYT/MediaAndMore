@@ -1,13 +1,16 @@
 # Media&More! website
 
-The website for the Media&More! Android app. A static site (plain HTML and CSS plus one small script,
-no build step):
+The website for the Media&More! Android app. A static site (plain HTML, CSS and a few small scripts). The home pages are made from text files by
+one Python script (see "Languages" below):
 
-- `index.html`: the home page, with a phone that shows the app's real screens. Pick a tab and a screen to
-  look around.
+- `index.html`: the home page in English, with the trailer and a frame that shows the app's real screens.
+  Pick a tab and a screen to look around. `pt/`, `es/`, `fr/`, `de/`, `it/`, `ru/`, `ja/`, `ko/` and `zh/`
+  hold the same page in the app's other languages.
+- `assets/video/`: the app's trailer, as MP4 and WebM.
 - `privacy.html`: the privacy policy (the developer's own text, unchanged, only restyled).
 - `credits.html`: where every photo, video and recording in the screenshots comes from, and its licence.
-- `404.html`, and Cloudflare's `_headers`.
+- `terms.html` and `app-ads.txt`.
+- `404.html` (one per language), Cloudflare's `_headers` and `wrangler.jsonc`.
 - `assets/notify.js`, `OneSignalSDKWorker.js` and `manifest.webmanifest`: the "Notify me when it's out"
   button (see "Launch notifications" below).
 
@@ -15,6 +18,26 @@ How it looks and why: [DESIGN.md](DESIGN.md). This repository, MateusGamesYT/Med
 site; the app's code lives in its own private repository.
 
 To see it on your computer, run `python3 -m http.server` in this folder and open http://localhost:8000.
+
+## Languages
+
+The site has the app's ten languages: English at `/`, and Portuguese (Brazil), Spanish, French, German,
+Italian, Russian, Japanese, Korean and Chinese (Simplified) at `/pt/`, `/es/` and so on. The globe menu in
+the header switches between them. On a first visit, the English page sends people to their own language if
+the site has it; once someone picks a language in the menu, the site remembers it.
+
+The words live in `i18n/`:
+
+- `site.json`: what is the same in every language (the screens, links, the form address).
+- `en.json` and `src/<code>.json`: each language's text. Tool names and descriptions are written as
+  `{Tool name}` and filled from the app's own translations.
+- `make_lang.py`: `python3 i18n/make_lang.py pt <app>/app/src/main/assets/i18n/pt.txt` merges `src/pt.json`
+  with the app's Portuguese catalogue into `i18n/pt.json`.
+- `build.py`: `python3 i18n/build.py` writes every language's `index.html` and `404.html`.
+
+The tool names and descriptions are the app's own translations. Everything else in the other languages was
+machine-translated by Claude, and the pages say so in the footer. The privacy policy, terms and credits are
+in English only, at the same addresses for every language (the app links to `/privacy` and `/terms`).
 
 ## Still to fill in
 
@@ -64,7 +87,7 @@ Suggested privacy policy section (your wording to change as you like):
 test code rather than real photos: the photo editor's crop, erase and looks screens, Auto enhance,
 Background remover and Stitch screenshots. Two gallery screens are cut short above drawn rows. The Chat tab
 and some tools have no screenshot yet. When the app's screenshots change, convert the new ones and update the
-list of screens in `index.html` (each `button.page` names its screenshot in `data-shot`).
+list of screens in `i18n/site.json`, then run `python3 i18n/build.py`.
 
 ## Publish it free
 

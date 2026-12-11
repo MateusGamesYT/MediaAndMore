@@ -306,6 +306,7 @@ def page(code):
   <figure class="trailer" id="video">
     <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp?v=2" width="1920" height="1080" aria-label="{e(v['label'])}">
       <source src="/assets/video/promo.mp4" type="video/mp4">
+      <source src="/assets/video/promo.webm" type="video/webm">
       {e(v['fallback'])}
     </video>
     <figcaption>{e(v['caption'])}</figcaption>
