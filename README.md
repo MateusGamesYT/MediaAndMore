@@ -18,7 +18,6 @@ To see it on your computer, run `python3 -m http.server` in this folder and open
 
 ## Still to fill in
 
-- **Developer name** in `privacy.html`: "[Developer name as shown on Google Play]".
 - **Google Play link**, once the app is published. For now each "Coming soon" badge (top bar, home page,
   footer, privacy page) is plain text, not a link. Then turn each one into a link to
   `https://play.google.com/store/apps/details?id=com.localmediatools.app`.
