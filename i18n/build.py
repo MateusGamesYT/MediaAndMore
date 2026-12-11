@@ -266,7 +266,7 @@ def page(code):
 <meta name="theme-color" content="#0B0B10">
 <meta property="og:title" content="{e(m['ogTitle'])}">
 <meta property="og:description" content="{e(m['ogDescription'])}">
-<meta property="og:image" content="{SITE_URL}/assets/img/promo-poster.webp">
+<meta property="og:image" content="{SITE_URL}/assets/img/promo-poster.webp?v=2">
 <link rel="canonical" href="{SITE_URL}{home_url(folder)}">
 {alternates()}
 <link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
@@ -304,7 +304,7 @@ def page(code):
   </div>
 
   <figure class="trailer" id="video">
-    <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp" width="1920" height="1080" aria-label="{e(v['label'])}">
+    <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp?v=2" width="1920" height="1080" aria-label="{e(v['label'])}">
       <source src="/assets/video/promo.mp4" type="video/mp4">
       {e(v['fallback'])}
     </video>
