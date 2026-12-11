@@ -55,6 +55,9 @@
           try { OneSignal.Debug.setLogLevel('warn'); } catch (e) { /* older SDK */ }
           return new Promise(function (ok) { ok(OneSignal.init({
             appId: ONESIGNAL_APP_ID,
+            // The browser's yes is asked for before OneSignal loads, so OneSignal has to sign the device up
+            // itself when it starts and finds the yes already given.
+            autoResubscribe: true,
             promptOptions: { slidedown: { prompts: [{ type: 'push', autoPrompt: false }] } },
             welcomeNotification: { disable: true }
           })); }).then(function () { resolve(OneSignal); }, reject);
@@ -106,7 +109,7 @@
       return parts.concat(logged.length ? ['log: ' + logged.join(' | ')] : []).join('; ');
     });
   }
-  function esc(t) { return String(t).replace(/[<>&]/g, ''); }
+  function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
   // OneSignal says yes before its server has the device; wait until it has an ID.
   function whenSubscribed(OneSignal, done, tries) {
@@ -141,13 +144,21 @@
       withOneSignal(function (OneSignal) {
         return Promise.resolve(OneSignal.User.PushSubscription.optIn()).then(function () {
           whenSubscribed(OneSignal, function (ok) {
-            btn.disabled = false;
-            if (ok) return showOn();
-            say('Your browser said yes, but OneSignal didn’t finish signing this device up. Please try again in a minute.');
-            details(OneSignal).then(function (d) {
-              msg.insertAdjacentHTML('beforeend', '<br><small style="word-break:break-word">' + esc(d).slice(0, 900) + '</small>');
+            if (ok) { btn.disabled = false; return showOn(); }
+            // Still no push token: ask OneSignal to register it (the yes is already given, so no new question).
+            Promise.resolve(OneSignal.Notifications.requestPermission()).catch(function (e) {
+              logged.push(String((e && e.message) || e).slice(0, 200));
+            }).then(function () {
+              whenSubscribed(OneSignal, function (ok2) {
+                btn.disabled = false;
+                if (ok2) return showOn();
+                say('Your browser said yes, but OneSignal didn’t finish signing this device up. Please try again in a minute.');
+                details(OneSignal).then(function (d) {
+                  msg.insertAdjacentHTML('beforeend', '<br><small style="word-break:break-word">' + esc(d).slice(0, 900) + '</small>');
+                });
+              }, 40);
             });
-          }, 30);
+          }, 10);
         });
       });
     };
@@ -166,7 +177,7 @@
   // A reader who said yes on an earlier visit sees that it's on.
   if (ONESIGNAL_APP_ID && supported && Notification.permission === 'granted') {
     withOneSignal(function (OneSignal) {
-      whenSubscribed(OneSignal, function (ok) { if (ok) showOn(); }, 6);
+      whenSubscribed(OneSignal, function (ok) { if (ok) showOn(); }, 30);
     });
   }
 })();
