@@ -287,7 +287,7 @@ def page(code):
   <div class="hero-text">
     <p class="kicker">{e(h['kicker'])}</p>
     <h1 id="hero-h">Media<span class="amp">&amp;</span>More!</h1>
-    <p class="tagline">{e(h['tagline'])} <span>{e(h['taglineAccent'])}</span></p>
+    <p class="tagline">{e(h['tagline'])}{'' if code in ('ja','zh') else ' '}<span>{e(h['taglineAccent'])}</span></p>
     <p class="lede">{e(h['lede'])}</p>
 
     <!-- Launch notification: a "Notify me" button for browser notifications, sent with OneSignal's free
