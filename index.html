@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>
@@ -180,6 +180,22 @@
   </figure>
 </div>
 
+<section class="join wrap" id="test" aria-labelledby="test-h">
+  <h2 id="test-h">Try it before everyone else</h2>
+  <p>Media&amp;More! is in a closed test on Google Play before it launches. Leave the email of the Google account
+    you use on your phone, and you'll get an email with the link to join. Testers keep the app installed for at
+    least 14 days and can tell the developer what to fix.</p>
+  <form class="join-form" id="join-form" novalidate>
+    <label for="join-email">Google account email</label>
+    <input id="join-email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="you@gmail.com">
+    <label for="join-name">First name <span class="opt">(optional)</span></label>
+    <input id="join-name" name="name" type="text" autocomplete="given-name" maxlength="80">
+    <div class="hp" aria-hidden="true"><label for="join-website">Leave this empty</label><input id="join-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+    <button class="btn" type="submit" id="join-btn"><span>Ask to join the test</span></button>
+    <p class="note" id="join-msg" role="status">Your email is only used for the test. <a href="privacy.html">Privacy policy</a></p>
+  </form>
+</section>
+
 <section class="facts wrap" aria-labelledby="privacy-h">
   <h2 id="privacy-h">Your files stay on your phone</h2>
   <ul>
@@ -306,6 +322,7 @@
 </footer>
 
 <script src="assets/explorer.js?v=2" defer></script>
+<script src="assets/join.js?v=1" defer></script>
 <script src="assets/notify.js?v=6" defer></script>
 </body>
 </html>

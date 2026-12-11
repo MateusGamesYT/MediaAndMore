@@ -92,3 +92,18 @@ folder `/ (root)`. The site is then at `https://mateusgamesyt.github.io/MediaAnd
 less well there, because the site sits in a sub-folder of that address rather than at its top: the 404 page
 loses its styling, and the "Notify me" button needs extra OneSignal settings. GitHub Pages also ignores
 `_headers`. Cloudflare Pages has none of these problems.
+
+## Closed test sign-ups
+
+The home page has a "Try it before everyone else" form (section `#test`). It posts to `/api/join-test`,
+which runs `src/worker.js` (the only code on the site; `wrangler.jsonc` sends just `/api/*` to it).
+Each sign-up is saved in the Cloudflare KV namespace **mediaandmore-testers** as a key
+`tester:<email>` with the first name and time. Spam protection: a hidden field, a minimum fill time,
+and at most 5 sign-ups per network per hour.
+
+To see the list: Cloudflare dashboard > Storage & databases > Workers KV > mediaandmore-testers.
+Copy the emails after `tester:` into Play Console > Test and release > Testing > Closed testing >
+Testers (email list), then send each person the opt-in link Play Console shows there.
+
+Sending an automatic email from the site needs a domain of your own on Cloudflare (Email Service
+can't send from workers.dev).
