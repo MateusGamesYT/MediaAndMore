@@ -23,7 +23,7 @@ PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
 # opt-in page (join.after, join.afterLink).
 # Set to True once Google approves the test, then run this script again.
 TEST_OPEN = True
-CSS = '/assets/style.css?v=9'
+CSS = '/assets/style.css?v=10'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
 # Cloudflare Web Analytics: counts visits, pages and countries without cookies. Also in privacy.html,
 # terms.html and credits.html.
@@ -35,6 +35,12 @@ LANGS = site['languages']  # [code, html lang, name, folder]
 DOCS = ('privacy', 'terms')
 # The translated policies: i18n/docs/<code>/<doc>.html (the article, from its h1) and i18n/docs/meta.json.
 DOC_META = json.load(open(os.path.join(HERE, 'docs', 'meta.json'), encoding='utf-8'))
+# The open-source licences page (/licenses): the list in i18n/licenses.json, its words in i18n/licenses-i18n.json,
+# the licence texts in /license-texts/ (served as they are, too). See README.md.
+LICENSES = json.load(open(os.path.join(HERE, 'licenses.json'), encoding='utf-8'))
+LIC_I18N = json.load(open(os.path.join(HERE, 'licenses-i18n.json'), encoding='utf-8'))
+LIC_TEXTS = os.path.join(ROOT, 'license-texts')
+LIC_INLINE_MAX = 100_000  # longer licence texts are linked as a file, not put in the page
 
 
 def e(text):
@@ -59,7 +65,7 @@ def lang_menu(cur_code, page):
     items = []
     for code, hl, name, folder in LANGS:
         cur = ' aria-current="true"' if code == cur_code else ''
-        href = doc_url(folder, page) if page in DOCS else home_url(folder)
+        href = doc_url(folder, page) if page in DOCS + ('licenses',) else home_url(folder)
         items.append(f'<li><a href="{href}" hreflang="{hl}" lang="{hl}" data-lang="{code}"{cur}>{e(name)}</a></li>')
     return '\n'.join(items)
 
@@ -236,6 +242,7 @@ def footer(t, code):
     <p class="row">
       <span>{e(fo['madeBy'])}</span>
       <a href="{privacy}">{e(fo['privacy'])}</a>
+      <a href="{doc_url(folder, 'licenses')}">{e(LIC_I18N['ui'][code]['footer'])}</a>
       <a href="{terms}">{e(fo['terms'])}</a>
       <a href="/credits.html">{e(fo['credits'])}</a>{en_only}
       <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">{e(fo['contact'])}</a>
@@ -392,7 +399,7 @@ def page(code):
 <script type="application/json" id="strings">{js_strings(t)}</script>
 <script src="/assets/explorer.js?v=3" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=2" defer></script>
+<script src="/assets/site.js?v=3" defer></script>
 {BEACON}
 </body>
 </html>
@@ -491,12 +498,120 @@ def doc_page(code, doc):
       <span>{e(fo['madeBy'])}</span>
       <a href="{home_url(folder)}">{e(meta['home'])}</a>
       <a href="{doc_url(folder, other)}">{e(fo[other])}</a>
+      <a href="{doc_url(folder, 'licenses')}">{e(LIC_I18N['ui'][code]['footer'])}</a>
       <a href="/credits.html">{e(fo['credits'])}</a>{en_only}
       <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">{e(fo['contact'])}</a>
     </p>
   </div>
 </footer>
-<script src="/assets/site.js?v=2" defer></script>
+<script src="/assets/site.js?v=3" defer></script>
+{BEACON}
+</body>
+</html>
+'''
+
+
+def size_text(n, code):
+    mb = f'{n / 1_000_000:.1f}'
+    if code in ('pt', 'es', 'fr', 'de', 'it', 'ru'):
+        mb = mb.replace('.', ',')
+    return mb + ' MB'
+
+
+def licenses_page(code):
+    """/licenses (and /<lang>/licenses): the app's open-source components, grouped by kind, each with
+    what it does in the app, its licence and its full licence text. The texts stay in English."""
+    t = load(code)
+    hl, folder = [(l[1], l[3]) for l in LANGS if l[0] == code][0]
+    fo, u = t['footer'], t['ui']
+    w = LIC_I18N['ui'][code]
+    fr = (lambda x: fr_spaces(x)) if code == 'fr' else (lambda x: x)
+    tr = lambda text: LIC_I18N['tr'].get(text, {}).get(code, text) if code != 'en' else text
+    shown = {}  # each licence text is printed once per page; later entries link to it
+
+    def text_block(name):
+        path = os.path.join(LIC_TEXTS, name + '.txt')
+        raw = open(path, encoding='utf-8').read()
+        body = '\n'.join(line.rstrip() for line in raw.strip('\n').split('\n'))
+        label = e(name) + (f' <span class="std">({e(w["standard"])})</span>' if name == 'Apache-2.0' else '')
+        if len(body) >= LIC_INLINE_MAX:
+            link = f'<a href="/license-texts/{e(name)}.txt" lang="en">{e(w["open"]).replace("{size}", size_text(os.path.getsize(path), code))}</a>'
+            return f'<p class="lic-file"><span class="file">{label}</span> {fr(e(w["bigFile"])).replace("{link}", link)}</p>'
+        if name in shown:
+            return (f'<p class="lic-file"><a href="#text-{shown[name]}">{e(w["read"])}</a> '
+                    f'<span class="file">{label}</span></p>')
+        shown[name] = re.sub(r'[^A-Za-z0-9-]', '', name)
+        return (f'<details class="lic-text" id="text-{shown[name]}"><summary>{e(w["read"])} <span class="file">{label}</span></summary>\n'
+                f'<pre lang="en">{e(body)}</pre></details>')
+
+    groups = []
+    for g in LICENSES['groups']:
+        items = []
+        for x in g['entries']:
+            play = f'\n  <p class="lic-play">{e(w["playOnly"])}</p>' if x.get('playOnly') else ''
+            links = ''.join(f'<li><a href="{e(url)}" rel="noopener">{e(re.sub(r"^https?://(www\.)?", "", url).rstrip("/"))}</a></li>'
+                            for url in x.get('links', []))
+            links = f'\n  <ul class="lic-links">{links}</ul>' if links else ''
+            texts = '\n  '.join(text_block(n) for n in x.get('texts', []))
+            items.append(f"""<li class="lic">
+  <h3>{e(tr(x['name']))}</h3>
+  <p class="lic-name">{e(tr(x['licence']))}</p>
+  <p class="lic-what">{fr(e(tr(x['what'])))}</p>{play}{links}
+  {texts}
+</li>""")
+        groups.append(f'<section class="lic-group" id="{g["id"]}">\n<h2>{e(w[g["id"]])} <span class="count">{len(items)}</span></h2>\n'
+                      f'<ul class="lic-list">\n' + '\n'.join(items) + '\n</ul>\n</section>')
+    jump = ' '.join(f'<a href="#{g["id"]}">{e(w[g["id"]])}</a>' for g in LICENSES['groups'])
+    alts = '\n'.join(f'<link rel="alternate" hreflang="{h}" href="{SITE_URL}{doc_url(f, "licenses")}">' for c, h, n, f in LANGS)
+    alts += f'\n<link rel="alternate" hreflang="x-default" href="{SITE_URL}/licenses.html">'
+    en_only = '' if code == 'en' else f' <span class="en-only">{e(fo["englishOnly"])}</span>'
+    home = DOC_META[code]['home'] if code != 'en' else 'Home'
+    machine = '' if code == 'en' else f'\n<p class="notice">{e(u["machine"])} <a href="/licenses.html" hreflang="en" lang="en">English</a></p>'
+    return f'''<!doctype html>
+<html lang="{hl}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(w['title'])} · Media&amp;More!</title>
+<meta name="description" content="{e(w['desc'])}">
+<meta name="theme-color" content="#4F46E5">
+<link rel="canonical" href="{SITE_URL}{doc_url(folder, 'licenses')}">
+{alts}
+<link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{CSS}">
+</head>
+<body>
+<a class="skip" href="#main">{e(u['skip'])}</a>
+
+{header(t, code, home=False, doc='licenses')}
+
+<!-- Generated by i18n/build.py from i18n/licenses.json, i18n/licenses-i18n.json and /license-texts/. -->
+<main id="main" class="doc licenses">
+<article>
+<h1>{e(w['title'])}</h1>
+<p class="lead">{fr(e(w['intro']))}</p>
+<p class="meta">{fr(e(w['note']))}</p>{machine}
+<p class="lic-jump">{jump}</p>
+{chr(10).join(groups)}
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="row">
+      <span>{e(fo['madeBy'])}</span>
+      <a href="{home_url(folder)}">{e(home)}</a>
+      <a href="{doc_url(folder, 'privacy')}">{e(fo['privacy'])}</a>
+      <a href="{doc_url(folder, 'terms')}">{e(fo['terms'])}</a>
+      <a href="/credits.html">{e(fo['credits'])}</a>{en_only}
+      <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">{e(fo['contact'])}</a>
+    </p>
+  </div>
+</footer>
+<script src="/assets/site.js?v=3" defer></script>
 {BEACON}
 </body>
 </html>
@@ -514,6 +629,8 @@ def main():
             f.write(page(code))
         with open(os.path.join(out, '404.html'), 'w', encoding='utf-8') as f:
             f.write(not_found(code))
+        with open(os.path.join(out, 'licenses.html'), 'w', encoding='utf-8') as f:
+            f.write(licenses_page(code))
         if code != 'en':
             for doc in DOCS:
                 with open(os.path.join(out, doc + '.html'), 'w', encoding='utf-8') as f:

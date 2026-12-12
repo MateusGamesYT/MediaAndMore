@@ -1,0 +1,28 @@
+Notice
+
+This Stellon Labs Model is licensed under the Stellon Labs Community License, Copyright ©  Stellon Labs Inc. All Rights Reserved
+
+Powered by KittenML
+
+KittenTTS 2 (huggingface.co/KittenML/kitten-tts-2, commit c93cb7c271baa51d9ae8204d5277988906f235a2) is
+used by Media&More! for its realistic voice and its voice cloning. The model is downloaded by the app,
+unchanged, from that address. Media&More! changed the Stellon Labs Materials as follows:
+
+  - The language model (lm/model-ternary.safetensors) is converted on the phone into the format of ONNX
+    Runtime: each ternary weight (-1, 0, +1 times its group's scale) is stored as a 4-bit code with the
+    same scale, so the numbers are exactly the same; the token embedding is kept as it is; the scores
+    are computed only for the tokens the model may write (the audio tokens and the two end tokens). The
+    graph that runs it (kitten_lm.onnx) was written for the app (buildtools/speech/kitten/build_lm.py).
+  - The built-in voices (voices/) are kept in the app as their transcripts, speaker embeddings and codec
+    tokens, with the decoder's conditioning computed from each voice's reference clip
+    (kitten_voices.json and kitten_voices.bin, buildtools/speech/kitten/build_voices.py).
+  - The text is prepared as kittenml/kittentts2/text.py prepares it, rewritten in Kotlin, with text read
+    in pieces of up to 240 characters; the sampling settings are those of its "stable" preset, with a
+    take that runs on or stops early made again.
+
+Other parts used with KittenTTS 2:
+
+  - Chatterbox Turbo ONNX by Resemble AI (decoder and speech encoder; MIT License), downloaded unchanged
+    from huggingface.co/ResembleAI/chatterbox-turbo-ONNX.
+  - pyannote's speaker embedding model (MIT License, Copyright (c) 2022 CNRS), as KittenTTS 2 includes
+    it, converted to ONNX (kitten_speaker.onnx) with the same numbers.

@@ -283,3 +283,28 @@ footer .fine { margin: 16px 0 0; max-width: 760px; font-size: 13px; color: var(-
 .doc th, .doc td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); line-height: 1.5; }
 .doc tr:last-child td { border-bottom: 0; }
 .doc th { color: var(--text2); font-weight: 500; background: var(--soft); }
+
+/* Open-source licences (/licenses), made by i18n/build.py from i18n/licenses.json */
+.licenses .lead { margin: 12px 0 0; color: var(--text); }
+.lic-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+.lic-jump a { font-size: 14px; font-weight: 500; text-decoration: none; color: var(--text); background: var(--soft); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; }
+.lic-jump a:hover { border-color: var(--line2); color: var(--accent); }
+.lic-group { scroll-margin-top: 16px; }
+.lic-group h2 { display: flex; align-items: center; gap: 8px; margin-top: 40px; }
+.lic-group h2 .count { font-size: 13px; font-weight: 500; color: var(--text2); background: var(--soft); border-radius: 999px; padding: 2px 9px; }
+.doc ul.lic-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 12px; }
+.doc li.lic { margin: 0; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.doc .lic h3 { margin: 0; font-size: 16px; line-height: 1.4; }
+.doc .lic p { margin: 4px 0 0; font-size: 14px; line-height: 1.55; }
+.doc .lic .lic-name { color: var(--accent); font-weight: 500; }
+.doc .lic .lic-what { color: var(--text2); }
+.doc .lic .lic-play { display: inline-block; font-size: 12px; font-weight: 500; color: var(--text2); border: 1px solid var(--line2); border-radius: 6px; padding: 2px 8px; margin-top: 8px; }
+.doc ul.lic-links { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.doc ul.lic-links li { margin: 0; font-size: 13px; overflow-wrap: anywhere; }
+.lic .file { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; color: var(--text2); }
+.lic .std { font-family: inherit; }
+.lic-text { margin-top: 10px; }
+.lic-text summary { font-size: 14px; font-weight: 500; color: var(--accent); cursor: pointer; min-height: 32px; display: inline-flex; align-items: center; gap: 6px; }
+.lic-text summary:hover { color: var(--accent-hover); }
+.lic-text pre { margin: 8px 0 0; max-height: 420px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; line-height: 1.5; color: var(--text2); background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.doc .lic .lic-file { margin-top: 10px; }

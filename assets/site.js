@@ -55,3 +55,14 @@
     });
   });
 })();
+
+// Licences page: a link to a licence text shown higher up opens it.
+(function () {
+  function openTarget() {
+    var id = location.hash.slice(1);
+    var el = id && document.getElementById(id);
+    if (el && el.tagName === 'DETAILS') el.open = true;
+  }
+  window.addEventListener('hashchange', openTarget);
+  openTarget();
+})();

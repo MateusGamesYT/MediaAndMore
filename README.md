@@ -45,6 +45,24 @@ top and links the English, which stays at the same addresses (the app links to `
 the version that counts if the two differ. When you change the English policy or terms, change the
 translations in `i18n/docs/` too (or ask Claude to), then run `build.py`. The photo credits are in English only.
 
+## Open-source licences (/licenses)
+
+The app's Licenses screen links to `/licenses` (`/pt/licenses`, `/ja/licenses` and so on in the other languages).
+The page is made by `python3 i18n/build.py` from three places, so updating it never means editing HTML:
+
+- `i18n/licenses.json`: the list, grouped into libraries, AI models, data and fonts. Each entry has the
+  `name`, `licence` and `what` (what it does in the app) word for word as the app shows them, the project's
+  own `links`, the `texts` to show in full, and `"playOnly": true` for what only the Google Play version has.
+- `license-texts/*.txt`: the full licence texts, copied from the app (`app/src/main/assets/licenses/`) and
+  served as plain files too. `Apache-2.0.txt` is the standard Apache text, for entries the app ships no file of
+  their own for. A text of 100,000 characters or more (LiteRT-LM's notice) is linked as a file instead of shown.
+- `i18n/licenses-i18n.json`: the page's own words in the 10 languages (`ui`), and translations of entries'
+  `what` (and a translated `name` or `licence`) taken from the app's translations (`tr`). A missing
+  translation shows in English. The licence texts stay in English.
+
+To add or change a component: edit its entry in `licenses.json`, drop its licence file into `license-texts/`,
+add its translations to `tr` if you have them, run the build and push. Keep it the same as the app's screen.
+
 ## Still to fill in
 
 - **Google Play link**, once the app is published. For now the "Coming soon" badge (header on each page) and the

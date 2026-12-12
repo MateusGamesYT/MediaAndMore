@@ -1,0 +1,22 @@
+Face recognition models from InsightFace (https://github.com/deepinsight/insightface, release v0.7),
+trained on WebFace600K:
+- ResNet-50 "w600k_r50" from the buffalo_l package (the Gallery's people), converted to TensorFlow
+  Lite with 8-bit weights;
+- MobileFaceNet "w600k_mbf" from the buffalo_s package (face blur), its weights stored as 16-bit floats.
+Nothing else is changed.
+
+InsightFace's licence statement (README, "License"):
+
+The code of InsightFace is released under the MIT License. There is no limitation for both academic
+and commercial usage.
+
+The training data containing the annotation (and the models trained with these data) are available
+for non-commercial research purposes only.
+
+Both manual-downloading models from our github repo and auto-downloading models with our
+python-library follow the above license policy (which is for non-commercial research purposes only).
+
+InsightFace model zoo: "ALL models are available for non-commercial research purposes only."
+
+This app is free and non-commercial; the models are used only on this phone, to recognise the same
+person across your photos and videos.

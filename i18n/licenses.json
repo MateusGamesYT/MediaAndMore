@@ -1,0 +1,428 @@
+{
+ "_how": "The list on /licenses. One entry per component, grouped by kind. name, licence and what are in English, word for word as the app shows them; translations of what (and of a translated name or licence) go in licenses-i18n.json and fall back to English. texts are file names in /license-texts/ without .txt, shown in full under the entry; playOnly marks what only the Google Play version has; links are the projects' own pages.",
+ "groups": [
+  {
+   "id": "libraries",
+   "entries": [
+    {
+     "name": "OpenCV 4.12",
+     "licence": "Apache License 2.0",
+     "what": "Image alignment for the stitcher and basic fill.",
+     "links": [
+      "https://opencv.org/"
+     ],
+     "texts": [
+      "Apache-2.0"
+     ]
+    },
+    {
+     "name": "PdfBox-Android 2.0.27",
+     "licence": "Apache License 2.0",
+     "what": "Merging PDFs and extracting pages.",
+     "links": [
+      "https://github.com/TomRoush/PdfBox-Android"
+     ],
+     "texts": [
+      "Apache-2.0"
+     ]
+    },
+    {
+     "name": "LiteRT 1.4 (TensorFlow Lite, Google)",
+     "licence": "Apache License 2.0",
+     "what": "Runs the AI models.",
+     "links": [
+      "https://github.com/google-ai-edge/LiteRT"
+     ],
+     "texts": [
+      "Apache-2.0"
+     ]
+    },
+    {
+     "name": "ONNX Runtime (Microsoft)",
+     "licence": "MIT License",
+     "what": "Running the speech models on the phone.",
+     "links": [
+      "https://github.com/microsoft/onnxruntime"
+     ],
+     "texts": [
+      "ONNX-Runtime-MIT"
+     ]
+    },
+    {
+     "name": "LiteRT-LM (Google)",
+     "licence": "Apache License 2.0",
+     "what": "Running the highlight video's AI editor on the phone.",
+     "links": [
+      "https://github.com/google-ai-edge/LiteRT-LM"
+     ],
+     "texts": [
+      "LiteRT-LM-Apache-2.0",
+      "LiteRT-LM-third-party"
+     ]
+    },
+    {
+     "name": "Gson (Google)",
+     "licence": "Apache License 2.0",
+     "what": "Used by LiteRT-LM.",
+     "links": [
+      "https://github.com/google/gson"
+     ],
+     "texts": [
+      "Gson-Apache-2.0"
+     ]
+    },
+    {
+     "name": "Shizuku API (RikkaW)",
+     "licence": "MIT License",
+     "what": "Opening apps' own folders (Android/data) through Shizuku, when you install and allow it.",
+     "links": [
+      "https://github.com/RikkaApps/Shizuku-API"
+     ],
+     "texts": [
+      "Shizuku-API-MIT"
+     ]
+    },
+    {
+     "name": "Kotlin & kotlinx.coroutines",
+     "licence": "Apache License 2.0",
+     "what": "Language runtime.",
+     "links": [
+      "https://kotlinlang.org/",
+      "https://github.com/Kotlin/kotlinx.coroutines"
+     ],
+     "texts": [
+      "Apache-2.0"
+     ]
+    },
+    {
+     "name": "Google Mobile Ads SDK, User Messaging Platform (Google)",
+     "licence": "Google APIs Terms of Service",
+     "what": "The ads, and asking for consent to them where the law requires it.",
+     "links": [
+      "https://developers.google.com/admob/android/quick-start",
+      "https://developers.google.com/terms"
+     ],
+     "texts": [],
+     "playOnly": true
+    },
+    {
+     "name": "AndroidX, Guava (Google)",
+     "licence": "Apache License 2.0",
+     "what": "Used by the ads.",
+     "links": [
+      "https://developer.android.com/jetpack/androidx",
+      "https://github.com/google/guava"
+     ],
+     "texts": [
+      "Apache-2.0"
+     ],
+     "playOnly": true
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "entries": [
+    {
+     "name": "MI-GAN (Picsart AI Research)",
+     "licence": "MIT License",
+     "what": "Magic eraser model, converted to TensorFlow Lite.",
+     "links": [
+      "https://github.com/Picsart-AI-Research/MI-GAN"
+     ],
+     "texts": [
+      "MI-GAN-MIT"
+     ]
+    },
+    {
+     "name": "DeepFilterNet 3 (Hendrik Schröter)",
+     "licence": "MIT License · Apache License 2.0",
+     "what": "Noise remover's voice model.",
+     "links": [
+      "https://github.com/Rikorose/DeepFilterNet"
+     ],
+     "texts": [
+      "DeepFilterNet-MIT"
+     ]
+    },
+    {
+     "name": "MobileNet-V3 image embedder (MediaPipe)",
+     "licence": "Apache License 2.0",
+     "what": "Stitcher alignment assist and similar-photo detection.",
+     "links": [
+      "https://github.com/google-ai-edge/mediapipe"
+     ],
+     "texts": [
+      "Apache-2.0"
+     ]
+    },
+    {
+     "name": "YuNet face detector (OpenCV Zoo)",
+     "licence": "MIT License",
+     "what": "Finding faces for face blur, the Gallery and auto enhance.",
+     "links": [
+      "https://github.com/opencv/opencv_zoo"
+     ],
+     "texts": [
+      "YuNet-MIT"
+     ]
+    },
+    {
+     "name": "LPD-YuNet licence plate detector (OpenCV Zoo)",
+     "licence": "Apache License 2.0",
+     "what": "Finding number plates to blur.",
+     "links": [
+      "https://github.com/opencv/opencv_zoo"
+     ],
+     "texts": [
+      "LPD-YuNet-Apache-2.0"
+     ]
+    },
+    {
+     "name": "Face Mesh face landmarks (MediaPipe)",
+     "licence": "Apache License 2.0",
+     "what": "Reading whether a mouth is open, for lip sync in the face tool.",
+     "links": [
+      "https://github.com/google-ai-edge/mediapipe"
+     ],
+     "texts": [
+      "MediaPipe-FaceMesh-Apache-2.0"
+     ]
+    },
+    {
+     "name": "PP-OCRv3 text detection, PP-OCRv5 text recognition (PaddleOCR)",
+     "licence": "Apache License 2.0",
+     "what": "Finding and reading text in photos and videos, to blur private details.",
+     "links": [
+      "https://github.com/PaddlePaddle/PaddleOCR"
+     ],
+     "texts": [
+      "PaddleOCR-Apache-2.0"
+     ]
+    },
+    {
+     "name": "ResNet-50 face recognition (InsightFace, w600k_r50)",
+     "licence": "Non-commercial research use only (code MIT)",
+     "what": "Recognising the people in the Gallery.",
+     "links": [
+      "https://github.com/deepinsight/insightface"
+     ],
+     "texts": [
+      "InsightFace-models"
+     ]
+    },
+    {
+     "name": "MobileFaceNet face recognition (InsightFace, w600k_mbf)",
+     "licence": "Non-commercial research use only (code MIT)",
+     "what": "Recognising the same person across video frames and files for face blur.",
+     "links": [
+      "https://github.com/deepinsight/insightface"
+     ],
+     "texts": [
+      "InsightFace-models"
+     ]
+    },
+    {
+     "name": "U²-Net-p (Qin et al.) via rembg",
+     "licence": "Apache License 2.0 · MIT License",
+     "what": "Background remover.",
+     "links": [
+      "https://github.com/xuebinqin/U-2-Net",
+      "https://github.com/danielgatis/rembg"
+     ],
+     "texts": [
+      "U2Net-Apache-2.0",
+      "rembg-MIT"
+     ]
+    },
+    {
+     "name": "EfficientDet-Lite2 (MediaPipe)",
+     "licence": "Apache License 2.0",
+     "what": "Finding people, animals, vehicles and objects in the gallery.",
+     "links": [
+      "https://github.com/google-ai-edge/mediapipe"
+     ],
+     "texts": [
+      "EfficientDet-Apache-2.0"
+     ]
+    },
+    {
+     "name": "EfficientNetV2-B3, ImageNet-21k (Google AutoML)",
+     "licence": "Apache License 2.0",
+     "what": "Recognising scenes and kinds of things in the gallery and for auto enhance.",
+     "links": [
+      "https://github.com/google/automl"
+     ],
+     "texts": [
+      "EfficientNetV2-Apache-2.0"
+     ]
+    },
+    {
+     "name": "SigLIP 2 B/32 (Google DeepMind)",
+     "licence": "Apache License 2.0",
+     "what": "Understanding what photos show and what you type into Gallery search, in the app's languages.",
+     "links": [
+      "https://github.com/google-research/big_vision"
+     ],
+     "texts": [
+      "SigLIP2-Apache-2.0"
+     ]
+    },
+    {
+     "name": "MusicVAE trio and 16-bar melody models (Magenta, Google)",
+     "licence": "Apache License 2.0",
+     "what": "Writing the instrumental background music for highlight videos and the video editor.",
+     "links": [
+      "https://github.com/magenta/magenta-js"
+     ],
+     "texts": [
+      "MusicVAE-Apache-2.0"
+     ]
+    },
+    {
+     "name": "Whisper small (OpenAI)",
+     "licence": "MIT License",
+     "what": "Writing down what is said: speech to text, auto subtitles and the video editor's captions.",
+     "links": [
+      "https://github.com/openai/whisper"
+     ],
+     "texts": [
+      "Whisper-MIT"
+     ]
+    },
+    {
+     "name": "Silero VAD (Silero Team)",
+     "licence": "MIT License",
+     "what": "Finding where people speak, so silence and music are skipped.",
+     "links": [
+      "https://github.com/snakers4/silero-vad"
+     ],
+     "texts": [
+      "Silero-VAD-MIT"
+     ]
+    },
+    {
+     "name": "KittenTTS 2 (KittenML, Stellon Labs) · Powered by KittenML",
+     "licence": "Stellon Labs Community License",
+     "what": "The realistic voice of text to speech, and voice cloning (downloaded when you ask for it).",
+     "links": [
+      "https://github.com/KittenML/KittenTTS"
+     ],
+     "texts": [
+      "KittenTTS2-NOTICE",
+      "KittenTTS2-Stellon-Labs-Community-License"
+     ]
+    },
+    {
+     "name": "Chatterbox Turbo ONNX (Resemble AI)",
+     "licence": "MIT License",
+     "what": "Turns KittenTTS 2's speech into sound, and reads recordings for voice cloning (downloaded with it).",
+     "links": [
+      "https://github.com/resemble-ai/chatterbox"
+     ],
+     "texts": [
+      "Chatterbox-Turbo-MIT"
+     ]
+    },
+    {
+     "name": "pyannote speaker embedding (CNRS)",
+     "licence": "MIT License",
+     "what": "Captures what a voice sounds like, for voice cloning.",
+     "links": [
+      "https://github.com/pyannote/pyannote-audio"
+     ],
+     "texts": [
+      "pyannote-embedding-MIT"
+     ]
+    },
+    {
+     "name": "Supertonic 3 (Supertone)",
+     "licence": "OpenRAIL-M License",
+     "what": "The source of the robot voice.",
+     "links": [
+      "https://huggingface.co/Supertone/supertonic-3"
+     ],
+     "texts": [
+      "Supertonic-OpenRAIL-M"
+     ]
+    },
+    {
+     "name": "Gemma 4 E2B (Google)",
+     "licence": "Apache License 2.0",
+     "what": "The highlight video's AI editor (a file you add; not part of the app).",
+     "links": [
+      "https://huggingface.co/google/gemma-4-E2B-it"
+     ],
+     "texts": [
+      "Gemma-4-Apache-2.0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data",
+   "entries": [
+    {
+     "name": "First names and surnames (US Social Security Administration; IBGE, compiled by Gabriel Lobo; INSEE, compiled by Ronan Le Meillat)",
+     "licence": "CC0 1.0 · CC BY 4.0 · MIT License",
+     "what": "Recognising names in text, to blur them.",
+     "links": [],
+     "texts": [
+      "Name-lists"
+     ]
+    },
+    {
+     "name": "WordNet 3.0 (Princeton University)",
+     "licence": "WordNet License",
+     "what": "Grouping the classifier's classes into searchable categories.",
+     "links": [
+      "https://wordnet.princeton.edu/"
+     ],
+     "texts": [
+      "WordNet"
+     ]
+    },
+    {
+     "name": "Open Images V7 annotations (Google)",
+     "licence": "CC BY 4.0",
+     "what": "Human-verified labels used to calibrate and train the category recognisers.",
+     "links": [
+      "https://storage.googleapis.com/openimages/web/index.html"
+     ],
+     "texts": [
+      "OpenImages-CC-BY-4.0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fonts",
+   "entries": [
+    {
+     "name": "Inter typeface",
+     "licence": "SIL Open Font License 1.1",
+     "what": "App typography.",
+     "links": [
+      "https://github.com/rsms/inter"
+     ],
+     "texts": [
+      "Inter-OFL"
+     ]
+    },
+    {
+     "name": "Carlito, Caladea and Liberation fonts",
+     "licence": "SIL Open Font License 1.1",
+     "what": "Showing and printing documents with the widths of Calibri, Cambria, Arial, Times New Roman and Courier New, so lines break as on a computer.",
+     "links": [
+      "https://github.com/googlefonts/carlito",
+      "https://github.com/huertatipografica/Caladea",
+      "https://github.com/liberationfonts/liberation-fonts"
+     ],
+     "texts": [
+      "Document-fonts-OFL"
+     ]
+    }
+   ]
+  }
+ ]
+}
