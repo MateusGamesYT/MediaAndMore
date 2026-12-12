@@ -22,7 +22,7 @@ PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
 # and the line under the bottom one is join.soonText, instead of opening the group and linking to the Play
 # opt-in page (join.after, join.afterLink).
 # Set to True once Google approves the test, then run this script again.
-TEST_OPEN = False
+TEST_OPEN = True
 CSS = '/assets/style.css?v=8'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
 # Cloudflare Web Analytics: counts visits, pages and countries without cookies. Also in privacy.html,
