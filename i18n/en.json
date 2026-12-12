@@ -362,6 +362,12 @@
   "button": "Sign up to test",
   "after": "Join the group with the Google account you use on Google Play. Then {link} to get the app.",
   "afterLink": "opt in on Google Play",
+  "step1": "Join the group with the Google account you use on Google Play.",
+  "step2": "Next, opt in on Google Play with the same account to get the app.",
+  "optIn": "Opt in on Google Play",
+  "already": "Already joined? {link}",
+  "heroNext": "Joined the group? Next, {link} to get the app.",
+  "notJoined": "I didn't join the group",
   "soonButton": "Testing opens soon",
   "soonText": "Google is reviewing the test now. Sign-ups open here as soon as it's approved."
  },

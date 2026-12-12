@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=8">
+<link rel="stylesheet" href="/assets/style.css?v=9">
 
 </head>
 <body class="home">
@@ -77,6 +77,7 @@
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>Avvisami quando esce</span></button>
       </div>
       <p class="note" id="notify-msg" role="status">Il browser mostrerà una notifica quando l&#x27;app esce. Tutto qui. <a href="/it/privacy.html">Informativa sulla privacy</a></p>
+      <p class="hero-next" id="hero-next" hidden>Già nel gruppo? Ora <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">iscriviti su Google Play</a> per scaricare l&#x27;app. <button class="text-btn" type="button" data-not-joined>Non ho aderito al gruppo</button></p>
     </div>
     <p class="small">Gratis, per Android 10 e successivi.</p>
   </div>
@@ -264,7 +265,13 @@
     <h2 id="test-h">Provala prima di tutti</h2>
     <p>Il test chiuso di Media&amp;More! su Google Play è aperto, prima del lancio. Cerco persone che la usino davvero con le proprie foto, video e file per un paio di settimane, e mi dicano cosa non funziona, cosa confonde o cosa manca.</p>
     <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Voglio provarla</a></p>
-    <p class="join-after">Unisciti al gruppo con l&#x27;account Google che usi su Google Play. Poi <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">iscriviti su Google Play</a> per scaricare l&#x27;app.</p>
+    <p class="join-after">Unisciti al gruppo con l&#x27;account Google che usi su Google Play.</p>
+    <div class="join-step2" id="join-step2" hidden>
+      <p>Poi iscriviti su Google Play con lo stesso account per scaricare l&#x27;app.</p>
+      <p class="join-cta"><a class="btn" id="optin-link" href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Iscriviti su Google Play</a></p>
+      <p class="join-undo"><button class="text-btn" type="button" data-not-joined>Non ho aderito al gruppo</button></p>
+    </div>
+    <p class="join-already" id="join-already">Sei già nel gruppo? <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Iscriviti su Google Play</a></p>
   </div>
 </section>
 
@@ -393,7 +400,7 @@
 <script type="application/json" id="strings">{"button": "Avvisami quando esce", "on": "Riceverai una notifica", "done": "Fatto. Riceverai una notifica su questo dispositivo quando l'app esce.", "off": "Disattiva", "turnedOff": "Disattivato. Non riceverai notifiche da questo sito.", "failed": "Non è stato possibile attivare le notifiche ({why}). Riprova più tardi.", "notYet": "Le notifiche non sono ancora attive su questo sito. Torna presto.", "ios": "Su iPhone e iPad le notifiche richiedono prima il sito nella schermata Home: tocca Condividi, poi <strong>Aggiungi alla schermata Home<\/strong>, apri Media&amp;More! da lì e tocca di nuovo questo pulsante.", "unsupported": "Questo browser non può mostrare notifiche dai siti. Prova Chrome, Firefox, Edge o Safari.", "blocked": "Le notifiche sono bloccate per questo sito. Puoi consentirle nelle impostazioni del sito del browser e toccare di nuovo.", "stuck": "Il browser ha detto sì, ma OneSignal non ha finito di registrare questo dispositivo. Riprova tra un minuto.", "noProblem": "Nessun problema, non è stato attivato niente.", "alt": "Screenshot di {title}: {desc}", "seeCredits": "Vedi i crediti", "aboutPeople": "Sulle persone in queste foto"}</script>
 <script src="/assets/explorer.js?v=3" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=1" defer></script>
+<script src="/assets/site.js?v=2" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>

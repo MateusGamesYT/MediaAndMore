@@ -362,6 +362,12 @@
   "button": "테스트 신청하기",
   "after": "Google Play에서 사용하는 Google 계정으로 그룹에 가입해 주세요. 그다음 {link} 앱을 받을 수 있습니다.",
   "afterLink": "Google Play에서 테스트에 참여하면",
+  "step1": "Google Play에서 사용하는 Google 계정으로 그룹에 가입해 주세요.",
+  "step2": "그다음 같은 계정으로 Google Play에서 테스트에 참여하면 앱을 받을 수 있습니다.",
+  "optIn": "Google Play에서 테스트 참여",
+  "already": "이미 그룹에 가입하셨나요? {link}",
+  "heroNext": "그룹에 가입하셨나요? 이제 {link} 앱을 받을 수 있습니다.",
+  "notJoined": "그룹에 가입하지 않았어요",
   "soonButton": "테스트 곧 시작",
   "soonText": "지금 Google이 테스트를 검토하고 있습니다. 승인되는 대로 여기에서 신청을 받습니다."
  },

@@ -362,6 +362,12 @@
   "button": "报名参加测试",
   "after": "请用你在 Google Play 上使用的 Google 账号加入群组。然后{link}即可获取应用。",
   "afterLink": "在 Google Play 上选择加入测试",
+  "step1": "请用你在 Google Play 上使用的 Google 账号加入群组。",
+  "step2": "然后用同一个账号在 Google Play 上选择加入测试，即可获取应用。",
+  "optIn": "在 Google Play 上加入测试",
+  "already": "已经加入群组了？{link}",
+  "heroNext": "已加入群组？接下来{link}即可获取应用。",
+  "notJoined": "我没有加入群组",
   "soonButton": "测试即将开放",
   "soonText": "Google 正在审核这次测试。一经批准，就会在这里开放报名。"
  },

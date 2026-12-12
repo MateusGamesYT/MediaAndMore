@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=8">
+<link rel="stylesheet" href="/assets/style.css?v=9">
 
 </head>
 <body class="home">
@@ -77,6 +77,7 @@
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>公開されたら知らせて</span></button>
       </div>
       <p class="note" id="notify-msg" role="status">アプリが公開されたとき、ブラウザに通知が1回届きます。それだけです。 <a href="/ja/privacy.html">プライバシーポリシー</a></p>
+      <p class="hero-next" id="hero-next" hidden>グループに参加しましたか？次は<a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Google Playでテストに参加する</a>とアプリを入手できます。 <button class="text-btn" type="button" data-not-joined>グループに参加していません</button></p>
     </div>
     <p class="small">無料、Android 10以降に対応。</p>
   </div>
@@ -264,7 +265,13 @@
     <h2 id="test-h">誰よりも先に試してみませんか</h2>
     <p>Media&amp;More!のGoogle Playでのクローズドテストが、公開に先がけて始まりました。数週間、自分の写真や動画、ファイルで実際に使ってみて、壊れているところ、わかりにくいところ、足りないところを教えてくれる人を探しています。</p>
     <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">テストに参加する</a></p>
-    <p class="join-after">Google Playで使っているGoogleアカウントでグループに参加してください。そのあと、<a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Google Playでテストに参加する</a>とアプリを入手できます。</p>
+    <p class="join-after">Google Playで使っているGoogleアカウントでグループに参加してください。</p>
+    <div class="join-step2" id="join-step2" hidden>
+      <p>次に、同じアカウントでGoogle Playのテストに参加すると、アプリを入手できます。</p>
+      <p class="join-cta"><a class="btn" id="optin-link" href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Google Playでテストに参加</a></p>
+      <p class="join-undo"><button class="text-btn" type="button" data-not-joined>グループに参加していません</button></p>
+    </div>
+    <p class="join-already" id="join-already">グループに参加済みですか？<a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Google Playでテストに参加</a></p>
   </div>
 </section>
 
@@ -393,7 +400,7 @@
 <script type="application/json" id="strings">{"button": "公開されたら知らせて", "on": "通知が届きます", "done": "完了です。アプリが公開されたら、この端末に通知が1回届きます。", "off": "オフにする", "turnedOff": "オフにしました。このサイトから通知は届きません。", "failed": "通知をオンにできませんでした（{why}）。しばらくしてからもう一度お試しください。", "notYet": "このサイトの通知はまだオンになっていません。またあとで確認してください。", "ios": "iPhoneとiPadでは、通知を受け取るにはまずサイトをホーム画面に追加する必要があります。共有をタップし、<strong>ホーム画面に追加<\/strong>を選んで、そこからMedia&amp;More!を開き、もう一度このボタンをタップしてください。", "unsupported": "このブラウザはウェブサイトの通知を表示できません。Chrome、Firefox、Edge、Safariをお試しください。", "blocked": "このサイトの通知はブロックされています。ブラウザのサイト設定で許可してから、もう一度タップしてください。", "stuck": "ブラウザは許可しましたが、OneSignalがこの端末の登録を完了できませんでした。1分ほどしてからもう一度お試しください。", "noProblem": "大丈夫です。何もオンになっていません。", "alt": "{title}のスクリーンショット：{desc}", "seeCredits": "クレジットを見る", "aboutPeople": "これらの写真に写っている人について"}</script>
 <script src="/assets/explorer.js?v=3" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=1" defer></script>
+<script src="/assets/site.js?v=2" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>

@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=8">
+<link rel="stylesheet" href="/assets/style.css?v=9">
 
 </head>
 <body class="home">
@@ -77,6 +77,7 @@
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>Sag mir Bescheid</span></button>
       </div>
       <p class="note" id="notify-msg" role="status">Dein Browser zeigt eine Benachrichtigung, wenn die App erscheint. Das ist alles. <a href="/de/privacy.html">Datenschutzerklärung</a></p>
+      <p class="hero-next" id="hero-next" hidden>Schon in der Gruppe? Dann <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">melde dich bei Google Play an</a>, um die App zu bekommen. <button class="text-btn" type="button" data-not-joined>Ich bin der Gruppe nicht beigetreten</button></p>
     </div>
     <p class="small">Kostenlos, für Android 10 und neuer.</p>
   </div>
@@ -264,7 +265,13 @@
     <h2 id="test-h">Probier sie vor allen anderen aus</h2>
     <p>Der geschlossene Test von Media&amp;More! bei Google Play läuft jetzt, noch vor dem Start. Ich suche Leute, die sie ein paar Wochen lang wirklich mit ihren eigenen Fotos, Videos und Dateien nutzen und mir sagen, was kaputt, verwirrend oder fehlt.</p>
     <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Zum Test anmelden</a></p>
-    <p class="join-after">Tritt der Gruppe mit dem Google-Konto bei, das du bei Google Play nutzt. Dann <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">melde dich bei Google Play an</a>, um die App zu bekommen.</p>
+    <p class="join-after">Tritt der Gruppe mit dem Google-Konto bei, das du bei Google Play nutzt.</p>
+    <div class="join-step2" id="join-step2" hidden>
+      <p>Melde dich dann mit demselben Konto bei Google Play an, um die App zu bekommen.</p>
+      <p class="join-cta"><a class="btn" id="optin-link" href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Bei Google Play anmelden</a></p>
+      <p class="join-undo"><button class="text-btn" type="button" data-not-joined>Ich bin der Gruppe nicht beigetreten</button></p>
+    </div>
+    <p class="join-already" id="join-already">Schon in der Gruppe? <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Bei Google Play anmelden</a></p>
   </div>
 </section>
 
@@ -393,7 +400,7 @@
 <script type="application/json" id="strings">{"button": "Sag mir Bescheid", "on": "Du bekommst eine Benachrichtigung", "done": "Erledigt. Du bekommst auf diesem Gerät eine Benachrichtigung, wenn die App erscheint.", "off": "Ausschalten", "turnedOff": "Ausgeschaltet. Du bekommst keine Benachrichtigung von dieser Website.", "failed": "Benachrichtigungen konnten nicht eingeschaltet werden ({why}). Bitte versuch es später noch einmal.", "notYet": "Benachrichtigungen sind für diese Website noch nicht eingeschaltet. Schau bald wieder vorbei.", "ios": "Auf iPhone und iPad brauchen Benachrichtigungen die Website zuerst auf dem Home-Bildschirm: Tippe auf Teilen, dann auf <strong>Zum Home-Bildschirm<\/strong>, öffne Media&amp;More! von dort und tippe noch einmal auf diesen Button.", "unsupported": "Dieser Browser kann keine Benachrichtigungen von Websites zeigen. Probier Chrome, Firefox, Edge oder Safari.", "blocked": "Benachrichtigungen sind für diese Website blockiert. Du kannst sie in den Website-Einstellungen deines Browsers erlauben und dann noch einmal tippen.", "stuck": "Dein Browser hat Ja gesagt, aber OneSignal hat dieses Gerät nicht fertig angemeldet. Bitte versuch es in einer Minute noch einmal.", "noProblem": "Kein Problem, es wurde nichts eingeschaltet.", "alt": "Screenshot von {title}: {desc}", "seeCredits": "Zu den Quellen", "aboutPeople": "Über die Personen auf diesen Fotos"}</script>
 <script src="/assets/explorer.js?v=3" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=1" defer></script>
+<script src="/assets/site.js?v=2" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>

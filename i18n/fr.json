@@ -362,6 +362,12 @@
   "button": "Je veux la tester",
   "after": "Rejoignez le groupe avec le compte Google que vous utilisez sur Google Play. Ensuite, {link} pour obtenir l'application.",
   "afterLink": "inscrivez-vous sur Google Play",
+  "step1": "Rejoignez le groupe avec le compte Google que vous utilisez sur Google Play.",
+  "step2": "Ensuite, inscrivez-vous sur Google Play avec le même compte pour obtenir l'application.",
+  "optIn": "S'inscrire sur Google Play",
+  "already": "Déjà dans le groupe ? {link}",
+  "heroNext": "Vous avez rejoint le groupe ? Ensuite, {link} pour obtenir l'application.",
+  "notJoined": "Je n'ai pas rejoint le groupe",
   "soonButton": "Le test ouvre bientôt",
   "soonText": "Google examine le test en ce moment. Les inscriptions ouvriront ici dès qu'il sera approuvé."
  },

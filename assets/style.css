@@ -219,6 +219,15 @@ html:not(.js) .pages + .pages, html:not(.js) .panel + .panel { margin-top: 18px;
   background: radial-gradient(500px 300px at 90% 0%, rgba(99, 91, 255, .28), transparent 70%), #0B0B10; }
 .join-card p { max-width: 680px; color: var(--text2); margin: 12px 0 0; }
 .join-card .join-cta { margin-top: 20px; }
+/* Step 2: the Google Play opt-in, shown after a "Sign up to test" tap */
+.join-step2 { margin-top: 24px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, .12); }
+.join-step2 > p:first-child { color: #F2F2F5; margin-top: 0; }
+.join-card .join-already { font-size: 14px; }
+.join-card .join-undo { font-size: 14px; margin-top: 10px; }
+.hero-next { margin: 12px 0 0; font-size: 15px; color: var(--text2); }
+.text-btn { background: none; border: 0; padding: 0; font: inherit; font-size: 14px; color: var(--text2); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.text-btn:hover { color: var(--accent); }
+.hero-next .text-btn { margin-left: 6px; }
 @media (max-width: 480px) { .join-card { padding: 28px 22px; } .join-card .btn { width: 100%; } }
 
 /* Privacy, in four short points */

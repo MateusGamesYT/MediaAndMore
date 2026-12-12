@@ -362,6 +362,12 @@
   "button": "Quero testar",
   "after": "Entre no grupo com a conta Google que você usa no Google Play. Depois, {link} para baixar o app.",
   "afterLink": "ative o teste no Google Play",
+  "step1": "Entre no grupo com a conta Google que você usa no Google Play.",
+  "step2": "Agora ative o teste no Google Play com a mesma conta para baixar o app.",
+  "optIn": "Ativar o teste no Google Play",
+  "already": "Já entrou no grupo? {link}",
+  "heroNext": "Entrou no grupo? Agora {link} para baixar o app.",
+  "notJoined": "Não entrei no grupo",
   "soonButton": "O teste abre em breve",
   "soonText": "O Google está analisando o teste agora. As inscrições abrem aqui assim que ele for aprovado."
  },

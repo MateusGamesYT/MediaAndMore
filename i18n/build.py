@@ -23,7 +23,7 @@ PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
 # opt-in page (join.after, join.afterLink).
 # Set to True once Google approves the test, then run this script again.
 TEST_OPEN = True
-CSS = '/assets/style.css?v=8'
+CSS = '/assets/style.css?v=9'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
 # Cloudflare Web Analytics: counts visits, pages and countries without cookies. Also in privacy.html,
 # terms.html and credits.html.
@@ -275,16 +275,30 @@ def page(code):
     t = load(code)
     hl = [l for l in LANGS if l[0] == code][0][1]
     m, h, n, v, j = t['meta'], t['hero'], t['notify'], t['video'], t['join']
-    after_parts = j['after'].split('{link}')
-    join_after = (e(after_parts[0]) + f'<a href="{PLAY_TEST}" target="_blank" rel="noopener">{e(j["afterLink"])}</a>'
-                  + e(after_parts[1]))
+    def with_link(text, link):  # a sentence from the words file with {link} in it
+        a, b = text.split('{link}')
+        return e(a) + link + e(b)
+    play = lambda cls, words: f'<a{cls} href="{PLAY_TEST}" target="_blank" rel="noopener">{e(words)}</a>'
     if TEST_OPEN:
         hero_test = f'<a class="btn" id="hero-test" href="{FORM}" target="_blank" rel="noopener">{e(h["test"])}</a>'
         join_button = f'<a class="btn" id="join-link" href="{FORM}" target="_blank" rel="noopener">{e(j["button"])}</a>'
+        # Step 2, the Google Play opt-in, shows once the visitor has tapped a "Sign up to test" button (assets/site.js
+        # remembers it in this browser; "I didn't join the group" forgets it). "Already joined?" is there for anyone
+        # who joined on another device.
+        not_joined = f'<button class="text-btn" type="button" data-not-joined>{e(j["notJoined"])}</button>'
+        hero_next = f'<p class="hero-next" id="hero-next" hidden>{with_link(j["heroNext"], play("", j["afterLink"]))} {not_joined}</p>'
+        join_after = (f'<p class="join-after">{e(j["step1"])}</p>\n'
+                      f'    <div class="join-step2" id="join-step2" hidden>\n'
+                      f'      <p>{e(j["step2"])}</p>\n'
+                      f'      <p class="join-cta">{play(' class="btn" id="optin-link"', j["optIn"])}</p>\n'
+                      f'      <p class="join-undo">{not_joined}</p>\n'
+                      f'    </div>\n'
+                      f'    <p class="join-already" id="join-already">{with_link(j["already"], play("", j["optIn"]))}</p>')
     else:
         hero_test = f'<button class="btn soon" id="hero-test" type="button" disabled>{e(j["soonButton"])}</button>'
         join_button = f'<button class="btn soon" id="join-link" type="button" disabled>{e(j["soonButton"])}</button>'
-        join_after = e(j['soonText'])
+        hero_next = ''
+        join_after = f'<p class="join-after">{e(j["soonText"])}</p>'
     folder = [l for l in LANGS if l[0] == code][0][3]
     redirect = REDIRECT % json.dumps([l[0] for l in LANGS if l[0] != 'en']) if code == 'en' else ''
     facts = '\n'.join(f'<li>{icon(ic)}<span>{e(item)}</span></li>' for ic, item in zip(FACT_ICONS, t['facts']['items']))
@@ -332,6 +346,7 @@ def page(code):
         <button class="btn ghost" id="notify-btn" type="button">{icon('bell')}<span>{e(n['button'])}</span></button>
       </div>
       <p class="note" id="notify-msg" role="status">{e(n['note'])} <a href="{privacy}">{e(n['policy'])}</a></p>
+      {hero_next}
     </div>
     <p class="small">{e(h['small'])}</p>
   </div>
@@ -356,7 +371,7 @@ def page(code):
     <h2 id="test-h">{e(j['heading'])}</h2>
     <p>{e(j['text'])}</p>
     <p class="join-cta">{join_button}</p>
-    <p class="join-after">{join_after}</p>
+    {join_after}
   </div>
 </section>
 
@@ -377,7 +392,7 @@ def page(code):
 <script type="application/json" id="strings">{js_strings(t)}</script>
 <script src="/assets/explorer.js?v=3" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=1" defer></script>
+<script src="/assets/site.js?v=2" defer></script>
 {BEACON}
 </body>
 </html>
@@ -481,7 +496,7 @@ def doc_page(code, doc):
     </p>
   </div>
 </footer>
-<script src="/assets/site.js?v=1" defer></script>
+<script src="/assets/site.js?v=2" defer></script>
 {BEACON}
 </body>
 </html>

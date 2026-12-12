@@ -362,6 +362,12 @@
   "button": "Voglio provarla",
   "after": "Unisciti al gruppo con l'account Google che usi su Google Play. Poi {link} per scaricare l'app.",
   "afterLink": "iscriviti su Google Play",
+  "step1": "Unisciti al gruppo con l'account Google che usi su Google Play.",
+  "step2": "Poi iscriviti su Google Play con lo stesso account per scaricare l'app.",
+  "optIn": "Iscriviti su Google Play",
+  "already": "Sei già nel gruppo? {link}",
+  "heroNext": "Già nel gruppo? Ora {link} per scaricare l'app.",
+  "notJoined": "Non ho aderito al gruppo",
   "soonButton": "Il test apre presto",
   "soonText": "Google sta esaminando il test. Le iscrizioni si apriranno qui appena sarà approvato."
  },
