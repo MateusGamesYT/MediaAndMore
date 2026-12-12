@@ -18,11 +18,12 @@ HERE = os.path.join(ROOT, 'i18n')
 # Testers join this Google Group (the closed test's tester list), then opt in on Play once the test is live.
 FORM = 'https://groups.google.com/g/mediamore-closed-testing'
 PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
-# False while Google reviews the closed test: the line under the sign-up button then says testing opens soon
-# (join.soonTitle, join.soonText) instead of linking to the Play opt-in page (join.after, join.afterLink).
+# False while Google reviews the closed test: both sign-up buttons are then disabled and read join.soonButton,
+# and the line under the bottom one is join.soonText, instead of opening the group and linking to the Play
+# opt-in page (join.after, join.afterLink).
 # Set to True once Google approves the test, then run this script again.
 TEST_OPEN = False
-CSS = '/assets/style.css?v=7'
+CSS = '/assets/style.css?v=8'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
 # Cloudflare Web Analytics: counts visits, pages and countries without cookies. Also in privacy.html,
 # terms.html and credits.html.
@@ -277,9 +278,13 @@ def page(code):
     after_parts = j['after'].split('{link}')
     join_after = (e(after_parts[0]) + f'<a href="{PLAY_TEST}" target="_blank" rel="noopener">{e(j["afterLink"])}</a>'
                   + e(after_parts[1]))
-    if not TEST_OPEN:
-        gap = '' if code in ('ja', 'zh') else ' '
-        join_after = f'<strong>{e(j["soonTitle"])}</strong>{gap}{e(j["soonText"])}'
+    if TEST_OPEN:
+        hero_test = f'<a class="btn" id="hero-test" href="{FORM}" target="_blank" rel="noopener">{e(h["test"])}</a>'
+        join_button = f'<a class="btn" id="join-link" href="{FORM}" target="_blank" rel="noopener">{e(j["button"])}</a>'
+    else:
+        hero_test = f'<button class="btn soon" id="hero-test" type="button" disabled>{e(j["soonButton"])}</button>'
+        join_button = f'<button class="btn soon" id="join-link" type="button" disabled>{e(j["soonButton"])}</button>'
+        join_after = e(j['soonText'])
     folder = [l for l in LANGS if l[0] == code][0][3]
     redirect = REDIRECT % json.dumps([l[0] for l in LANGS if l[0] != 'en']) if code == 'en' else ''
     facts = '\n'.join(f'<li>{icon(ic)}<span>{e(item)}</span></li>' for ic, item in zip(FACT_ICONS, t['facts']['items']))
@@ -323,7 +328,7 @@ def page(code):
     <div class="notify" id="notify">
       <p class="notify-label">{e(n['label'])}</p>
       <div class="actions">
-        <a class="btn" id="hero-test" href="{FORM}" target="_blank" rel="noopener">{e(h['test'])}</a>
+        {hero_test}
         <button class="btn ghost" id="notify-btn" type="button">{icon('bell')}<span>{e(n['button'])}</span></button>
       </div>
       <p class="note" id="notify-msg" role="status">{e(n['note'])} <a href="{privacy}">{e(n['policy'])}</a></p>
@@ -350,7 +355,7 @@ def page(code):
   <div class="join-card">
     <h2 id="test-h">{e(j['heading'])}</h2>
     <p>{e(j['text'])}</p>
-    <p class="join-cta"><a class="btn" id="join-link" href="{FORM}" target="_blank" rel="noopener">{e(j['button'])}</a></p>
+    <p class="join-cta">{join_button}</p>
     <p class="join-after">{join_after}</p>
   </div>
 </section>

@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 <script>
 (function () {
   try {
@@ -85,7 +85,7 @@
     <div class="notify" id="notify">
       <p class="notify-label">It&#x27;s not on Google Play yet. Want to know when it is?</p>
       <div class="actions">
-        <a class="btn" id="hero-test" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Sign up to test</a>
+        <button class="btn soon" id="hero-test" type="button" disabled>Testing opens soon</button>
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>Notify me when it&#x27;s out</span></button>
       </div>
       <p class="note" id="notify-msg" role="status">Your browser will show one notification when the app is out. That&#x27;s it. <a href="/privacy.html">Privacy policy</a></p>
@@ -275,8 +275,8 @@
   <div class="join-card">
     <h2 id="test-h">Try it before everyone else</h2>
     <p>Media&amp;More! is getting a closed test on Google Play before it launches. I&#x27;m looking for people who will really use it on their own photos, videos and files for a couple of weeks, and tell me what&#x27;s broken, confusing or missing.</p>
-    <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Sign up to test</a></p>
-    <p class="join-after"><strong>Testing opens soon.</strong> Google is reviewing the test now. Join the group today with the Google account you use on Google Play. Once Google approves it, you&#x27;ll be able to opt in on Google Play and get the app.</p>
+    <p class="join-cta"><button class="btn soon" id="join-link" type="button" disabled>Testing opens soon</button></p>
+    <p class="join-after">Google is reviewing the test now. Sign-ups open here as soon as it&#x27;s approved.</p>
   </div>
 </section>
 

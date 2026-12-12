@@ -362,8 +362,8 @@
   "button": "Zum Test anmelden",
   "after": "Tritt der Gruppe mit dem Google-Konto bei, das du bei Google Play nutzt. Sobald der Test startet, {link}, um die App zu bekommen.",
   "afterLink": "melde dich bei Google Play an",
-  "soonTitle": "Der Test startet bald.",
-  "soonText": "Google prüft den Test gerade. Tritt der Gruppe schon heute mit dem Google-Konto bei, das du bei Google Play nutzt. Sobald Google ihn freigibt, kannst du dich bei Google Play anmelden und die App bekommen."
+  "soonButton": "Der Test startet bald",
+  "soonText": "Google prüft den Test gerade. Die Anmeldung öffnet hier, sobald er freigegeben ist."
  },
  "facts": {
   "heading": "Deine Dateien bleiben auf deinem Handy",

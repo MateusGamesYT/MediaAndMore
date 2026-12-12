@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 
 </head>
 <body class="home">
@@ -73,7 +73,7 @@
     <div class="notify" id="notify">
       <p class="notify-label">Его ещё нет в Google Play. Хотите узнать, когда появится?</p>
       <div class="actions">
-        <a class="btn" id="hero-test" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Записаться в тестеры</a>
+        <button class="btn soon" id="hero-test" type="button" disabled>Тест скоро откроется</button>
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>Сообщить о выходе</span></button>
       </div>
       <p class="note" id="notify-msg" role="status">Браузер покажет одно уведомление, когда приложение выйдет. И всё. <a href="/ru/privacy.html">Политика конфиденциальности</a></p>
@@ -263,8 +263,8 @@
   <div class="join-card">
     <h2 id="test-h">Попробуйте раньше всех</h2>
     <p>Перед запуском у Media&amp;More! будет закрытый тест в Google Play. Я ищу людей, которые пару недель будут по-настоящему пользоваться приложением со своими фото, видео и файлами и расскажут, что сломано, непонятно или чего не хватает.</p>
-    <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Записаться в тестеры</a></p>
-    <p class="join-after"><strong>Тест скоро откроется.</strong> Сейчас Google проверяет тест. Вступите в группу уже сегодня с тем аккаунтом Google, который вы используете в Google Play. Когда Google его одобрит, вы сможете подтвердить участие в Google Play и получить приложение.</p>
+    <p class="join-cta"><button class="btn soon" id="join-link" type="button" disabled>Тест скоро откроется</button></p>
+    <p class="join-after">Сейчас Google проверяет тест. Запись откроется здесь, как только его одобрят.</p>
   </div>
 </section>
 

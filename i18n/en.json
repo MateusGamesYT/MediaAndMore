@@ -362,8 +362,8 @@
   "button": "Sign up to test",
   "after": "Join the group with the Google account you use on Google Play. Once the test starts, {link} to get the app.",
   "afterLink": "opt in on Google Play",
-  "soonTitle": "Testing opens soon.",
-  "soonText": "Google is reviewing the test now. Join the group today with the Google account you use on Google Play. Once Google approves it, you'll be able to opt in on Google Play and get the app."
+  "soonButton": "Testing opens soon",
+  "soonText": "Google is reviewing the test now. Sign-ups open here as soon as it's approved."
  },
  "facts": {
   "heading": "Your files stay on your phone",

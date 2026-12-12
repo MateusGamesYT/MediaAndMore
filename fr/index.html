@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 
 </head>
 <body class="home">
@@ -73,7 +73,7 @@
     <div class="notify" id="notify">
       <p class="notify-label">Elle n&#x27;est pas encore sur Google Play. Vous voulez savoir quand elle y sera ?</p>
       <div class="actions">
-        <a class="btn" id="hero-test" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Je veux la tester</a>
+        <button class="btn soon" id="hero-test" type="button" disabled>Le test ouvre bientôt</button>
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>Prévenez-moi à la sortie</span></button>
       </div>
       <p class="note" id="notify-msg" role="status">Votre navigateur affichera une notification à la sortie de l&#x27;app. C&#x27;est tout. <a href="/fr/privacy.html">Politique de confidentialité</a></p>
@@ -263,8 +263,8 @@
   <div class="join-card">
     <h2 id="test-h">Essayez-la avant tout le monde</h2>
     <p>Media&amp;More! aura un test fermé sur Google Play avant sa sortie. Je cherche des personnes qui l&#x27;utiliseront vraiment sur leurs propres photos, vidéos et fichiers pendant quelques semaines, et qui me diront ce qui ne marche pas, ce qui est confus ou ce qui manque.</p>
-    <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Je veux la tester</a></p>
-    <p class="join-after"><strong>Le test ouvre bientôt.</strong> Google examine le test en ce moment. Rejoignez le groupe dès aujourd&#x27;hui avec le compte Google que vous utilisez sur Google Play. Dès que Google l&#x27;aura approuvé, vous pourrez vous inscrire sur Google Play et obtenir l&#x27;application.</p>
+    <p class="join-cta"><button class="btn soon" id="join-link" type="button" disabled>Le test ouvre bientôt</button></p>
+    <p class="join-after">Google examine le test en ce moment. Les inscriptions ouvriront ici dès qu&#x27;il sera approuvé.</p>
   </div>
 </section>
 

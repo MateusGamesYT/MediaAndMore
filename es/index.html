@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 
 </head>
 <body class="home">
@@ -73,7 +73,7 @@
     <div class="notify" id="notify">
       <p class="notify-label">Aún no está en Google Play. ¿Quieres saber cuándo llegue?</p>
       <div class="actions">
-        <a class="btn" id="hero-test" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Quiero probarla</a>
+        <button class="btn soon" id="hero-test" type="button" disabled>La prueba abre pronto</button>
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>Avísame cuando salga</span></button>
       </div>
       <p class="note" id="notify-msg" role="status">Tu navegador mostrará una notificación cuando salga la app. Nada más. <a href="/es/privacy.html">Política de privacidad</a></p>
@@ -263,8 +263,8 @@
   <div class="join-card">
     <h2 id="test-h">Pruébala antes que nadie</h2>
     <p>Media&amp;More! tendrá una prueba cerrada en Google Play antes del lanzamiento. Busco personas que de verdad la usen con sus propias fotos, vídeos y archivos durante un par de semanas, y me cuenten qué falla, qué confunde o qué falta.</p>
-    <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Quiero probarla</a></p>
-    <p class="join-after"><strong>La prueba abre pronto.</strong> Google está revisando la prueba ahora. Únete al grupo hoy con la cuenta de Google que usas en Google Play. Cuando Google la apruebe, podrás apuntarte en Google Play y descargar la app.</p>
+    <p class="join-cta"><button class="btn soon" id="join-link" type="button" disabled>La prueba abre pronto</button></p>
+    <p class="join-after">Google está revisando la prueba ahora. Las inscripciones se abrirán aquí en cuanto la aprueben.</p>
   </div>
 </section>
 

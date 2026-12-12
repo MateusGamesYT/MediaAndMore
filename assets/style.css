@@ -99,6 +99,8 @@ svg.i { width: 20px; height: 20px; flex: none; }
 a.btn, a.btn:hover { color: var(--on-accent); text-decoration: none; }
 .btn.ghost { background: transparent; color: var(--text); border-color: var(--line2); }
 .btn.ghost:hover { background: var(--soft); border-color: var(--text3); }
+/* A sign-up button switched off until the closed test opens (TEST_OPEN in i18n/build.py) */
+.btn.soon, .btn.soon:hover { background: transparent; color: var(--text2); border: 1px dashed var(--line2); cursor: default; }
 
 .notify { margin-top: 28px; }
 .notify-label { margin: 0 0 12px; font-weight: 500; font-size: 15px; color: var(--text2); }

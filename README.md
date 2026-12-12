@@ -128,5 +128,5 @@ The home page section `#test` ("Try it before everyone else") and the hero have 
 that opens the Google Group "Media&More! closed testing" (https://groups.google.com/g/mediamore-closed-testing),
 owned by MateusGSM's Google account; the group is the closed test's tester list on Google Play. A line under
 the button tells testers to opt in on Google Play (https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1)
-once the test starts. Both addresses are set at the top of `i18n/build.py` (`FORM`, `PLAY_TEST`). While Google reviews the test, `TEST_OPEN = False` in that file shows "Testing opens soon" (`join.soonTitle`, `join.soonText`) instead of the opt-in link; set it to `True` and rebuild once Google approves. The earlier
+once the test starts. Both addresses are set at the top of `i18n/build.py` (`FORM`, `PLAY_TEST`). While Google reviews the test, `TEST_OPEN = False` in that file disables both sign-up buttons, which read "Testing opens soon" (`join.soonButton`), and shows `join.soonText` instead of the opt-in link; set it to `True` and rebuild once Google approves. The earlier
 Google Form is no longer linked.

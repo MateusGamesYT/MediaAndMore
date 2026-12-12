@@ -362,8 +362,8 @@
   "button": "Voglio provarla",
   "after": "Unisciti al gruppo con l'account Google che usi su Google Play. Quando il test inizia, {link} per scaricare l'app.",
   "afterLink": "iscriviti su Google Play",
-  "soonTitle": "Il test apre presto.",
-  "soonText": "Google sta esaminando il test. Unisciti al gruppo oggi stesso con l'account Google che usi su Google Play. Quando Google lo approverà, potrai iscriverti su Google Play e scaricare l'app."
+  "soonButton": "Il test apre presto",
+  "soonText": "Google sta esaminando il test. Le iscrizioni si apriranno qui appena sarà approvato."
  },
  "facts": {
   "heading": "I tuoi file restano sul telefono",

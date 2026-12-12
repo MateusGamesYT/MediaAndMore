@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 
 </head>
 <body class="home">
@@ -73,7 +73,7 @@
     <div class="notify" id="notify">
       <p class="notify-label">Noch nicht bei Google Play. Willst du wissen, wann sie da ist?</p>
       <div class="actions">
-        <a class="btn" id="hero-test" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Zum Test anmelden</a>
+        <button class="btn soon" id="hero-test" type="button" disabled>Der Test startet bald</button>
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>Sag mir Bescheid</span></button>
       </div>
       <p class="note" id="notify-msg" role="status">Dein Browser zeigt eine Benachrichtigung, wenn die App erscheint. Das ist alles. <a href="/de/privacy.html">Datenschutzerklärung</a></p>
@@ -263,8 +263,8 @@
   <div class="join-card">
     <h2 id="test-h">Probier sie vor allen anderen aus</h2>
     <p>Media&amp;More! bekommt vor dem Start einen geschlossenen Test bei Google Play. Ich suche Leute, die sie ein paar Wochen lang wirklich mit ihren eigenen Fotos, Videos und Dateien nutzen und mir sagen, was kaputt, verwirrend oder fehlt.</p>
-    <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Zum Test anmelden</a></p>
-    <p class="join-after"><strong>Der Test startet bald.</strong> Google prüft den Test gerade. Tritt der Gruppe schon heute mit dem Google-Konto bei, das du bei Google Play nutzt. Sobald Google ihn freigibt, kannst du dich bei Google Play anmelden und die App bekommen.</p>
+    <p class="join-cta"><button class="btn soon" id="join-link" type="button" disabled>Der Test startet bald</button></p>
+    <p class="join-after">Google prüft den Test gerade. Die Anmeldung öffnet hier, sobald er freigegeben ist.</p>
   </div>
 </section>
 
