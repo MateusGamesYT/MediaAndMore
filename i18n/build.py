@@ -18,6 +18,10 @@ HERE = os.path.join(ROOT, 'i18n')
 # Testers join this Google Group (the closed test's tester list), then opt in on Play once the test is live.
 FORM = 'https://groups.google.com/g/mediamore-closed-testing'
 PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
+# False while Google reviews the closed test: the line under the sign-up button then says testing opens soon
+# (join.soonTitle, join.soonText) instead of linking to the Play opt-in page (join.after, join.afterLink).
+# Set to True once Google approves the test, then run this script again.
+TEST_OPEN = False
 CSS = '/assets/style.css?v=7'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
 # Cloudflare Web Analytics: counts visits, pages and countries without cookies. Also in privacy.html,
@@ -273,6 +277,9 @@ def page(code):
     after_parts = j['after'].split('{link}')
     join_after = (e(after_parts[0]) + f'<a href="{PLAY_TEST}" target="_blank" rel="noopener">{e(j["afterLink"])}</a>'
                   + e(after_parts[1]))
+    if not TEST_OPEN:
+        gap = '' if code in ('ja', 'zh') else ' '
+        join_after = f'<strong>{e(j["soonTitle"])}</strong>{gap}{e(j["soonText"])}'
     folder = [l for l in LANGS if l[0] == code][0][3]
     redirect = REDIRECT % json.dumps([l[0] for l in LANGS if l[0] != 'en']) if code == 'en' else ''
     facts = '\n'.join(f'<li>{icon(ic)}<span>{e(item)}</span></li>' for ic, item in zip(FACT_ICONS, t['facts']['items']))

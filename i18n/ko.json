@@ -361,7 +361,9 @@
   "text": "Media&More!는 출시 전에 Google Play에서 비공개 테스트를 진행합니다. 몇 주 동안 자신의 사진, 동영상, 파일로 실제로 사용해 보고, 고장 난 곳, 헷갈리는 곳, 부족한 점을 알려 줄 분을 찾고 있습니다.",
   "button": "테스트 신청하기",
   "after": "Google Play에서 사용하는 Google 계정으로 그룹에 가입해 주세요. 테스트가 시작되면 {link} 앱을 받을 수 있습니다.",
-  "afterLink": "Google Play에서 테스트에 참여하면"
+  "afterLink": "Google Play에서 테스트에 참여하면",
+  "soonTitle": "테스트가 곧 시작됩니다.",
+  "soonText": "지금 Google이 테스트를 검토하고 있습니다. Google Play에서 사용하는 Google 계정으로 지금 그룹에 가입해 주세요. Google이 승인하면 Google Play에서 테스트에 참여하고 앱을 받을 수 있습니다."
  },
  "facts": {
   "heading": "파일은 휴대폰에 그대로 남습니다",

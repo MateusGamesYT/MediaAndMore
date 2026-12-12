@@ -361,7 +361,9 @@
   "text": "Media&More!は公開前にGoogle Playでクローズドテストを行います。数週間、自分の写真や動画、ファイルで実際に使ってみて、壊れているところ、わかりにくいところ、足りないところを教えてくれる人を探しています。",
   "button": "テストに参加する",
   "after": "Google Playで使っているGoogleアカウントでグループに参加してください。テストが始まったら、{link}とアプリを入手できます。",
-  "afterLink": "Google Playでテストに参加する"
+  "afterLink": "Google Playでテストに参加する",
+  "soonTitle": "テストはまもなく始まります。",
+  "soonText": "現在、Googleがテストを審査中です。Google Playで使っているGoogleアカウントで、今のうちにグループに参加してください。Googleの承認後、Google Playでテストに参加してアプリを入手できます。"
  },
  "facts": {
   "heading": "ファイルはスマホの中にとどまります",

@@ -361,7 +361,9 @@
   "text": "Media&More! is getting a closed test on Google Play before it launches. I'm looking for people who will really use it on their own photos, videos and files for a couple of weeks, and tell me what's broken, confusing or missing.",
   "button": "Sign up to test",
   "after": "Join the group with the Google account you use on Google Play. Once the test starts, {link} to get the app.",
-  "afterLink": "opt in on Google Play"
+  "afterLink": "opt in on Google Play",
+  "soonTitle": "Testing opens soon.",
+  "soonText": "Google is reviewing the test now. Join the group today with the Google account you use on Google Play. Once Google approves it, you'll be able to opt in on Google Play and get the app."
  },
  "facts": {
   "heading": "Your files stay on your phone",

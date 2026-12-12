@@ -361,7 +361,9 @@
   "text": "Media&More! aura un test fermé sur Google Play avant sa sortie. Je cherche des personnes qui l'utiliseront vraiment sur leurs propres photos, vidéos et fichiers pendant quelques semaines, et qui me diront ce qui ne marche pas, ce qui est confus ou ce qui manque.",
   "button": "Je veux la tester",
   "after": "Rejoignez le groupe avec le compte Google que vous utilisez sur Google Play. Quand le test commencera, {link} pour obtenir l'application.",
-  "afterLink": "inscrivez-vous sur Google Play"
+  "afterLink": "inscrivez-vous sur Google Play",
+  "soonTitle": "Le test ouvre bientôt.",
+  "soonText": "Google examine le test en ce moment. Rejoignez le groupe dès aujourd'hui avec le compte Google que vous utilisez sur Google Play. Dès que Google l'aura approuvé, vous pourrez vous inscrire sur Google Play et obtenir l'application."
  },
  "facts": {
   "heading": "Vos fichiers restent sur votre téléphone",
