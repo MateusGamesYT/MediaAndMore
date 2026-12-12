@@ -15,7 +15,9 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.join(ROOT, 'i18n')
-FORM = 'https://forms.gle/rHKkvXdayJEcjzMC9'
+# Testers join this Google Group (the closed test's tester list), then opt in on Play once the test is live.
+FORM = 'https://groups.google.com/g/mediamore-closed-testing'
+PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
 CSS = '/assets/style.css?v=7'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
 # Cloudflare Web Analytics: counts visits, pages and countries without cookies. Also in privacy.html,
@@ -268,6 +270,9 @@ def page(code):
     t = load(code)
     hl = [l for l in LANGS if l[0] == code][0][1]
     m, h, n, v, j = t['meta'], t['hero'], t['notify'], t['video'], t['join']
+    after_parts = j['after'].split('{link}')
+    join_after = (e(after_parts[0]) + f'<a href="{PLAY_TEST}" target="_blank" rel="noopener">{e(j["afterLink"])}</a>'
+                  + e(after_parts[1]))
     folder = [l for l in LANGS if l[0] == code][0][3]
     redirect = REDIRECT % json.dumps([l[0] for l in LANGS if l[0] != 'en']) if code == 'en' else ''
     facts = '\n'.join(f'<li>{icon(ic)}<span>{e(item)}</span></li>' for ic, item in zip(FACT_ICONS, t['facts']['items']))
@@ -339,6 +344,7 @@ def page(code):
     <h2 id="test-h">{e(j['heading'])}</h2>
     <p>{e(j['text'])}</p>
     <p class="join-cta"><a class="btn" id="join-link" href="{FORM}" target="_blank" rel="noopener">{e(j['button'])}</a></p>
+    <p class="join-after">{join_after}</p>
   </div>
 </section>
 

@@ -124,7 +124,9 @@ loses its styling, and the "Notify me" button needs extra OneSignal settings. Gi
 
 ## Closed test sign-ups
 
-The home page section `#test` ("Try it before everyone else") has a "Sign up to test" button that opens
-the Google Form "Media&More! tester sign-up" (https://forms.gle/rHKkvXdayJEcjzMC9), owned by MateusGSM's
-Google account. The form collects verified emails, so people sign in with Google to answer. Answers are
-reviewed by hand, and approved people get the Google Play test link by email.
+The home page section `#test` ("Try it before everyone else") and the hero have a "Sign up to test" button
+that opens the Google Group "Media&More! closed testing" (https://groups.google.com/g/mediamore-closed-testing),
+owned by MateusGSM's Google account; the group is the closed test's tester list on Google Play. A line under
+the button tells testers to opt in on Google Play (https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1)
+once the test starts. Both addresses are set at the top of `i18n/build.py` (`FORM`, `PLAY_TEST`). The earlier
+Google Form is no longer linked.

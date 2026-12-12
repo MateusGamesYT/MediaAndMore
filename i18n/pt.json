@@ -359,7 +359,9 @@
  "join": {
   "heading": "Experimente antes de todo mundo",
   "text": "O Media&More! vai ter um teste fechado no Google Play antes do lançamento. Procuro pessoas que vão usar o app de verdade nas próprias fotos, vídeos e arquivos por algumas semanas, e me contar o que está quebrado, confuso ou faltando.",
-  "button": "Quero testar"
+  "button": "Quero testar",
+  "after": "Entre no grupo com a conta Google que você usa no Google Play. Quando o teste começar, {link} para baixar o app.",
+  "afterLink": "ative o teste no Google Play"
  },
  "facts": {
   "heading": "Seus arquivos ficam no seu celular",
