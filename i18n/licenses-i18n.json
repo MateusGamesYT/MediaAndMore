@@ -201,15 +201,15 @@
    "fr": "Exécution sur le téléphone de l’IA (Gemma) du Chat et de la vidéo des temps forts",
    "de": "Ausführung der KI (Gemma) des Chats und des Highlight-Videos auf dem Telefon",
    "it": "Esecuzione sul telefono dell’IA (Gemma) della Chat e del video dei momenti migliori",
-   "ru": "Запуск ИИ (Gemma) для Чата и видео из лучших моментов на телефоне",
+   "ru": "Запуск ИИ (Gemma) для «Чата» и видео из лучших моментов на телефоне",
    "ja": "チャットとハイライト動画の AI（Gemma）を端末で実行",
    "ko": "채팅과 하이라이트 영상의 AI(Gemma)를 휴대폰에서 실행",
-   "zh": "在手机上运行聊天和精彩视频的 AI（Gemma）"
+   "zh": "在手机上运行“聊天”和精彩视频的 AI（Gemma）"
   },
   "Running the speech models": {
    "pt": "Executar os modelos de fala",
    "es": "Ejecutar los modelos de voz",
-   "fr": "Exécution des modèles vocaux",
+   "fr": "Exécution des modèles de parole",
    "de": "Ausführung der Sprachmodelle",
    "it": "Esecuzione dei modelli vocali",
    "ru": "Запуск речевых моделей",
@@ -221,11 +221,11 @@
    "pt": "Juntar PDFs, extrair páginas, o editor de PDF",
    "es": "Unir PDF, extraer páginas, el editor de PDF",
    "fr": "Fusion de PDF, extraction de pages, l’éditeur de PDF",
-   "de": "PDFs zusammenfügen, Seiten extrahieren, der PDF-Editor",
+   "de": "PDFs zusammenführen, Seiten extrahieren, PDF-Editor",
    "it": "Unione di PDF, estrazione di pagine, l’editor PDF",
    "ru": "Объединение PDF, извлечение страниц, редактор PDF",
    "ja": "PDF の結合、ページの抽出、PDF エディター",
-   "ko": "PDF 합치기, 페이지 추출, PDF 편집기",
+   "ko": "PDF 병합, 페이지 추출, PDF 편집기",
    "zh": "合并 PDF、提取页面、PDF 编辑器"
   },
   "Used by LiteRT-LM": {
@@ -262,13 +262,13 @@
    "zh": "后台工作"
   },
   "Opening apps' own folders (Android/data) through Shizuku, when the user installs and allows it": {
-   "pt": "Abrir as pastas dos próprios apps (Android/data) pelo Shizuku, quando o usuário o instala e permite",
+   "pt": "Abrir as pastas dos próprios apps (Android/data) pelo Shizuku, quando o usuário instalar e permitir",
    "es": "Abrir las carpetas propias de las apps (Android/data) mediante Shizuku, cuando el usuario lo instala y lo permite",
    "fr": "Ouverture des dossiers propres aux applis (Android/data) via Shizuku, quand l’utilisateur l’installe et l’autorise",
    "de": "Öffnen der eigenen Ordner von Apps (Android/data) über Shizuku, wenn der Nutzer es installiert und erlaubt",
    "it": "Apertura delle cartelle delle app (Android/data) tramite Shizuku, quando l’utente lo installa e lo consente",
-   "ru": "Открытие собственных папок приложений (Android/data) через Shizuku, если пользователь установит и разрешит его",
-   "ja": "ユーザーが Shizuku をインストールして許可したときに、Shizuku 経由でアプリ専用フォルダー（Android/data）を開く",
+   "ru": "Открытие собственных папок приложений (Android/data) через Shizuku, если пользователь установил Shizuku и дал разрешение",
+   "ja": "Shizuku 経由でのアプリ専用フォルダ（Android/data）の表示（ユーザーがインストールして許可した場合）",
    "ko": "사용자가 Shizuku를 설치하고 허용하면 Shizuku를 통해 앱 전용 폴더(Android/data) 열기",
    "zh": "在用户安装并允许 Shizuku 时，通过 Shizuku 打开应用自己的文件夹（Android/data）"
   },
@@ -285,7 +285,7 @@
   },
   "Used by the archive libraries": {
    "pt": "Usado pelas bibliotecas de arquivos compactados",
-   "es": "Usado por las bibliotecas de archivos comprimidos",
+   "es": "Lo usan las bibliotecas de archivos comprimidos",
    "fr": "Utilisé par les bibliothèques d’archives",
    "de": "Wird von den Archiv-Bibliotheken verwendet",
    "it": "Usato dalle librerie per gli archivi",
@@ -323,14 +323,14 @@
    "de": "Öffnen von RAR-Archiven (bis RAR 4; nur öffnen)",
    "it": "Apertura di archivi RAR (fino a RAR 4; solo apertura)",
    "ru": "Открытие архивов RAR (до RAR 4; только открытие)",
-   "ja": "RAR アーカイブを開く（RAR 4 まで、開くのみ）",
+   "ja": "RAR アーカイブの展開（RAR 4 まで、展開のみ）",
    "ko": "RAR 압축 파일 열기(RAR 4까지, 열기만 가능)",
    "zh": "打开 RAR 压缩包（最高 RAR 4，仅限打开）"
   },
   "The ads": {
    "pt": "Os anúncios",
    "es": "Los anuncios",
-   "fr": "Les publicités",
+   "fr": "Les annonces",
    "de": "Die Werbung",
    "it": "Gli annunci",
    "ru": "Реклама",
@@ -341,7 +341,7 @@
   "The consent form for ads where the law requires it": {
    "pt": "O formulário de consentimento para anúncios onde a lei exige",
    "es": "El formulario de consentimiento para anuncios donde la ley lo exige",
-   "fr": "Le formulaire de consentement aux publicités là où la loi l’exige",
+   "fr": "Le formulaire de consentement aux annonces là où la loi l’exige",
    "de": "Das Einwilligungsformular für Werbung, wo das Gesetz es verlangt",
    "it": "Il modulo di consenso per gli annunci dove la legge lo richiede",
    "ru": "Форма согласия на рекламу там, где этого требует закон",
@@ -351,8 +351,8 @@
   },
   "Used by the ads": {
    "pt": "Usado pelos anúncios",
-   "es": "Usado por los anuncios",
-   "fr": "Utilisé par les publicités",
+   "es": "Lo usan los anuncios",
+   "fr": "Utilisé par les annonces",
    "de": "Wird von der Werbung verwendet",
    "it": "Usato dagli annunci",
    "ru": "Используется рекламой",
@@ -364,7 +364,7 @@
    "pt": "Encontrar rostos: desfoque de rostos, a Galeria, melhoria automática",
    "es": "Encontrar caras: desenfoque de caras, la Galería, mejora automática",
    "fr": "Recherche de visages : floutage des visages, la Galerie, amélioration automatique",
-   "de": "Gesichter finden: Weichzeichnen von Gesichtern, die Galerie, automatisch verbessern",
+   "de": "Gesichter finden: Weichzeichnen von Gesichtern, Galerie, „Automatisch verbessern“",
    "it": "Ricerca dei volti: sfocatura dei volti, la Galleria, miglioramento automatico",
    "ru": "Поиск лиц: размытие лиц, Галерея, автоулучшение",
    "ja": "顔の検出：顔ぼかし、ギャラリー、自動補正",
@@ -387,19 +387,19 @@
    "es": "Seguir a la misma persona entre fotogramas y archivos para el desenfoque de caras",
    "fr": "Suivi de la même personne d’une image et d’un fichier à l’autre pour le floutage des visages",
    "de": "Verfolgen derselben Person über Bilder und Dateien hinweg für das Weichzeichnen von Gesichtern",
-   "it": "Seguire la stessa persona tra fotogrammi e file per la sfocatura dei volti",
+   "it": "Tracciamento della stessa persona tra fotogrammi e file per la sfocatura dei volti",
    "ru": "Отслеживание одного и того же человека в кадрах и файлах для размытия лиц",
    "ja": "顔ぼかしのために、フレームやファイルをまたいで同じ人物を追跡",
-   "ko": "얼굴 블러를 위해 여러 프레임과 파일에서 같은 사람 따라가기",
+   "ko": "얼굴 블러를 위해 여러 프레임과 파일에서 같은 인물 추적",
    "zh": "在多个帧和文件中跟踪同一个人，用于人脸模糊"
   },
   "Whether a mouth is open, for lip sync": {
    "pt": "Se uma boca está aberta, para a sincronia labial",
    "es": "Si una boca está abierta, para la sincronización labial",
-   "fr": "Savoir si une bouche est ouverte, pour la synchro labiale",
-   "de": "Ob ein Mund offen ist, für den Lippensync",
-   "it": "Se una bocca è aperta, per il lip sync",
-   "ru": "Открыт ли рот, для синхронизации губ",
+   "fr": "Détection de l’ouverture de la bouche, pour la synchro labiale",
+   "de": "Erkennt, ob ein Mund offen ist, für den Lippensync",
+   "it": "Rilevamento della bocca aperta, per il lip sync",
+   "ru": "Определение, открыт ли рот, для синхронизации губ",
    "ja": "リップシンクのための、口が開いているかの判定",
    "ko": "립싱크를 위해 입이 열려 있는지 판단",
    "zh": "判断嘴巴是否张开，用于口型同步"
@@ -411,7 +411,7 @@
    "de": "Kennzeichen zum Weichzeichnen finden",
    "it": "Ricerca delle targhe da sfocare",
    "ru": "Поиск номерных знаков для размытия",
-   "ja": "ぼかすナンバープレートの検出",
+   "ja": "ぼかし対象のナンバープレートの検出",
    "ko": "블러 처리할 번호판 찾기",
    "zh": "查找要模糊的车牌"
   },
@@ -475,7 +475,7 @@
    "es": "Buscar fotos describiéndolas",
    "fr": "Recherche de photos en les décrivant",
    "de": "Fotos suchen, indem man sie beschreibt",
-   "it": "Ricerca delle foto descrivendole",
+   "it": "Ricerca delle foto tramite descrizione",
    "ru": "Поиск фото по описанию",
    "ja": "説明文で写真を検索",
    "ko": "설명으로 사진 검색",
@@ -483,7 +483,7 @@
   },
   "Stitcher alignment assist, similar photos in the duplicate finder": {
    "pt": "Assistência de alinhamento do montador, fotos parecidas no localizador de duplicatas",
-   "es": "Ayuda de alineación del ensamblador, fotos similares en el buscador de duplicados",
+   "es": "Ayuda de alineación del ensamblador, fotos parecidas en el buscador de duplicados",
    "fr": "Aide à l’alignement pour l’assemblage, photos similaires dans la recherche de doublons",
    "de": "Ausrichtungshilfe des Foto-Stitchers, ähnliche Fotos in der Duplikatsuche",
    "it": "Aiuto all’allineamento per l’unione di foto, foto simili nella ricerca duplicati",
@@ -519,22 +519,22 @@
    "es": "Voz a texto, subtítulos automáticos, los subtítulos del editor de vídeo",
    "fr": "Parole en texte, sous-titres automatiques, les sous-titres de l’éditeur vidéo",
    "de": "Sprache zu Text, automatische Untertitel, die Untertitel des Videoeditors",
-   "it": "Da parlato a testo, sottotitoli automatici, i sottotitoli dell’editor video",
-   "ru": "Речь в текст, автоматические субтитры, субтитры видеоредактора",
-   "ja": "音声からテキスト、自動字幕、動画エディターの字幕",
+   "it": "Da parlato a testo, sottotitoli automatici, le didascalie dell’editor video",
+   "ru": "Речь в текст, автоматические субтитры, титры видеоредактора",
+   "ja": "音声からテキスト、自動字幕、動画エディターのキャプション",
    "ko": "음성을 텍스트로, 자동 자막, 동영상 편집기의 자막",
    "zh": "语音转文字、自动字幕、视频编辑器的字幕"
   },
   "Finding where people speak": {
    "pt": "Encontrar onde as pessoas falam",
    "es": "Encontrar dónde habla la gente",
-   "fr": "Repérer où les gens parlent",
+   "fr": "Repérage des passages où les gens parlent",
    "de": "Erkennen, wo Menschen sprechen",
-   "it": "Trovare dove le persone parlano",
+   "it": "Individuazione dei punti in cui le persone parlano",
    "ru": "Поиск мест, где люди говорят",
    "ja": "人が話している部分の検出",
    "ko": "사람이 말하는 부분 찾기",
-   "zh": "找出有人说话的位置"
+   "zh": "查找有人说话的片段"
   },
   "The robot voice of text to speech": {
    "pt": "A voz robô do texto para fala",
@@ -555,19 +555,19 @@
    "it": "La voce realistica e la clonazione della voce",
    "ru": "Реалистичный голос и клонирование голоса",
    "ja": "リアルな音声と音声クローン",
-   "ko": "사실적인 목소리와 음성 복제",
-   "zh": "逼真的声音和声音克隆"
+   "ko": "실감 나는 음성과 음성 복제",
+   "zh": "逼真语音和声音克隆"
   },
   "Turns KittenTTS 2's speech into sound; reads recordings for voice cloning": {
    "pt": "Transforma a fala do KittenTTS 2 em som; lê gravações para a clonagem de voz",
-   "es": "Convierte la voz de KittenTTS 2 en sonido; lee grabaciones para la clonación de voz",
+   "es": "Convierte el habla de KittenTTS 2 en sonido; lee grabaciones para la clonación de voz",
    "fr": "Transforme la parole de KittenTTS 2 en son ; lit les enregistrements pour le clonage de voix",
-   "de": "Macht aus der Sprache von KittenTTS 2 Ton; liest Aufnahmen für das Stimmklonen",
+   "de": "Wandelt die Sprache von KittenTTS 2 in Ton um; liest Aufnahmen für das Stimmklonen",
    "it": "Trasforma il parlato di KittenTTS 2 in suono; legge le registrazioni per la clonazione della voce",
    "ru": "Превращает речь KittenTTS 2 в звук; читает записи для клонирования голоса",
    "ja": "KittenTTS 2 の音声を音に変換し、音声クローン用に録音を読み取る",
-   "ko": "KittenTTS 2의 음성을 소리로 바꾸고, 음성 복제를 위해 녹음을 읽어요",
-   "zh": "把 KittenTTS 2 的语音变成声音；读取录音用于声音克隆"
+   "ko": "KittenTTS 2의 음성을 소리로 변환, 음성 복제용 녹음 읽기",
+   "zh": "将 KittenTTS 2 的语音转换为声音；读取用于声音克隆的录音"
   },
   "What a voice sounds like, for voice cloning": {
    "pt": "Como uma voz soa, para a clonagem de voz",
@@ -575,10 +575,10 @@
    "fr": "Le timbre d’une voix, pour le clonage de voix",
    "de": "Wie eine Stimme klingt, für das Stimmklonen",
    "it": "Come suona una voce, per la clonazione della voce",
-   "ru": "Как звучит голос, для клонирования голоса",
-   "ja": "音声クローンのための、声の聞こえ方",
+   "ru": "Определение звучания голоса для клонирования голоса",
+   "ja": "音声クローン用の、声の特徴の取り込み",
    "ko": "음성 복제를 위한 목소리의 특징",
-   "zh": "声音听起来的样子，用于声音克隆"
+   "zh": "声音的特征，用于声音克隆"
   },
   "The Chat and the highlight video's AI editor": {
    "pt": "O Chat e o editor de IA do vídeo de destaques",
@@ -586,19 +586,19 @@
    "fr": "Le Chat et l’éditeur IA de la vidéo des temps forts",
    "de": "Der Chat und der KI-Editor des Highlight-Videos",
    "it": "La Chat e l’editor IA del video dei momenti migliori",
-   "ru": "Чат и ИИ-редактор видео из лучших моментов",
+   "ru": "«Чат» и ИИ-редактор видео из лучших моментов",
    "ja": "チャットとハイライト動画の AI エディター",
    "ko": "채팅과 하이라이트 영상의 AI 편집기",
-   "zh": "聊天和精彩视频的 AI 编辑器"
+   "zh": "“聊天”和精彩视频的 AI 编辑器"
   },
   "Grouping the classifier's classes into searchable categories": {
    "pt": "Agrupar as classes do classificador em categorias pesquisáveis",
-   "es": "Agrupar las clases del clasificador en categorías buscables",
-   "fr": "Regroupement des classes du classifieur en catégories consultables",
+   "es": "Agrupar las clases del clasificador en categorías en las que se puede buscar",
+   "fr": "Regroupement des classes du classifieur en catégories de recherche",
    "de": "Gruppieren der Klassen des Klassifikators in durchsuchbare Kategorien",
    "it": "Raggruppamento delle classi del classificatore in categorie ricercabili",
    "ru": "Группировка классов классификатора в категории для поиска",
-   "ja": "分類器のクラスを検索可能なカテゴリにまとめる",
+   "ja": "分類器のクラスを検索できるカテゴリにまとめる",
    "ko": "분류기의 클래스를 검색 가능한 카테고리로 묶기",
    "zh": "把分类器的类别归入可搜索的分类"
   },
@@ -622,7 +622,7 @@
    "ru": "Распознавание имён в тексте, чтобы их размыть",
    "ja": "テキスト内の名前を認識してぼかす",
    "ko": "텍스트 속 이름을 인식해 블러 처리",
-   "zh": "识别文字中的名字，以便模糊处理"
+   "zh": "识别文字中的姓名，以便模糊处理"
   },
   "The app's typeface": {
    "pt": "A fonte do app",
@@ -632,14 +632,14 @@
    "it": "Il carattere dell’app",
    "ru": "Шрифт приложения",
    "ja": "アプリの書体",
-   "ko": "앱의 서체",
+   "ko": "앱 글꼴",
    "zh": "应用的字体"
   },
   "Documents laid out with Calibri's widths": {
    "pt": "Documentos diagramados com as larguras da Calibri",
    "es": "Documentos maquetados con los anchos de Calibri",
    "fr": "Documents mis en page avec les largeurs de Calibri",
-   "de": "Dokumente mit den Zeichenbreiten von Calibri setzen",
+   "de": "Dokumentlayout mit den Zeichenbreiten von Calibri",
    "it": "Documenti impaginati con le larghezze di Calibri",
    "ru": "Документы с шириной символов Calibri",
    "ja": "Calibri の文字幅で組んだ文書",
@@ -650,7 +650,7 @@
    "pt": "Documentos diagramados com as larguras da Cambria",
    "es": "Documentos maquetados con los anchos de Cambria",
    "fr": "Documents mis en page avec les largeurs de Cambria",
-   "de": "Dokumente mit den Zeichenbreiten von Cambria setzen",
+   "de": "Dokumentlayout mit den Zeichenbreiten von Cambria",
    "it": "Documenti impaginati con le larghezze di Cambria",
    "ru": "Документы с шириной символов Cambria",
    "ja": "Cambria の文字幅で組んだ文書",
@@ -661,7 +661,7 @@
    "pt": "Documentos diagramados com as larguras da Arial, Times New Roman e Courier New",
    "es": "Documentos maquetados con los anchos de Arial, Times New Roman y Courier New",
    "fr": "Documents mis en page avec les largeurs d’Arial, Times New Roman et Courier New",
-   "de": "Dokumente mit den Zeichenbreiten von Arial, Times New Roman und Courier New setzen",
+   "de": "Dokumentlayout mit den Zeichenbreiten von Arial, Times New Roman und Courier New",
    "it": "Documenti impaginati con le larghezze di Arial, Times New Roman e Courier New",
    "ru": "Документы с шириной символов Arial, Times New Roman и Courier New",
    "ja": "Arial、Times New Roman、Courier New の文字幅で組んだ文書",
@@ -705,9 +705,9 @@
    "pt": "versão v0.7, convertida para TFLite com pesos de 8 bits",
    "es": "versión v0.7, convertida a TFLite con pesos de 8 bits",
    "fr": "version v0.7, convertie en TFLite avec des poids 8 bits",
-   "de": "Release v0.7, in TFLite umgewandelt mit 8-Bit-Gewichten",
+   "de": "Release v0.7, mit 8-Bit-Gewichten in TFLite umgewandelt",
    "it": "versione v0.7, convertita in TFLite con pesi a 8 bit",
-   "ru": "выпуск v0.7, преобразован в TFLite с 8-битными весами",
+   "ru": "выпуск v0.7, в формате TFLite с 8-битными весами",
    "ja": "リリース v0.7、8 ビットの重みで TFLite に変換",
    "ko": "릴리스 v0.7, 8비트 가중치로 TFLite 변환",
    "zh": "发布版 v0.7，已转换为 8 位权重的 TFLite"
@@ -729,7 +729,7 @@
    "fr": "512, converti en TFLite float16",
    "de": "512, in TFLite float16 umgewandelt",
    "it": "512, convertito in TFLite float16",
-   "ru": "512, преобразован в TFLite float16",
+   "ru": "512, в формате TFLite float16",
    "ja": "512、TFLite float16 に変換",
    "ko": "512, TFLite float16으로 변환",
    "zh": "512，已转换为 TFLite float16"
@@ -753,8 +753,8 @@
    "it": "varie",
    "ru": "разные",
    "ja": "さまざま",
-   "ko": "다양함",
-   "zh": "多种"
+   "ko": "여러 버전",
+   "zh": "多个版本"
   },
   "Models: non-commercial research use only (code: MIT)": {
    "pt": "Modelos: uso apenas em pesquisa não comercial (código: MIT)",
