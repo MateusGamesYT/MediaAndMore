@@ -367,7 +367,7 @@
   "heading": "I tuoi file restano sul telefono",
   "items": [
    "Foto, video, documenti, registrazioni e chat vengono elaborati direttamente sul telefono. L'app non li carica mai.",
-   "Non serve creare un account, e non ci sono statistiche né tracciamento. Lo sviluppatore non gestisce server e non raccoglie dati su di te.",
+   "Non serve creare un account. Lo sviluppatore non gestisce server, non raccoglie dati su di te e non riceve statistiche, segnalazioni di arresti anomali né dati di tracciamento.",
    "I volti vengono confrontati solo con altri volti delle tue foto.",
    "Va online solo quando serve: per la pubblicità nella versione Google Play, per i modelli IA che scegli di scaricare, per la ricerca web della Chat se la attivi e per raggiungere la tua stampante."
   ],

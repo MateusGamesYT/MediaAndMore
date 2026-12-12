@@ -367,7 +367,7 @@
   "heading": "Vos fichiers restent sur votre téléphone",
   "items": [
    "Les photos, vidéos, documents, enregistrements et discussions sont traités sur le téléphone lui-même. L'app ne les envoie jamais.",
-   "Pas de compte à créer, ni statistiques ni pistage. Le développeur n'a pas de serveurs et ne collecte pas de données sur vous.",
+   "Pas de compte à créer. Le développeur n'a pas de serveurs, ne collecte pas de données sur vous et ne reçoit ni statistiques, ni rapports de plantage, ni données de suivi.",
    "Les visages ne sont comparés qu'avec d'autres visages de vos propres photos.",
    "Elle ne va en ligne que lorsqu'il le faut : pour les publicités de la version Google Play, pour les modèles d'IA que vous choisissez de télécharger, pour la recherche web du Chat si vous l'activez, et pour joindre votre imprimante."
   ],

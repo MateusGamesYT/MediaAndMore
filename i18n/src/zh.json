@@ -60,7 +60,7 @@
   }},
  "credits": {"video": "Global Lives Project 的视频（CC BY 3.0）和 CC BY 2.0 照片。", "denoise": "SIDD 数据集中的一张有噪点的手机照片（MIT 许可）。", "slides": "Apache POI 的示例演示文稿（Apache 2.0）。", "music": "CC BY 3.0 音乐和 CC BY 4.0 朗读。", "people": "CC BY 2.0 人物照片。", "photos": "CC BY 2.0 照片。", "docs": "NASA、USDA 和 EPA 的公有领域文档。", "recordings": "CC BY 3.0 和 CC BY 4.0 录音。", "meta": "为应用制作的测试文件；姓名和地点都是虚构的。", "standin": "测试用的替代数值和文件，并非真实手机的数据。"},
  "join": {"heading": "抢先试用", "text": "Media&More! 上架前会在 Google Play 进行封闭测试。我在找愿意用自己的照片、视频和文件真正使用几周，并告诉我哪里坏了、哪里让人困惑、还缺什么的人。", "button": "报名参加测试", "after": "请用你在 Google Play 上使用的 Google 账号加入群组。测试开始后，{link}即可获取应用。", "afterLink": "在 Google Play 上选择加入测试"},
- "facts": {"heading": "你的文件留在你的手机上", "items": ["照片、视频、文档、录音和聊天都直接在手机上处理。应用从不上传它们。", "无需注册账号，没有统计分析，也没有跟踪。开发者不运营服务器，也不收集你的数据。", "人脸只会和你自己照片中的其他人脸比对。", "只在需要时联网：Google Play 版本中的广告、你选择下载的 AI 模型、你开启后的聊天网页搜索，以及连接打印机。"], "link": "阅读完整的隐私政策"},
+ "facts": {"heading": "你的文件留在你的手机上", "items": ["照片、视频、文档、录音和聊天都直接在手机上处理。应用从不上传它们。", "无需注册账号。开发者不运营服务器，不收集你的数据，也不会收到任何统计分析、崩溃报告或跟踪数据。", "人脸只会和你自己照片中的其他人脸比对。", "只在需要时联网：Google Play 版本中的广告、你选择下载的 AI 模型、你开启后的聊天网页搜索，以及连接打印机。"], "link": "阅读完整的隐私政策"},
  "tools": {"summary": "全部 53 款工具", "stackText": "把工具串联起来，让每个工具处理上一个工具的成果，并保存这个组合以便再次运行。例如：模糊视频中的人脸，缩小视频，转成 GIF，然后再把 GIF 压小。"},
  "footer": {"madeBy": "Media&More! 由 MateusGSM 开发。", "privacy": "隐私政策", "terms": "使用条款", "credits": "图片来源", "contact": "联系", "play": "Google Play：即将推出", "people": "图库截图中的知名人士与 Media&More! 没有任何关系，也不为其背书。他们的照片来自开放许可的测试数据集，只用于展示应用的功能。截图中的所有照片、视频和录音都是真实的，并按自由许可使用，详见{link}。", "peopleLink": "图片来源", "englishOnly": "（英文）"},
  "notFound": {"title": "找不到页面", "heading": "这里什么都没有", "text": "这个页面不存在，或者已经移动。", "home": "返回首页"}

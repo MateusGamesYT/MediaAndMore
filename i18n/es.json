@@ -367,7 +367,7 @@
   "heading": "Tus archivos se quedan en tu teléfono",
   "items": [
    "Las fotos, vídeos, documentos, grabaciones y chats se procesan en el propio teléfono. La app nunca los sube.",
-   "No hay que crear cuenta, ni hay analíticas ni rastreo. El desarrollador no tiene servidores ni recoge datos sobre ti.",
+   "No hay que crear cuenta. El desarrollador no tiene servidores, no recoge datos sobre ti y no recibe analíticas, informes de fallos ni datos de seguimiento.",
    "Las caras solo se comparan con otras caras de tus propias fotos.",
    "Solo se conecta a internet cuando lo necesita: para los anuncios de la versión de Google Play, para los modelos de IA que elijas descargar, para la búsqueda web del Chat si la activas y para llegar a tu impresora."
   ],
