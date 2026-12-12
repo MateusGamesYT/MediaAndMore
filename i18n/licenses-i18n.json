@@ -6,7 +6,7 @@
    "desc": "The open-source libraries, AI models, data and fonts in Media&More! for Android, and their licences.",
    "intro": "Media&More! is built with these open-source libraries, AI models, data and fonts. Here's what each one does in the app, and its licence.",
    "note": "The licence texts are in English, as their authors wrote them.",
-   "libraries": "Libraries (both editions)",
+   "libraries": "Libraries",
    "models": "AI models (Smart Features)",
    "data": "Data",
    "fonts": "Fonts",
@@ -15,7 +15,6 @@
    "bigFile": "This notice is long, so it's in a file of its own: {link}",
    "open": "open it ({size})",
    "footer": "Licences",
-   "play": "Google Play edition only",
    "downloads": "Optional model downloads"
   },
   "pt": {
@@ -23,7 +22,7 @@
    "desc": "As bibliotecas, modelos de IA, dados e fontes de código aberto do Media&More! para Android, e as licenças deles.",
    "intro": "O Media&More! é feito com estas bibliotecas, modelos de IA, dados e fontes de código aberto. Veja o que cada um faz no app e qual é a licença dele.",
    "note": "Os textos das licenças estão em inglês, como os autores os escreveram.",
-   "libraries": "Bibliotecas (nas duas versões)",
+   "libraries": "Bibliotecas",
    "models": "Modelos de IA (Recursos inteligentes)",
    "data": "Dados",
    "fonts": "Fontes",
@@ -32,7 +31,6 @@
    "bigFile": "Este aviso é longo, por isso está num arquivo separado: {link}",
    "open": "abrir ({size})",
    "footer": "Licenças",
-   "play": "Só na versão do Google Play",
    "downloads": "Modelos opcionais para baixar"
   },
   "es": {
@@ -40,7 +38,7 @@
    "desc": "Las bibliotecas, modelos de IA, datos y fuentes de código abierto de Media&More! para Android, y sus licencias.",
    "intro": "Media&More! está hecho con estas bibliotecas, modelos de IA, datos y fuentes de código abierto. Aquí verás qué hace cada uno en la app y cuál es su licencia.",
    "note": "Los textos de las licencias están en inglés, tal como los escribieron sus autores.",
-   "libraries": "Bibliotecas (en las dos versiones)",
+   "libraries": "Bibliotecas",
    "models": "Modelos de IA (Funciones inteligentes)",
    "data": "Datos",
    "fonts": "Fuentes",
@@ -49,7 +47,6 @@
    "bigFile": "Este aviso es largo, así que está en un archivo aparte: {link}",
    "open": "abrirlo ({size})",
    "footer": "Licencias",
-   "play": "Solo en la versión de Google Play",
    "downloads": "Modelos opcionales para descargar"
   },
   "fr": {
@@ -57,7 +54,7 @@
    "desc": "Les bibliothèques, modèles d'IA, données et polices open source de Media&More! pour Android, et leurs licences.",
    "intro": "Media&More! est construite avec ces bibliothèques, modèles d'IA, données et polices open source. Voici ce que fait chacun dans l'app, et sa licence.",
    "note": "Les textes des licences sont en anglais, tels que leurs auteurs les ont écrits.",
-   "libraries": "Bibliothèques (dans les deux versions)",
+   "libraries": "Bibliothèques",
    "models": "Modèles d'IA (Fonctions intelligentes)",
    "data": "Données",
    "fonts": "Polices",
@@ -66,7 +63,6 @@
    "bigFile": "Cet avis est long, il est donc dans un fichier à part : {link}",
    "open": "l'ouvrir ({size})",
    "footer": "Licences",
-   "play": "Uniquement dans la version Google Play",
    "downloads": "Modèles à télécharger en option"
   },
   "de": {
@@ -74,7 +70,7 @@
    "desc": "Die Open-Source-Bibliotheken, KI-Modelle, Daten und Schriften in Media&More! für Android und ihre Lizenzen.",
    "intro": "Media&More! ist mit diesen Open-Source-Bibliotheken, KI-Modellen, Daten und Schriften gebaut. Hier steht, wofür die App sie jeweils nutzt und unter welcher Lizenz sie stehen.",
    "note": "Die Lizenztexte sind auf Englisch, so wie ihre Autoren sie geschrieben haben.",
-   "libraries": "Bibliotheken (in beiden Versionen)",
+   "libraries": "Bibliotheken",
    "models": "KI-Modelle (Smarte Funktionen)",
    "data": "Daten",
    "fonts": "Schriften",
@@ -83,7 +79,6 @@
    "bigFile": "Dieser Hinweis ist lang und steht deshalb in einer eigenen Datei: {link}",
    "open": "öffnen ({size})",
    "footer": "Lizenzen",
-   "play": "Nur in der Google-Play-Version",
    "downloads": "Optionale Modell-Downloads"
   },
   "it": {
@@ -91,7 +86,7 @@
    "desc": "Le librerie, i modelli di IA, i dati e i caratteri open source di Media&More! per Android, e le loro licenze.",
    "intro": "Media&More! è fatto con queste librerie, modelli di IA, dati e caratteri open source. Ecco cosa fa ciascuno nell'app e con quale licenza.",
    "note": "I testi delle licenze sono in inglese, come li hanno scritti i loro autori.",
-   "libraries": "Librerie (in entrambe le versioni)",
+   "libraries": "Librerie",
    "models": "Modelli di IA (Funzioni intelligenti)",
    "data": "Dati",
    "fonts": "Caratteri",
@@ -100,7 +95,6 @@
    "bigFile": "Questo avviso è lungo, quindi è in un file a parte: {link}",
    "open": "aprilo ({size})",
    "footer": "Licenze",
-   "play": "Solo nella versione Google Play",
    "downloads": "Modelli da scaricare a scelta"
   },
   "ru": {
@@ -108,7 +102,7 @@
    "desc": "Открытые библиотеки, модели ИИ, данные и шрифты в Media&More! для Android и их лицензии.",
    "intro": "Media&More! создан с помощью этих открытых библиотек, моделей ИИ, данных и шрифтов. Здесь написано, что каждый из них делает в приложении и под какой он лицензией.",
    "note": "Тексты лицензий приведены на английском, как их написали авторы.",
-   "libraries": "Библиотеки (в обеих версиях)",
+   "libraries": "Библиотеки",
    "models": "Модели ИИ (Умные функции)",
    "data": "Данные",
    "fonts": "Шрифты",
@@ -117,7 +111,6 @@
    "bigFile": "Это уведомление длинное, поэтому оно в отдельном файле: {link}",
    "open": "открыть ({size})",
    "footer": "Лицензии",
-   "play": "Только в версии из Google Play",
    "downloads": "Модели для загрузки по желанию"
   },
   "ja": {
@@ -125,7 +118,7 @@
    "desc": "Android 版 Media&More! で使っているオープンソースのライブラリ、AI モデル、データ、フォントと、そのライセンス。",
    "intro": "Media&More! は、これらのオープンソースのライブラリ、AI モデル、データ、フォントを使って作られています。それぞれがアプリで何をしているか、どのライセンスかをまとめました。",
    "note": "ライセンス本文は、作者が書いたとおり英語で掲載しています。",
-   "libraries": "ライブラリ（両方の版）",
+   "libraries": "ライブラリ",
    "models": "AI モデル（スマート機能）",
    "data": "データ",
    "fonts": "フォント",
@@ -134,7 +127,6 @@
    "bigFile": "この通知は長いため、別のファイルにしています：{link}",
    "open": "開く（{size}）",
    "footer": "ライセンス",
-   "play": "Google Play 版のみ",
    "downloads": "任意でダウンロードするモデル"
   },
   "ko": {
@@ -142,7 +134,7 @@
    "desc": "Android용 Media&More!에 쓰인 오픈소스 라이브러리, AI 모델, 데이터, 글꼴과 그 라이선스.",
    "intro": "Media&More!는 이 오픈소스 라이브러리, AI 모델, 데이터, 글꼴로 만들어졌어요. 각각이 앱에서 하는 일과 라이선스를 정리했어요.",
    "note": "라이선스 본문은 작성자가 쓴 그대로 영어로 실었어요.",
-   "libraries": "라이브러리(두 버전 모두)",
+   "libraries": "라이브러리",
    "models": "AI 모델(스마트 기능)",
    "data": "데이터",
    "fonts": "글꼴",
@@ -151,7 +143,6 @@
    "bigFile": "이 고지문은 길어서 별도 파일로 두었어요: {link}",
    "open": "열기 ({size})",
    "footer": "라이선스",
-   "play": "Google Play 버전에만",
    "downloads": "선택해서 내려받는 모델"
   },
   "zh": {
@@ -159,7 +150,7 @@
    "desc": "Android 版 Media&More! 使用的开源库、AI 模型、数据和字体，以及它们的许可。",
    "intro": "Media&More! 使用以下开源库、AI 模型、数据和字体构建。这里列出了每一项在应用中的用途和它的许可。",
    "note": "许可文本按作者原文以英文显示。",
-   "libraries": "库（两个版本都有）",
+   "libraries": "软件库",
    "models": "AI 模型（智能功能）",
    "data": "数据",
    "fonts": "字体",
@@ -168,7 +159,6 @@
    "bigFile": "此声明较长，因此放在单独的文件中：{link}",
    "open": "打开（{size}）",
    "footer": "开源许可",
-   "play": "仅限 Google Play 版本",
    "downloads": "可选下载的模型"
   }
  },

@@ -50,8 +50,9 @@ translations in `i18n/docs/` too (or ask Claude to), then run `build.py`. The ph
 The app's Licenses row opens `/licenses` (`/pt/licenses`, `/ja/licenses` and so on in the other languages).
 The page is made by `python3 i18n/build.py` from three places, so updating it never means editing HTML:
 
-- `i18n/licenses.json`: the list, the same as `docs/THIRD_PARTY.md` in the app repo and grouped as there:
-  libraries in both editions (`libraries`), the Google Play edition only (`play`), AI models that come as
+- `i18n/licenses.json`: the list, the same as `docs/THIRD_PARTY.md` in the app repo and grouped as there,
+  except that the app list's "both editions" and "Play edition only" libraries are one group here
+  (`libraries`): the APK is private, so the Play release is the only public one. Then AI models that come as
   Smart Features (`models`), optional model downloads (`downloads`), data and fonts. Each entry has the
   `name`, `version` (left out where the app list has none), `what` (what it does in the app) and `licence`
   word for word as the app list has them, the project's own `links`, and the `texts` to show in full.

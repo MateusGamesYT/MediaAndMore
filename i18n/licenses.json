@@ -1,5 +1,5 @@
 {
- "_how": "The list on /licenses, the same as docs/THIRD_PARTY.md in the app repo, grouped as there: libraries in both editions, the Google Play edition only, AI models (Smart Features), optional model downloads, data and fonts. Each entry: name, version (left out where the app lists none), what (what it does in the app, as the app list says it), licence, links (the project pages) and texts (licence files in /license-texts/, without .txt). Translations of what, names, versions and licences are in licenses-i18n.json under tr; build.py makes the pages.",
+ "_how": "The list on /licenses, the same as docs/THIRD_PARTY.md in the app repo, grouped as there: libraries (the app's list splits these into both editions and Play edition only; the site shows them as one group, since only the Play release is public), AI models (Smart Features), optional model downloads, data and fonts. Each entry: name, version (left out where the app lists none), what (what it does in the app, as the app list says it), licence, links (the project pages) and texts (licence files in /license-texts/, without .txt). Translations of what, names, versions and licences are in licenses-i18n.json under tr; build.py makes the pages.",
  "groups": [
   {
    "id": "libraries",
@@ -212,12 +212,7 @@
      "texts": [
       "SLF4J-MIT"
      ]
-    }
-   ]
-  },
-  {
-   "id": "play",
-   "entries": [
+    },
     {
      "name": "Google Mobile Ads SDK (play-services-ads)",
      "version": "25.5.0",
