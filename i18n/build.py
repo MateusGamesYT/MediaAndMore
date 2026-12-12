@@ -23,7 +23,7 @@ PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
 # opt-in page (join.after, join.afterLink).
 # Set to True once Google approves the test, then run this script again.
 TEST_OPEN = True
-CSS = '/assets/style.css?v=10'
+CSS = '/assets/style.css?v=11'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
 # Cloudflare Web Analytics: counts visits, pages and countries without cookies. Also in privacy.html,
 # terms.html and credits.html.
@@ -548,15 +548,15 @@ def licenses_page(code):
     for g in LICENSES['groups']:
         items = []
         for x in g['entries']:
-            play = f'\n  <p class="lic-play">{e(w["playOnly"])}</p>' if x.get('playOnly') else ''
+            ver = f' <span class="ver">{e(tr(x["version"]))}</span>' if x.get('version') else ''
             links = ''.join(f'<li><a href="{e(url)}" rel="noopener">{e(re.sub(r"^https?://(www\.)?", "", url).rstrip("/"))}</a></li>'
                             for url in x.get('links', []))
             links = f'\n  <ul class="lic-links">{links}</ul>' if links else ''
             texts = '\n  '.join(text_block(n) for n in x.get('texts', []))
             items.append(f"""<li class="lic">
-  <h3>{e(tr(x['name']))}</h3>
+  <h3>{e(tr(x['name']))}{ver}</h3>
   <p class="lic-name">{e(tr(x['licence']))}</p>
-  <p class="lic-what">{fr(e(tr(x['what'])))}</p>{play}{links}
+  <p class="lic-what">{fr(e(tr(x['what'])))}</p>{links}
   {texts}
 </li>""")
         groups.append(f'<section class="lic-group" id="{g["id"]}">\n<h2>{e(w[g["id"]])} <span class="count">{len(items)}</span></h2>\n'

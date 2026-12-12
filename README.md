@@ -47,21 +47,26 @@ translations in `i18n/docs/` too (or ask Claude to), then run `build.py`. The ph
 
 ## Open-source licences (/licenses)
 
-The app's Licenses screen links to `/licenses` (`/pt/licenses`, `/ja/licenses` and so on in the other languages).
+The app's Licenses row opens `/licenses` (`/pt/licenses`, `/ja/licenses` and so on in the other languages).
 The page is made by `python3 i18n/build.py` from three places, so updating it never means editing HTML:
 
-- `i18n/licenses.json`: the list, grouped into libraries, AI models, data and fonts. Each entry has the
-  `name`, `licence` and `what` (what it does in the app) word for word as the app shows them, the project's
-  own `links`, the `texts` to show in full, and `"playOnly": true` for what only the Google Play version has.
-- `license-texts/*.txt`: the full licence texts, copied from the app (`app/src/main/assets/licenses/`) and
-  served as plain files too. `Apache-2.0.txt` is the standard Apache text, for entries the app ships no file of
-  their own for. A text of 100,000 characters or more (LiteRT-LM's notice) is linked as a file instead of shown.
-- `i18n/licenses-i18n.json`: the page's own words in the 10 languages (`ui`), and translations of entries'
-  `what` (and a translated `name` or `licence`) taken from the app's translations (`tr`). A missing
-  translation shows in English. The licence texts stay in English.
+- `i18n/licenses.json`: the list, the same as `docs/THIRD_PARTY.md` in the app repo and grouped as there:
+  libraries in both editions (`libraries`), the Google Play edition only (`play`), AI models that come as
+  Smart Features (`models`), optional model downloads (`downloads`), data and fonts. Each entry has the
+  `name`, `version` (left out where the app list has none), `what` (what it does in the app) and `licence`
+  word for word as the app list has them, the project's own `links`, and the `texts` to show in full.
+- `license-texts/*.txt`: the full licence texts, served as plain files too. Most are copied from the app
+  (`app/src/main/assets/licenses/`); the rest come from each project's own repository or page (Commons
+  NOTICE files, XZ for Java, junrar, SLF4J, kotlinx.coroutines, the Android SDK License). `Apache-2.0.txt`
+  is the standard Apache text, for entries with no file of their own. A text of 100,000 characters or more
+  (LiteRT-LM's notice) is linked as a file instead of shown. Google's terms for the ads SDK and the consent
+  form are linked to Google's own pages instead of copied.
+- `i18n/licenses-i18n.json`: the page's own words in the 10 languages (`ui`, with a heading for each group
+  id), and translations of entries' `what`, and of names, versions and licences that have words to
+  translate (`tr`). A missing translation shows in English. The licence texts stay in English.
 
 To add or change a component: edit its entry in `licenses.json`, drop its licence file into `license-texts/`,
-add its translations to `tr` if you have them, run the build and push. Keep it the same as the app's screen.
+add its translations to `tr`, run the build and push. Keep it the same as the app's `docs/THIRD_PARTY.md`.
 
 ## Still to fill in
 
