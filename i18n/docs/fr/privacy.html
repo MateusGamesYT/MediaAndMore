@@ -33,11 +33,18 @@ vous choisissez :</p>
   <li>Vos conversations avec l'assistant d'IA qui fonctionne sur l'appareil (Chat), vos enregistrements, les
       échantillons de voix pour la voix réaliste, vos projets, recettes et réglages.</li>
   <li>Les relevés de batterie et d'utilisation des applications, pour Téléphone › Batterie, Utilisation de la batterie
-      par appli, Utilisation des apps, la notification d'état et les réponses du Chat sur votre batterie : les mesures
+      par appli, Utilisation des apps, la notification d'état et les réponses du Chat sur votre batterie et votre temps d'écran : les mesures
       de la batterie (niveau, charge en cours, température, tension, courant et la charge comptée en entrée et en
       sortie), conservées 35 jours ; la charge consommée par chaque application et l'utilisation de cette application
       elle-même, conservées 8 jours ; et les applications qui étaient à l'écran ou actives en arrière-plan, et à quel
       moment, lues dans les données d'utilisation d'Android.</li>
+  <li>Le temps d'écran, pour Téléphone › Temps d'écran, ses widgets et le Chat : la durée pendant laquelle chaque
+      application est restée à l'écran et le nombre de fois où le téléphone a été déverrouillé, aujourd'hui et les
+      6 jours précédents, lus dans les données d'utilisation d'Android au moment où vous les consultez. L'application
+      ne garde aucune copie de ces données. Elle enregistre seulement votre limite quotidienne, la fréquence des rappels
+      une fois cette limite dépassée et les applications que vous avez exclues du décompte.</li>
+  <li>Vos widgets de l'écran d'accueil : ceux que vous concevez (leurs modules, leur taille et leur apparence) et quel
+      widget affiche chacun d'eux.</li>
   <li>La fonction Connexion Wi-Fi, si vous l'utilisez : pour chaque réseau que vous enregistrez, l'adresse de sa page
       de connexion, les étapes que vous y avez suivies, les informations que vous avez saisies (par exemple un numéro
       de chambre, un code d'accès, ou un nom d'utilisateur et un mot de passe) et ce que l'application utilise pour
@@ -47,8 +54,8 @@ vous choisissez :</p>
 <p>Le développeur ne peut rien voir de tout cela. Si la sauvegarde de votre téléphone est activée (par exemple la
 sauvegarde Google ou Samsung), Android peut inclure les réglages et les données de l'application dans cette
 sauvegarde, sur votre compte Google ou Samsung et selon leurs politiques de confidentialité. Les informations de la
-fonction Connexion Wi-Fi et les relevés de batterie et d'utilisation des applications ne sont jamais inclus dans cette
-sauvegarde.</p>
+fonction Connexion Wi-Fi, les relevés de batterie et d'utilisation des applications, vos réglages de temps d'écran et
+vos widgets ne sont jamais inclus dans cette sauvegarde.</p>
 
 <h2>3. Quand l'application utilise internet</h2>
 <div class="table"><table>
@@ -129,11 +136,13 @@ n'importe laquelle dans les paramètres d'Android ; seule la fonction qui en a b
       voix).</td></tr>
   <tr><td>Accès aux données d'utilisation ; liste des applications installées ; suppression d'applications</td>
       <td>L'onglet Téléphone : montrer quelles applications prennent de la place ou ne servent pas, et désinstaller
-          celles que vous choisissez (Android vous demande de confirmer chacune) ; choisir une application dont vous voulez ouvrir le dossier propre ; et Téléphone › Utilisation des apps et Utilisation de la batterie par appli, qui lisent dans les données d'utilisation d'Android les applications qui étaient à l'écran ou actives en arrière-plan, et à quel moment. L'application demande votre accord avant de lire la liste des applications installées pour la première fois, cette liste ne quitte jamais votre téléphone, et vous pouvez retirer votre accord dans Réglages › À propos › Lire la liste des apps.</td></tr>
+          celles que vous choisissez (Android vous demande de confirmer chacune) ; choisir une application dont vous voulez ouvrir le dossier propre ; et Téléphone › Utilisation des apps, Utilisation de la batterie par appli et Temps d'écran, qui lisent dans les données d'utilisation d'Android les applications qui étaient à l'écran ou actives en arrière-plan, et à quel moment, ainsi que le nombre de fois où le téléphone a été déverrouillé. L'application demande votre accord avant de lire la liste des applications installées pour la première fois, cette liste ne quitte jamais votre téléphone, et vous pouvez retirer votre accord dans Réglages › À propos › Lire la liste des apps.</td></tr>
   <tr><td>Notifications ; exécution en arrière-plan</td>
       <td>Afficher la progression et terminer les tâches longues (exports, téléchargements, indexation) quand vous
           quittez l'application ; les avis de la fonction Connexion Wi-Fi, qui indiquent si elle a effectué la connexion ou
-          si elle a besoin de vous ; et, seulement si vous l'activez dans Réglages › Notification d'état, une notification
+          si elle a besoin de vous ; les rappels de temps d'écran, seulement tant que vous avez fixé une limite
+          quotidienne (l'application vérifie de temps à autre le temps passé, et de nouveau après le redémarrage du
+          téléphone) ; et, seulement si vous l'activez dans Réglages › Notification d'état, une notification
           avec les mesures de la batterie, la vitesse du processeur et la mémoire utilisée. Elle continue de mesurer la
           batterie écran éteint, sans réveiller le téléphone, et se relance quand le téléphone redémarre. Ses mesures
           restent dans le stockage de l'application, sur votre téléphone.</td></tr>
@@ -143,6 +152,10 @@ n'importe laquelle dans les paramètres d'Android ; seule la fonction qui en a b
           de la prévenir quand le téléphone rejoint un réseau Wi-Fi doté d'une page de connexion, et Android peut
           proposer l'application parmi ses choix pour « Se connecter au réseau ». L'application n'utilise ni les
           services d'accessibilité ni votre position.</td></tr>
+  <tr><td>Widgets de l'écran d'accueil</td>
+      <td>Afficher sur votre écran d'accueil ce que vous mettez dans un widget, comme la batterie, le temps d'écran,
+          vos applications les plus utilisées ou vos photos. Toute personne qui peut voir votre écran peut l'y voir.
+          Les widgets sont dessinés sur le téléphone, et rien n'est envoyé.</td></tr>
   <tr><td>Shizuku (facultatif)</td>
       <td>Ouvrir les dossiers propres aux applications dans Android/data, seulement si vous installez et autorisez
           l'application Shizuku.</td></tr>

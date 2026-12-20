@@ -76,10 +76,16 @@ It covers the app only; the Media&amp;More! website has its own privacy policy.<
   <li>Your conversations with the on-device AI assistant (Chat), your recordings, voice samples for the
       realistic voice, projects, recipes and settings.</li>
   <li>Battery and app-use records, for Phone › Battery, App battery use, App usage, the status notification
-      and the Chat's answers about your battery: the battery's readings (level, charging, temperature, voltage,
+      and the Chat's answers about your battery and screen time: the battery's readings (level, charging, temperature, voltage,
       current and the charge counted in and out), kept for 35 days; the charge each app drew and this app's own
       use, kept for 8 days; and which apps were on the screen or working in the background, and when, read from
       Android's usage records.</li>
+  <li>Screen time, for Phone › Screen time, its widgets and the Chat: how long each app was on the screen and
+      how often the phone was unlocked, today and in the 6 days before, read from Android's usage records when
+      you look. The app keeps no copy of these records. It saves only your daily limit, how often to remind you
+      once you pass it, and the apps you left out of the count.</li>
+  <li>Your home screen widgets: the ones you design (their modules, size and look) and which widget shows which
+      design.</li>
   <li>Wi-Fi sign-in, if you use it: for each network you save, the address of its sign-in page, the steps you
       took on it, the details you typed (for example a room number, an access code, or a user name and
       password), and what the app uses to recognise the network (its gateway address and, where Android gives
@@ -87,8 +93,8 @@ It covers the app only; the Media&amp;More! website has its own privacy policy.<
 </ul>
 <p>The developer cannot see any of this. If your phone's own backup is turned on (for example Google or
 Samsung backup), Android may include the app's settings and data in that backup, under your Google or
-Samsung account and their privacy policies. Wi-Fi sign-in details and the battery and app-use records are
-never included in that backup.</p>
+Samsung account and their privacy policies. Wi-Fi sign-in details, the battery and app-use records, your
+screen time settings and your widgets are never included in that backup.</p>
 
 <h2>3. When the app uses the internet</h2>
 <div class="table"><table>
@@ -160,13 +166,15 @@ Android's settings; only the feature that needs it stops working.</p>
   <tr><td>Usage access; list of installed apps; delete apps</td>
       <td>The Phone tab: showing which apps take space or are not used, and uninstalling the ones you choose
           (Android asks you to confirm each one); choosing an app whose own folder you want to open; and Phone ›
-          App usage and App battery use, which read from Android's usage records which apps were on the screen or
-          working in the background, and when. The app
+          App usage, App battery use and Screen time, which read from Android's usage records which apps were on
+          the screen or working in the background, and when, and how often the phone was unlocked. The app
           asks before it first reads the list of installed apps, the list never leaves your phone, and you can
           withdraw your agreement in Settings › About › Read the list of apps.</td></tr>
   <tr><td>Notifications; running in the background</td>
       <td>Showing progress and finishing long jobs (exports, downloads, indexing) when you leave the app;
-          Wi-Fi sign-in's notices, which say whether it signed you in or needs you; and, only if you turn it on in
+          Wi-Fi sign-in's notices, which say whether it signed you in or needs you; screen time reminders, only
+          while you have a daily limit set (the app checks the time used now and then, and again after the phone
+          restarts); and, only if you turn it on in
           Settings › Status notification, a notification with the battery's readings, the processor's speed and
           the memory in use. It keeps measuring the battery with the screen off, without waking the phone, and
           starts again when the phone restarts. Its readings stay in the app's own storage on your phone.</td></tr>
@@ -175,6 +183,10 @@ Android's settings; only the feature that needs it stops working.</p>
           and the ads. For Wi-Fi sign-in the app asks Android to tell it when the phone joins a Wi-Fi network with
           a sign-in page, and Android may list the app among its "Sign in to network" choices. The app does not use
           Accessibility services or your location.</td></tr>
+  <tr><td>Home screen widgets</td>
+      <td>Showing what you put in a widget, such as the battery, screen time, your most used apps or your
+          photos, on your home screen. Anyone who can see your screen can see it there. Widgets are drawn on the
+          phone, and nothing is sent.</td></tr>
   <tr><td>Shizuku (optional)</td>
       <td>Opening apps' own folders in Android/data, only if you install and allow the Shizuku app.</td></tr>
 </table></div>

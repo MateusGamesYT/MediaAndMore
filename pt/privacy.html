@@ -91,10 +91,16 @@ Ela cobre só o app; o site do Media&amp;More! tem a sua própria política de p
   <li>Suas conversas com o assistente de IA que roda no aparelho (Chat), suas gravações, as amostras de voz para a
       voz realista, projetos, receitas e configurações.</li>
   <li>Registros de bateria e de uso dos apps, para Celular › Bateria, Uso da bateria por app, Uso dos apps, a
-      notificação de status e as respostas do Chat sobre a sua bateria: as leituras da bateria (nível, carregamento,
+      notificação de status e as respostas do Chat sobre a sua bateria e o seu tempo de tela: as leituras da bateria (nível, carregamento,
       temperatura, tensão, corrente e a carga contabilizada na entrada e na saída), guardadas por 35 dias; a carga que
       cada app consumiu e o uso do próprio app, guardados por 8 dias; e quais apps estavam na tela ou funcionando em
       segundo plano, e quando, lidos dos registros de uso do Android.</li>
+  <li>Tempo de tela, para Celular › Tempo de tela, os widgets dele e o Chat: por quanto tempo cada app ficou na tela
+      e quantas vezes o celular foi desbloqueado, hoje e nos 6 dias anteriores, lidos dos registros de uso do Android
+      quando você os consulta. O app não guarda nenhuma cópia desses registros. Ele salva só o seu limite diário, com
+      que frequência lembrar você depois que você passar dele e os apps que você deixou de fora da contagem.</li>
+  <li>Seus widgets da tela inicial: os que você cria (os módulos, o tamanho e a aparência deles) e qual widget mostra
+      cada um deles.</li>
   <li>Login no Wi-Fi, se você usá-lo: para cada rede que você salvar, o endereço da página de entrada dela, os passos
       que você seguiu nela, os dados que você digitou (por exemplo, um número de quarto, um código de acesso, ou um
       nome de usuário e uma senha) e o que o app usa para reconhecer a rede (o endereço do gateway dela e, quando o
@@ -103,8 +109,8 @@ Ela cobre só o app; o site do Media&amp;More! tem a sua própria política de p
 </ul>
 <p>O desenvolvedor não tem acesso a nada disso. Se o backup do seu celular estiver ativado (por exemplo, o backup do
 Google ou da Samsung), o Android pode incluir as configurações e os dados do app nesse backup, na sua conta Google
-ou Samsung e sob as políticas de privacidade delas. Os dados do login no Wi-Fi e os registros de bateria e de uso dos
-apps nunca são incluídos nesse backup.</p>
+ou Samsung e sob as políticas de privacidade delas. Os dados do login no Wi-Fi, os registros de bateria e de uso dos
+apps, as suas configurações de tempo de tela e os seus widgets nunca são incluídos nesse backup.</p>
 
 <h2>3. Quando o app usa a internet</h2>
 <div class="table"><table>
@@ -179,12 +185,14 @@ configurações do Android; só o recurso que precisa dela deixa de funcionar.</
   <tr><td>Acesso ao uso; lista de apps instalados; excluir apps</td>
       <td>A aba Celular: mostrar quais apps ocupam espaço ou não são usados, e desinstalar os que você escolher (o
           Android pede que você confirme cada um); escolher um app cuja pasta própria você quer abrir; e Celular › Uso
-          dos apps e Uso da bateria por app, que leem dos registros de uso do Android quais apps estavam na tela ou
-          funcionando em segundo plano, e quando. O app pergunta antes de ler a lista de apps instalados pela primeira vez, a lista nunca sai do seu celular, e você pode retirar sua permissão em Configurações › Sobre › Ler a lista de apps.</td></tr>
+          dos apps, Uso da bateria por app e Tempo de tela, que leem dos registros de uso do Android quais apps estavam
+          na tela ou funcionando em segundo plano, e quando, e quantas vezes o celular foi desbloqueado. O app pergunta antes de ler a lista de apps instalados pela primeira vez, a lista nunca sai do seu celular, e você pode retirar sua permissão em Configurações › Sobre › Ler a lista de apps.</td></tr>
   <tr><td>Notificações; execução em segundo plano</td>
       <td>Mostrar o progresso e terminar tarefas longas (exportações, downloads, indexação) quando você sai do
-          app; os avisos do login no Wi-Fi, que dizem se ele fez o seu login ou se precisa de você; e, só se você a
-          ativar em Configurações › Notificação de status, uma notificação com as leituras da bateria, a velocidade do
+          app; os avisos do login no Wi-Fi, que dizem se ele fez o seu login ou se precisa de você; os lembretes de
+          tempo de tela, só enquanto você tiver um limite diário definido (o app verifica o tempo usado de vez em
+          quando, e de novo depois que o celular reinicia); e, só se você a ativar em Configurações › Notificação de
+          status, uma notificação com as leituras da bateria, a velocidade do
           processador e a memória em uso. Ela continua medindo a bateria com a tela desligada, sem despertar o celular,
           e volta a funcionar quando o celular reinicia. As leituras dela ficam no armazenamento do próprio app, no seu
           celular.</td></tr>
@@ -193,6 +201,10 @@ configurações do Android; só o recurso que precisa dela deixa de funcionar.</
           os anúncios. Para o login no Wi-Fi, o app pede ao Android que o avise quando o celular se conectar a uma rede
           Wi-Fi com página de entrada, e o Android pode listar o app entre as opções de "Fazer login na rede". O app não
           usa os serviços de acessibilidade nem a sua localização.</td></tr>
+  <tr><td>Widgets da tela inicial</td>
+      <td>Mostrar na sua tela inicial o que você colocar num widget, como a bateria, o tempo de tela, os apps mais
+          usados ou as suas fotos. Qualquer pessoa que consiga ver a sua tela pode ver isso ali. Os widgets são
+          desenhados no celular, e nada é enviado.</td></tr>
   <tr><td>Shizuku (opcional)</td>
       <td>Abrir as pastas dos próprios apps em Android/data, só se você instalar e autorizar o app Shizuku.</td></tr>
 </table></div>
