@@ -7,7 +7,9 @@ one Python script (see "Languages" below):
   Pick a tab and a screen to look around. `pt/`, `es/`, `fr/`, `de/`, `it/`, `ru/`, `ja/`, `ko/` and `zh/`
   hold the same page in the app's other languages.
 - `assets/video/`: the app's trailer, as MP4 and WebM.
-- `privacy.html`: the privacy policy (the developer's own text, unchanged, only restyled).
+- `privacy.html`: the app's privacy policy (Google Play and the app link to `/privacy`).
+- `website-privacy.html`: the website's own privacy policy (visit counts, the "Notify me" button). The app
+  never links to it.
 - `credits.html`: where every photo, video and recording in the screenshots comes from, and its licence.
 - `terms.html` and `app-ads.txt`.
 - `404.html` (one per language), Cloudflare's `_headers` and `wrangler.jsonc`.
@@ -33,7 +35,7 @@ The words live in `i18n/`:
   `{Tool name}` and filled from the app's own translations.
 - `make_lang.py`: `python3 i18n/make_lang.py pt <app>/app/src/main/assets/i18n/pt.txt` merges `src/pt.json`
   with the app's Portuguese catalogue into `i18n/pt.json`.
-- `docs/<code>/privacy.html` and `docs/<code>/terms.html`: the translated policy and terms (the article only,
+- `docs/<code>/privacy.html`, `docs/<code>/website-privacy.html` and `docs/<code>/terms.html`: the translated policies and terms (the article only,
   from its heading), and `docs/meta.json`: each language's page description and the note at the top.
 - `build.py`: `python3 i18n/build.py` writes every language's `index.html`, `404.html`, `privacy.html` and
   `terms.html` (for example `/pt/privacy.html`).
@@ -87,8 +89,7 @@ Notifications are switched on. The OneSignal app is "Media&More!", its Site URL 
 (Settings › Push & In-App › Web) too, or the button stops working. People who subscribed on the old address
 would need to subscribe again.
 
-Still to do: add a short section to the privacy policy saying what the button keeps (a suggested wording is
-below).
+What the button keeps is in the website's privacy policy (`website-privacy.html`, section 4).
 
 Browsers keep files under `assets/` for up to a week (see `_headers`). So whenever you change a `.js` or
 `.css` file, raise the `?v=` number where the pages load it (for example `assets/notify.js?v=2` to `?v=3`),

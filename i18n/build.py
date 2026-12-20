@@ -4,8 +4,9 @@
     python3 i18n/build.py
 
 Reads i18n/site.json (what is the same in every language) and i18n/<code>.json (the words), and
-writes index.html and 404.html for English, and <code>/index.html, <code>/404.html, <code>/privacy.html and
-<code>/terms.html for the others (from i18n/docs/). The English privacy.html and terms.html are hand-written.
+writes index.html and 404.html for English, and <code>/index.html, <code>/404.html, <code>/privacy.html,
+<code>/website-privacy.html and <code>/terms.html for the others (from i18n/docs/). The English privacy.html,
+website-privacy.html and terms.html are hand-written.
 Edit the JSON files, not the generated pages. See README.md, "Languages".
 """
 import html
@@ -32,7 +33,8 @@ BEACON = ('<script defer src="https://static.cloudflareinsights.com/beacon.min.j
 
 site = json.load(open(os.path.join(HERE, 'site.json'), encoding='utf-8'))
 LANGS = site['languages']  # [code, html lang, name, folder]
-DOCS = ('privacy', 'terms')
+# privacy: the app's policy (Google Play and the app link to /privacy); website-privacy: the website's own.
+DOCS = ('privacy', 'website-privacy', 'terms')
 # The translated policies: i18n/docs/<code>/<doc>.html (the article, from its h1) and i18n/docs/meta.json.
 DOC_META = json.load(open(os.path.join(HERE, 'docs', 'meta.json'), encoding='utf-8'))
 # The open-source licences page (/licenses): the list in i18n/licenses.json, its words in i18n/licenses-i18n.json,
@@ -244,6 +246,7 @@ def footer(t, code):
       <a href="{privacy}">{e(fo['privacy'])}</a>
       <a href="{doc_url(folder, 'licenses')}">{e(LIC_I18N['ui'][code]['footer'])}</a>
       <a href="{terms}">{e(fo['terms'])}</a>
+      <a href="{doc_url(folder, 'website-privacy')}">{e(fo['sitePrivacy'])}</a>
       <a href="/credits.html">{e(fo['credits'])}</a>{en_only}
       <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">{e(fo['contact'])}</a>
       <span>{e(fo['play'])}</span>
@@ -352,7 +355,7 @@ def page(code):
         {hero_test}
         <button class="btn ghost" id="notify-btn" type="button">{icon('bell')}<span>{e(n['button'])}</span></button>
       </div>
-      <p class="note" id="notify-msg" role="status">{e(n['note'])} <a href="{privacy}">{e(n['policy'])}</a></p>
+      <p class="note" id="notify-msg" role="status">{e(n['note'])} <a href="{doc_url(folder, 'website-privacy')}">{e(t["footer"]["sitePrivacy"])}</a></p>
       {hero_next}
     </div>
     <p class="small">{e(h['small'])}</p>
@@ -463,6 +466,7 @@ def doc_page(code, doc):
     alts = '\n'.join(f'<link rel="alternate" hreflang="{h}" href="{SITE_URL}{doc_url(f, doc)}">' for c, h, n, f in LANGS)
     alts += f'\n<link rel="alternate" hreflang="x-default" href="{SITE_URL}{english}">'
     other = 'terms' if doc == 'privacy' else 'privacy'
+    site_link = '' if doc == 'website-privacy' else f'\n      <a href="{doc_url(folder, "website-privacy")}">{e(fo["sitePrivacy"])}</a>'
     en_only = f' <span class="en-only">{e(fo["englishOnly"])}</span>'
     return f'''<!doctype html>
 <html lang="{hl}">
@@ -497,7 +501,7 @@ def doc_page(code, doc):
     <p class="row">
       <span>{e(fo['madeBy'])}</span>
       <a href="{home_url(folder)}">{e(meta['home'])}</a>
-      <a href="{doc_url(folder, other)}">{e(fo[other])}</a>
+      <a href="{doc_url(folder, other)}">{e(fo[other])}</a>{site_link}
       <a href="{doc_url(folder, 'licenses')}">{e(LIC_I18N['ui'][code]['footer'])}</a>
       <a href="/credits.html">{e(fo['credits'])}</a>{en_only}
       <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">{e(fo['contact'])}</a>
@@ -606,6 +610,7 @@ def licenses_page(code):
       <a href="{home_url(folder)}">{e(home)}</a>
       <a href="{doc_url(folder, 'privacy')}">{e(fo['privacy'])}</a>
       <a href="{doc_url(folder, 'terms')}">{e(fo['terms'])}</a>
+      <a href="{doc_url(folder, 'website-privacy')}">{e(fo['sitePrivacy'])}</a>
       <a href="/credits.html">{e(fo['credits'])}</a>{en_only}
       <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">{e(fo['contact'])}</a>
     </p>

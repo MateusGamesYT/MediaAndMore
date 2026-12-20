@@ -377,7 +377,7 @@
    "Photos, videos, documents, recordings and chats are worked on right on the phone. The app never uploads them.",
    "There's no account to make. The developer doesn't run servers, collect data about you, or receive analytics, crash reports or tracking data.",
    "Faces are only ever compared with other faces in your own photos.",
-   "It goes online only when it has to: for the ads in the Google Play version, for AI models you choose to download, for the Chat's web search if you turn it on, and to reach your printer."
+   "It goes online only when it has to: for the ads in the Google Play version, for AI models you choose to download, for the Chat's web search and Wi-Fi sign-in if you turn them on, and to reach your printer."
   ],
   "link": "Read the full privacy policy"
  },
@@ -638,7 +638,8 @@
   "play": "Google Play: coming soon",
   "people": "The well-known people in the gallery screenshots have no connection to Media&More! and don't endorse it. Their photos come from openly licensed test sets and are only there to show what the app can do. All the photos, videos and recordings in the screenshots are real and used under free licences, listed in the {link}.",
   "peopleLink": "photo credits",
-  "englishOnly": "(in English)"
+  "englishOnly": "(in English)",
+  "sitePrivacy": "Website privacy"
  },
  "notFound": {
   "title": "Page not found",

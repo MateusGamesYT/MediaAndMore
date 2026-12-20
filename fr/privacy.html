@@ -59,14 +59,15 @@
 <main id="main" class="doc">
 <article>
 <h1>Politique de confidentialité de Media&amp;More!</h1>
-<p class="meta">Dernière mise à jour : décembre 2026 · Application : Media&amp;More! pour Android (Google Play) · Développeur : MateusGSM</p>
+<p class="meta">Dernière mise à jour : 20 décembre 2026 · Application : Media&amp;More! pour Android (Google Play) · Développeur : MateusGSM</p>
 <p class="notice">Ceci est une traduction automatique relue de la version anglaise. En cas de différence entre les deux, c&#x27;est la version anglaise qui fait foi. <a href="/privacy.html" hreflang="en" lang="en">Lire en anglais</a></p>
 
 <p>Media&amp;More! est une boîte à outils pour les photos, les vidéos, l'audio, les documents et les fichiers. Elle a
 été conçue pour faire son travail <strong>sur votre téléphone</strong> : vos photos, vidéos, documents,
 enregistrements et conversations sont traités sur l'appareil et ne sont envoyés ni au développeur ni à qui que ce
 soit d'autre. Cette politique explique les rares cas où l'application utilise internet, ce que collecte la publicité
-de la version Google Play et les choix dont vous disposez.</p>
+de la version Google Play et les choix dont vous disposez.
+Elle ne couvre que l'application ; le site web de Media&amp;More! a sa propre politique de confidentialité.</p>
 
 <h2>1. Résumé</h2>
 <ul>
@@ -75,8 +76,9 @@ de la version Google Play et les choix dont vous disposez.</p>
   <li>La version Google Play affiche des <strong>annonces de Google (AdMob)</strong>. Google collecte certaines
       données de l'appareil pour afficher et mesurer les annonces, comme décrit à la section 4.</li>
   <li>L'application ne se connecte à internet que pour : ces annonces ; le téléchargement unique de modèles d'IA que
-      vous choisissez ; la recherche web du Chat, si vous l'activez ; et l'impression sur des imprimantes de votre
-      propre réseau.</li>
+      vous choisissez ; la recherche web du Chat, si vous l'activez ; la fonction Connexion Wi-Fi, si vous l'activez,
+      qui vous connecte à la page de connexion d'un Wi-Fi d'hôtel, de café ou de campus que vous avez enregistré ; et
+      l'impression sur des imprimantes de votre propre réseau.</li>
 </ul>
 
 <h2>2. Ce qui reste sur votre téléphone</h2>
@@ -87,13 +89,27 @@ vous choisissez :</p>
       que les outils enregistrent (dans les dossiers « Media&amp;More » de votre téléphone).</li>
   <li>L'index de la Galerie : ce qui figure sur vos photos et vidéos, le texte qu'on y trouve et les groupes de
       visages qui semblent appartenir à la même personne. Les visages ne sont comparés qu'à d'autres visages de vos
-      propres photos, jamais à une base de données externe, et les résultats ne quittent jamais le téléphone.</li>
+      propres photos, jamais à une base de données externe, et les résultats ne quittent jamais le téléphone. Les
+      albums automatiques que vous configurez, et leurs règles, sont créés à partir de cet index.</li>
   <li>Vos conversations avec l'assistant d'IA qui fonctionne sur l'appareil (Chat), vos enregistrements, les
       échantillons de voix pour la voix réaliste, vos projets, recettes et réglages.</li>
+  <li>Les relevés de batterie et d'utilisation des applications, pour Téléphone › Batterie, Utilisation de la batterie
+      par appli, Utilisation des apps, la notification d'état et les réponses du Chat sur votre batterie : les mesures
+      de la batterie (niveau, charge en cours, température, tension, courant et la charge comptée en entrée et en
+      sortie), conservées 35 jours ; la charge consommée par chaque application et l'utilisation de cette application
+      elle-même, conservées 8 jours ; et les applications qui étaient à l'écran ou actives en arrière-plan, et à quel
+      moment, lues dans les données d'utilisation d'Android.</li>
+  <li>La fonction Connexion Wi-Fi, si vous l'utilisez : pour chaque réseau que vous enregistrez, l'adresse de sa page
+      de connexion, les étapes que vous y avez suivies, les informations que vous avez saisies (par exemple un numéro
+      de chambre, un code d'accès, ou un nom d'utilisateur et un mot de passe) et ce que l'application utilise pour
+      reconnaître le réseau (l'adresse de sa passerelle et, quand Android le fournit, son nom). Ces informations sont
+      chiffrées avec une clé conservée dans le magasin de clés sécurisé d'Android.</li>
 </ul>
 <p>Le développeur ne peut rien voir de tout cela. Si la sauvegarde de votre téléphone est activée (par exemple la
 sauvegarde Google ou Samsung), Android peut inclure les réglages et les données de l'application dans cette
-sauvegarde, sur votre compte Google ou Samsung et selon leurs politiques de confidentialité.</p>
+sauvegarde, sur votre compte Google ou Samsung et selon leurs politiques de confidentialité. Les informations de la
+fonction Connexion Wi-Fi et les relevés de batterie et d'utilisation des applications ne sont jamais inclus dans cette
+sauvegarde.</p>
 
 <h2>3. Quand l'application utilise internet</h2>
 <div class="table"><table>
@@ -109,6 +125,18 @@ sauvegarde, sur votre compte Google ou Samsung et selon leurs politiques de conf
           besoin.</td>
       <td>Les mots recherchés sont envoyés à DuckDuckGo et Wikipédia, puis l'application lit les pages trouvées. Votre
           conversation et vos fichiers ne sont pas envoyés. Ces sites voient votre adresse IP.</td></tr>
+  <tr><td>Connexion Wi-Fi (désactivée tant que vous ne l'activez pas)</td>
+      <td>Seulement après que vous avez activé Téléphone › Connexion Wi-Fi et enregistré un réseau, et ensuite
+          seulement quand le téléphone rejoint un réseau Wi-Fi dont la page de connexion correspond à l'une de celles
+          que vous avez enregistrées. Android prévient l'application quand cela se produit.</td>
+      <td>Les informations que vous avez enregistrées pour ce réseau ne vont qu'à la page de connexion de ce réseau,
+          celle sur laquelle vous les avez enregistrées, et jamais ailleurs. Si cette page utilisait HTTPS au moment de
+          l'enregistrement, elles ne sont jamais envoyées autrement qu'en HTTPS ; si la page de connexion du réseau
+          elle-même est en HTTP clair, elles sont envoyées comme cette page les envoie, comme si vous les saisissiez
+          vous-même. Pour trouver la page et vérifier que vous êtes en ligne, l'application interroge l'adresse de
+          vérification habituelle d'Android (connectivitycheck.gstatic.com), comme le fait Android lui-même ; rien
+          sur vous n'y est envoyé. L'opérateur du réseau et Google, qui gère cette adresse, voient votre adresse
+          IP.</td></tr>
   <tr><td>Impression</td>
       <td>Quand vous imprimez.</td>
       <td>Le document est envoyé à votre imprimante par votre réseau local (Wi-Fi), pas par internet.</td></tr>
@@ -118,8 +146,10 @@ sauvegarde, sur votre compte Google ou Samsung et selon leurs politiques de conf
 </table></div>
 
 <h2>4. Publicité (Google AdMob)</h2>
-<p>La version Google Play est gratuite et affiche des annonces de Google : une bannière en bas de l'écran et, de temps
-en temps après l'utilisation d'un outil, une annonce en plein écran. Les annonces sont fournies par
+<p>La version Google Play est gratuite et affiche des annonces de Google : une bannière en bas de l'écran, des
+annonces parmi les photos dans les grilles de la Galerie (chacune sur une rangée à part entre de fines lignes,
+marquée « Annonce ») et, de temps en temps, une annonce en plein écran : après que vous avez utilisé quelques outils,
+et toutes les 15 minutes d'utilisation, lors d'une pause comme la fermeture d'un écran. Les annonces sont fournies par
 <strong>Google AdMob</strong> (le SDK Google Mobile Ads). Pour choisir, afficher et mesurer les annonces, et pour
 prévenir la fraude, Google peut collecter :</p>
 <ul>
@@ -160,13 +190,20 @@ n'importe laquelle dans les paramètres d'Android ; seule la fonction qui en a 
       voix).</td></tr>
   <tr><td>Accès aux données d'utilisation ; liste des applications installées ; suppression d'applications</td>
       <td>L'onglet Téléphone : montrer quelles applications prennent de la place ou ne servent pas, et désinstaller
-          celles que vous choisissez (Android vous demande de confirmer chacune) ; choisir une application dont vous voulez ouvrir le dossier propre. L'application demande votre accord avant de lire la liste des applications installées pour la première fois, cette liste ne quitte jamais votre téléphone, et vous pouvez retirer votre accord dans Réglages › À propos › Lire la liste des apps.</td></tr>
+          celles que vous choisissez (Android vous demande de confirmer chacune) ; choisir une application dont vous voulez ouvrir le dossier propre ; et Téléphone › Utilisation des apps et Utilisation de la batterie par appli, qui lisent dans les données d'utilisation d'Android les applications qui étaient à l'écran ou actives en arrière-plan, et à quel moment. L'application demande votre accord avant de lire la liste des applications installées pour la première fois, cette liste ne quitte jamais votre téléphone, et vous pouvez retirer votre accord dans Réglages › À propos › Lire la liste des apps.</td></tr>
   <tr><td>Notifications ; exécution en arrière-plan</td>
       <td>Afficher la progression et terminer les tâches longues (exports, téléchargements, indexation) quand vous
-          quittez l'application.</td></tr>
+          quittez l'application ; les avis de la fonction Connexion Wi-Fi, qui indiquent si elle a effectué la connexion ou
+          si elle a besoin de vous ; et, seulement si vous l'activez dans Réglages › Notification d'état, une notification
+          avec les mesures de la batterie, la vitesse du processeur et la mémoire utilisée. Elle continue de mesurer la
+          batterie écran éteint, sans réveiller le téléphone, et se relance quand le téléphone redémarre. Ses mesures
+          restent dans le stockage de l'application, sur votre téléphone.</td></tr>
   <tr><td>Accès au réseau ; état du Wi-Fi</td>
-      <td>Trouver les imprimantes de votre réseau et y imprimer, les téléchargements et la recherche web ci-dessus,
-          et les annonces.</td></tr>
+      <td>Trouver les imprimantes de votre réseau et y imprimer, les téléchargements, la recherche web et la fonction
+          Connexion Wi-Fi ci-dessus, et les annonces. Pour la fonction Connexion Wi-Fi, l'application demande à Android
+          de la prévenir quand le téléphone rejoint un réseau Wi-Fi doté d'une page de connexion, et Android peut
+          proposer l'application parmi ses choix pour « Se connecter au réseau ». L'application n'utilise ni les
+          services d'accessibilité ni votre position.</td></tr>
   <tr><td>Shizuku (facultatif)</td>
       <td>Ouvrir les dossiers propres aux applications dans Android/data, seulement si vous installez et autorisez
           l'application Shizuku.</td></tr>
@@ -189,22 +226,22 @@ Google.</p>
 <p>Comme vos données restent sur votre téléphone, c'est vous qui les contrôlez : supprimez des fichiers dans
 l'application ou dans votre gestionnaire de fichiers, effacez les données de l'application dans les paramètres
 d'Android, ou désinstallez l'application pour supprimer tout ce qu'elle a stocké. Les fichiers que les outils ont
-enregistrés dans vos dossiers « Media&amp;More » restent jusqu'à ce que vous les supprimiez. Pour les données que
-Google collecte pour les annonces, consultez les paramètres de confidentialité de Google sur
-<a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com</a>.</p>
+enregistrés dans vos dossiers « Media&amp;More » restent jusqu'à ce que vous les supprimiez. Dans Téléphone ›
+Connexion Wi-Fi, vous pouvez supprimer un réseau enregistré, ce qui supprime ses étapes et vos informations pour ce
+réseau. Pour les données que Google collecte pour les annonces, consultez les paramètres de confidentialité de Google
+sur <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com</a>.</p>
 
 <h2>9. Sécurité</h2>
-<p>Les téléchargements sont vérifiés à l'aide d'empreintes fixes (SHA-256) avant d'être utilisés, la recherche web
-utilise des connexions chiffrées (HTTPS), et l'impression ne se connecte qu'à des adresses de votre réseau local.</p>
+<p>Les téléchargements sont vérifiés à l'aide d'empreintes fixes (SHA-256) avant d'être utilisés, et la recherche web
+utilise des connexions chiffrées (HTTPS). La fonction Connexion Wi-Fi n'accepte jamais une page dont le certificat
+n'est pas valide, n'envoie jamais vos informations en HTTP clair à une page qui utilisait HTTPS, et les conserve
+chiffrées sur le téléphone. L'impression ne se connecte qu'à des adresses de votre réseau local.</p>
 
 <h2>10. Modifications de cette politique</h2>
 <p>Si l'application se met à traiter les données différemment, cette page sera mise à jour et la date en haut sera
 modifiée.</p>
 
-<h2>11. Ce site web</h2>
-<p>Ce site web (et non l'application) utilise Cloudflare Web Analytics pour compter les visites. Il ne dépose aucun cookie et ne vous suit pas sur d'autres sites. Cloudflare enregistre la page que vous ouvrez, le site d'où vous venez, le type de votre navigateur et votre pays, déduit de votre adresse IP. Le développeur ne voit que des totaux.</p>
-
-<h2>12. Contact</h2>
+<h2>11. Contact</h2>
 <p>Questions sur cette politique : <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">mateusgsm100@gmail.com</a>.
 Merci d'utiliser l'objet <strong>« Media&amp;More »</strong> ; les e-mails avec un autre objet risquent de rester sans
 réponse.</p>
@@ -217,6 +254,7 @@ réponse.</p>
       <span>Media&amp;More! est créée par MateusGSM.</span>
       <a href="/fr/">Accueil</a>
       <a href="/fr/terms.html">Conditions d&#x27;utilisation</a>
+      <a href="/fr/website-privacy.html">Confidentialité du site</a>
       <a href="/fr/licenses.html">Licences</a>
       <a href="/credits.html">Crédits photo</a> <span class="en-only">(en anglais)</span>
       <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">Contact</a>

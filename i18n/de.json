@@ -377,7 +377,7 @@
    "Fotos, Videos, Dokumente, Aufnahmen und Chats werden direkt auf dem Handy bearbeitet. Die App lädt sie nie hoch.",
    "Kein Konto nötig. Der Entwickler betreibt keine Server, sammelt keine Daten über dich und erhält keine Analysen, Absturzberichte oder Tracking-Daten.",
    "Gesichter werden nur mit anderen Gesichtern in deinen eigenen Fotos verglichen.",
-   "Sie geht nur online, wenn es nötig ist: für die Werbung in der Google-Play-Version, für KI-Modelle, die du herunterladen willst, für die Websuche des Chats, wenn du sie einschaltest, und um deinen Drucker zu erreichen."
+   "Sie geht nur online, wenn es nötig ist: für die Werbung in der Google-Play-Version, für KI-Modelle, die du herunterladen willst, für die Websuche des Chats und die Anmeldung im WLAN, wenn du sie einschaltest, und um deinen Drucker zu erreichen."
   ],
   "link": "Die ganze Datenschutzerklärung lesen"
  },
@@ -638,7 +638,8 @@
   "play": "Google Play: bald verfügbar",
   "people": "Die bekannten Personen in den Galerie-Screenshots haben nichts mit Media&More! zu tun und empfehlen sie nicht. Ihre Fotos stammen aus frei lizenzierten Testsets und zeigen nur, was die App kann. Alle Fotos, Videos und Aufnahmen in den Screenshots sind echt und stehen unter freien Lizenzen, aufgeführt in den {link}.",
   "peopleLink": "Bildnachweisen",
-  "englishOnly": "(auf Englisch)"
+  "englishOnly": "(auf Englisch)",
+  "sitePrivacy": "Datenschutz der Website"
  },
  "notFound": {
   "title": "Seite nicht gefunden",

@@ -377,7 +377,7 @@
    "Les photos, vidéos, documents, enregistrements et discussions sont traités sur le téléphone lui-même. L'app ne les envoie jamais.",
    "Pas de compte à créer. Le développeur n'a pas de serveurs, ne collecte pas de données sur vous et ne reçoit ni statistiques, ni rapports de plantage, ni données de suivi.",
    "Les visages ne sont comparés qu'avec d'autres visages de vos propres photos.",
-   "Elle ne va en ligne que lorsqu'il le faut : pour les publicités de la version Google Play, pour les modèles d'IA que vous choisissez de télécharger, pour la recherche web du Chat si vous l'activez, et pour joindre votre imprimante."
+   "Elle ne va en ligne que lorsqu'il le faut : pour les publicités de la version Google Play, pour les modèles d'IA que vous choisissez de télécharger, pour la recherche web du Chat et la fonction Connexion Wi-Fi si vous les activez, et pour joindre votre imprimante."
   ],
   "link": "Lire la politique de confidentialité complète"
  },
@@ -638,7 +638,8 @@
   "play": "Google Play : bientôt disponible",
   "people": "Les personnes connues dans les captures de la galerie n'ont aucun lien avec Media&More! et ne la soutiennent pas. Leurs photos viennent de jeux de test sous licence libre et servent seulement à montrer ce que fait l'app. Toutes les photos, vidéos et enregistrements des captures sont réels et utilisés sous licence libre, comme l'indiquent les {link}.",
   "peopleLink": "crédits photo",
-  "englishOnly": "(en anglais)"
+  "englishOnly": "(en anglais)",
+  "sitePrivacy": "Confidentialité du site"
  },
  "notFound": {
   "title": "Page introuvable",

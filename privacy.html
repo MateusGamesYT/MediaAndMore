@@ -45,12 +45,13 @@
 <main id="main" class="doc">
 <article>
 <h1>Media&amp;More! Privacy Policy</h1>
-<p class="meta">Last updated: December 2026 · App: Media&amp;More! for Android (Google Play) · Developer: MateusGSM</p>
+<p class="meta">Last updated: 20 December 2026 · App: Media&amp;More! for Android (Google Play) · Developer: MateusGSM</p>
 
 <p>Media&amp;More! is a toolbox for photos, videos, audio, documents and files. It was built to do its work
 <strong>on your phone</strong>: your photos, videos, documents, recordings and chats are processed on the device
 and are not uploaded to the developer or to anyone else. This policy explains the few cases where the app
-does use the internet, what the advertising in the Google Play version collects, and the choices you have.</p>
+does use the internet, what the advertising in the Google Play version collects, and the choices you have.
+It covers the app only; the Media&amp;More! website has its own privacy policy.</p>
 
 <h2>1. Summary</h2>
 <ul>
@@ -59,7 +60,8 @@ does use the internet, what the advertising in the Google Play version collects,
   <li>The Google Play version shows <strong>ads from Google (AdMob)</strong>. Google collects some device data to
       show and measure ads, as described in section 4.</li>
   <li>The app goes online only for: those ads; one-time downloads of AI models you choose; the Chat's web
-      search if you turn it on; and printing to printers on your own network.</li>
+      search if you turn it on; Wi-Fi sign-in if you turn it on, which signs you in to the sign-in page of a
+      hotel, café or campus Wi-Fi you saved; and printing to printers on your own network.</li>
 </ul>
 
 <h2>2. What stays on your phone</h2>
@@ -69,13 +71,24 @@ does use the internet, what the advertising in the Google Play version collects,
       (in "Media&amp;More" folders on your phone).</li>
   <li>The Gallery's index: what is in your photos and videos, the text found in them, and the groups of faces
       that look like the same person. Faces are compared only with other faces in your own photos, never with
-      any outside database, and the results never leave the phone.</li>
+      any outside database, and the results never leave the phone. The automatic albums you set up, and their
+      rules, are made from this index.</li>
   <li>Your conversations with the on-device AI assistant (Chat), your recordings, voice samples for the
       realistic voice, projects, recipes and settings.</li>
+  <li>Battery and app-use records, for Phone › Battery, App battery use, App usage, the status notification
+      and the Chat's answers about your battery: the battery's readings (level, charging, temperature, voltage,
+      current and the charge counted in and out), kept for 35 days; the charge each app drew and this app's own
+      use, kept for 8 days; and which apps were on the screen or working in the background, and when, read from
+      Android's usage records.</li>
+  <li>Wi-Fi sign-in, if you use it: for each network you save, the address of its sign-in page, the steps you
+      took on it, the details you typed (for example a room number, an access code, or a user name and
+      password), and what the app uses to recognise the network (its gateway address and, where Android gives
+      it, its name). The details are encrypted with a key kept in Android's secure key store.</li>
 </ul>
 <p>The developer cannot see any of this. If your phone's own backup is turned on (for example Google or
 Samsung backup), Android may include the app's settings and data in that backup, under your Google or
-Samsung account and their privacy policies.</p>
+Samsung account and their privacy policies. Wi-Fi sign-in details and the battery and app-use records are
+never included in that backup.</p>
 
 <h2>3. When the app uses the internet</h2>
 <div class="table"><table>
@@ -89,6 +102,16 @@ Samsung account and their privacy policies.</p>
       <td>Only after you turn on "Web" in the Chat, and only for questions that need it.</td>
       <td>The search words, sent to DuckDuckGo and Wikipedia, and the pages they find are read. Your
           conversation and your files are not sent. These sites see your IP address.</td></tr>
+  <tr><td>Wi-Fi sign-in (off until you turn it on)</td>
+      <td>Only after you turn on Phone › Wi-Fi sign-in and save a network, and then only when the phone joins a
+          Wi-Fi network whose sign-in page matches one you saved. Android tells the app when this happens.</td>
+      <td>The details you saved for that network go only to that network's own sign-in page, the one you
+          recorded them on, and never anywhere else. If that page used HTTPS when you recorded it, they are only
+          ever sent over HTTPS; if the network's own sign-in page uses plain HTTP, they are sent the way that page
+          sends them, as they would be if you typed them yourself. To find the page and to check that you are
+          online, the app asks Android's usual check address (connectivitycheck.gstatic.com), as Android itself
+          does; nothing about you is sent there. The network's operator and Google, which runs that address, see
+          your IP address.</td></tr>
   <tr><td>Printing</td>
       <td>When you print.</td>
       <td>The document goes to your printer on your local network (Wi-Fi), not over the internet.</td></tr>
@@ -98,8 +121,10 @@ Samsung account and their privacy policies.</p>
 </table></div>
 
 <h2>4. Advertising (Google AdMob)</h2>
-<p>The Google Play version is free and shows ads from Google: a banner at the bottom of the screen and,
-from time to time after you use a tool, a full-screen ad. The ads are provided by <strong>Google AdMob</strong>
+<p>The Google Play version is free and shows ads from Google: a banner at the bottom of the screen, ads
+among the photos in the Gallery's grids (each on a row of its own between thin lines, marked "Ad"), and a
+full-screen ad from time to time: after you have used a few tools, and after every 15 minutes of use, at a
+pause such as closing a screen. The ads are provided by <strong>Google AdMob</strong>
 (the Google Mobile Ads SDK). To choose, show and measure ads, and to prevent fraud, Google may collect:</p>
 <ul>
   <li>your device's advertising ID;</li>
@@ -134,13 +159,22 @@ Android's settings; only the feature that needs it stops working.</p>
   <tr><td>Microphone</td><td>Recording for speech to text and for the realistic voice (voice cloning).</td></tr>
   <tr><td>Usage access; list of installed apps; delete apps</td>
       <td>The Phone tab: showing which apps take space or are not used, and uninstalling the ones you choose
-          (Android asks you to confirm each one); choosing an app whose own folder you want to open. The app
+          (Android asks you to confirm each one); choosing an app whose own folder you want to open; and Phone ›
+          App usage and App battery use, which read from Android's usage records which apps were on the screen or
+          working in the background, and when. The app
           asks before it first reads the list of installed apps, the list never leaves your phone, and you can
           withdraw your agreement in Settings › About › Read the list of apps.</td></tr>
   <tr><td>Notifications; running in the background</td>
-      <td>Showing progress and finishing long jobs (exports, downloads, indexing) when you leave the app.</td></tr>
+      <td>Showing progress and finishing long jobs (exports, downloads, indexing) when you leave the app;
+          Wi-Fi sign-in's notices, which say whether it signed you in or needs you; and, only if you turn it on in
+          Settings › Status notification, a notification with the battery's readings, the processor's speed and
+          the memory in use. It keeps measuring the battery with the screen off, without waking the phone, and
+          starts again when the phone restarts. Its readings stay in the app's own storage on your phone.</td></tr>
   <tr><td>Network access; Wi-Fi state</td>
-      <td>Finding and printing to printers on your network, the downloads and web search above, and the ads.</td></tr>
+      <td>Finding and printing to printers on your network, the downloads, web search and Wi-Fi sign-in above,
+          and the ads. For Wi-Fi sign-in the app asks Android to tell it when the phone joins a Wi-Fi network with
+          a sign-in page, and Android may list the app among its "Sign in to network" choices. The app does not use
+          Accessibility services or your location.</td></tr>
   <tr><td>Shizuku (optional)</td>
       <td>Opening apps' own folders in Android/data, only if you install and allow the Shizuku app.</td></tr>
 </table></div>
@@ -158,20 +192,20 @@ information from children. Ads are requested in a way that follows Google's poli
 <h2>8. Keeping and deleting data</h2>
 <p>Because your data stays on your phone, you control it: delete files in the app or your file manager, clear
 the app's data in Android's settings, or uninstall the app to remove everything the app stored. Files the
-tools saved to your "Media&amp;More" folders stay until you delete them. For data Google collects for ads, see
+tools saved to your "Media&amp;More" folders stay until you delete them. In Phone › Wi-Fi sign-in you can
+delete a saved network, which deletes its steps and your details for it. For data Google collects for ads, see
 Google's privacy controls at <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com</a>.</p>
 
 <h2>9. Security</h2>
-<p>Downloads are checked against fixed fingerprints (SHA-256) before use, web search uses encrypted
-connections (HTTPS), and printing connects only to addresses on your local network.</p>
+<p>Downloads are checked against fixed fingerprints (SHA-256) before use, and web search uses encrypted
+connections (HTTPS). Wi-Fi sign-in never accepts a page whose certificate is not valid, never sends your
+details over plain HTTP to a page that used HTTPS, and keeps them encrypted on the phone. Printing connects
+only to addresses on your local network.</p>
 
 <h2>10. Changes to this policy</h2>
 <p>If the app starts to handle data differently, this page will be updated and the date at the top changed.</p>
 
-<h2>11. This website</h2>
-<p>This website (not the app) uses Cloudflare Web Analytics to count visits. It sets no cookies and doesn't follow you to other sites. Cloudflare records the page you open, the site you came from, your browser type and your country, worked out from your IP address. The developer sees only totals.</p>
-
-<h2>12. Contact</h2>
+<h2>11. Contact</h2>
 <p>Questions about this policy: <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">mateusgsm100@gmail.com</a>.
 Please use the subject <strong>"Media&amp;More"</strong>; e-mails with another subject may not get a reply.</p>
 </article>
@@ -184,6 +218,7 @@ Please use the subject <strong>"Media&amp;More"</strong>; e-mails with another s
       <a href="./">Home</a>
       <a href="licenses.html">Licences</a>
       <a href="terms.html">Terms of use</a>
+      <a href="website-privacy.html">Website privacy</a>
       <a href="credits.html">Photo credits</a>
       <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">Contact</a>
     </p>
