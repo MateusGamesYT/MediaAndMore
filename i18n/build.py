@@ -610,7 +610,6 @@ def licenses_page(code):
       <a href="{home_url(folder)}">{e(home)}</a>
       <a href="{doc_url(folder, 'privacy')}">{e(fo['privacy'])}</a>
       <a href="{doc_url(folder, 'terms')}">{e(fo['terms'])}</a>
-      <a href="{doc_url(folder, 'website-privacy')}">{e(fo['sitePrivacy'])}</a>
       <a href="/credits.html">{e(fo['credits'])}</a>{en_only}
       <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">{e(fo['contact'])}</a>
     </p>
