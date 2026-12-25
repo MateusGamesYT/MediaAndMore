@@ -42,7 +42,7 @@
  },
  "video": {
   "label": "The Media&More! trailer",
-  "caption": "The trailer: 1 minute 11 seconds, with music.",
+  "caption": "The trailer: 58 seconds, with narration and music.",
   "fallback": "Your browser can't play this video."
  },
  "features": {
@@ -52,7 +52,7 @@
     "chip": "Gallery",
     "title": "Find any photo. Just describe it.",
     "text": "Search your gallery in plain words, like “dog on the beach”. It also groups the faces in your photos by person.",
-    "alt": "The Gallery's search, with photos grouped by what is in them"
+    "alt": "The Gallery's search for “dog on the beach”, with the photos it found"
    },
    {
     "chip": "AI chat",
@@ -70,7 +70,7 @@
     "chip": "Privacy",
     "title": "Privacy tools built in",
     "text": "Blur or pixelate faces and number plates before you share, and see what a file's metadata says about you.",
-    "alt": "Blur faces and private info, with faces found in a photo"
+    "alt": "A photo in the app with the face pixelated"
    }
   ]
  },

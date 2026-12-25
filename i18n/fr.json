@@ -42,7 +42,7 @@
  },
  "video": {
   "label": "La bande-annonce de Media&More!",
-  "caption": "La bande-annonce : 1 minute 11 secondes, avec musique.",
+  "caption": "La bande-annonce : 58 secondes, avec narration en anglais et musique.",
   "fallback": "Votre navigateur ne peut pas lire cette vidéo."
  },
  "features": {
@@ -52,7 +52,7 @@
     "chip": "Galerie",
     "title": "Retrouvez n'importe quelle photo. Décrivez-la.",
     "text": "Cherchez dans votre galerie avec des mots simples, comme « chien sur la plage ». Elle regroupe aussi par personne les visages de vos photos.",
-    "alt": "La recherche de la Galerie, avec les photos regroupées selon ce qu'elles montrent"
+    "alt": "La recherche « chien sur la plage » dans la Galerie, avec les photos trouvées"
    },
    {
     "chip": "Chat IA",
@@ -70,7 +70,7 @@
     "chip": "Confidentialité",
     "title": "Des outils de confidentialité intégrés",
     "text": "Floutez ou pixelisez les visages et les plaques avant de partager, et voyez ce que les métadonnées d'un fichier disent de vous.",
-    "alt": "Flouter les visages et les infos privées, avec les visages trouvés sur une photo"
+    "alt": "Une photo dans l'appli avec le visage pixelisé"
    }
   ]
  },

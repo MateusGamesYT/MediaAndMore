@@ -24,7 +24,7 @@ PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
 # opt-in page (join.after, join.afterLink).
 # Set to True once Google approves the test, then run this script again.
 TEST_OPEN = True
-CSS = '/assets/style.css?v=11'
+CSS = '/assets/style.css?v=12'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
 # Cloudflare Web Analytics: counts visits, pages and countries without cookies. Also in privacy.html,
 # terms.html and credits.html.
@@ -183,10 +183,10 @@ def explorer(t, code):
 
 
 FEATURES = [  # chip colour, screenshot, its width and height, dark background
-    ('teal', '/assets/screens/gallery-search-describe.webp', 618, 1372, False),
+    ('teal', '/assets/screens/feature-gallery-search.webp', 618, 1089, False),
     ('blue', '/assets/img/chat.webp', 422, 936, True),
-    ('pink', '/assets/screens/video-editor.webp', 618, 1372, False),
-    ('violet', '/assets/screens/face-blur.webp', 618, 3169, False),
+    ('pink', '/assets/screens/feature-video-editor.webp', 530, 934, True),
+    ('violet', '/assets/screens/feature-blur-face.webp', 530, 934, True),
 ]
 
 
@@ -200,7 +200,7 @@ def features(t):
       <h3>{e(item['title'])}</h3>
       <p>{e(item['text'])}</p>
     </div>
-    <div class="feature-shot{' dark' if dark else ''}"><img src="{src}" width="{w}" height="{h}" alt="{e(item['alt'])}" loading="lazy" decoding="async"></div>
+    <div class="feature-shot{' dark' if dark else ''}{' short' if h / w < 2 else ''}"><img src="{src}" width="{w}" height="{h}" alt="{e(item['alt'])}" loading="lazy" decoding="async"></div>
   </article>''')
     return f'''<section class="features wrap" id="features" aria-labelledby="features-h">
   <h2 id="features-h">{e(f['heading'])}</h2>
@@ -323,7 +323,7 @@ def page(code):
 <meta name="theme-color" content="#0B0B10">
 <meta property="og:title" content="{e(m['ogTitle'])}">
 <meta property="og:description" content="{e(m['ogDescription'])}">
-<meta property="og:image" content="{SITE_URL}/assets/img/promo-poster.webp?v=2">
+<meta property="og:image" content="{SITE_URL}/assets/img/promo-poster.webp?v=3">
 <link rel="canonical" href="{SITE_URL}{home_url(folder)}">
 {alternates()}
 <link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
@@ -362,9 +362,9 @@ def page(code):
   </div>
 
   <figure class="trailer" id="video">
-    <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp?v=2" width="1920" height="1080" aria-label="{e(v['label'])}">
-      <source src="/assets/video/promo.mp4" type="video/mp4">
-      <source src="/assets/video/promo.webm" type="video/webm">
+    <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp?v=3" width="1920" height="1080" aria-label="{e(v['label'])}">
+      <source src="/assets/video/promo.mp4?v=2" type="video/mp4">
+      <source src="/assets/video/promo.webm?v=2" type="video/webm">
       {e(v['fallback'])}
     </video>
     <figcaption>{e(v['caption'])}</figcaption>

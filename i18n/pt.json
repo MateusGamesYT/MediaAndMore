@@ -42,7 +42,7 @@
  },
  "video": {
   "label": "O trailer do Media&More!",
-  "caption": "O trailer: 1 minuto e 11 segundos, com música.",
+  "caption": "O trailer: 58 segundos, com narração em inglês e música.",
   "fallback": "Seu navegador não consegue reproduzir este vídeo."
  },
  "features": {
@@ -52,7 +52,7 @@
     "chip": "Galeria",
     "title": "Encontre qualquer foto. É só descrever.",
     "text": "Pesquise na sua galeria com palavras simples, como “cachorro na praia”. Ele também agrupa os rostos das suas fotos por pessoa.",
-    "alt": "A pesquisa da Galeria, com fotos agrupadas pelo que aparece nelas"
+    "alt": "A pesquisa da Galeria por “cachorro na praia”, com as fotos encontradas"
    },
    {
     "chip": "Chat com IA",
@@ -70,7 +70,7 @@
     "chip": "Privacidade",
     "title": "Ferramentas de privacidade inclusas",
     "text": "Desfoque ou pixelize rostos e placas antes de compartilhar, e veja o que os metadados de um arquivo dizem sobre você.",
-    "alt": "Desfocar rostos e informações privadas, com rostos encontrados numa foto"
+    "alt": "Uma foto no app com o rosto pixelizado"
    }
   ]
  },

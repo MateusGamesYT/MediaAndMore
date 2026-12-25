@@ -4,16 +4,16 @@ A site for the app as a whole: what it is, every screen of it, and a way to hear
 
 ## Third version: built around the trailer
 
-The app's Play Store trailer (`assets/video/promo.mp4`, from the app repository's `promo/reels-ad` branch)
-set the look for this version, made with the UI/UX Pro Max design skill (pattern "Product demo + features").
+The app's Play Store trailer (`assets/video/promo.mp4`; since December 25, 2026 the 58-second one made for
+version 26.12.25) set the look for this version, made with the UI/UX Pro Max design skill (pattern "Product demo + features").
 
 - **A dark top band** with the same dark navy and soft glows as the trailer. It holds the header, the
   heading, the two buttons (Sign up to test, Notify me) and the trailer itself. Everything below it stays
   on the plain white (or dark, in dark mode) page of the second version.
 - **The app's indigo stays** as the main colour. Green is only used for "No cloud.".
 - **The trailer plays only when tapped** (nothing loads until then), has a still from its end card as the
-  picture before it starts, and pauses when it is scrolled out of view. It is a 10 MB 1080p copy of the
-  original (25.8 MB, which is too close to Cloudflare's 25 MiB limit per file), with a WebM copy for browsers
+  picture before it starts, and pauses when it is scrolled out of view. It is a 13 MB 1080p copy of the
+  original (29 MB, which is over Cloudflare's 25 MiB limit per file), with a WebM copy for browsers
   that can't play the MP4.
 - **Four feature rows**, each a real screenshot beside a short paragraph, alternating sides on a computer and
   stacked on a phone.

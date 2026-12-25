@@ -42,7 +42,7 @@
  },
  "video": {
   "label": "Der Trailer zu Media&More!",
-  "caption": "Der Trailer: 1 Minute 11 Sekunden, mit Musik.",
+  "caption": "Der Trailer: 58 Sekunden, mit englischem Sprecher und Musik.",
   "fallback": "Dein Browser kann dieses Video nicht abspielen."
  },
  "features": {
@@ -52,7 +52,7 @@
     "chip": "Galerie",
     "title": "Finde jedes Foto. Beschreib es einfach.",
     "text": "Durchsuche deine Galerie mit einfachen Worten, etwa „Hund am Strand“. Sie ordnet auch die Gesichter in deinen Fotos nach Person.",
-    "alt": "Die Suche der Galerie, mit Fotos sortiert nach dem, was darauf ist"
+    "alt": "Die Suche der Galerie nach „Hund am Strand“ mit den gefundenen Fotos"
    },
    {
     "chip": "KI-Chat",
@@ -70,7 +70,7 @@
     "chip": "Datenschutz",
     "title": "Datenschutz-Tools eingebaut",
     "text": "Verpixle oder verwisch Gesichter und Kennzeichen, bevor du teilst, und sieh, was die Metadaten einer Datei über dich verraten.",
-    "alt": "Gesichter und private Infos verwischen, mit den in einem Foto gefundenen Gesichtern"
+    "alt": "Ein Foto in der App mit verpixeltem Gesicht"
    }
   ]
  },

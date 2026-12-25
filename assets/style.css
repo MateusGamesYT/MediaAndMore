@@ -143,6 +143,8 @@ section > h2, .explore h2 { font-size: clamp(24px, 3vw, 30px); letter-spacing: -
   overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; border-radius: 20px;
   border: 1px solid var(--line2); background: #F2F2F6; }
 .feature-shot.dark { background: #0B0B0D; }
+/* The pictures cut from the store screenshots and the trailer are shorter than a whole screen. */
+.feature-shot.short { width: min(280px, 72vw, calc((100svh - 60px) * 530 / 934)); aspect-ratio: 530 / 934; }
 .feature-shot img { display: block; width: 100%; height: auto; }
 @media (max-width: 760px) {
   .features { padding-top: 56px; }
