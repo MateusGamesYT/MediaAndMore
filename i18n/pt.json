@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Media&More! para Android: 56 ferramentas de mídia que funcionam no seu celular",
-  "description": "56 ferramentas para fotos, vídeos, áudio, documentos e arquivos, uma Galeria que encontra pessoas e coisas, um leitor de arquivos e impressão em impressoras Wi-Fi. Seus arquivos são processados no celular e nunca são enviados.",
+  "description": "56 ferramentas para fotos, vídeos, áudio, documentos e arquivos, uma Galeria que encontra pessoas e coisas, uma agenda com notas e alarmes, um leitor de arquivos e impressão em impressoras Wi-Fi. Seus arquivos são processados no celular e nunca são enviados.",
   "ogTitle": "Media&More! para Android",
   "ogDescription": "56 ferramentas de mídia que funcionam no seu celular. Seus arquivos nunca são enviados."
  },
@@ -51,14 +51,14 @@
    {
     "chip": "Galeria",
     "title": "Encontre qualquer foto. É só descrever.",
-    "text": "Pesquise na sua galeria com palavras simples, como “cachorro na praia”. Ele também agrupa os rostos das suas fotos por pessoa.",
+    "text": "Pesquise na sua galeria com palavras simples, como “cachorro na praia”, ou pelo lugar onde a foto foi tirada. Ele também agrupa os rostos das suas fotos por pessoa.",
     "alt": "A pesquisa da Galeria por “cachorro na praia”, com as fotos encontradas"
    },
    {
     "chip": "Chat com IA",
-    "title": "Pergunte qualquer coisa aos seus documentos",
-    "text": "Converse com um PDF e receba a resposta no celular. O Chat também encontra suas fotos e abre as ferramentas do app para você.",
-    "alt": "O Chat respondendo a uma pergunta sobre um PDF de roteiro de viagem"
+    "title": "Uma IA que pergunta antes de agir",
+    "text": "Pergunte sobre um PDF, encontre fotos ou diga “me lembre toda sexta às 10”. Ela funciona no seu celular, e nada muda até você tocar em Permitir.",
+    "alt": "O Chat oferecendo adicionar um lembrete semanal à Agenda, com os botões para permitir ou não"
    },
    {
     "chip": "Vídeo",
@@ -82,11 +82,9 @@
   "groups": [
    "Início e configurações",
    "Edição e IA",
-   "Imagens",
    "Vídeo e GIF",
    "Áudio",
-   "Documentos e impressão",
-   "Privacidade",
+   "Privacidade e utilitários",
    "Pilha de ferramentas"
   ],
   "prev": "Tela anterior",
@@ -374,10 +372,10 @@
  "facts": {
   "heading": "Seus arquivos ficam no seu celular",
   "items": [
-   "Fotos, vídeos, documentos, gravações e conversas são processados no próprio celular. O app nunca os envia.",
+   "Fotos, vídeos, documentos, gravações, notas, planos e conversas são processados no próprio celular. O app nunca os envia.",
    "Não é preciso criar conta. O desenvolvedor não mantém servidores, não coleta dados sobre você e não recebe análises, relatórios de falhas nem dados de rastreamento.",
    "Os rostos só são comparados com outros rostos das suas próprias fotos.",
-   "Ele só usa a internet quando precisa: para os anúncios na versão do Google Play, para modelos de IA que você escolher baixar, para a pesquisa na web do Chat e o login no Wi-Fi se você ativá-los, e para falar com a sua impressora."
+   "Ele só usa a internet quando precisa: para os anúncios na versão do Google Play, para modelos de IA que você escolher baixar, para a pesquisa na web do Chat quando você a ativa ou aceita uma pesquisa, para o login no Wi-Fi se você ativá-lo, e para falar com a sua impressora."
   ],
   "link": "Ler a política de privacidade completa"
  },
@@ -401,11 +399,11 @@
      ],
      [
       "Mesclagem HDR",
-      "Combine exposições em bracketing: claros e escuros preservados"
+      "Junte fotos que você já tirou com brilhos diferentes"
      ],
      [
       "Câmera HDR",
-      "Tire um bracketing e mescle em uma foto HDR"
+      "Tire fotos com brilhos diferentes, combinadas em uma única foto HDR"
      ],
      [
       "Borracha mágica",
@@ -451,10 +449,6 @@
      [
       "Marca d'água em lote",
       "Texto ou logotipo em todas as fotos de um lote"
-     ],
-     [
-      "Localizador de duplicatas",
-      "Cópias de fotos, vídeos, músicas e arquivos"
      ]
     ]
    },
@@ -511,7 +505,7 @@
      ],
      [
       "Otimizador de GIF",
-      "Reempacote GIFs mantendo todos os pixels"
+      "GIFs menores; redimensione ou desacelere se quiser"
      ],
      [
       "Estabilizador de vídeo",
@@ -573,7 +567,7 @@
     ]
    },
    {
-    "name": "Documentos e impressão",
+    "name": "Documentos",
     "items": [
      [
       "Editor de PDF",
@@ -594,14 +588,6 @@
      [
       "Extrair páginas de PDF",
       "Escolha páginas para um novo PDF ou arquivos separados"
-     ],
-     [
-      "Digitalizador de PDF",
-      "Páginas da câmera ou da galeria num PDF"
-     ],
-     [
-      "Imprimir",
-      "Fotos e PDFs na sua impressora Wi-Fi, sem app da impressora"
      ]
     ]
    },
@@ -625,12 +611,24 @@
       "Remover localização, câmera, autor e informações de data de qualquer arquivo"
      ],
      [
+      "Digitalizador de PDF",
+      "Páginas da câmera ou da galeria num PDF"
+     ],
+     [
+      "Imprimir",
+      "Fotos e PDFs na sua impressora Wi-Fi, sem app da impressora"
+     ],
+     [
       "Gravador de tela",
       "Grave sua tela e depois corte no editor de vídeo"
      ],
      [
       "Códigos QR e de barras",
       "Leia códigos com a câmera ou de uma foto, e crie códigos"
+     ],
+     [
+      "Localizador de duplicatas",
+      "Cópias de fotos, vídeos, músicas e arquivos"
      ]
     ]
    },
@@ -645,13 +643,13 @@
   "madeBy": "O Media&More! é feito por MateusGSM.",
   "privacy": "Política de privacidade",
   "terms": "Termos de uso",
+  "sitePrivacy": "Privacidade do site",
   "credits": "Créditos das fotos",
   "contact": "Contato",
   "play": "Google Play: em breve",
   "people": "As pessoas famosas nas capturas da galeria não têm ligação com o Media&More! e não o endossam. As fotos delas vêm de conjuntos de teste com licença aberta e só estão lá para mostrar o que o app faz. Todas as fotos, vídeos e gravações nas capturas são reais e usados sob licenças livres, listadas nos {link}.",
   "peopleLink": "créditos das fotos",
-  "englishOnly": "(em inglês)",
-  "sitePrivacy": "Privacidade do site"
+  "englishOnly": "(em inglês)"
  },
  "notFound": {
   "title": "Página não encontrada",

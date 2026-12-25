@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Media&More! for Android: 56 media tools that work on your phone",
-  "description": "56 tools for photos, videos, audio, documents and files, a Gallery that finds people and things, a file reader and printing to Wi-Fi printers. Your files are processed on your phone and never uploaded.",
+  "description": "56 tools for photos, videos, audio, documents and files, a Gallery that finds people and things, a planner with notes and alarms, a file reader and printing to Wi-Fi printers. Your files are processed on your phone and never uploaded.",
   "ogTitle": "Media&More! for Android",
   "ogDescription": "56 media tools that do their work on your phone. Your files are never uploaded."
  },
@@ -51,14 +51,14 @@
    {
     "chip": "Gallery",
     "title": "Find any photo. Just describe it.",
-    "text": "Search your gallery in plain words, like “dog on the beach”. It also groups the faces in your photos by person.",
+    "text": "Search your gallery in plain words, like “dog on the beach”, or by the place a photo was taken. It also groups the faces in your photos by person.",
     "alt": "The Gallery's search for “dog on the beach”, with the photos it found"
    },
    {
     "chip": "AI chat",
-    "title": "Ask your documents anything",
-    "text": "Chat with a PDF and get the answer on your phone. The Chat can also find your photos and open the app's tools for you.",
-    "alt": "The Chat answering a question about a travel plan PDF"
+    "title": "An AI that asks before it acts",
+    "text": "Ask about a PDF, find photos, or say “remind me every Friday at 10”. It runs on your phone, and nothing changes until you tap Allow.",
+    "alt": "The Chat offering to add a weekly reminder to the planner, with the buttons Allow and Don't allow"
    },
    {
     "chip": "Video",
@@ -88,11 +88,9 @@
   "groups": [
    "Home & settings",
    "Edit & AI",
-   "Images",
    "Video & GIF",
    "Audio",
-   "Documents & print",
-   "Privacy",
+   "Privacy & utility",
    "Tool stack"
   ],
   "prev": "Previous screen",
@@ -374,10 +372,10 @@
  "facts": {
   "heading": "Your files stay on your phone",
   "items": [
-   "Photos, videos, documents, recordings and chats are worked on right on the phone. The app never uploads them.",
+   "Photos, videos, documents, recordings, notes, plans and chats are worked on right on the phone. The app never uploads them.",
    "There's no account to make. The developer doesn't run servers, collect data about you, or receive analytics, crash reports or tracking data.",
    "Faces are only ever compared with other faces in your own photos.",
-   "It goes online only when it has to: for the ads in the Google Play version, for AI models you choose to download, for the Chat's web search and Wi-Fi sign-in if you turn them on, and to reach your printer."
+   "It goes online only when it has to: for the ads in the Google Play version, for AI models you choose to download, for the Chat's web search when you turn it on or say yes to a search, for Wi-Fi sign-in if you turn it on, and to reach your printer."
   ],
   "link": "Read the full privacy policy"
  },
@@ -401,11 +399,11 @@
      ],
      [
       "HDR merge",
-      "Combine bracketed exposures: bright and dark both kept"
+      "Join photos you already took at different brightness"
      ],
      [
       "HDR camera",
-      "Take a bracket and merge it into an HDR photo"
+      "Shoot photos at different brightness, combined into one HDR photo"
      ],
      [
       "Magic eraser",
@@ -451,10 +449,6 @@
      [
       "Bulk watermark",
       "Text or logo on every photo in a batch"
-     ],
-     [
-      "Duplicate finder",
-      "Copies of photos, videos, music and files"
      ]
     ]
    },
@@ -511,7 +505,7 @@
      ],
      [
       "GIF optimizer",
-      "Re-pack GIFs while keeping every pixel"
+      "Smaller GIFs; resize or slow them down if you like"
      ],
      [
       "Video stabiliser",
@@ -573,7 +567,7 @@
     ]
    },
    {
-    "name": "Documents & print",
+    "name": "Documents",
     "items": [
      [
       "PDF editor",
@@ -594,14 +588,6 @@
      [
       "Extract PDF pages",
       "Pick pages into a new PDF or separate files"
-     ],
-     [
-      "PDF scanner",
-      "Camera or gallery pages into a PDF"
-     ],
-     [
-      "Print",
-      "Photos and PDFs on your Wi-Fi printer, no printer app"
      ]
     ]
    },
@@ -625,12 +611,24 @@
       "Strip location, camera, author and date info from any file"
      ],
      [
+      "PDF scanner",
+      "Camera or gallery pages into a PDF"
+     ],
+     [
+      "Print",
+      "Photos and PDFs on your Wi-Fi printer, no printer app"
+     ],
+     [
       "Screen recorder",
       "Record your screen, then cut it in the video editor"
      ],
      [
       "QR codes & barcodes",
       "Read codes with the camera or from a photo, and make them"
+     ],
+     [
+      "Duplicate finder",
+      "Copies of photos, videos, music and files"
      ]
     ]
    },

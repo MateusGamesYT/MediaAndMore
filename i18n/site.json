@@ -76,10 +76,8 @@
  "groups": [
   "home",
   "edit",
-  "images",
   "video",
   "audio",
-  "docs",
   "privacy",
   "stack"
  ],
@@ -153,23 +151,6 @@
    "href": "denoise"
   },
   {
-   "shot": "duplicates",
-   "group": "images",
-   "credit": "photos",
-   "href": "duplicates"
-  },
-  {
-   "shot": "duplicates-review",
-   "group": "images",
-   "credit": "photos",
-   "href": "duplicates"
-  },
-  {
-   "shot": "duplicates-videos",
-   "group": "images",
-   "credit": "standin"
-  },
-  {
    "shot": "highlight",
    "group": "video",
    "credit": "people",
@@ -229,17 +210,6 @@
    "group": "audio"
   },
   {
-   "shot": "print",
-   "group": "docs",
-   "credit": "people",
-   "href": "people"
-  },
-  {
-   "shot": "print-printers",
-   "group": "docs",
-   "bg": "black"
-  },
-  {
    "shot": "face-blur",
    "group": "privacy",
    "credit": "photos",
@@ -281,6 +251,34 @@
    "group": "privacy",
    "credit": "docs",
    "href": "docs"
+  },
+  {
+   "shot": "print",
+   "group": "privacy",
+   "credit": "people",
+   "href": "people"
+  },
+  {
+   "shot": "print-printers",
+   "group": "privacy",
+   "bg": "black"
+  },
+  {
+   "shot": "duplicates",
+   "group": "privacy",
+   "credit": "photos",
+   "href": "duplicates"
+  },
+  {
+   "shot": "duplicates-review",
+   "group": "privacy",
+   "credit": "photos",
+   "href": "duplicates"
+  },
+  {
+   "shot": "duplicates-videos",
+   "group": "privacy",
+   "credit": "standin"
   },
   {
    "shot": "tool-stack",
@@ -420,11 +418,11 @@
  ],
  "toolCounts": [
   9,
-  7,
-  13,
+  6,
+  14,
   12,
-  7,
-  4,
+  5,
+  9,
   0
  ]
 }

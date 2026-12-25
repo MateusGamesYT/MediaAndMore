@@ -1,13 +1,13 @@
 {
  "_stop": "。",
- "meta": {"title": "Media&More!（Android）：在手机上运行的 56 款媒体工具", "description": "56 款处理照片、视频、音频、文档和文件的工具，一个能找到人和物的图库，一个文件阅读器，还能打印到 Wi-Fi 打印机。文件在手机上处理，从不上传。", "ogTitle": "Media&More!（Android）", "ogDescription": "56 款在手机上运行的媒体工具。你的文件从不上传。"},
+ "meta": {"title": "Media&More!（Android）：在手机上运行的 56 款媒体工具", "description": "56 款处理照片、视频、音频、文档和文件的工具，一个能找到人和物的图库，一个带笔记和闹钟的计划功能，一个文件阅读器，还能打印到 Wi-Fi 打印机。文件在手机上处理，从不上传。", "ogTitle": "Media&More!（Android）", "ogDescription": "56 款在手机上运行的媒体工具。你的文件从不上传。"},
  "ui": {"skip": "跳到正文", "navMain": "主菜单", "navVideo": "视频", "navScreens": "界面", "navPrivacy": "隐私", "soon": "即将推出", "language": "语言", "machine": "本页面由英文自动翻译。"},
  "hero": {"kicker": "Android 应用 · 免费", "tagline": "全部在你的手机上。", "taglineAccent": "不用云端。", "lede": "一款 Android 应用，把 56 款处理照片、视频、音乐和文档的工具集中在一起。一切都在手机上完成，所以你的文件从不会被上传到任何地方。", "test": "报名参加测试", "small": "免费，适用于 Android 10 及以上版本。"},
  "notify": {"label": "还没有上架 Google Play。想在上架时收到通知吗？", "button": "上架时通知我", "note": "应用上架时，浏览器会显示一条通知。仅此而已。", "policy": "隐私政策", "on": "你会收到通知", "done": "好了。应用上架时，这台设备会收到一条通知。", "off": "关闭", "turnedOff": "已关闭。你不会收到这个网站的通知。", "failed": "无法开启通知（{why}）。请稍后再试。", "notYet": "这个网站的通知还没有开启。请过段时间再来看看。", "ios": "在 iPhone 和 iPad 上，需要先把网站添加到主屏幕才能收到通知：点按“共享”，再点按<strong>“添加到主屏幕”</strong>，从那里打开 Media&amp;More!，然后再点一次这个按钮。", "unsupported": "这个浏览器无法显示网站通知。请试试 Chrome、Firefox、Edge 或 Safari。", "blocked": "这个网站的通知已被屏蔽。你可以在浏览器的网站设置中允许通知，然后再点一次。", "stuck": "浏览器已允许，但 OneSignal 没有完成这台设备的注册。请一分钟后再试。", "noProblem": "没关系，什么都没有开启。"},
  "video": {"label": "Media&More! 预告片", "caption": "预告片：58 秒，配英语旁白和音乐。", "fallback": "你的浏览器无法播放这个视频。"},
  "features": {"heading": "它能做什么", "items": [
-  {"chip": "{Gallery}", "title": "任何照片，描述一下就能找到。", "text": "用平常的话搜索图库，比如“海滩上的狗”。它还会把照片里的人脸按人分组。", "alt": "在图库中搜索“海滩上的狗”找到的照片"},
-  {"chip": "AI 聊天", "title": "向你的文档提任何问题", "text": "和 PDF 聊天，在手机上得到答案。聊天还能帮你找照片，替你打开应用里的工具。", "alt": "聊天正在回答关于一份旅行计划 PDF 的问题"},
+  {"chip": "{Gallery}", "title": "任何照片，描述一下就能找到。", "text": "用平常的话搜索图库，比如“海滩上的狗”，也可以按拍摄地点搜索。它还会把照片里的人脸按人分组。", "alt": "在图库中搜索“海滩上的狗”找到的照片"},
+  {"chip": "AI 聊天", "title": "行动前会先问你的 AI", "text": "询问 PDF 的内容、查找照片，或者说“每周五 10 点提醒我”。它在手机上运行，在你点“{Allow}”之前，什么都不会改变。", "alt": "聊天询问是否把每周提醒添加到计划，并显示允许和不允许的按钮"},
   {"chip": "视频", "title": "真正的视频编辑器", "text": "带文字、字幕、音乐和叠加层的时间轴，还能重新构图为竖屏。", "alt": "带时间轴的视频编辑器"},
   {"chip": "{Privacy}", "title": "内置隐私工具", "text": "分享前给人脸和车牌打码或模糊处理，还能看看文件的元数据透露了你的哪些信息。", "alt": "应用中人脸已打码的照片"}]},
  "explore": {"heading": "四处看看", "hint": "这些都是应用的真实界面。选一个，然后在手机里滚动查看其余部分。", "tabsLabel": "应用的各个部分", "groupsLabel": "类别", "groups": ["主页和设置"], "prev": "上一个界面", "next": "下一个界面", "screenLabel": "截图。滚动查看整个页面。", "alt": "{title}的截图：{desc}", "seeCredits": "查看来源", "aboutPeople": "关于这些照片中的人",
@@ -60,7 +60,7 @@
   }},
  "credits": {"video": "Global Lives Project 的视频（CC BY 3.0）和 CC BY 2.0 照片。", "denoise": "SIDD 数据集中的一张有噪点的手机照片（MIT 许可）。", "slides": "Apache POI 的示例演示文稿（Apache 2.0）。", "music": "CC BY 3.0 音乐和 CC BY 4.0 朗读。", "people": "CC BY 2.0 人物照片。", "photos": "CC BY 2.0 照片。", "docs": "NASA、USDA 和 EPA 的公有领域文档。", "recordings": "CC BY 3.0 和 CC BY 4.0 录音。", "meta": "为应用制作的测试文件；姓名和地点都是虚构的。", "standin": "测试用的替代数值和文件，并非真实手机的数据。"},
  "join": {"heading": "抢先试用", "text": "Media&More! 已在上架前于 Google Play 开放封闭测试。我在找愿意用自己的照片、视频和文件真正使用几周，并告诉我哪里坏了、哪里让人困惑、还缺什么的人。", "button": "报名参加测试", "after": "请用你在 Google Play 上使用的 Google 账号加入群组。然后{link}即可获取应用。", "afterLink": "在 Google Play 上选择加入测试", "step1": "请用你在 Google Play 上使用的 Google 账号加入群组。", "step2": "然后用同一个账号在 Google Play 上选择加入测试，即可获取应用。", "optIn": "在 Google Play 上加入测试", "already": "已经加入群组了？{link}", "heroNext": "已加入群组？接下来{link}即可获取应用。", "notJoined": "我没有加入群组", "soonButton": "测试即将开放", "soonText": "Google 正在审核这次测试。一经批准，就会在这里开放报名。"},
- "facts": {"heading": "你的文件留在你的手机上", "items": ["照片、视频、文档、录音和聊天都直接在手机上处理。应用从不上传它们。", "无需注册账号。开发者不运营服务器，不收集你的数据，也不会收到任何统计分析、崩溃报告或跟踪数据。", "人脸只会和你自己照片中的其他人脸比对。", "只在需要时联网：Google Play 版本中的广告、你选择下载的 AI 模型、你开启后的聊天网页搜索和 Wi-Fi 登录，以及连接打印机。"], "link": "阅读完整的隐私政策"},
+ "facts": {"heading": "你的文件留在你的手机上", "items": ["照片、视频、文档、录音、笔记、计划和聊天都直接在手机上处理。应用从不上传它们。", "无需注册账号。开发者不运营服务器，不收集你的数据，也不会收到任何统计分析、崩溃报告或跟踪数据。", "人脸只会和你自己照片中的其他人脸比对。", "只在需要时联网：Google Play 版本中的广告、你选择下载的 AI 模型、在你开启或同意搜索时的聊天网页搜索、你开启后的 Wi-Fi 登录，以及连接打印机。"], "link": "阅读完整的隐私政策"},
  "tools": {"summary": "全部 56 款工具", "stackText": "把工具串联起来，让每个工具处理上一个工具的成果，并保存这个组合以便再次运行。例如：模糊视频中的人脸，缩小视频，转成 GIF，然后再把 GIF 压小。"},
  "footer": {"madeBy": "Media&More! 由 MateusGSM 开发。", "privacy": "隐私政策", "terms": "使用条款", "sitePrivacy": "网站隐私政策", "credits": "图片来源", "contact": "联系", "play": "Google Play：即将推出", "people": "图库截图中的知名人士与 Media&More! 没有任何关系，也不为其背书。他们的照片来自开放许可的测试数据集，只用于展示应用的功能。截图中的所有照片、视频和录音都是真实的，并按自由许可使用，详见{link}。", "peopleLink": "图片来源", "englishOnly": "（英文）"},
  "notFound": {"title": "找不到页面", "heading": "这里什么都没有", "text": "这个页面不存在，或者已经移动。", "home": "返回首页"}

@@ -99,7 +99,7 @@ def header(t, code, home=True, doc=''):
         </ul>
       </details>
       <!-- Google Play: the app isn't published yet. When it is, turn each "soon" badge into a link to
-           https://play.google.com/store/apps/details?id=com.localmediatools.app (see README.md). -->
+           https://play.google.com/store/apps/details?id=com.mateusgsm.mediaandmore1 (see README.md). -->
       <span class="soon">{e(u['soon'])}</span>
     </nav>
   </div>
@@ -184,7 +184,7 @@ def explorer(t, code):
 
 FEATURES = [  # chip colour, screenshot, its width and height, dark background
     ('teal', '/assets/screens/feature-gallery-search.webp', 618, 1089, False),
-    ('blue', '/assets/img/chat.webp', 422, 936, True),
+    ('blue', '/assets/screens/feature-chat.webp', 530, 934, False),
     ('pink', '/assets/screens/feature-video-editor.webp', 530, 934, True),
     ('violet', '/assets/screens/feature-blur-face.webp', 530, 934, True),
 ]

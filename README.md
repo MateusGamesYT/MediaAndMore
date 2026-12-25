@@ -31,7 +31,8 @@ the site has it; once someone picks a language in the menu, the site remembers i
 The words live in `i18n/`:
 
 - `site.json`: what is the same in every language (the screens, links, the form address).
-- `en.json` and `src/<code>.json`: each language's text. Tool names and descriptions are written as
+- `en.json` and `src/<code>.json`: each language's text. The tool list in `en.json` follows the app's own
+  (`app/src/main/kotlin/com/localmediatools/tools/ToolId.kt`): the same categories, names and short descriptions. Tool names and descriptions are written as
   `{Tool name}` and filled from the app's own translations.
 - `make_lang.py`: `python3 i18n/make_lang.py pt <app>/app/src/main/assets/i18n/pt.txt` merges `src/pt.json`
   with the app's Portuguese catalogue into `i18n/pt.json`.
@@ -75,7 +76,7 @@ add its translations to `tr`, run the build and push. Keep it the same as the ap
 
 - **Google Play link**, once the app is published. For now the "Coming soon" badge (header on each page) and the
   "Google Play: coming soon" line in the home page's footer are plain text, not links. Then turn each one into a link to
-  `https://play.google.com/store/apps/details?id=com.localmediatools.app`.
+  `https://play.google.com/store/apps/details?id=com.mateusgsm.mediaandmore1`.
 
 ## Launch notifications
 

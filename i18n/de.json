@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Media&More! für Android: 56 Medien-Tools, die auf deinem Handy arbeiten",
-  "description": "56 Tools für Fotos, Videos, Audio, Dokumente und Dateien, eine Galerie, die Personen und Dinge findet, ein Dateibetrachter und Drucken auf WLAN-Druckern. Deine Dateien werden auf deinem Handy verarbeitet und nie hochgeladen.",
+  "description": "56 Tools für Fotos, Videos, Audio, Dokumente und Dateien, eine Galerie, die Personen und Dinge findet, ein Planer mit Notizen und Weckern, ein Dateibetrachter und Drucken auf WLAN-Druckern. Deine Dateien werden auf deinem Handy verarbeitet und nie hochgeladen.",
   "ogTitle": "Media&More! für Android",
   "ogDescription": "56 Medien-Tools, die auf deinem Handy arbeiten. Deine Dateien werden nie hochgeladen."
  },
@@ -51,14 +51,14 @@
    {
     "chip": "Galerie",
     "title": "Finde jedes Foto. Beschreib es einfach.",
-    "text": "Durchsuche deine Galerie mit einfachen Worten, etwa „Hund am Strand“. Sie ordnet auch die Gesichter in deinen Fotos nach Person.",
+    "text": "Durchsuche deine Galerie mit einfachen Worten, etwa „Hund am Strand“, oder nach dem Ort, an dem ein Foto entstanden ist. Sie ordnet auch die Gesichter in deinen Fotos nach Person.",
     "alt": "Die Suche der Galerie nach „Hund am Strand“ mit den gefundenen Fotos"
    },
    {
     "chip": "KI-Chat",
-    "title": "Frag deine Dokumente, was du willst",
-    "text": "Chatte mit einer PDF und bekomm die Antwort auf deinem Handy. Der Chat findet auch deine Fotos und öffnet die Tools der App für dich.",
-    "alt": "Der Chat beantwortet eine Frage zu einer Reiseplan-PDF"
+    "title": "Eine KI, die fragt, bevor sie handelt",
+    "text": "Stell Fragen zu einer PDF, finde Fotos oder sag „Erinnere mich jeden Freitag um 10“. Sie läuft auf deinem Handy, und nichts ändert sich, bevor du auf „Erlauben“ tippst.",
+    "alt": "Der Chat bietet an, eine wöchentliche Erinnerung in den Planer einzutragen, mit Knöpfen zum Erlauben oder Ablehnen"
    },
    {
     "chip": "Video",
@@ -82,11 +82,9 @@
   "groups": [
    "Start und Einstellungen",
    "Bearbeiten & KI",
-   "Bilder",
    "Video & GIF",
    "Audio",
-   "Dokumente & Drucken",
-   "Datenschutz",
+   "Datenschutz & Werkzeuge",
    "Werkzeugkette"
   ],
   "prev": "Vorheriger Bildschirm",
@@ -374,10 +372,10 @@
  "facts": {
   "heading": "Deine Dateien bleiben auf deinem Handy",
   "items": [
-   "Fotos, Videos, Dokumente, Aufnahmen und Chats werden direkt auf dem Handy bearbeitet. Die App lädt sie nie hoch.",
+   "Fotos, Videos, Dokumente, Aufnahmen, Notizen, Pläne und Chats werden direkt auf dem Handy bearbeitet. Die App lädt sie nie hoch.",
    "Kein Konto nötig. Der Entwickler betreibt keine Server, sammelt keine Daten über dich und erhält keine Analysen, Absturzberichte oder Tracking-Daten.",
    "Gesichter werden nur mit anderen Gesichtern in deinen eigenen Fotos verglichen.",
-   "Sie geht nur online, wenn es nötig ist: für die Werbung in der Google-Play-Version, für KI-Modelle, die du herunterladen willst, für die Websuche des Chats und die Anmeldung im WLAN, wenn du sie einschaltest, und um deinen Drucker zu erreichen."
+   "Sie geht nur online, wenn es nötig ist: für die Werbung in der Google-Play-Version, für KI-Modelle, die du herunterladen willst, für die Websuche des Chats, wenn du sie einschaltest oder einer Suche zustimmst, für die Anmeldung im WLAN, wenn du sie einschaltest, und um deinen Drucker zu erreichen."
   ],
   "link": "Die ganze Datenschutzerklärung lesen"
  },
@@ -401,11 +399,11 @@
      ],
      [
       "HDR-Zusammenführung",
-      "Belichtungsreihen kombinieren: Helles und Dunkles bleiben erhalten"
+      "Fotos zusammenführen, die du schon mit unterschiedlicher Helligkeit aufgenommen hast"
      ],
      [
       "HDR-Kamera",
-      "Nimm eine Belichtungsreihe auf und führe sie zu einem HDR-Foto zusammen"
+      "Fotografiere mit unterschiedlicher Helligkeit; sie werden zu einem HDR-Foto kombiniert"
      ],
      [
       "Zauberradierer",
@@ -451,10 +449,6 @@
      [
       "Wasserzeichen im Stapel",
       "Text oder Logo auf jedem Foto eines Stapels"
-     ],
-     [
-      "Duplikatsuche",
-      "Kopien von Fotos, Videos, Musik und Dateien"
      ]
     ]
    },
@@ -511,7 +505,7 @@
      ],
      [
       "GIF-Optimierer",
-      "GIFs neu verpacken und dabei jedes Pixel behalten"
+      "Kleinere GIFs; skaliere oder verlangsame sie, wenn du möchtest"
      ],
      [
       "Videostabilisator",
@@ -573,7 +567,7 @@
     ]
    },
    {
-    "name": "Dokumente & Drucken",
+    "name": "Dokumente",
     "items": [
      [
       "PDF-Editor",
@@ -594,14 +588,6 @@
      [
       "PDF-Seiten extrahieren",
       "Seiten in ein neues PDF oder einzelne Dateien übernehmen"
-     ],
-     [
-      "PDF-Scanner",
-      "Seiten aus Kamera oder Galerie in ein PDF"
-     ],
-     [
-      "Drucken",
-      "Fotos und PDFs auf deinem WLAN-Drucker, ohne Drucker-App"
      ]
     ]
    },
@@ -625,12 +611,24 @@
       "Standort, Kamera, Autor und Datumsangaben aus jeder Datei entfernen"
      ],
      [
+      "PDF-Scanner",
+      "Seiten aus Kamera oder Galerie in ein PDF"
+     ],
+     [
+      "Drucken",
+      "Fotos und PDFs auf deinem WLAN-Drucker, ohne Drucker-App"
+     ],
+     [
       "Bildschirmaufnahme",
       "Bildschirm aufnehmen, dann im Videoeditor schneiden"
      ],
      [
       "QR-Codes & Barcodes",
       "Codes mit der Kamera oder aus einem Foto lesen und erstellen"
+     ],
+     [
+      "Duplikatsuche",
+      "Kopien von Fotos, Videos, Musik und Dateien"
      ]
     ]
    },
@@ -645,13 +643,13 @@
   "madeBy": "Media&More! wird von MateusGSM entwickelt.",
   "privacy": "Datenschutzerklärung",
   "terms": "Nutzungsbedingungen",
+  "sitePrivacy": "Datenschutz der Website",
   "credits": "Bildnachweise",
   "contact": "Kontakt",
   "play": "Google Play: bald verfügbar",
   "people": "Die bekannten Personen in den Galerie-Screenshots haben nichts mit Media&More! zu tun und empfehlen sie nicht. Ihre Fotos stammen aus frei lizenzierten Testsets und zeigen nur, was die App kann. Alle Fotos, Videos und Aufnahmen in den Screenshots sind echt und stehen unter freien Lizenzen, aufgeführt in den {link}.",
   "peopleLink": "Bildnachweisen",
-  "englishOnly": "(auf Englisch)",
-  "sitePrivacy": "Datenschutz der Website"
+  "englishOnly": "(auf Englisch)"
  },
  "notFound": {
   "title": "Seite nicht gefunden",
