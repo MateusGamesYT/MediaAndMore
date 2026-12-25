@@ -18,7 +18,7 @@
   });
 
   // The trailer plays only when tapped, on a button of our own that leaves its picture in view, and pauses when it
-  // leaves the screen. On a phone it is small until then.
+  // leaves the screen. On a phone it is a low, wide picture until then.
   var trailer = document.querySelector('.trailer'), video = trailer && trailer.querySelector('video');
   if (video) {
     var start = trailer.querySelector('.t-play');
@@ -29,6 +29,7 @@
       if (start.hidden) return;
       start.hidden = true;
       trailer.classList.remove('ready');
+      trailer.classList.add('whole');
       video.controls = true;
       video.focus({ preventScroll: true });
       video.play().catch(function () { /* the controls are there to try again */ });

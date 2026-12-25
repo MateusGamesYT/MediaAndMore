@@ -31,11 +31,11 @@ them. A tap opens one at full size: scroll inside it, go on with the arrows, clo
 screen still has its address (`#gallery-people`), and so does every tool (`#tool-print`).
 
 **On a phone** the page is about four screens long. The symbols become two rows to swipe, right under the buttons; the
-trailer is a small picture until it plays; the drawers are one line each; and the parts of "&More!" take turns behind
+trailer is a low, wide picture until it plays; the drawers are one line each; and the parts of "&More!" take turns behind
 a row of tabs. A screen's description shows when the screen is opened.
 
 **The trailer** has its own play button in the corner, so it never covers the picture (`assets/img/promo-cover.webp`, the
-trailer at 6 seconds). Links shared elsewhere still show `promo-poster.webp`.
+trailer at 6 seconds). It has no caption, at Mateus's request. Links shared elsewhere still show `promo-poster.webp`.
 
 **Colours.** Mateus picked them from six palettes (option 5B, December 25, 2026): the purple top is the same in light and
 dark, and the rest follows the device, white and light grey or near-black and dark grey. Below the top the words, the

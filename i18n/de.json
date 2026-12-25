@@ -42,7 +42,6 @@
  },
  "video": {
   "label": "Der Trailer zu Media&More!",
-  "caption": "Der Trailer: 58 Sekunden, mit englischem Sprecher und Musik.",
   "fallback": "Dein Browser kann dieses Video nicht abspielen."
  },
  "features": {

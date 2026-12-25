@@ -42,7 +42,6 @@
  },
  "video": {
   "label": "Media&More! 트레일러",
-  "caption": "트레일러: 58초, 영어 내레이션과 음악 포함.",
   "fallback": "브라우저에서 이 동영상을 재생할 수 없습니다."
  },
  "features": {

@@ -24,7 +24,7 @@ PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
 # opt-in page (join.after, join.afterLink).
 # Set to True once Google approves the test, then run this script again.
 TEST_OPEN = True
-CSS = '/assets/style.css?v=17'
+CSS = '/assets/style.css?v=18'
 ICONS = '/assets/icons.svg?v=2'  # raise it when a symbol changes (i18n/icons.py)
 # What every page loads: the two fonts (Sofia Sans, Open Font License; Cyrillic only when a page needs it), and the
 # colour of the browser's bar.
@@ -35,7 +35,7 @@ LOOK = f'''<meta name="theme-color" content="#251C70">
 <link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{CSS}">'''
-SITE_JS = '<script src="/assets/site.js?v=5" defer></script>'
+SITE_JS = '<script src="/assets/site.js?v=6" defer></script>'
 # Raise it when pictures in assets/screens/ change under the same name (browsers keep them for a week).
 SHOTS = '4'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
@@ -450,7 +450,6 @@ def page(code):
       <source src="/assets/video/promo.webm?v=2" type="video/webm">
       {e(v['fallback'])}
     </video><button type="button" class="t-play" aria-label="{e(v['label'])}" hidden><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></button></div>
-    <figcaption>{e(v['caption'])}</figcaption>
   </figure>
 </section>
 

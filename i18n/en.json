@@ -42,7 +42,6 @@
  },
  "video": {
   "label": "The Media&More! trailer",
-  "caption": "The trailer: 58 seconds, with narration and music.",
   "fallback": "Your browser can't play this video."
  },
  "features": {

@@ -42,7 +42,6 @@
  },
  "video": {
   "label": "La bande-annonce de Media&More!",
-  "caption": "La bande-annonce : 58 secondes, avec narration en anglais et musique.",
   "fallback": "Votre navigateur ne peut pas lire cette vidéo."
  },
  "features": {

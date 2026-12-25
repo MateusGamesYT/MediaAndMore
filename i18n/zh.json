@@ -42,7 +42,6 @@
  },
  "video": {
   "label": "Media&More! 预告片",
-  "caption": "预告片：58 秒，配英语旁白和音乐。",
   "fallback": "你的浏览器无法播放这个视频。"
  },
  "features": {
