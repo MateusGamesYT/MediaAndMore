@@ -1,0 +1,7 @@
+// A preview only, never the live site: the branch colour-preview, built by "wrangler preview".
+{
+  "name": "mediaandmore",
+  "compatibility_date": "2026-12-01",
+  "previews": {},
+  "assets": { "directory": "." }
+}
