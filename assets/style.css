@@ -15,7 +15,7 @@
   unicode-range: U+400-45F, U+490-491, U+2116; }
 
 :root {
-  color-scheme: light dark;
+  color-scheme: dark;  /* the dark colours for everyone until the new palette is picked */
   --cjk: "Hiragino Sans", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic UI", sans-serif;
   --body: "Sofia Sans", system-ui, -apple-system, "Segoe UI", Roboto, var(--cjk);
   --sign: "Sofia Sans Extra Condensed", "Roboto Condensed", "Arial Narrow", system-ui, var(--cjk);
@@ -35,7 +35,7 @@
 /* Condensed letters look lost between these scripts' wide ones, so their headings use the plain width. */
 :is(:lang(ja), :lang(ko), :lang(zh)) { --sign: "Sofia Sans", system-ui, var(--cjk); }
 h2:lang(en), .brand { --sign: "Sofia Sans Extra Condensed", "Roboto Condensed", "Arial Narrow", system-ui, sans-serif; }
-@media (prefers-color-scheme: dark) {
+@media all {
   :root {
     --bg: #121214; --soft: #1F1F23; --line: #34343A; --line2: #7C7C86;
     --text: #F2F2F5; --text2: #B8B8C0; --head: #FFD84A; --link: #B9B4FF;
@@ -199,7 +199,7 @@ h1, h2, h3 { font-family: var(--sign); font-weight: 800; line-height: .95; lette
 .tool b a { color: inherit; padding: 5px 0; }
 .tool p { color: var(--text2); font-size: 17px; line-height: 1.35; }
 .tool.hit { outline: 4px solid var(--c); outline-offset: 10px; border-radius: 4px; }
-@media (prefers-color-scheme: dark) { .tool.hit { outline-color: var(--yellow); } }
+@media all { .tool.hit { outline-color: var(--yellow); } }
 .inside .strip { margin-top: 44px; padding-inline: var(--gutter); }
 .inside .intro + .strip { margin-top: 18px; }
 #found { padding-bottom: 56px; }

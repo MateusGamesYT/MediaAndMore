@@ -24,12 +24,11 @@ PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
 # opt-in page (join.after, join.afterLink).
 # Set to True once Google approves the test, then run this script again.
 TEST_OPEN = True
-CSS = '/assets/style.css?v=14'
+CSS = '/assets/style.css?v=15'
 ICONS = '/assets/icons.svg?v=2'  # raise it when a symbol changes (i18n/icons.py)
 # What every page loads: the two fonts (Sofia Sans, Open Font License; Cyrillic only when a page needs it), and the
-# colour of the browser's bar: the logo's yellow, or its indigo when the reader's device is set to dark.
-LOOK = f'''<meta name="theme-color" content="#FFD84A" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#251C70" media="(prefers-color-scheme: dark)">
+# colour of the browser's bar.
+LOOK = f'''<meta name="theme-color" content="#251C70">
 <link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
