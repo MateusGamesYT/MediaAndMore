@@ -2,25 +2,25 @@
 
 A site for the app as a whole: what it is, every tool and every screen of it, and a way to try it or hear when it's out.
 
-## Fourth version: the yellow toolbox (December 25, 2026)
+## Fourth version: the toolbox (December 25, 2026)
 
 The third version still looked like any AI-made page: a dark top with glows, purple on black, a small label in a
 pill above every heading, pastel tags, pictures left and right in turns, boxed cards with an icon each, and the
 56 tools, the thing people come for, folded away at the bottom. Mateus asked for a new one from scratch.
 
 **The idea.** The app is a toolbox, and its logo has one tile that isn't white: the yellow one with "&!" on it.
-That yellow is the page, the "&"'s deep indigo is the ink, and the red of the "!" is used once, on the "!" of
-"&More!". In dark mode the two swap: yellow words on indigo.
+Its colours make the top of the page: yellow words and a yellow button on a deep purple. The red of the "!" is used
+once, on the "!" of "&More!". Below the top the page is calm and grey, so the app's own colours stand out.
 
 **The order of the page.** The app's name is the outline:
 
 1. **The top:** one plain sentence says what the app is (the first sentence of `hero.lede`), then the sign-up, the
    notification button, the trailer, and a wall with the app's own symbol for every tool: 56 make 4 rows of 14, or
    7 rows of 8 on a phone. A tap on a symbol goes to that tool.
-2. **Media:** the tools, in seven full-width drawers, one for each category in its colour from the app
+2. **Media:** the tools, in seven full-width drawers, one for each category, with a symbol in its colour from the app
    (`Palette.DEEP`). A drawer holds its tools and then its real screens. Above them, a search over all the tools.
 3. **&More!:** Gallery, Chat, Planner, Files, Phone, and Home & settings, each beside a row of its real screens.
-4. **Privacy**, on indigo, as plain sentences. **The closed test**, on yellow again.
+4. **Privacy**, on light grey, as plain sentences. **The closed test**, on a darker grey.
 
 **Type.** Sofia Sans Extra Condensed for headings and Sofia Sans for the rest (both Open Font License,
 `assets/fonts/SofiaSans-OFL.txt`). They have Cyrillic, and the narrow one keeps long German and Russian words
@@ -37,8 +37,11 @@ a row of tabs. A screen's description shows when the screen is opened.
 **The trailer** has its own play button in the corner, so it never covers the picture (`assets/img/promo-cover.webp`, the
 trailer at 6 seconds). Links shared elsewhere still show `promo-poster.webp`.
 
-**Colours, for now:** everyone gets the dark set. Mateus didn't want the yellow background (December 25, 2026), and the
-new palette is his to pick. Don't bring the yellow background back.
+**Colours.** Mateus picked them from six palettes (option 5B, December 25, 2026): the purple top is the same in light and
+dark, and the rest follows the device, white and light grey or near-black and dark grey. Below the top the words, the
+button and the open tab are black or white, links are purple, and each category's colour is only on its symbols.
+Yellow is for words and the button on the purple, never a background. Every colour is a variable at the start of
+`assets/style.css`.
 
 **Kept plain.** No gradients, glows, soft shadows, cards or small labels above headings. One thing moves by itself:
 the symbols pop onto the wall when the page opens. It doesn't for people who ask for less motion.
@@ -64,4 +67,5 @@ When the app changes (a new tool, a new count, new screenshots), change the text
 ## Earlier versions
 
 The third (December 2026, a dark top made around the trailer) and the second (plain white) are in the repository's
-history. The third version's last commit is `bfb23c4`.
+history. The third version's last commit is `bfb23c4`. The fourth version was all purple and dark, with a full-colour
+drawer for each category, until 5B: `d462faa`.

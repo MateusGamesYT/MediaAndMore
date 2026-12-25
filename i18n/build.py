@@ -24,7 +24,7 @@ PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
 # opt-in page (join.after, join.afterLink).
 # Set to True once Google approves the test, then run this script again.
 TEST_OPEN = True
-CSS = '/assets/style.css?v=16'
+CSS = '/assets/style.css?v=17'
 ICONS = '/assets/icons.svg?v=2'  # raise it when a symbol changes (i18n/icons.py)
 # What every page loads: the two fonts (Sofia Sans, Open Font License; Cyrillic only when a page needs it), and the
 # colour of the browser's bar.
@@ -233,7 +233,7 @@ def tools(t, code):
         items = '\n'.join(tool_item(*x) for x in mine)
         drawers.append(f'''<details class="drawer c-{key}" id="tools-{key}">
 <summary><div class="wrap">
-  <h3>{e(c['name'])}{'&nbsp;' + count if count else ''}</h3>
+  <h3><span class="tile mark" aria-hidden="true">{icon(symbol)}</span>{e(c['name'])}{' ' + count if count else ''}</h3>
   <p>{e(c['sub'])}</p>
   <span class="front" aria-hidden="true">{front}</span>
   <svg class="i pull" aria-hidden="true"><use href="{ICONS}#chevron"/></svg>
