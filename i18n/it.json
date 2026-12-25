@@ -1,9 +1,9 @@
 {
  "meta": {
-  "title": "Media&More! per Android: 53 strumenti multimediali che funzionano sul tuo telefono",
-  "description": "53 strumenti per foto, video, audio, documenti e file, una Galleria che trova persone e cose, un lettore di file e la stampa su stampanti Wi-Fi. I tuoi file vengono elaborati sul telefono e non vengono mai caricati.",
+  "title": "Media&More! per Android: 56 strumenti multimediali che funzionano sul tuo telefono",
+  "description": "56 strumenti per foto, video, audio, documenti e file, una Galleria che trova persone e cose, un lettore di file e la stampa su stampanti Wi-Fi. I tuoi file vengono elaborati sul telefono e non vengono mai caricati.",
   "ogTitle": "Media&More! per Android",
-  "ogDescription": "53 strumenti multimediali che lavorano sul tuo telefono. I tuoi file non vengono mai caricati."
+  "ogDescription": "56 strumenti multimediali che lavorano sul tuo telefono. I tuoi file non vengono mai caricati."
  },
  "ui": {
   "skip": "Vai al contenuto",
@@ -19,7 +19,7 @@
   "kicker": "App Android · Gratis",
   "tagline": "Tutto sul tuo telefono.",
   "taglineAccent": "Niente cloud.",
-  "lede": "Un'app Android con 53 strumenti per foto, video, musica e documenti, tutti in un unico posto. Tutto avviene sul tuo telefono, quindi i tuoi file non vengono mai caricati da nessuna parte.",
+  "lede": "Un'app Android con 56 strumenti per foto, video, musica e documenti, tutti in un unico posto. Tutto avviene sul tuo telefono, quindi i tuoi file non vengono mai caricati da nessuna parte.",
   "test": "Voglio provarla",
   "small": "Gratis, per Android 10 e successivi."
  },
@@ -98,7 +98,7 @@
   "screens": {
    "home": [
     "Strumenti",
-    "Tutti i 53 strumenti per categoria, con la ricerca e gli strumenti fissati e recenti."
+    "Tutti i 56 strumenti per categoria, con la ricerca e gli strumenti fissati e recenti."
    ],
    "home-dark": [
     "Strumenti, tema scuro",
@@ -382,7 +382,7 @@
   "link": "Leggi l'informativa sulla privacy completa"
  },
  "tools": {
-  "summary": "Tutti i 53 strumenti",
+  "summary": "Tutti i 56 strumenti",
   "cats": [
    {
     "name": "Modifica e IA",
@@ -512,6 +512,10 @@
      [
       "Ottimizzatore di GIF",
       "Reimpacchetta le GIF mantenendo ogni pixel"
+     ],
+     [
+      "Stabilizzatore video",
+      "Elimina il tremolio dai video girati a mano"
      ]
     ]
    },
@@ -602,7 +606,7 @@
     ]
    },
    {
-    "name": "Privacy",
+    "name": "Privacy e utilità",
     "items": [
      [
       "Sfoca volti e dati privati",
@@ -619,6 +623,14 @@
      [
       "Rimuovi metadati",
       "Rimuovi posizione, fotocamera, autore e dati di data da qualsiasi file"
+     ],
+     [
+      "Registratore dello schermo",
+      "Registra lo schermo, poi taglialo nell’editor video"
+     ],
+     [
+      "Codici QR e a barre",
+      "Leggi codici con la fotocamera o da una foto, e creali"
      ]
     ]
    },

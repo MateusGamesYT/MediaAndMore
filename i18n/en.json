@@ -1,9 +1,9 @@
 {
  "meta": {
-  "title": "Media&More! for Android: 53 media tools that work on your phone",
-  "description": "53 tools for photos, videos, audio, documents and files, a Gallery that finds people and things, a file reader and printing to Wi-Fi printers. Your files are processed on your phone and never uploaded.",
+  "title": "Media&More! for Android: 56 media tools that work on your phone",
+  "description": "56 tools for photos, videos, audio, documents and files, a Gallery that finds people and things, a file reader and printing to Wi-Fi printers. Your files are processed on your phone and never uploaded.",
   "ogTitle": "Media&More! for Android",
-  "ogDescription": "53 media tools that do their work on your phone. Your files are never uploaded."
+  "ogDescription": "56 media tools that do their work on your phone. Your files are never uploaded."
  },
  "ui": {
   "skip": "Skip to content",
@@ -19,7 +19,7 @@
   "kicker": "Android app · Free",
   "tagline": "All on your phone.",
   "taglineAccent": "No cloud.",
-  "lede": "An Android app with 53 tools for your photos, videos, music and documents, all in one place. Everything happens on your phone, so your files never get uploaded anywhere.",
+  "lede": "An Android app with 56 tools for your photos, videos, music and documents, all in one place. Everything happens on your phone, so your files never get uploaded anywhere.",
   "test": "Sign up to test",
   "small": "Free, for Android 10 and up."
  },
@@ -104,7 +104,7 @@
   "screens": {
    "home": [
     "Tools",
-    "All 53 tools by category, with search and your pinned and recent tools."
+    "All 56 tools by category, with search and your pinned and recent tools."
    ],
    "home-dark": [
     "Tools, dark theme",
@@ -382,7 +382,7 @@
   "link": "Read the full privacy policy"
  },
  "tools": {
-  "summary": "All 53 tools",
+  "summary": "All 56 tools",
   "cats": [
    {
     "name": "Edit & AI",
@@ -512,6 +512,10 @@
      [
       "GIF optimizer",
       "Re-pack GIFs while keeping every pixel"
+     ],
+     [
+      "Video stabiliser",
+      "Takes the shake out of hand-held videos"
      ]
     ]
    },
@@ -602,7 +606,7 @@
     ]
    },
    {
-    "name": "Privacy",
+    "name": "Privacy & utility",
     "items": [
      [
       "Blur faces & private info",
@@ -619,6 +623,14 @@
      [
       "Remove metadata",
       "Strip location, camera, author and date info from any file"
+     ],
+     [
+      "Screen recorder",
+      "Record your screen, then cut it in the video editor"
+     ],
+     [
+      "QR codes & barcodes",
+      "Read codes with the camera or from a photo, and make them"
      ]
     ]
    },

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "title": "Media&More! pour Android : 53 outils multimédias qui fonctionnent sur votre téléphone",
-  "description": "53 outils pour les photos, vidéos, l'audio, les documents et les fichiers, une Galerie qui retrouve les personnes et les objets, un lecteur de fichiers et l'impression sur les imprimantes Wi-Fi. Vos fichiers sont traités sur votre téléphone et ne sont jamais envoyés.",
+  "title": "Media&More! pour Android : 56 outils multimédias qui fonctionnent sur votre téléphone",
+  "description": "56 outils pour les photos, vidéos, l'audio, les documents et les fichiers, une Galerie qui retrouve les personnes et les objets, un lecteur de fichiers et l'impression sur les imprimantes Wi-Fi. Vos fichiers sont traités sur votre téléphone et ne sont jamais envoyés.",
   "ogTitle": "Media&More! pour Android",
-  "ogDescription": "53 outils multimédias qui travaillent sur votre téléphone. Vos fichiers ne sont jamais envoyés."
+  "ogDescription": "56 outils multimédias qui travaillent sur votre téléphone. Vos fichiers ne sont jamais envoyés."
  },
  "ui": {
   "skip": "Aller au contenu",
@@ -19,7 +19,7 @@
   "kicker": "App Android · Gratuite",
   "tagline": "Tout sur votre téléphone.",
   "taglineAccent": "Pas de cloud.",
-  "lede": "Une app Android avec 53 outils pour vos photos, vidéos, musiques et documents, réunis au même endroit. Tout se passe sur votre téléphone, donc vos fichiers ne sont jamais envoyés nulle part.",
+  "lede": "Une app Android avec 56 outils pour vos photos, vidéos, musiques et documents, réunis au même endroit. Tout se passe sur votre téléphone, donc vos fichiers ne sont jamais envoyés nulle part.",
   "test": "Je veux la tester",
   "small": "Gratuite, pour Android 10 et plus."
  },
@@ -98,7 +98,7 @@
   "screens": {
    "home": [
     "Outils",
-    "Les 53 outils par catégorie, avec la recherche et vos outils épinglés et récents."
+    "Les 56 outils par catégorie, avec la recherche et vos outils épinglés et récents."
    ],
    "home-dark": [
     "Outils, thème sombre",
@@ -382,7 +382,7 @@
   "link": "Lire la politique de confidentialité complète"
  },
  "tools": {
-  "summary": "Les 53 outils",
+  "summary": "Les 56 outils",
   "cats": [
    {
     "name": "Édition et IA",
@@ -512,6 +512,10 @@
      [
       "Optimiseur de GIF",
       "Reconditionnez les GIF en gardant chaque pixel"
+     ],
+     [
+      "Stabilisateur vidéo",
+      "Supprime les tremblements des vidéos tournées à la main"
      ]
     ]
    },
@@ -602,7 +606,7 @@
     ]
    },
    {
-    "name": "Confidentialité",
+    "name": "Confidentialité et utilitaires",
     "items": [
      [
       "Flouter les visages et informations privées",
@@ -619,6 +623,14 @@
      [
       "Supprimer les métadonnées",
       "Retirer la localisation, l’appareil, l’auteur et les dates de n’importe quel fichier"
+     ],
+     [
+      "Enregistreur d’écran",
+      "Enregistrez votre écran, puis coupez-le dans l’éditeur vidéo"
+     ],
+     [
+      "Codes QR et codes-barres",
+      "Lisez les codes avec l’appareil photo ou depuis une photo, et créez-en"
      ]
     ]
    },

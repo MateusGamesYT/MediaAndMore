@@ -1,9 +1,9 @@
 {
  "meta": {
-  "title": "Media&More! para Android: 53 herramientas multimedia que funcionan en tu teléfono",
-  "description": "53 herramientas para fotos, vídeos, audio, documentos y archivos, una Galería que encuentra personas y cosas, un lector de archivos e impresión en impresoras Wi-Fi. Tus archivos se procesan en tu teléfono y nunca se suben.",
+  "title": "Media&More! para Android: 56 herramientas multimedia que funcionan en tu teléfono",
+  "description": "56 herramientas para fotos, vídeos, audio, documentos y archivos, una Galería que encuentra personas y cosas, un lector de archivos e impresión en impresoras Wi-Fi. Tus archivos se procesan en tu teléfono y nunca se suben.",
   "ogTitle": "Media&More! para Android",
-  "ogDescription": "53 herramientas multimedia que trabajan en tu teléfono. Tus archivos nunca se suben."
+  "ogDescription": "56 herramientas multimedia que trabajan en tu teléfono. Tus archivos nunca se suben."
  },
  "ui": {
   "skip": "Saltar al contenido",
@@ -19,7 +19,7 @@
   "kicker": "App para Android · Gratis",
   "tagline": "Todo en tu teléfono.",
   "taglineAccent": "Sin nube.",
-  "lede": "Una app para Android con 53 herramientas para tus fotos, vídeos, música y documentos, todo en un mismo sitio. Todo ocurre en tu teléfono, así que tus archivos nunca se suben a ninguna parte.",
+  "lede": "Una app para Android con 56 herramientas para tus fotos, vídeos, música y documentos, todo en un mismo sitio. Todo ocurre en tu teléfono, así que tus archivos nunca se suben a ninguna parte.",
   "test": "Quiero probarla",
   "small": "Gratis, para Android 10 o posterior."
  },
@@ -98,7 +98,7 @@
   "screens": {
    "home": [
     "Herramientas",
-    "Las 53 herramientas por categoría, con búsqueda y tus herramientas fijadas y recientes."
+    "Las 56 herramientas por categoría, con búsqueda y tus herramientas fijadas y recientes."
    ],
    "home-dark": [
     "Herramientas, tema oscuro",
@@ -382,7 +382,7 @@
   "link": "Leer la política de privacidad completa"
  },
  "tools": {
-  "summary": "Las 53 herramientas",
+  "summary": "Las 56 herramientas",
   "cats": [
    {
     "name": "Edición e IA",
@@ -512,6 +512,10 @@
      [
       "Optimizador de GIF",
       "Reempaqueta GIF conservando cada píxel"
+     ],
+     [
+      "Estabilizador de vídeo",
+      "Quita el temblor de los vídeos grabados a mano"
      ]
     ]
    },
@@ -602,7 +606,7 @@
     ]
    },
    {
-    "name": "Privacidad",
+    "name": "Privacidad y utilidades",
     "items": [
      [
       "Desenfocar caras y datos privados",
@@ -619,6 +623,14 @@
      [
       "Quitar metadatos",
       "Quitar la ubicación, la cámara, el autor y los datos de fecha de cualquier archivo"
+     ],
+     [
+      "Grabador de pantalla",
+      "Graba tu pantalla y luego recórtala en el editor de vídeo"
+     ],
+     [
+      "Códigos QR y de barras",
+      "Lee códigos con la cámara o desde una foto, y crea códigos"
      ]
     ]
    },

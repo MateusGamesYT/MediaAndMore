@@ -1,9 +1,9 @@
 {
  "meta": {
-  "title": "Media&More! für Android: 53 Medien-Tools, die auf deinem Handy arbeiten",
-  "description": "53 Tools für Fotos, Videos, Audio, Dokumente und Dateien, eine Galerie, die Personen und Dinge findet, ein Dateibetrachter und Drucken auf WLAN-Druckern. Deine Dateien werden auf deinem Handy verarbeitet und nie hochgeladen.",
+  "title": "Media&More! für Android: 56 Medien-Tools, die auf deinem Handy arbeiten",
+  "description": "56 Tools für Fotos, Videos, Audio, Dokumente und Dateien, eine Galerie, die Personen und Dinge findet, ein Dateibetrachter und Drucken auf WLAN-Druckern. Deine Dateien werden auf deinem Handy verarbeitet und nie hochgeladen.",
   "ogTitle": "Media&More! für Android",
-  "ogDescription": "53 Medien-Tools, die auf deinem Handy arbeiten. Deine Dateien werden nie hochgeladen."
+  "ogDescription": "56 Medien-Tools, die auf deinem Handy arbeiten. Deine Dateien werden nie hochgeladen."
  },
  "ui": {
   "skip": "Zum Inhalt springen",
@@ -19,7 +19,7 @@
   "kicker": "Android-App · Kostenlos",
   "tagline": "Alles auf deinem Handy.",
   "taglineAccent": "Keine Cloud.",
-  "lede": "Eine Android-App mit 53 Tools für deine Fotos, Videos, Musik und Dokumente, alles an einem Ort. Alles passiert auf deinem Handy, deine Dateien werden also nirgendwohin hochgeladen.",
+  "lede": "Eine Android-App mit 56 Tools für deine Fotos, Videos, Musik und Dokumente, alles an einem Ort. Alles passiert auf deinem Handy, deine Dateien werden also nirgendwohin hochgeladen.",
   "test": "Zum Test anmelden",
   "small": "Kostenlos, für Android 10 und neuer."
  },
@@ -98,7 +98,7 @@
   "screens": {
    "home": [
     "Werkzeuge",
-    "Alle 53 Tools nach Kategorie, mit Suche und deinen angehefteten und zuletzt genutzten Tools."
+    "Alle 56 Tools nach Kategorie, mit Suche und deinen angehefteten und zuletzt genutzten Tools."
    ],
    "home-dark": [
     "Werkzeuge, dunkles Design",
@@ -382,7 +382,7 @@
   "link": "Die ganze Datenschutzerklärung lesen"
  },
  "tools": {
-  "summary": "Alle 53 Tools",
+  "summary": "Alle 56 Tools",
   "cats": [
    {
     "name": "Bearbeiten & KI",
@@ -512,6 +512,10 @@
      [
       "GIF-Optimierer",
       "GIFs neu verpacken und dabei jedes Pixel behalten"
+     ],
+     [
+      "Videostabilisator",
+      "Entfernt das Wackeln aus Videos aus der Hand"
      ]
     ]
    },
@@ -602,7 +606,7 @@
     ]
    },
    {
-    "name": "Datenschutz",
+    "name": "Datenschutz & Werkzeuge",
     "items": [
      [
       "Gesichter und private Angaben weichzeichnen",
@@ -619,6 +623,14 @@
      [
       "Metadaten entfernen",
       "Standort, Kamera, Autor und Datumsangaben aus jeder Datei entfernen"
+     ],
+     [
+      "Bildschirmaufnahme",
+      "Bildschirm aufnehmen, dann im Videoeditor schneiden"
+     ],
+     [
+      "QR-Codes & Barcodes",
+      "Codes mit der Kamera oder aus einem Foto lesen und erstellen"
      ]
     ]
    },

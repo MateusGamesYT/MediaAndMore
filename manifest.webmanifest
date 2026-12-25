@@ -1,7 +1,7 @@
 {
   "name": "Media&More!",
   "short_name": "Media&More!",
-  "description": "53 media tools that work on your phone.",
+  "description": "56 media tools that work on your phone.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

@@ -40,7 +40,7 @@ This version keeps the parts that were useful and drops the decoration:
   come from.
 - **Words like a person would write them.** Short sentences, no hype, no claims the privacy policy doesn't
   back up. The footer says who made it.
-- **The tool list** is folded away under "All 53 tools", in plain columns.
+- **The tool list** is folded away under "All 56 tools", in plain columns.
 
 ## The asterisk
 
