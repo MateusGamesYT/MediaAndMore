@@ -43,7 +43,7 @@
    "gallery-faces": [null, "見つかったすべての顔。名前があってもなくても。"],
    "name-people": [null, "顔のグループに、ひとつずつ名前を付けます。"],
    "gallery-things": [null, "写っている内容ごとにまとめた写真。"],
-   "gallery-search": [null, "誰がどこで写っているかで探せます：ビーチのCaroline。"],
+   "gallery-search": [null, "誰と何が写っているかで探せます：テニスをするCaroline。"],
    "gallery-search-describe": ["説明で検索", "覚えている写真を自分の言葉で説明します。"],
    "gallery-viewer": ["写真ビューア", "顔の上に名前、写真のためのツールも。"],
    "gallery-video": ["動画ビューア", "動画の中で各人物が映っている場面。"],

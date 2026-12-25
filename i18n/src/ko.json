@@ -42,7 +42,7 @@
    "gallery-faces": [null, "이름이 있든 없든, 찾은 모든 얼굴."],
    "name-people": [null, "얼굴 그룹에 하나씩 이름을 붙이세요."],
    "gallery-things": [null, "담긴 내용별로 묶은 사진."],
-   "gallery-search": [null, "누가, 어디서로 사진 찾기: 해변의 Caroline."],
+   "gallery-search": [null, "사진 속 사람과 사물로 찾기: 테니스 치는 Caroline."],
    "gallery-search-describe": ["설명으로 검색", "기억나는 사진을 내 말로 설명하세요."],
    "gallery-viewer": ["사진 뷰어", "얼굴 위의 이름과 사진을 위한 도구."],
    "gallery-video": ["동영상 뷰어", "동영상에서 각 사람이 나오는 때."],

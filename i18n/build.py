@@ -26,7 +26,7 @@ PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
 TEST_OPEN = True
 CSS = '/assets/style.css?v=13'
 # Raise it when pictures in assets/screens/ change under the same name (browsers keep them for a week).
-SHOTS = '3'
+SHOTS = '4'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
 # Cloudflare Web Analytics: counts visits, pages and countries without cookies. Also in privacy.html,
 # terms.html and credits.html.

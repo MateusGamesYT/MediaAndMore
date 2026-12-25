@@ -42,7 +42,7 @@
    "gallery-faces": [null, "Todos os rostos encontrados, com ou sem nome."],
    "name-people": [null, "Dê nome aos grupos de rostos, um depois do outro."],
    "gallery-things": [null, "Fotos agrupadas pelo que aparece nelas."],
-   "gallery-search": [null, "Encontre fotos por quem e onde: Caroline na praia."],
+   "gallery-search": [null, "Encontre fotos por quem e o que aparece nelas: Caroline no tênis."],
    "gallery-search-describe": ["Pesquisa por descrição", "Descreva com suas palavras a foto de que você se lembra."],
    "gallery-viewer": ["Visualizador de fotos", "Nomes nos rostos e ferramentas para a foto."],
    "gallery-video": ["Visualizador de vídeos", "Quando cada pessoa aparece num vídeo."],

@@ -43,7 +43,7 @@
    "gallery-faces": [null, "找到的所有人脸，无论是否已命名。"],
    "name-people": [null, "逐一给人脸分组命名。"],
    "gallery-things": [null, "按内容分组的照片。"],
-   "gallery-search": [null, "按人物和地点找照片：海滩上的 Caroline。"],
+   "gallery-search": [null, "按人物和内容找照片：打网球的 Caroline。"],
    "gallery-search-describe": ["按描述搜索", "用自己的话描述你记得的那张照片。"],
    "gallery-viewer": ["照片查看器", "人脸上的名字，以及照片工具。"],
    "gallery-video": ["视频查看器", "视频中每个人出现的时间。"],
