@@ -66,6 +66,30 @@
      ]
     },
     {
+     "name": "ZXing (core)",
+     "version": "3.5.3",
+     "what": "Reading and making QR codes and barcodes",
+     "licence": "Apache License 2.0",
+     "links": [
+      "https://github.com/zxing/zxing"
+     ],
+     "texts": [
+      "Apache-2.0"
+     ]
+    },
+    {
+     "name": "Tesseract OCR's invisible (\"glyphless\") font",
+     "version": "pdf.ttf",
+     "what": "The unseen text of searchable PDFs",
+     "licence": "Apache License 2.0",
+     "links": [
+      "https://github.com/tesseract-ocr/tesseract"
+     ],
+     "texts": [
+      "Apache-2.0"
+     ]
+    },
+    {
      "name": "Gson (Google)",
      "version": "2.14.0",
      "what": "Used by LiteRT-LM",
@@ -578,6 +602,17 @@
      ],
      "texts": [
       "Name-lists"
+     ]
+    },
+    {
+     "name": "GeoNames (through geonamescache)",
+     "what": "The names of towns for photos' places and for searching by place (with the larger towns' names in other languages), shortened to the larger towns",
+     "licence": "CC BY 4.0",
+     "links": [
+      "https://www.geonames.org"
+     ],
+     "texts": [
+      "GeoNames-CC-BY-4.0"
      ]
     },
     {

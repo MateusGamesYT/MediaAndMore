@@ -778,6 +778,39 @@
    "ja": "MIT License または Apache License 2.0",
    "ko": "MIT License 또는 Apache License 2.0",
    "zh": "MIT License 或 Apache License 2.0"
+  },
+  "Reading and making QR codes and barcodes": {
+   "pt": "Ler e criar códigos QR e códigos de barras",
+   "es": "Leer y crear códigos QR y de barras",
+   "fr": "Lecture et création de codes QR et de codes-barres",
+   "de": "Lesen und Erstellen von QR-Codes und Barcodes",
+   "it": "Lettura e creazione di codici QR e codici a barre",
+   "ru": "Чтение и создание QR-кодов и штрихкодов",
+   "ja": "QRコードとバーコードの読み取りと作成",
+   "ko": "QR 코드와 바코드 읽기 및 만들기",
+   "zh": "读取和制作二维码与条形码"
+  },
+  "The unseen text of searchable PDFs": {
+   "pt": "O texto invisível dos PDFs pesquisáveis",
+   "es": "El texto invisible de los PDF en los que se puede buscar",
+   "fr": "Le texte invisible des PDF dans lesquels on peut chercher",
+   "de": "Der unsichtbare Text durchsuchbarer PDFs",
+   "it": "Il testo invisibile dei PDF ricercabili",
+   "ru": "Невидимый текст PDF с возможностью поиска",
+   "ja": "検索できるPDFの見えないテキスト",
+   "ko": "검색 가능한 PDF의 보이지 않는 텍스트",
+   "zh": "可搜索 PDF 中的隐形文字"
+  },
+  "The names of towns for photos' places and for searching by place (with the larger towns' names in other languages), shortened to the larger towns": {
+   "pt": "Os nomes das cidades para os lugares das fotos e para a pesquisa por lugar (com os nomes das cidades maiores em outros idiomas), reduzidos às cidades maiores",
+   "es": "Los nombres de las ciudades para los lugares de las fotos y para buscar por lugar (con los nombres de las ciudades más grandes en otros idiomas), reducidos a las ciudades más grandes",
+   "fr": "Les noms des villes pour les lieux des photos et la recherche par lieu (avec les noms des plus grandes villes dans d’autres langues), limités aux plus grandes villes",
+   "de": "Die Ortsnamen für die Orte von Fotos und die Suche nach Orten (mit den Namen der größeren Orte in anderen Sprachen), auf die größeren Orte gekürzt",
+   "it": "I nomi delle città per i luoghi delle foto e per la ricerca per luogo (con i nomi delle città più grandi in altre lingue), ridotti alle città più grandi",
+   "ru": "Названия городов для мест съёмки и поиска по месту (с названиями крупных городов на других языках), сокращённые до крупных городов",
+   "ja": "写真の場所と場所での検索に使う町の名前（大きな町は他の言語の名前も含む）。大きめの町だけに絞っています",
+   "ko": "사진의 장소와 장소 검색에 쓰는 도시 이름(큰 도시는 다른 언어 이름 포함), 큰 도시만 추림",
+   "zh": "用于照片地点和按地点搜索的城镇名称（较大城镇含其他语言的名称），只保留较大的城镇"
   }
  }
 }

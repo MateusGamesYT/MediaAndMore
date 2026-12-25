@@ -45,10 +45,10 @@
 <main id="main" class="doc">
 <article>
 <h1>Media&amp;More! Privacy Policy</h1>
-<p class="meta">Last updated: 22 December 2026 · App: Media&amp;More! for Android (Google Play) · Developer: MateusGSM</p>
+<p class="meta">Last updated: 25 December 2026 · App: Media&amp;More! for Android (Google Play) · Developer: MateusGSM</p>
 
 <p>Media&amp;More! is a toolbox for photos, videos, audio, documents and files. It was built to do its work
-<strong>on your phone</strong>: your photos, videos, documents, recordings and chats are processed on the device
+<strong>on your phone</strong>: your photos, videos, documents, recordings, notes, plans and chats are processed on the device
 and are not uploaded to the developer or to anyone else. This policy explains the few cases where the app
 does use the internet, what the advertising in the Google Play version collects, and the choices you have.
 It covers the app only; the Media&amp;More! website has its own privacy policy.</p>
@@ -61,7 +61,7 @@ It covers the app only; the Media&amp;More! website has its own privacy policy.<
   <li>The Google Play version shows <strong>ads from Google (AdMob)</strong>. Google collects some device data to
       show and measure ads, as described in section 4.</li>
   <li>The app goes online only for: those ads; one-time downloads of AI models you choose; the Chat's web
-      search if you turn it on; Wi-Fi sign-in if you turn it on, which signs you in to the sign-in page of a
+      search, if you turn it on or say yes when it offers to search; Wi-Fi sign-in if you turn it on, which signs you in to the sign-in page of a
       hotel, café or campus Wi-Fi you saved; and printing to printers on your own network.</li>
 </ul>
 
@@ -72,10 +72,16 @@ It covers the app only; the Media&amp;More! website has its own privacy policy.<
       (in "Media&amp;More" folders on your phone).</li>
   <li>The Gallery's index: what is in your photos and videos, the text found in them, and the groups of faces
       that look like the same person. Faces are compared only with other faces in your own photos, never with
-      any outside database, and the results never leave the phone. The automatic albums you set up, and their
+      any outside database, and the results never leave the phone. The Smart Albums you set up, and their
       rules, are made from this index.</li>
-  <li>Your conversations with the on-device AI assistant (Chat), your recordings, voice samples for the
-      realistic voice, projects, recipes and settings.</li>
+  <li>The Files tab's index: the words in your documents, so you can search what they say.</li>
+  <li>Your favourites, your albums of files and your recent searches.</li>
+  <li>Your conversations with the on-device AI assistant (Chat), the photos you send it, the requests you save,
+      your recordings, voice samples for the realistic voice, projects, recipes, folder rules and settings.</li>
+  <li>Your planner: events, reminders, to-dos, habits, alarms and timers. Calendar files are read or shared only
+      when you import or share one.</li>
+  <li>Your notes: what you write, draw or say, their photos, labels and reminders. A deleted note waits 7 days in
+      the notes' trash, then it is gone.</li>
   <li>Battery and app-use records, for Phone › Battery, App battery use, App usage, the status notification
       and the Chat's answers about your battery and screen time: the battery's readings (level, charging, temperature, voltage,
       current and the charge counted in and out), kept for 35 days; the charge each app drew and this app's own
@@ -83,8 +89,13 @@ It covers the app only; the Media&amp;More! website has its own privacy policy.<
       Android's usage records.</li>
   <li>Screen time, for Phone › Screen time, its widgets and the Chat: how long each app was on the screen and
       how often the phone was unlocked, today and in the 6 days before, read from Android's usage records when
-      you look. The app keeps no copy of these records. It saves only your daily limit, how often to remind you
-      once you pass it, and the apps you left out of the count.</li>
+      you look. The app keeps no copy of these records, only each day's total (see the next point). It also saves what
+      you set: your daily limits, limits for single apps, today's changes, bedtime, how often to remind you, and the
+      apps you left out of the count.</li>
+  <li>One line a day about the phone, for Phone › Weekly report and battery health over time: the storage in use, the
+      battery's health and the day before's total screen time, kept for up to three years, and each app's size, kept
+      for 16 days. Screen time and app sizes are noted only if you allowed usage access. Focus timer sessions are
+      kept for 35 days.</li>
   <li>Your home screen widgets: the ones you design (their modules, size and look) and which widget shows which
       design.</li>
   <li>Wi-Fi sign-in, if you use it: for each network you save, the address of its sign-in page, the steps you
@@ -94,7 +105,9 @@ It covers the app only; the Media&amp;More! website has its own privacy policy.<
 </ul>
 <p>The developer cannot see any of this. If your phone's own backup is turned on (for example Google or
 Samsung backup), Android may include the app's settings and data in that backup, under your Google or
-Samsung account and their privacy policies. Wi-Fi sign-in details, the battery and app-use records, your
+Samsung account and their privacy policies. That covers your planner, notes, chats, projects and cloned voices.
+The photos in your notes, your recordings and the Gallery's groups of people are included only when you move to a
+new phone. Wi-Fi sign-in details, the battery, app-use and daily phone records, your
 screen time settings and your widgets are never included in that backup.</p>
 
 <h2>3. When the app uses the internet</h2>
@@ -106,7 +119,8 @@ screen time settings and your widgets are never included in that backup.</p>
       <td>An ordinary download request. Like any website, Hugging Face sees your IP address and device type.
           Nothing about you or your files is sent.</td></tr>
   <tr><td>Chat web search</td>
-      <td>Only after you turn on "Web" in the Chat, and only for questions that need it.</td>
+      <td>Only after you turn on "Web" in the Chat, and only for questions that need it, or for one question when the
+          Chat says it isn't sure and you tap "Search the web".</td>
       <td>The search words, sent to DuckDuckGo and Wikipedia, and the pages they find are read. Your
           conversation and your files are not sent. These sites see your IP address.</td></tr>
   <tr><td>Wi-Fi sign-in (off until you turn it on)</td>
@@ -162,15 +176,17 @@ Android's settings; only the feature that needs it stops working.</p>
   <tr><th>Permission</th><th>Used for</th></tr>
   <tr><td>Photos, videos, music and audio; all files access</td>
       <td>Opening and editing your files, the Gallery, the Files tab, finding large and duplicate files.</td></tr>
-  <tr><td>Camera</td><td>Taking photos for panoramas, HDR photos and other tools, and reading QR codes and barcodes in
-          the QR codes &amp; barcodes tool. The camera's picture is only looked at, on the phone, and never kept, and
-          nothing in a code is opened, joined or called until you tap it.</td></tr>
+  <tr><td>Camera</td><td>Taking photos for panoramas, HDR photos, the PDF scanner and other tools, for the Chat and for your notes, and
+          reading QR codes and barcodes in the QR codes &amp; barcodes tool. While it looks for a code, the camera's
+          picture is only looked at, on the phone, and never kept, and nothing in a code is opened, joined or called until you tap it.</td></tr>
   <tr><td>Location saved in photos</td>
-      <td>Gallery › Places, which sorts your photos and videos by the town they were taken in. It reads the position
+      <td>Gallery › Places, which sorts your photos and videos by the town they were taken in, searching the Gallery
+          by place, and a photo's details. It reads the position
           your camera saved in each one, which Android shows to an app only if you allow it. The positions are
           matched with a list of towns inside the app, kept in the app's own storage on your phone, never sent
           anywhere and never included in your phone's backup. The app never asks where you are.</td></tr>
-  <tr><td>Microphone</td><td>Recording for speech to text and for the realistic voice (voice cloning), and sound in the
+  <tr><td>Microphone</td><td>Recording for speech to text and for the realistic voice (voice cloning), speaking instead of
+          typing in the Chat and in notes (written down on the phone, and the recording is then deleted), and sound in the
           screen recorder, only if you choose sound for a recording (Android asks for this permission for any
           recorded sound, also the phone's own).</td></tr>
   <tr><td>Recording the screen</td>
@@ -191,12 +207,14 @@ Android's settings; only the feature that needs it stops working.</p>
       <td>Showing progress and finishing long jobs (exports, downloads, indexing) when you leave the app;
           reading a text aloud (Text to speech) while you use other apps or the screen is off, with Pause and
           Stop in a notification (the voice is made on the phone, and the text is never sent);
-          Wi-Fi sign-in's notices, which say whether it signed you in or needs you; screen time reminders, only
-          while you have a daily limit set (the app checks the time used now and then, and again after the phone
-          restarts); and, only if you turn it on in
+          Wi-Fi sign-in's notices, which say whether it signed you in or needs you; your planner's reminders, alarms and timers, and the focus timer; screen time reminders,
+          only while you have a limit or a bedtime set (the app checks the time used now and then, and again after the
+          phone restarts); the charge alarm, the restart reminder and the weekly report, only if you turn them on; and, only if you turn it on in
           Settings › Status notification, a notification with the battery's readings, the processor's speed and
           the memory in use. It keeps measuring the battery with the screen off, without waking the phone, and
           starts again when the phone restarts. Its readings stay in the app's own storage on your phone.</td></tr>
+  <tr><td>Alarms and reminders</td>
+      <td>Your planner's reminders, alarm clocks and timers going off on the minute, also after the phone restarts.</td></tr>
   <tr><td>Network access; Wi-Fi state</td>
       <td>Finding and printing to printers on your network, the downloads, web search and Wi-Fi sign-in above,
           and the ads. For Wi-Fi sign-in the app asks Android to tell it when the phone joins a Wi-Fi network with
@@ -224,7 +242,8 @@ information from children. Ads are requested in a way that follows Google's poli
 <h2>8. Keeping and deleting data</h2>
 <p>Because your data stays on your phone, you control it: delete files in the app or your file manager, clear
 the app's data in Android's settings, or uninstall the app to remove everything the app stored. Files the
-tools saved to your "Media&amp;More" folders stay until you delete them. In Phone › Wi-Fi sign-in you can
+tools saved to your "Media&amp;More" folders stay until you delete them. Documents and other files you delete in the Files
+tab wait 30 days in the app's recycle bin on your phone, unless you empty it sooner. In Phone › Wi-Fi sign-in you can
 delete a saved network, which deletes its steps and your details for it. For data Google collects for ads, see
 Google's privacy controls at <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com</a>.</p>
 
