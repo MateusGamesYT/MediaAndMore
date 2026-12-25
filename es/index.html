@@ -26,14 +26,13 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=15">
+<link rel="stylesheet" href="/assets/style.css?v=16">
 
 </head>
 <body class="home">
 <script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">Saltar al contenido</a>
 
-<div class="top">
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="/es/"><img src="/assets/img/icon-192.png" alt="" width="36" height="36"><span>Media&amp;More!</span></a>
@@ -64,6 +63,7 @@
 </header>
 
 <main id="main">
+<div class="top">
 <section class="hero wrap" aria-labelledby="hero-h">
   <div class="hero-text">
     <h1 id="hero-h">Una app para Android con 56 herramientas para tus fotos, vídeos, música y documentos, todo en un mismo sitio.</h1>
@@ -77,17 +77,17 @@
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#bell"/></svg><span>Avísame cuando salga</span></button>
       </div>
       <p class="hero-next" id="hero-next" hidden>¿Te uniste al grupo? Ahora <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">apúntate en Google Play</a> para descargar la app. <button class="text-btn" type="button" data-not-joined>No me uní al grupo</button></p>
-      <p class="note"><b>Gratis, para Android 10 o posterior.</b> Aún no está en Google Play. ¿Quieres saber cuándo llegue?</p>
+      <p class="note"><b>Gratis, para Android 10 o posterior.</b> <span class="ask">Aún no está en Google Play. ¿Quieres saber cuándo llegue?</span></p>
       <p class="note" id="notify-msg" role="status">Tu navegador mostrará una notificación cuando salga la app. Nada más. <a href="/es/website-privacy.html">Privacidad del sitio web</a></p>
     </div>
   </div>
 
   <figure class="trailer" id="video">
-    <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp?v=3" width="1920" height="1080" aria-label="El tráiler de Media&amp;More!">
+    <div class="t-pic"><video controls playsinline preload="none" poster="/assets/img/promo-cover.webp" width="1920" height="1080" aria-label="El tráiler de Media&amp;More!">
       <source src="/assets/video/promo.mp4?v=2" type="video/mp4">
       <source src="/assets/video/promo.webm?v=2" type="video/webm">
       Tu navegador no puede reproducir este vídeo.
-    </video>
+    </video><button type="button" class="t-play" aria-label="El tráiler de Media&amp;More!" hidden><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></button></div>
     <figcaption>El tráiler: 58 segundos, con narración en inglés y música.</figcaption>
   </figure>
 </section>
@@ -364,9 +364,10 @@
     <h2 id="screens-h" lang="en">&amp;More<span class="bang">!</span></h2>
     <p>Son pantallas reales de la app. Elige una y desplázate dentro del teléfono para ver el resto.</p>
   </div>
+  <div class="tabs" role="tablist" aria-label="Partes de la app" hidden></div>
 <section class="part" id="part-gallery" aria-labelledby="part-gallery-h">
   <div class="part-text">
-    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span>Galería</h3>
+    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span><span>Galería</span></h3>
     <p class="big">Encuentra cualquier foto. Solo descríbela.</p>
     <p>Busca en tu galería con palabras normales, como «perro en la playa», o por el lugar donde se hizo la foto. También agrupa por persona las caras de tus fotos.</p>
   </div>
@@ -386,7 +387,7 @@
 </section>
 <section class="part" id="part-chat" aria-labelledby="part-chat-h">
   <div class="part-text">
-    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span>Chat</h3>
+    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span><span>Chat</span></h3>
     <p class="big">Una IA que pregunta antes de actuar</p>
     <p>Pregunta sobre un PDF, encuentra fotos o di «recuérdamelo todos los viernes a las 10». Funciona en tu teléfono y nada cambia hasta que tocas Permitir.</p>
   </div>
@@ -397,7 +398,7 @@
 </section>
 <section class="part" id="part-planner" aria-labelledby="part-planner-h">
   <div class="part-text">
-    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span>Agenda</h3>
+    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span><span>Agenda</span></h3>
     <p class="big">Planes, tareas, notas y alarmas en un solo lugar</p>
     <p>Un calendario, tareas con pasos, hábitos, alarmas y temporizadores, y notas que puedes escribir, dibujar o dictar. Sin crear una cuenta.</p>
   </div>
@@ -411,7 +412,7 @@
 </section>
 <section class="part" id="part-files" aria-labelledby="part-files-h">
   <div class="part-text">
-    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span>Archivos</h3>
+    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span><span>Archivos</span></h3>
     <p class="big">Abre cualquier documento; los recientes quedan a mano.</p>
   </div>
   <ul class="strip" aria-label="Archivos">
@@ -425,7 +426,7 @@
 </section>
 <section class="part" id="part-phone" aria-labelledby="part-phone-h">
   <div class="part-text">
-    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span>Teléfono</h3>
+    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span><span>Teléfono</span></h3>
     <p class="big">Almacenamiento, temperatura y memoria, y lo que necesita atención.</p>
   </div>
   <ul class="strip" aria-label="Teléfono">
@@ -438,7 +439,7 @@
 </section>
 <section class="part" id="part-home" aria-labelledby="part-home-h">
   <div class="part-text">
-    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span>Inicio y ajustes</h3>
+    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span><span>Inicio y ajustes</span></h3>
     <p class="big">Las 56 herramientas por categoría, con búsqueda y tus herramientas fijadas y recientes.</p>
   </div>
   <ul class="strip" aria-label="Inicio y ajustes">
@@ -523,9 +524,9 @@
 </dialog>
 
 <script type="application/json" id="strings">{"button": "Avísame cuando salga", "on": "Recibirás una notificación", "done": "Listo. Recibirás una notificación en este dispositivo cuando salga la app.", "off": "Desactivar", "turnedOff": "Desactivado. No recibirás notificaciones de este sitio.", "failed": "No se pudieron activar las notificaciones ({why}). Inténtalo más tarde.", "notYet": "Las notificaciones aún no están activadas en este sitio. Vuelve pronto.", "ios": "En iPhone y iPad, las notificaciones necesitan el sitio en la pantalla de inicio: toca Compartir, luego <strong>Añadir a pantalla de inicio<\/strong>, abre Media&amp;More! desde allí y vuelve a tocar este botón.", "unsupported": "Este navegador no puede mostrar notificaciones de sitios web. Prueba con Chrome, Firefox, Edge o Safari.", "blocked": "Las notificaciones están bloqueadas para este sitio. Puedes permitirlas en los ajustes del sitio de tu navegador y volver a tocar.", "stuck": "Tu navegador dijo que sí, pero OneSignal no terminó de registrar este dispositivo. Inténtalo de nuevo en un minuto.", "noProblem": "Sin problema, no se activó nada.", "alt": "Captura de {title}: {desc}", "seeCredits": "Ver los créditos", "aboutPeople": "Sobre las personas de estas fotos"}</script>
-<script src="/assets/explorer.js?v=5" defer></script>
+<script src="/assets/explorer.js?v=6" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=4" defer></script>
+<script src="/assets/site.js?v=5" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>

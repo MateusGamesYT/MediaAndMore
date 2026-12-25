@@ -26,14 +26,13 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=15">
+<link rel="stylesheet" href="/assets/style.css?v=16">
 
 </head>
 <body class="home">
 <script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">Pular para o conteúdo</a>
 
-<div class="top">
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="/pt/"><img src="/assets/img/icon-192.png" alt="" width="36" height="36"><span>Media&amp;More!</span></a>
@@ -64,6 +63,7 @@
 </header>
 
 <main id="main">
+<div class="top">
 <section class="hero wrap" aria-labelledby="hero-h">
   <div class="hero-text">
     <h1 id="hero-h">Um app para Android com 56 ferramentas para suas fotos, vídeos, músicas e documentos, tudo em um só lugar.</h1>
@@ -77,17 +77,17 @@
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#bell"/></svg><span>Me avise quando sair</span></button>
       </div>
       <p class="hero-next" id="hero-next" hidden>Entrou no grupo? Agora <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">ative o teste no Google Play</a> para baixar o app. <button class="text-btn" type="button" data-not-joined>Não entrei no grupo</button></p>
-      <p class="note"><b>Grátis, para Android 10 ou mais novo.</b> Ainda não está no Google Play. Quer saber quando estiver?</p>
+      <p class="note"><b>Grátis, para Android 10 ou mais novo.</b> <span class="ask">Ainda não está no Google Play. Quer saber quando estiver?</span></p>
       <p class="note" id="notify-msg" role="status">Seu navegador vai mostrar uma notificação quando o app sair. Só isso. <a href="/pt/website-privacy.html">Privacidade do site</a></p>
     </div>
   </div>
 
   <figure class="trailer" id="video">
-    <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp?v=3" width="1920" height="1080" aria-label="O trailer do Media&amp;More!">
+    <div class="t-pic"><video controls playsinline preload="none" poster="/assets/img/promo-cover.webp" width="1920" height="1080" aria-label="O trailer do Media&amp;More!">
       <source src="/assets/video/promo.mp4?v=2" type="video/mp4">
       <source src="/assets/video/promo.webm?v=2" type="video/webm">
       Seu navegador não consegue reproduzir este vídeo.
-    </video>
+    </video><button type="button" class="t-play" aria-label="O trailer do Media&amp;More!" hidden><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></button></div>
     <figcaption>O trailer: 58 segundos, com narração em inglês e música.</figcaption>
   </figure>
 </section>
@@ -364,9 +364,10 @@
     <h2 id="screens-h" lang="en">&amp;More<span class="bang">!</span></h2>
     <p>Estas são telas reais do app. Escolha uma e role dentro do celular para ver o resto.</p>
   </div>
+  <div class="tabs" role="tablist" aria-label="Partes do app" hidden></div>
 <section class="part" id="part-gallery" aria-labelledby="part-gallery-h">
   <div class="part-text">
-    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span>Galeria</h3>
+    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span><span>Galeria</span></h3>
     <p class="big">Encontre qualquer foto. É só descrever.</p>
     <p>Pesquise na sua galeria com palavras simples, como “cachorro na praia”, ou pelo lugar onde a foto foi tirada. Ele também agrupa os rostos das suas fotos por pessoa.</p>
   </div>
@@ -386,7 +387,7 @@
 </section>
 <section class="part" id="part-chat" aria-labelledby="part-chat-h">
   <div class="part-text">
-    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span>Chat</h3>
+    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span><span>Chat</span></h3>
     <p class="big">Uma IA que pergunta antes de agir</p>
     <p>Pergunte sobre um PDF, encontre fotos ou diga “me lembre toda sexta às 10”. Ela funciona no seu celular, e nada muda até você tocar em Permitir.</p>
   </div>
@@ -397,7 +398,7 @@
 </section>
 <section class="part" id="part-planner" aria-labelledby="part-planner-h">
   <div class="part-text">
-    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span>Agenda</h3>
+    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span><span>Agenda</span></h3>
     <p class="big">Compromissos, tarefas, notas e alarmes juntos</p>
     <p>Um calendário, tarefas com etapas, hábitos, alarmes e temporizadores, e notas que você digita, desenha ou fala. Sem criar conta.</p>
   </div>
@@ -411,7 +412,7 @@
 </section>
 <section class="part" id="part-files" aria-labelledby="part-files-h">
   <div class="part-text">
-    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span>Arquivos</h3>
+    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span><span>Arquivos</span></h3>
     <p class="big">Abra qualquer documento; os recentes ficam à mão.</p>
   </div>
   <ul class="strip" aria-label="Arquivos">
@@ -425,7 +426,7 @@
 </section>
 <section class="part" id="part-phone" aria-labelledby="part-phone-h">
   <div class="part-text">
-    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span>Celular</h3>
+    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span><span>Celular</span></h3>
     <p class="big">Armazenamento, temperatura e memória, e o que precisa de atenção.</p>
   </div>
   <ul class="strip" aria-label="Celular">
@@ -438,7 +439,7 @@
 </section>
 <section class="part" id="part-home" aria-labelledby="part-home-h">
   <div class="part-text">
-    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span>Início e configurações</h3>
+    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span><span>Início e configurações</span></h3>
     <p class="big">As 56 ferramentas por categoria, com pesquisa e suas ferramentas fixadas e recentes.</p>
   </div>
   <ul class="strip" aria-label="Início e configurações">
@@ -523,9 +524,9 @@
 </dialog>
 
 <script type="application/json" id="strings">{"button": "Me avise quando sair", "on": "Você vai receber uma notificação", "done": "Pronto. Você vai receber uma notificação neste aparelho quando o app sair.", "off": "Desativar", "turnedOff": "Desativado. Você não vai receber notificações deste site.", "failed": "Não foi possível ativar as notificações ({why}). Tente de novo mais tarde.", "notYet": "As notificações ainda não estão ativadas neste site. Volte em breve.", "ios": "No iPhone e no iPad, as notificações precisam do site na Tela de Início: toque em Compartilhar, depois em <strong>Adicionar à Tela de Início<\/strong>, abra o Media&amp;More! por lá e toque neste botão de novo.", "unsupported": "Este navegador não mostra notificações de sites. Tente o Chrome, o Firefox, o Edge ou o Safari.", "blocked": "As notificações estão bloqueadas para este site. Você pode permiti-las nas configurações do site no navegador e tocar de novo.", "stuck": "Seu navegador disse sim, mas o OneSignal não terminou de cadastrar este aparelho. Tente de novo daqui a um minuto.", "noProblem": "Tudo bem, nada foi ativado.", "alt": "Captura de tela de {title}: {desc}", "seeCredits": "Ver os créditos", "aboutPeople": "Sobre as pessoas nestas fotos"}</script>
-<script src="/assets/explorer.js?v=5" defer></script>
+<script src="/assets/explorer.js?v=6" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=4" defer></script>
+<script src="/assets/site.js?v=5" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>

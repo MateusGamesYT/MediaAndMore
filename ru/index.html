@@ -26,14 +26,13 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=15">
+<link rel="stylesheet" href="/assets/style.css?v=16">
 
 </head>
 <body class="home">
 <script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">Перейти к содержимому</a>
 
-<div class="top">
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="/ru/"><img src="/assets/img/icon-192.png" alt="" width="36" height="36"><span>Media&amp;More!</span></a>
@@ -64,6 +63,7 @@
 </header>
 
 <main id="main">
+<div class="top">
 <section class="hero wrap" aria-labelledby="hero-h">
   <div class="hero-text">
     <h1 id="hero-h">Приложение для Android с 56 инструментами для фото, видео, музыки и документов в одном месте.</h1>
@@ -77,17 +77,17 @@
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#bell"/></svg><span>Сообщить о выходе</span></button>
       </div>
       <p class="hero-next" id="hero-next" hidden>Уже в группе? Теперь <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">подтвердите участие в Google Play</a>, чтобы получить приложение. <button class="text-btn" type="button" data-not-joined>Я ещё не в группе</button></p>
-      <p class="note"><b>Бесплатно, для Android 10 и новее.</b> Его ещё нет в Google Play. Хотите узнать, когда появится?</p>
+      <p class="note"><b>Бесплатно, для Android 10 и новее.</b> <span class="ask">Его ещё нет в Google Play. Хотите узнать, когда появится?</span></p>
       <p class="note" id="notify-msg" role="status">Браузер покажет одно уведомление, когда приложение выйдет. И всё. <a href="/ru/website-privacy.html">Конфиденциальность сайта</a></p>
     </div>
   </div>
 
   <figure class="trailer" id="video">
-    <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp?v=3" width="1920" height="1080" aria-label="Трейлер Media&amp;More!">
+    <div class="t-pic"><video controls playsinline preload="none" poster="/assets/img/promo-cover.webp" width="1920" height="1080" aria-label="Трейлер Media&amp;More!">
       <source src="/assets/video/promo.mp4?v=2" type="video/mp4">
       <source src="/assets/video/promo.webm?v=2" type="video/webm">
       Ваш браузер не может воспроизвести это видео.
-    </video>
+    </video><button type="button" class="t-play" aria-label="Трейлер Media&amp;More!" hidden><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></button></div>
     <figcaption>Трейлер: 58 секунд, с озвучкой на английском и музыкой.</figcaption>
   </figure>
 </section>
@@ -364,9 +364,10 @@
     <h2 id="screens-h" lang="en">&amp;More<span class="bang">!</span></h2>
     <p>Это настоящие экраны приложения. Выберите один и прокрутите внутри телефона, чтобы увидеть остальное.</p>
   </div>
+  <div class="tabs" role="tablist" aria-label="Разделы приложения" hidden></div>
 <section class="part" id="part-gallery" aria-labelledby="part-gallery-h">
   <div class="part-text">
-    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span>Галерея</h3>
+    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span><span>Галерея</span></h3>
     <p class="big">Найдите любое фото. Просто опишите его.</p>
     <p>Ищите в галерее обычными словами, например «собака на пляже», или по месту съёмки. Ещё она группирует лица на ваших фото по людям.</p>
   </div>
@@ -386,7 +387,7 @@
 </section>
 <section class="part" id="part-chat" aria-labelledby="part-chat-h">
   <div class="part-text">
-    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span>Чат</h3>
+    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span><span>Чат</span></h3>
     <p class="big">ИИ, который сначала спрашивает</p>
     <p>Спросите о содержании PDF, найдите фото или скажите «напоминай каждую пятницу в 10». Он работает на телефоне, и ничего не изменится, пока вы не нажмёте «Разрешить».</p>
   </div>
@@ -397,7 +398,7 @@
 </section>
 <section class="part" id="part-planner" aria-labelledby="part-planner-h">
   <div class="part-text">
-    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span>Планы</h3>
+    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span><span>Планы</span></h3>
     <p class="big">Планы, дела, заметки и будильники вместе</p>
     <p>Календарь, дела с шагами, привычки, будильники и таймеры, а ещё заметки, которые можно написать, нарисовать или надиктовать. Аккаунт не нужен.</p>
   </div>
@@ -411,7 +412,7 @@
 </section>
 <section class="part" id="part-files" aria-labelledby="part-files-h">
   <div class="part-text">
-    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span>Файлы</h3>
+    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span><span>Файлы</span></h3>
     <p class="big">Откройте любой документ; недавние всегда под рукой.</p>
   </div>
   <ul class="strip" aria-label="Файлы">
@@ -425,7 +426,7 @@
 </section>
 <section class="part" id="part-phone" aria-labelledby="part-phone-h">
   <div class="part-text">
-    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span>Телефон</h3>
+    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span><span>Телефон</span></h3>
     <p class="big">Память, температура и ОЗУ, и что требует внимания.</p>
   </div>
   <ul class="strip" aria-label="Телефон">
@@ -438,7 +439,7 @@
 </section>
 <section class="part" id="part-home" aria-labelledby="part-home-h">
   <div class="part-text">
-    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span>Главная и настройки</h3>
+    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span><span>Главная и настройки</span></h3>
     <p class="big">Все 56 инструментов по категориям, с поиском, закреплёнными и недавними инструментами.</p>
   </div>
   <ul class="strip" aria-label="Главная и настройки">
@@ -523,9 +524,9 @@
 </dialog>
 
 <script type="application/json" id="strings">{"button": "Сообщить о выходе", "on": "Вы получите уведомление", "done": "Готово. Вы получите одно уведомление на этом устройстве, когда приложение выйдет.", "off": "Отключить", "turnedOff": "Отключено. Вы не получите уведомлений от этого сайта.", "failed": "Не удалось включить уведомления ({why}). Попробуйте позже.", "notYet": "Уведомления на этом сайте пока не включены. Загляните позже.", "ios": "На iPhone и iPad для уведомлений сайт сначала нужно добавить на экран «Домой»: нажмите «Поделиться», затем <strong>«На экран „Домой“»<\/strong>, откройте Media&amp;More! оттуда и снова нажмите эту кнопку.", "unsupported": "Этот браузер не умеет показывать уведомления от сайтов. Попробуйте Chrome, Firefox, Edge или Safari.", "blocked": "Уведомления для этого сайта заблокированы. Разрешите их в настройках сайта в браузере и нажмите снова.", "stuck": "Браузер разрешил уведомления, но OneSignal не закончил регистрацию устройства. Попробуйте через минуту.", "noProblem": "Хорошо, ничего не включено.", "alt": "Снимок экрана «{title}»: {desc}", "seeCredits": "Источники", "aboutPeople": "О людях на этих фото"}</script>
-<script src="/assets/explorer.js?v=5" defer></script>
+<script src="/assets/explorer.js?v=6" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=4" defer></script>
+<script src="/assets/site.js?v=5" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>

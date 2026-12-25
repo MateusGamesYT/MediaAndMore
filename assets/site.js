@@ -17,12 +17,29 @@
     menus.forEach(function (m) { if (m.open) { m.open = false; m.querySelector('summary').focus(); } });
   });
 
-  // The trailer plays only when tapped, and pauses when it leaves the screen.
-  var video = document.querySelector('.trailer video');
-  if (video && 'IntersectionObserver' in window) {
-    new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { if (!en.isIntersecting && !video.paused) video.pause(); });
-    }, { threshold: 0.25 }).observe(video);
+  // The trailer plays only when tapped, on a button of our own that leaves its picture in view, and pauses when it
+  // leaves the screen. On a phone it is small until then.
+  var trailer = document.querySelector('.trailer'), video = trailer && trailer.querySelector('video');
+  if (video) {
+    var start = trailer.querySelector('.t-play');
+    video.controls = false;
+    start.hidden = false;
+    trailer.classList.add('ready');
+    var begin = function () {
+      if (start.hidden) return;
+      start.hidden = true;
+      trailer.classList.remove('ready');
+      video.controls = true;
+      video.focus({ preventScroll: true });
+      video.play().catch(function () { /* the controls are there to try again */ });
+    };
+    start.addEventListener('click', begin);
+    trailer.addEventListener('click', begin);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (!en.isIntersecting && !video.paused) video.pause(); });
+      }, { threshold: 0.25 }).observe(video);
+    }
   }
 
   // Test sign-up: after a "Sign up to test" tap (it opens the Google Group in a new tab), step 2 shows the

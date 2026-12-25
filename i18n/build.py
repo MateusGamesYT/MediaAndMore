@@ -24,7 +24,7 @@ PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
 # opt-in page (join.after, join.afterLink).
 # Set to True once Google approves the test, then run this script again.
 TEST_OPEN = True
-CSS = '/assets/style.css?v=15'
+CSS = '/assets/style.css?v=16'
 ICONS = '/assets/icons.svg?v=2'  # raise it when a symbol changes (i18n/icons.py)
 # What every page loads: the two fonts (Sofia Sans, Open Font License; Cyrillic only when a page needs it), and the
 # colour of the browser's bar.
@@ -35,7 +35,7 @@ LOOK = f'''<meta name="theme-color" content="#251C70">
 <link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{CSS}">'''
-SITE_JS = '<script src="/assets/site.js?v=4" defer></script>'
+SITE_JS = '<script src="/assets/site.js?v=5" defer></script>'
 # Raise it when pictures in assets/screens/ change under the same name (browsers keep them for a week).
 SHOTS = '4'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
@@ -277,7 +277,7 @@ def more(t, code):
                 else f'<p class="big">{e(x["screens"][words][1])}</p>')
         parts.append(f'''<section class="part" id="part-{key}" aria-labelledby="part-{key}-h">
   <div class="part-text">
-    <h3 id="part-{key}-h"><span class="tile">{icon(symbol)}</span>{e(name)}</h3>
+    <h3 id="part-{key}-h"><span class="tile">{icon(symbol)}</span><span>{e(name)}</span></h3>
     {text}
   </div>
   {strip(t, code, key, name)}
@@ -287,6 +287,7 @@ def more(t, code):
     <h2 id="screens-h" lang="en">&amp;More<span class="bang">!</span></h2>
     <p>{e(x['hint'])}</p>
   </div>
+  <div class="tabs" role="tablist" aria-label="{e(x['tabsLabel'])}" hidden></div>
 {chr(10).join(parts)}
 </section>'''
 
@@ -421,10 +422,10 @@ def page(code):
 <script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">{e(t['ui']['skip'])}</a>
 
-<div class="top">
 {header(t, code)}
 
 <main id="main">
+<div class="top">
 <section class="hero wrap" aria-labelledby="hero-h">
   <div class="hero-text">
     <h1 id="hero-h">{e(headline)}</h1>
@@ -438,17 +439,17 @@ def page(code):
         <button class="btn ghost" id="notify-btn" type="button">{icon('bell')}<span>{e(n['button'])}</span></button>
       </div>
       {hero_next}
-      <p class="note"><b>{e(h['small'])}</b> {e(n['label'])}</p>
+      <p class="note"><b>{e(h['small'])}</b> <span class="ask">{e(n['label'])}</span></p>
       <p class="note" id="notify-msg" role="status">{e(n['note'])} <a href="{doc_url(folder, 'website-privacy')}">{e(t["footer"]["sitePrivacy"])}</a></p>
     </div>
   </div>
 
   <figure class="trailer" id="video">
-    <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp?v=3" width="1920" height="1080" aria-label="{e(v['label'])}">
+    <div class="t-pic"><video controls playsinline preload="none" poster="/assets/img/promo-cover.webp" width="1920" height="1080" aria-label="{e(v['label'])}">
       <source src="/assets/video/promo.mp4?v=2" type="video/mp4">
       <source src="/assets/video/promo.webm?v=2" type="video/webm">
       {e(v['fallback'])}
-    </video>
+    </video><button type="button" class="t-play" aria-label="{e(v['label'])}" hidden><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></button></div>
     <figcaption>{e(v['caption'])}</figcaption>
   </figure>
 </section>
@@ -492,7 +493,7 @@ def page(code):
 {viewer(t)}
 
 <script type="application/json" id="strings">{js_strings(t)}</script>
-<script src="/assets/explorer.js?v=5" defer></script>
+<script src="/assets/explorer.js?v=6" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
 {SITE_JS}
 {BEACON}

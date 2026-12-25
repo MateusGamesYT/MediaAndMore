@@ -26,14 +26,13 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=15">
+<link rel="stylesheet" href="/assets/style.css?v=16">
 
 </head>
 <body class="home">
 <script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">本文へスキップ</a>
 
-<div class="top">
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="/ja/"><img src="/assets/img/icon-192.png" alt="" width="36" height="36"><span>Media&amp;More!</span></a>
@@ -64,6 +63,7 @@
 </header>
 
 <main id="main">
+<div class="top">
 <section class="hero wrap" aria-labelledby="hero-h">
   <div class="hero-text">
     <h1 id="hero-h">写真、動画、音楽、ドキュメントのための56のツールをひとつにまとめたAndroidアプリです。</h1>
@@ -77,17 +77,17 @@
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#bell"/></svg><span>公開されたら知らせて</span></button>
       </div>
       <p class="hero-next" id="hero-next" hidden>グループに参加しましたか？次は<a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Google Playでテストに参加する</a>とアプリを入手できます。 <button class="text-btn" type="button" data-not-joined>グループに参加していません</button></p>
-      <p class="note"><b>無料、Android 10以降に対応。</b> まだGoogle Playにはありません。公開されたら知りたいですか？</p>
+      <p class="note"><b>無料、Android 10以降に対応。</b> <span class="ask">まだGoogle Playにはありません。公開されたら知りたいですか？</span></p>
       <p class="note" id="notify-msg" role="status">アプリが公開されたとき、ブラウザに通知が1回届きます。それだけです。 <a href="/ja/website-privacy.html">ウェブサイトのプライバシー</a></p>
     </div>
   </div>
 
   <figure class="trailer" id="video">
-    <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp?v=3" width="1920" height="1080" aria-label="Media&amp;More!のトレーラー">
+    <div class="t-pic"><video controls playsinline preload="none" poster="/assets/img/promo-cover.webp" width="1920" height="1080" aria-label="Media&amp;More!のトレーラー">
       <source src="/assets/video/promo.mp4?v=2" type="video/mp4">
       <source src="/assets/video/promo.webm?v=2" type="video/webm">
       お使いのブラウザではこの動画を再生できません。
-    </video>
+    </video><button type="button" class="t-play" aria-label="Media&amp;More!のトレーラー" hidden><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></button></div>
     <figcaption>トレーラー：58秒、英語のナレーションと音楽付き。</figcaption>
   </figure>
 </section>
@@ -364,9 +364,10 @@
     <h2 id="screens-h" lang="en">&amp;More<span class="bang">!</span></h2>
     <p>アプリの実際の画面です。ひとつ選んで、スマホの中をスクロールすると続きが見られます。</p>
   </div>
+  <div class="tabs" role="tablist" aria-label="アプリの各部" hidden></div>
 <section class="part" id="part-gallery" aria-labelledby="part-gallery-h">
   <div class="part-text">
-    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span>ギャラリー</h3>
+    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span><span>ギャラリー</span></h3>
     <p class="big">どんな写真も、言葉で説明するだけで見つかる。</p>
     <p>「ビーチにいる犬」のような普段の言葉や、撮影した場所でギャラリーを検索できます。写真に写った顔を人ごとにまとめることもできます。</p>
   </div>
@@ -386,7 +387,7 @@
 </section>
 <section class="part" id="part-chat" aria-labelledby="part-chat-h">
   <div class="part-text">
-    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span>チャット</h3>
+    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span><span>チャット</span></h3>
     <p class="big">動く前に確認してくれるAI</p>
     <p>PDFについて質問したり、写真を探したり、「毎週金曜の10時にリマインドして」と頼んだりできます。スマホの中で動き、「許可」をタップするまで何も変わりません。</p>
   </div>
@@ -397,7 +398,7 @@
 </section>
 <section class="part" id="part-planner" aria-labelledby="part-planner-h">
   <div class="part-text">
-    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span>プランナー</h3>
+    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span><span>プランナー</span></h3>
     <p class="big">予定も、やることも、メモも、アラームもひとつに</p>
     <p>カレンダー、手順付きのやること、習慣、アラームとタイマー、そして書いても描いても話しても残せるメモ。アカウントは不要です。</p>
   </div>
@@ -411,7 +412,7 @@
 </section>
 <section class="part" id="part-files" aria-labelledby="part-files-h">
   <div class="part-text">
-    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span>ファイル</h3>
+    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span><span>ファイル</span></h3>
     <p class="big">どんなドキュメントも開けて、最近のものはすぐ手元に。</p>
   </div>
   <ul class="strip" aria-label="ファイル">
@@ -425,7 +426,7 @@
 </section>
 <section class="part" id="part-phone" aria-labelledby="part-phone-h">
   <div class="part-text">
-    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span>端末</h3>
+    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span><span>端末</span></h3>
     <p class="big">ストレージ、温度、メモリと、確認が必要なこと。</p>
   </div>
   <ul class="strip" aria-label="端末">
@@ -438,7 +439,7 @@
 </section>
 <section class="part" id="part-home" aria-labelledby="part-home-h">
   <div class="part-text">
-    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span>ホームと設定</h3>
+    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span><span>ホームと設定</span></h3>
     <p class="big">56のツールをカテゴリ別に。検索、ピン留め、最近使ったツールも。</p>
   </div>
   <ul class="strip" aria-label="ホームと設定">
@@ -523,9 +524,9 @@
 </dialog>
 
 <script type="application/json" id="strings">{"button": "公開されたら知らせて", "on": "通知が届きます", "done": "完了です。アプリが公開されたら、この端末に通知が1回届きます。", "off": "オフにする", "turnedOff": "オフにしました。このサイトから通知は届きません。", "failed": "通知をオンにできませんでした（{why}）。しばらくしてからもう一度お試しください。", "notYet": "このサイトの通知はまだオンになっていません。またあとで確認してください。", "ios": "iPhoneとiPadでは、通知を受け取るにはまずサイトをホーム画面に追加する必要があります。共有をタップし、<strong>ホーム画面に追加<\/strong>を選んで、そこからMedia&amp;More!を開き、もう一度このボタンをタップしてください。", "unsupported": "このブラウザはウェブサイトの通知を表示できません。Chrome、Firefox、Edge、Safariをお試しください。", "blocked": "このサイトの通知はブロックされています。ブラウザのサイト設定で許可してから、もう一度タップしてください。", "stuck": "ブラウザは許可しましたが、OneSignalがこの端末の登録を完了できませんでした。1分ほどしてからもう一度お試しください。", "noProblem": "大丈夫です。何もオンになっていません。", "alt": "{title}のスクリーンショット：{desc}", "seeCredits": "クレジットを見る", "aboutPeople": "これらの写真に写っている人について"}</script>
-<script src="/assets/explorer.js?v=5" defer></script>
+<script src="/assets/explorer.js?v=6" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=4" defer></script>
+<script src="/assets/site.js?v=5" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>

@@ -81,6 +81,44 @@
     edges();
   });
 
+  /* ---- On a phone, the parts of the app take turns: a row of tabs, and one part at a time ---- */
+  var bar = document.querySelector('.tabs'), parts = [].slice.call(document.querySelectorAll('.part'));
+  var tabs = parts.map(function (part, i) {
+    var h = part.querySelector('h3'), t = document.createElement('button');
+    t.type = 'button';
+    t.id = part.id + '-tab';
+    t.setAttribute('role', 'tab');
+    t.setAttribute('aria-controls', part.id);
+    t.appendChild(h.querySelector('svg').cloneNode(true));
+    t.appendChild(document.createTextNode(h.textContent.trim()));
+    t.addEventListener('click', function () { pick(i); });
+    bar.appendChild(t);
+    return t;
+  });
+  var phone = window.matchMedia('(max-width: 760px)'), picked = 0;
+  function pick(i, focus) {
+    picked = i;
+    parts.forEach(function (part, n) {
+      var on = !phone.matches || n === i;
+      part.hidden = !on;
+      if (phone.matches) { part.setAttribute('role', 'tabpanel'); part.setAttribute('aria-labelledby', tabs[n].id); }
+      else { part.removeAttribute('role'); part.setAttribute('aria-labelledby', part.id + '-h'); }
+      tabs[n].setAttribute('aria-selected', n === i ? 'true' : 'false');
+      tabs[n].tabIndex = n === i ? 0 : -1;
+    });
+    if (phone.matches) bar.scrollTo({ left: tabs[i].offsetLeft - (bar.clientWidth - tabs[i].offsetWidth) / 2, behavior: calm ? 'auto' : 'smooth' });
+    if (focus) tabs[i].focus({ preventScroll: true });
+  }
+  bar.addEventListener('keydown', function (e) {
+    var to = { ArrowRight: picked + 1, ArrowLeft: picked - 1, Home: 0, End: parts.length - 1 }[e.key];
+    if (to === undefined) return;
+    e.preventDefault();
+    pick((to + parts.length) % parts.length, true);
+  });
+  function lay() { bar.hidden = !phone.matches; pick(picked); }
+  if (phone.addEventListener) phone.addEventListener('change', lay); else phone.addListener(lay);
+  lay();
+
   /* ---- One screen at full size ---- */
   var shots = [].slice.call(document.querySelectorAll('.shot a'));
   var pane = document.getElementById('v-screen'), img = document.getElementById('v-img');
@@ -166,7 +204,12 @@
     if (shot) open(shot, true);
     else {
       if (viewer.open) viewer.close();
-      if (name) { var d = document.getElementById(name); if (d && d.classList.contains('drawer')) d.open = true; else goTo(name); }
+      if (name) {
+        var d = document.getElementById(name);
+        if (d && d.classList.contains('drawer')) d.open = true;
+        else if (d && parts.indexOf(d) >= 0) { pick(parts.indexOf(d)); d.scrollIntoView(); }
+        else goTo(name);
+      }
     }
   }
   window.addEventListener('popstate', function () { if (viewer.open || location.hash) follow(); });

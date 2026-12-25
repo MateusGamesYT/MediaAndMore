@@ -26,14 +26,13 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=15">
+<link rel="stylesheet" href="/assets/style.css?v=16">
 
 </head>
 <body class="home">
 <script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">跳到正文</a>
 
-<div class="top">
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="/zh/"><img src="/assets/img/icon-192.png" alt="" width="36" height="36"><span>Media&amp;More!</span></a>
@@ -64,6 +63,7 @@
 </header>
 
 <main id="main">
+<div class="top">
 <section class="hero wrap" aria-labelledby="hero-h">
   <div class="hero-text">
     <h1 id="hero-h">一款 Android 应用，把 56 款处理照片、视频、音乐和文档的工具集中在一起。</h1>
@@ -77,17 +77,17 @@
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#bell"/></svg><span>上架时通知我</span></button>
       </div>
       <p class="hero-next" id="hero-next" hidden>已加入群组？接下来<a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">在 Google Play 上选择加入测试</a>即可获取应用。 <button class="text-btn" type="button" data-not-joined>我没有加入群组</button></p>
-      <p class="note"><b>免费，适用于 Android 10 及以上版本。</b> 还没有上架 Google Play。想在上架时收到通知吗？</p>
+      <p class="note"><b>免费，适用于 Android 10 及以上版本。</b> <span class="ask">还没有上架 Google Play。想在上架时收到通知吗？</span></p>
       <p class="note" id="notify-msg" role="status">应用上架时，浏览器会显示一条通知。仅此而已。 <a href="/zh/website-privacy.html">网站隐私政策</a></p>
     </div>
   </div>
 
   <figure class="trailer" id="video">
-    <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp?v=3" width="1920" height="1080" aria-label="Media&amp;More! 预告片">
+    <div class="t-pic"><video controls playsinline preload="none" poster="/assets/img/promo-cover.webp" width="1920" height="1080" aria-label="Media&amp;More! 预告片">
       <source src="/assets/video/promo.mp4?v=2" type="video/mp4">
       <source src="/assets/video/promo.webm?v=2" type="video/webm">
       你的浏览器无法播放这个视频。
-    </video>
+    </video><button type="button" class="t-play" aria-label="Media&amp;More! 预告片" hidden><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></button></div>
     <figcaption>预告片：58 秒，配英语旁白和音乐。</figcaption>
   </figure>
 </section>
@@ -364,9 +364,10 @@
     <h2 id="screens-h" lang="en">&amp;More<span class="bang">!</span></h2>
     <p>这些都是应用的真实界面。选一个，然后在手机里滚动查看其余部分。</p>
   </div>
+  <div class="tabs" role="tablist" aria-label="应用的各个部分" hidden></div>
 <section class="part" id="part-gallery" aria-labelledby="part-gallery-h">
   <div class="part-text">
-    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span>图库</h3>
+    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span><span>图库</span></h3>
     <p class="big">任何照片，描述一下就能找到。</p>
     <p>用平常的话搜索图库，比如“海滩上的狗”，也可以按拍摄地点搜索。它还会把照片里的人脸按人分组。</p>
   </div>
@@ -386,7 +387,7 @@
 </section>
 <section class="part" id="part-chat" aria-labelledby="part-chat-h">
   <div class="part-text">
-    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span>聊天</h3>
+    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span><span>聊天</span></h3>
     <p class="big">行动前会先问你的 AI</p>
     <p>询问 PDF 的内容、查找照片，或者说“每周五 10 点提醒我”。它在手机上运行，在你点“允许”之前，什么都不会改变。</p>
   </div>
@@ -397,7 +398,7 @@
 </section>
 <section class="part" id="part-planner" aria-labelledby="part-planner-h">
   <div class="part-text">
-    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span>计划</h3>
+    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span><span>计划</span></h3>
     <p class="big">日程、待办、笔记和闹钟，都在一处</p>
     <p>日历、带步骤的待办、习惯、闹钟和计时器，还有可以打字、绘画或口述的笔记。无需注册账号。</p>
   </div>
@@ -411,7 +412,7 @@
 </section>
 <section class="part" id="part-files" aria-labelledby="part-files-h">
   <div class="part-text">
-    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span>文件</h3>
+    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span><span>文件</span></h3>
     <p class="big">打开任何文档；最近的文档随手可得。</p>
   </div>
   <ul class="strip" aria-label="文件">
@@ -425,7 +426,7 @@
 </section>
 <section class="part" id="part-phone" aria-labelledby="part-phone-h">
   <div class="part-text">
-    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span>手机</h3>
+    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span><span>手机</span></h3>
     <p class="big">存储、温度和内存，以及需要留意的地方。</p>
   </div>
   <ul class="strip" aria-label="手机">
@@ -438,7 +439,7 @@
 </section>
 <section class="part" id="part-home" aria-labelledby="part-home-h">
   <div class="part-text">
-    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span>主页和设置</h3>
+    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span><span>主页和设置</span></h3>
     <p class="big">按类别列出全部 56 款工具，带搜索以及你固定和最近使用的工具。</p>
   </div>
   <ul class="strip" aria-label="主页和设置">
@@ -523,9 +524,9 @@
 </dialog>
 
 <script type="application/json" id="strings">{"button": "上架时通知我", "on": "你会收到通知", "done": "好了。应用上架时，这台设备会收到一条通知。", "off": "关闭", "turnedOff": "已关闭。你不会收到这个网站的通知。", "failed": "无法开启通知（{why}）。请稍后再试。", "notYet": "这个网站的通知还没有开启。请过段时间再来看看。", "ios": "在 iPhone 和 iPad 上，需要先把网站添加到主屏幕才能收到通知：点按“共享”，再点按<strong>“添加到主屏幕”<\/strong>，从那里打开 Media&amp;More!，然后再点一次这个按钮。", "unsupported": "这个浏览器无法显示网站通知。请试试 Chrome、Firefox、Edge 或 Safari。", "blocked": "这个网站的通知已被屏蔽。你可以在浏览器的网站设置中允许通知，然后再点一次。", "stuck": "浏览器已允许，但 OneSignal 没有完成这台设备的注册。请一分钟后再试。", "noProblem": "没关系，什么都没有开启。", "alt": "{title}的截图：{desc}", "seeCredits": "查看来源", "aboutPeople": "关于这些照片中的人"}</script>
-<script src="/assets/explorer.js?v=5" defer></script>
+<script src="/assets/explorer.js?v=6" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=4" defer></script>
+<script src="/assets/site.js?v=5" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>

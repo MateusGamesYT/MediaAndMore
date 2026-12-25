@@ -26,14 +26,13 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=15">
+<link rel="stylesheet" href="/assets/style.css?v=16">
 
 </head>
 <body class="home">
 <script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 
-<div class="top">
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="/ko/"><img src="/assets/img/icon-192.png" alt="" width="36" height="36"><span>Media&amp;More!</span></a>
@@ -64,6 +63,7 @@
 </header>
 
 <main id="main">
+<div class="top">
 <section class="hero wrap" aria-labelledby="hero-h">
   <div class="hero-text">
     <h1 id="hero-h">사진, 동영상, 음악, 문서를 위한 56가지 도구를 한곳에 모은 Android 앱입니다.</h1>
@@ -77,17 +77,17 @@
         <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#bell"/></svg><span>출시되면 알려 주세요</span></button>
       </div>
       <p class="hero-next" id="hero-next" hidden>그룹에 가입하셨나요? 이제 <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Google Play에서 테스트에 참여하면</a> 앱을 받을 수 있습니다. <button class="text-btn" type="button" data-not-joined>그룹에 가입하지 않았어요</button></p>
-      <p class="note"><b>무료, Android 10 이상.</b> 아직 Google Play에 없습니다. 출시되면 알려 드릴까요?</p>
+      <p class="note"><b>무료, Android 10 이상.</b> <span class="ask">아직 Google Play에 없습니다. 출시되면 알려 드릴까요?</span></p>
       <p class="note" id="notify-msg" role="status">앱이 출시되면 브라우저에 알림이 한 번 표시됩니다. 그게 전부입니다. <a href="/ko/website-privacy.html">웹사이트 개인정보처리방침</a></p>
     </div>
   </div>
 
   <figure class="trailer" id="video">
-    <video controls playsinline preload="none" poster="/assets/img/promo-poster.webp?v=3" width="1920" height="1080" aria-label="Media&amp;More! 트레일러">
+    <div class="t-pic"><video controls playsinline preload="none" poster="/assets/img/promo-cover.webp" width="1920" height="1080" aria-label="Media&amp;More! 트레일러">
       <source src="/assets/video/promo.mp4?v=2" type="video/mp4">
       <source src="/assets/video/promo.webm?v=2" type="video/webm">
       브라우저에서 이 동영상을 재생할 수 없습니다.
-    </video>
+    </video><button type="button" class="t-play" aria-label="Media&amp;More! 트레일러" hidden><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></button></div>
     <figcaption>트레일러: 58초, 영어 내레이션과 음악 포함.</figcaption>
   </figure>
 </section>
@@ -364,9 +364,10 @@
     <h2 id="screens-h" lang="en">&amp;More<span class="bang">!</span></h2>
     <p>앱의 실제 화면입니다. 하나를 고른 다음 휴대폰 안을 스크롤하면 나머지를 볼 수 있습니다.</p>
   </div>
+  <div class="tabs" role="tablist" aria-label="앱 구성" hidden></div>
 <section class="part" id="part-gallery" aria-labelledby="part-gallery-h">
   <div class="part-text">
-    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span>갤러리</h3>
+    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span><span>갤러리</span></h3>
     <p class="big">어떤 사진이든, 설명만 하면 찾아요.</p>
     <p>‘해변의 강아지’처럼 평소 쓰는 말이나 사진을 찍은 장소로 갤러리를 검색하세요. 사진 속 얼굴을 사람별로 모아 주기도 합니다.</p>
   </div>
@@ -386,7 +387,7 @@
 </section>
 <section class="part" id="part-chat" aria-labelledby="part-chat-h">
   <div class="part-text">
-    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span>채팅</h3>
+    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span><span>채팅</span></h3>
     <p class="big">먼저 물어보고 움직이는 AI</p>
     <p>PDF에 대해 묻고, 사진을 찾고, “매주 금요일 10시에 알려 줘”라고 말해 보세요. 휴대폰에서 작동하며, ‘허용’을 누르기 전에는 아무것도 바뀌지 않습니다.</p>
   </div>
@@ -397,7 +398,7 @@
 </section>
 <section class="part" id="part-planner" aria-labelledby="part-planner-h">
   <div class="part-text">
-    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span>플래너</h3>
+    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span><span>플래너</span></h3>
     <p class="big">일정, 할 일, 메모, 알람을 한곳에</p>
     <p>캘린더, 단계가 있는 할 일, 습관, 알람과 타이머, 그리고 쓰거나 그리거나 말로 남기는 메모까지. 계정은 필요 없습니다.</p>
   </div>
@@ -411,7 +412,7 @@
 </section>
 <section class="part" id="part-files" aria-labelledby="part-files-h">
   <div class="part-text">
-    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span>파일</h3>
+    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span><span>파일</span></h3>
     <p class="big">어떤 문서든 열고, 최근 문서는 바로 곁에.</p>
   </div>
   <ul class="strip" aria-label="파일">
@@ -425,7 +426,7 @@
 </section>
 <section class="part" id="part-phone" aria-labelledby="part-phone-h">
   <div class="part-text">
-    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span>휴대전화</h3>
+    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span><span>휴대전화</span></h3>
     <p class="big">저장 공간, 온도, 메모리, 그리고 확인이 필요한 것.</p>
   </div>
   <ul class="strip" aria-label="휴대전화">
@@ -438,7 +439,7 @@
 </section>
 <section class="part" id="part-home" aria-labelledby="part-home-h">
   <div class="part-text">
-    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span>홈 및 설정</h3>
+    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span><span>홈 및 설정</span></h3>
     <p class="big">56가지 도구를 카테고리별로, 검색과 고정한 도구, 최근 도구와 함께.</p>
   </div>
   <ul class="strip" aria-label="홈 및 설정">
@@ -523,9 +524,9 @@
 </dialog>
 
 <script type="application/json" id="strings">{"button": "출시되면 알려 주세요", "on": "알림을 받게 됩니다", "done": "완료되었습니다. 앱이 출시되면 이 기기에 알림이 한 번 표시됩니다.", "off": "끄기", "turnedOff": "껐습니다. 이 사이트에서 알림을 받지 않습니다.", "failed": "알림을 켤 수 없습니다({why}). 나중에 다시 시도해 주세요.", "notYet": "이 사이트의 알림은 아직 켜지지 않았습니다. 곧 다시 확인해 주세요.", "ios": "iPhone과 iPad에서는 먼저 사이트를 홈 화면에 추가해야 알림을 받을 수 있습니다. 공유를 탭한 다음 <strong>홈 화면에 추가<\/strong>를 누르고, 거기서 Media&amp;More!를 열어 이 버튼을 다시 탭하세요.", "unsupported": "이 브라우저는 웹사이트 알림을 표시할 수 없습니다. Chrome, Firefox, Edge 또는 Safari를 사용해 보세요.", "blocked": "이 사이트의 알림이 차단되어 있습니다. 브라우저의 사이트 설정에서 허용한 다음 다시 탭하세요.", "stuck": "브라우저는 허용했지만 OneSignal이 이 기기 등록을 끝내지 못했습니다. 1분 후에 다시 시도해 주세요.", "noProblem": "괜찮습니다. 아무것도 켜지지 않았습니다.", "alt": "{title} 스크린샷: {desc}", "seeCredits": "출처 보기", "aboutPeople": "이 사진 속 인물에 대해"}</script>
-<script src="/assets/explorer.js?v=5" defer></script>
+<script src="/assets/explorer.js?v=6" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=4" defer></script>
+<script src="/assets/site.js?v=5" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>

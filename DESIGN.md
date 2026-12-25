@@ -30,6 +30,16 @@ big. Japanese, Korean and Chinese use the device's own font, with smaller headin
 them. A tap opens one at full size: scroll inside it, go on with the arrows, close with X, Escape or Back. Every
 screen still has its address (`#gallery-people`), and so does every tool (`#tool-print`).
 
+**On a phone** the page is about four screens long. The symbols become two rows to swipe, right under the buttons; the
+trailer is a small picture until it plays; the drawers are one line each; and the parts of "&More!" take turns behind
+a row of tabs. A screen's description shows when the screen is opened.
+
+**The trailer** has its own play button in the corner, so it never covers the picture (`assets/img/promo-cover.webp`, the
+trailer at 6 seconds). Links shared elsewhere still show `promo-poster.webp`.
+
+**Colours, for now:** everyone gets the dark set. Mateus didn't want the yellow background (December 25, 2026), and the
+new palette is his to pick. Don't bring the yellow background back.
+
 **Kept plain.** No gradients, glows, soft shadows, cards or small labels above headings. One thing moves by itself:
 the symbols pop onto the wall when the page opens. It doesn't for people who ask for less motion.
 
