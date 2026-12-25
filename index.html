@@ -16,14 +16,16 @@
 #cp * { box-sizing: border-box; }
 #cp button { font: inherit; color: inherit; cursor: pointer; }
 #cp :focus-visible { outline: 3px solid #2F55D4 !important; outline-offset: 2px; }
-.cp-bar { display: flex; align-items: center; gap: 7px; padding: 8px 12px; }
-.cp-pal { flex: 1 1 0; min-width: 0; min-height: 52px; padding: 5px 2px 4px; border: 2px solid #D5D8DE; border-radius: 10px; background: #fff; font-size: 14px !important; font-weight: 600 !important; }
+.cp-bar { display: flex; align-items: center; gap: 6px; padding: 7px 10px; }
+.cp-two { padding-top: 0; }
+#cp .cp-two .cp-btn { flex: 1; min-height: 42px; }
+.cp-pal { flex: 1 1 0; min-width: 0; min-height: 48px; padding: 4px 1px 3px; border: 2px solid #D5D8DE; border-radius: 10px; background: #fff; font-size: 14px !important; font-weight: 600 !important; }
 .cp-pal i { display: flex; height: 16px; margin: 0 5px 3px; border-radius: 4px; overflow: hidden; border: 1px solid #0002; }
 .cp-pal i b { flex: 1; }
 .cp-pal[aria-pressed="true"] { border-color: #17181A; box-shadow: inset 0 0 0 1px #17181A; }
 .cp-btn { min-height: 52px; padding: 0 11px; border: 2px solid #D5D8DE; border-radius: 10px; background: #fff; font-weight: 700 !important; }
 #cp .cp-btn.on { background: #17181A; border-color: #17181A; color: #fff; }
-.cp-sheet { max-height: 46vh; overflow-y: auto; overscroll-behavior: contain; padding: 10px 12px 4px; border-bottom: 1px solid #D5D8DE; }
+.cp-sheet { max-height: 42vh; overflow-y: auto; overscroll-behavior: contain; padding: 10px 12px 4px; border-bottom: 1px solid #D5D8DE; }
 .cp-row { display: flex; align-items: center; gap: 8px; min-height: 50px; }
 .cp-row > span { flex: 0 0 104px; font-weight: 600; line-height: 1.15; }
 .cp-row div { display: flex; gap: 6px; flex-wrap: wrap; }
@@ -32,9 +34,9 @@
 .cp-act { display: flex; gap: 8px; margin: 8px 0; }
 .cp-act .cp-btn { flex: 1; min-height: 46px; }
 .cp-code { margin: 0 0 8px; padding: 8px 10px; background: #F1F2F4; border-radius: 8px; user-select: all; overflow-wrap: anywhere; }
-.cp-say { position: fixed; left: 50%; bottom: 100px; transform: translateX(-50%); z-index: 60; padding: 9px 14px; border-radius: 9px; background: #17181A; color: #fff; font: 600 15px/1.3 "Sofia Sans", system-ui, sans-serif; }
-body { padding-bottom: 76px; }
-#viewer .v-side { padding-bottom: 84px; }
+.cp-say { position: fixed; left: 50%; bottom: 130px; transform: translateX(-50%); z-index: 60; padding: 9px 14px; border-radius: 9px; background: #17181A; color: #fff; font: 600 15px/1.3 "Sofia Sans", system-ui, sans-serif; }
+body { padding-bottom: 116px; }
+#viewer .v-side { padding-bottom: 124px; }
 @media (min-width: 701px) { #viewer { height: min(880px, 100dvh - 40px); } }
 </style>
 </head>
@@ -537,22 +539,31 @@ var PALETTES = [
   { name: 'Quiet', note: 'Grey page, colour only in the icons', cats: APP,
     light: { paper: '#FFFFFF', soft: '#F1F2F4', tint: '#E1E4E9', deep: '#24262A', main: '#17181A', accent: '#2F55D4' },
     dark: { paper: '#141517', soft: '#1E2023', tint: '#2C2F35', deep: '#3A3E46', main: '#F1F2F4', accent: '#9DB2FF' },
-    roles: { page: 'paper', top: 'soft', headline: 'main', button: 'main', drawers: 'paper', icons: 'cat', files: 'soft', signup: 'tint' } },
+    roles: { page: 'paper', top: 'soft', headline: 'main', heads: 'main', button: 'main', drawers: 'paper', icons: 'cat', files: 'soft', signup: 'tint' } },
   { name: 'Forest', note: 'Big green sections, all the drawers in one green',
     cats: { edit: '#1B7D59', images: '#96631A', video: '#B0482A', audio: '#1C7486', documents: '#3A66A0', privacy: '#5E7424', stack: '#66716B' },
     light: { paper: '#FFFFFF', soft: '#EEF7F1', tint: '#CDEFD8', deep: '#0E4030', main: '#0E4030', accent: '#B9411E' },
     dark: { paper: '#101613', soft: '#18241E', tint: '#1B3D30', deep: '#0E4030', main: '#A8E9C0', accent: '#FF9C80' },
-    roles: { page: 'paper', top: 'tint', headline: 'main', button: 'main', drawers: 'deep', icons: 'cat', files: 'deep', signup: 'tint' } },
+    roles: { page: 'paper', top: 'tint', headline: 'main', heads: 'main', button: 'main', drawers: 'deep', icons: 'cat', files: 'deep', signup: 'tint' } },
   { name: 'Coral', note: 'Plain page, coral words and button, every drawer its own colour',
     cats: { edit: '#9B2C6F', images: '#1B7472', video: '#BF3F1E', audio: '#5A45B5', documents: '#1F5FA8', privacy: '#3A752A', stack: '#57534E' },
     light: { paper: '#FFFFFF', soft: '#FFF3EF', tint: '#FFDDD4', deep: '#B92F20', main: '#C93526', accent: '#176866' },
     dark: { paper: '#171314', soft: '#231B1A', tint: '#3A2420', deep: '#7A2318', main: '#FF8F7A', accent: '#6BD0CB' },
-    roles: { page: 'paper', top: 'paper', headline: 'main', button: 'main', drawers: 'cat', icons: 'cat', files: 'tint', signup: 'deep' } },
+    roles: { page: 'paper', top: 'paper', headline: 'main', heads: 'main', button: 'main', drawers: 'cat', icons: 'cat', files: 'tint', signup: 'deep' } },
   { name: 'Purple', note: 'The purple you saw, with a lavender light version', cats: APP,
     light: { paper: '#FFFFFF', soft: '#F3F1FF', tint: '#DDD8FF', deep: '#3B2FA0', main: '#3B2FA0', accent: '#C22540' },
     dark: { paper: '#121214', soft: '#1F1F23', tint: '#251C70', deep: '#3B2FA0', main: '#FFD84A', accent: '#B9B4FF' },
-    roles: { page: 'paper', top: 'tint', headline: 'main', button: 'main', drawers: 'cat', icons: 'cat', files: 'deep', signup: 'tint' } }
+    roles: { page: 'paper', top: 'tint', headline: 'main', heads: 'main', button: 'main', drawers: 'cat', icons: 'cat', files: 'deep', signup: 'tint' } },
+  { id: '5A', name: 'Quiet with purple buttons', note: 'The calm grey page, with purple for the buttons and links', cats: APP, links: true,
+    light: { paper: '#FFFFFF', soft: '#F1F2F4', tint: '#E1E4E9', deep: '#24262A', main: '#5B3FD6', accent: '#5B3FD6' },
+    dark: { paper: '#141517', soft: '#1E2023', tint: '#2C2F35', deep: '#3A3E46', main: '#6D52E8', accent: '#B9AEFF' },
+    roles: { page: 'paper', top: 'soft', headline: 'ink', heads: 'ink', button: 'main', drawers: 'paper', icons: 'cat', files: 'soft', signup: 'tint' } },
+  { id: '5B', name: 'Purple top, quiet page', note: 'The purple top you saw, then the calm grey page below', cats: APP, links: true,
+    light: { paper: '#FFFFFF', soft: '#F1F2F4', tint: '#E1E4E9', deep: '#251C70', main: '#FFD84A', accent: '#3B2FA0' },
+    dark: { paper: '#141517', soft: '#1E2023', tint: '#2C2F35', deep: '#251C70', main: '#FFD84A', accent: '#B9B4FF' },
+    roles: { page: 'paper', top: 'deep', headline: 'main', heads: 'ink', button: 'main', button2: 'ink', drawers: 'paper', icons: 'cat', files: 'soft', signup: 'tint' } }
 ];
+PALETTES.forEach(function (p, i) { p.id = p.id || String(i + 1); });
 function lum(h) { return [1, 3, 5].map(function (i) { var c = parseInt(h.substr(i, 2), 16) / 255; return c <= .03928 ? c / 12.92 : Math.pow((c + .055) / 1.055, 2.4); }).reduce(function (s, c, i) { return s + c * [.2126, .7152, .0722][i]; }, 0); }
 function contrast(a, b) { var x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); }
 function on(bg) { return contrast(bg, '#FFFFFF') >= contrast(bg, '#17181A') ? '#FFFFFF' : '#17181A'; }
@@ -561,16 +572,18 @@ function readable(c, bg, min) { return contrast(c, bg) >= min ? c : on(bg); }
 // The page's CSS variables for a palette, light or dark, and who gets which colour.
 function colours(p, mode, roles) {
   var s = p[mode], v = {}, c = function (r) { return roles[r] === 'ink' ? on(s[roles.page]) : s[roles[r]]; };
-  var page = c('page'), top = c('top'), files = c('files'), sign = c('signup'), head = c('headline'), btn = c('button');
-  var buttonOn = function (bg) { return contrast(btn, bg) >= 1.8 ? btn : on(bg); };
+  var page = c('page'), top = c('top'), files = c('files'), sign = c('signup'), head = c('headline'), heads = c(roles.heads ? 'heads' : 'headline'), btn = c('button'), btn2 = c(roles.button2 ? 'button2' : 'button');
+  var buttonOn = function (bg, b) { return contrast(b || btn, bg) >= 1.8 ? b || btn : on(bg); };
   v['--bg'] = page; v['--text'] = on(page); v['--text2'] = mix(on(page), page, .28); v['--soft'] = mix(page, on(page), .06);
   v['--line'] = mix(page, on(page), .16); v['--line2'] = mix(page, on(page), .5);
-  v['--head'] = readable(head, page, 3); v['--link'] = readable(s.accent, page, 4.5); v['--focus'] = on(page);
+  v['--head'] = readable(heads, page, 3); v['--link'] = readable(s.accent, page, 4.5); v['--focus'] = on(page);
   v['--band'] = top; v['--on-band'] = readable(head, top, 3); v['--on-band2'] = mix(on(top), top, .08);
   v['--btn'] = buttonOn(top); v['--on-btn'] = on(v['--btn']);
-  v['--deep'] = files; v['--on-deep'] = mix(on(files), files, .06); v['--deep-head'] = readable(head, files, 4.5);
-  v['--join'] = sign; v['--on-join'] = mix(on(sign), sign, .06); v['--join-head'] = readable(head, sign, 3);
-  v['--join-btn'] = buttonOn(sign); v['--on-join-btn'] = on(v['--join-btn']);
+  v['--deep'] = files; v['--on-deep'] = mix(on(files), files, .06); v['--deep-head'] = readable(heads, files, 4.5);
+  if (p.links) v['--deep-link'] = readable(s.accent, files, 4.5);
+  v['--tab'] = buttonOn(page, btn2); v['--on-tab'] = on(v['--tab']);
+  v['--join'] = sign; v['--on-join'] = mix(on(sign), sign, .06); v['--join-head'] = readable(heads, sign, 3);
+  v['--join-btn'] = buttonOn(sign, btn2); v['--on-join-btn'] = on(v['--join-btn']);
   if (roles.drawers !== 'cat') { var f = c('drawers'); v['--front'] = f; v['--on-front'] = on(f); v['--front-line'] = mix(f, on(f), .16); v['--mark'] = 'inline-grid'; }
   if (roles.icons !== 'cat') { var i = c('icons'); v['--tile'] = i; v['--on-tile'] = on(i); }
   v['--red'] = mode === 'dark' ? '#FF6B7E' : '#D9304A';
@@ -581,24 +594,26 @@ if (typeof module !== 'undefined') module.exports = { PALETTES: PALETTES, colour
 </script>
 <script>// The colour preview: a bar to try the palettes on the real page. Nothing here signs anyone up or leaves the page.
 (function () {
-  var ROLES = [['page', 'Page'], ['top', 'Top'], ['headline', 'Headlines'], ['button', 'Main button'], ['drawers', 'Tool drawers'], ['icons', 'Icons'], ['files', 'Privacy part'], ['signup', 'Sign-up part']];
+  var ROLES = [['page', 'Page'], ['top', 'Top'], ['headline', 'Top headline'], ['heads', 'Other headlines'], ['button', 'Main button'], ['drawers', 'Tool drawers'], ['icons', 'Icons'], ['files', 'Privacy part'], ['signup', 'Sign-up part']];
   var NAMES = { paper: 'page colour', soft: 'soft', tint: 'tint', deep: 'deep', main: 'main', accent: 'accent', ink: 'black or white', cat: 'a colour each' };
   function choices(role) {
-    if (role === 'headline' || role === 'button') return ['main', 'accent', 'deep', 'ink'];
+    if (role === 'headline' || role === 'heads' || role === 'button') return ['main', 'accent', 'deep', 'ink'];
     if (role === 'icons') return ['cat', 'main', 'accent', 'deep'];
     if (role === 'drawers') return ['cat', 'paper', 'soft', 'tint', 'deep'];
     return ['paper', 'soft', 'tint', 'deep'];
   }
-  var st = { p: 0, mode: matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light', roles: [{}, {}, {}, {}] };
+  var st = { p: 0, mode: matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light', roles: [] };
   try { var old = JSON.parse(localStorage.getItem('colours')); if (old && old.roles) st = old; } catch (e) { /* first visit */ }
+  if (!st.v) st.roles.forEach(function (r) { if (r.headline) r.heads = r.headline; });
+  st.v = 2; while (st.roles.length < PALETTES.length) st.roles.push({});
   var style = document.createElement('style'); document.head.appendChild(style);
   var bar = document.createElement('div'); bar.id = 'cp'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Try the colours');
   var open = false;
-  function roles() { var r = {}, base = PALETTES[st.p].roles, own = st.roles[st.p]; for (var k in base) r[k] = own[k] || base[k]; return r; }
+  function roles() { var r = {}, base = PALETTES[st.p].roles, own = st.roles[st.p]; for (var k in base) r[k] = own[k] || base[k]; if (own.button) delete r.button2; return r; }
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; if (tag === 'button') n.type = 'button'; return n; }
   function code() {
     var own = st.roles[st.p], base = PALETTES[st.p].roles, ch = ROLES.filter(function (r) { return own[r[0]] && own[r[0]] !== base[r[0]]; }).map(function (r) { return r[1].toLowerCase() + ' ' + NAMES[own[r[0]]]; });
-    return (st.p + 1) + ' ' + PALETTES[st.p].name + (ch.length ? ', ' + ch.join(', ') : '');
+    return PALETTES[st.p].id + ' ' + PALETTES[st.p].name + (ch.length ? ', ' + ch.join(', ') : '');
   }
   function say(text) {
     var o = document.querySelector('.cp-say'); if (o) o.remove();
@@ -642,7 +657,8 @@ if (typeof module !== 'undefined') module.exports = { PALETTES: PALETTES, colour
     PALETTES.forEach(function (p, i) {
       var b = el('button', 'cp-pal'), sw = el('i'), q = p[st.mode];
       [q[p.roles.top], q.main, q.deep].forEach(function (c) { var x = el('b'); x.style.background = c; sw.appendChild(x); });
-      b.appendChild(sw); b.appendChild(document.createTextNode(p.name));
+      b.appendChild(sw); b.appendChild(document.createTextNode(/^\d$/.test(p.id) ? p.name : p.id));
+      b.setAttribute('aria-label', p.id + ' ' + p.name);
       b.setAttribute('aria-pressed', i === st.p ? 'true' : 'false');
       b.addEventListener('click', function () { st.p = i; paint(); });
       line.appendChild(b);
@@ -651,7 +667,7 @@ if (typeof module !== 'undefined') module.exports = { PALETTES: PALETTES, colour
     m.addEventListener('click', function () { st.mode = st.mode === 'dark' ? 'light' : 'dark'; paint(); });
     w.setAttribute('aria-expanded', open ? 'true' : 'false');
     w.addEventListener('click', function () { open = !open; draw(); });
-    line.appendChild(m); line.appendChild(w); bar.appendChild(line);
+    var two = el('div', 'cp-bar cp-two'); two.appendChild(m); two.appendChild(w); bar.appendChild(line); bar.appendChild(two);
   }
   document.body.appendChild(bar);
   // Links, the sign-up and the notification button do nothing here.

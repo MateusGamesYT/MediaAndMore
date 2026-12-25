@@ -296,7 +296,7 @@ body:has(#viewer[open]) { overflow: hidden; }
 .facts li { font-size: 20px; line-height: 1.45; }
 .facts li + li { margin-top: 18px; }
 .facts p { margin-top: 26px; }
-.facts a { color: var(--deep-head); font-weight: 700; }
+.facts a { color: var(--deep-link, var(--deep-head)); font-weight: 700; }
 .facts :focus-visible { outline-color: currentColor; }
 
 /* ---- Sign up to test ---- */
@@ -461,7 +461,7 @@ footer { padding: 40px 0 56px; font-size: 17px; color: var(--text2); }
   .tabs::-webkit-scrollbar { display: none; }
   .tabs button { flex: none; display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 14px 0 11px; border: 2px solid var(--line); border-radius: 12px; background: none; font-weight: 600; font-size: 16px; }
   .tabs button svg.i { width: 20px; height: 20px; }
-  .tabs button[aria-selected="true"] { background: var(--btn); border-color: var(--btn); color: var(--on-btn); }
+  .tabs button[aria-selected="true"] { background: var(--tab, var(--btn)); border-color: var(--tab, var(--btn)); color: var(--on-tab, var(--on-btn)); }
   .js .part { margin-top: 16px; row-gap: 12px; }
   .js .part h3 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .part .big { margin-top: 0; font-size: 19px; }
