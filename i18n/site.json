@@ -332,6 +332,12 @@
    "href": "people"
   },
   {
+   "shot": "gallery-things",
+   "group": "gallery",
+   "credit": "photos",
+   "href": "people"
+  },
+  {
    "shot": "gallery-search",
    "group": "gallery",
    "credit": "people",
