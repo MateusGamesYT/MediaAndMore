@@ -56,6 +56,44 @@
   });
 })();
 
+// Long pages: what's on them, beside the text (only shown when there is room, see .toc in style.css).
+(function () {
+  var main = document.querySelector('main.doc'), article = main && main.querySelector('article');
+  var heads = article ? [].slice.call(article.querySelectorAll('h2')) : [];
+  if (heads.length < 3) return;
+  var nav = document.createElement('nav'), ul = document.createElement('ul');
+  nav.className = 'toc';
+  nav.setAttribute('aria-label', article.querySelector('h1').textContent);
+  var links = heads.map(function (h, i) {
+    var home = h.id ? h : h.closest('section[id]') || h;
+    if (!home.id) home.id = 'part-' + (i + 1);
+    var li = document.createElement('li'), a = document.createElement('a');
+    a.href = '#' + home.id; a.textContent = h.textContent.trim();
+    li.appendChild(a); ul.appendChild(li);
+    return a;
+  });
+  nav.appendChild(ul);
+  main.appendChild(nav);
+  main.classList.add('has-toc');
+  function mark() {
+    var now = 0;
+    heads.forEach(function (h, i) { if (h.getBoundingClientRect().top < 160) now = i; });
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+  }
+  var waiting = false;
+  window.addEventListener('scroll', function () {
+    if (waiting) return;
+    waiting = true;
+    requestAnimationFrame(function () { waiting = false; mark(); });
+  }, { passive: true });
+  mark();
+  // An address that ends in #part-3 only works once the headings have their names.
+  if (/^#part-\d+$/.test(location.hash)) { var to = document.getElementById(location.hash.slice(1)); if (to) to.scrollIntoView(); }
+})();
+
+// A wide table that has to be scrolled sideways can be reached with the Tab key.
+[].forEach.call(document.querySelectorAll('.table'), function (t) { if (t.scrollWidth > t.clientWidth) t.tabIndex = 0; });
+
 // Licences page: a link to a licence text shown higher up opens it.
 (function () {
   function openTarget() {

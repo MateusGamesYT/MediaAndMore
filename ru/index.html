@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Media&amp;More! для Android: 56 медиаинструментов, которые работают на вашем телефоне</title>
 <meta name="description" content="56 инструментов для фото, видео, аудио, документов и файлов, Галерея, которая находит людей и предметы, планы с заметками и будильниками, просмотр файлов и печать на Wi-Fi-принтерах. Файлы обрабатываются на телефоне и никуда не загружаются.">
-<meta name="theme-color" content="#0B0B10">
 <meta property="og:title" content="Media&amp;More! для Android">
 <meta property="og:description" content="56 медиаинструментов, которые работают на вашем телефоне. Файлы никуда не загружаются.">
 <meta property="og:image" content="https://mediaandmore.mateusgsmdev.workers.dev/assets/img/promo-poster.webp?v=3">
@@ -21,25 +20,30 @@
 <link rel="alternate" hreflang="ko" href="https://mediaandmore.mateusgsmdev.workers.dev/ko/">
 <link rel="alternate" hreflang="zh-Hans" href="https://mediaandmore.mateusgsmdev.workers.dev/zh/">
 <link rel="alternate" hreflang="x-default" href="https://mediaandmore.mateusgsmdev.workers.dev/">
+<meta name="theme-color" content="#FFD84A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#251C70" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=13">
+<link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=14">
 
 </head>
 <body class="home">
+<script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">Перейти к содержимому</a>
 
-<div class="band">
-<header class="site-head on-band">
+<div class="top">
+<header class="site-head">
   <div class="wrap">
-    <a class="brand" href="/ru/"><img src="/assets/img/icon-192.png" alt="" width="32" height="32"><span>Media&amp;More!</span></a>
+    <a class="brand" href="/ru/"><img src="/assets/img/icon-192.png" alt="" width="36" height="36"><span>Media&amp;More!</span></a>
     <nav aria-label="Главное меню">
-      <a class="wide" href="/ru/#screens">Экраны</a>
+      <a class="wide" href="#tools">Инструменты</a>
+      <a class="wide" href="#screens">Экраны</a>
       <a class="mid" href="/ru/privacy.html">Конфиденциальность</a>
       <details class="lang">
-        <summary aria-label="Язык: Русский"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#globe"/></svg><span>RU</span></summary>
+        <summary><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#globe"/></svg><span class="sr">Язык: </span><span>RU</span></summary>
         <ul>
 <li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li>
 <li><a href="/pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a></li>
@@ -63,23 +67,20 @@
 <main id="main">
 <section class="hero wrap" aria-labelledby="hero-h">
   <div class="hero-text">
-    <p class="kicker">Приложение для Android · Бесплатно</p>
-    <h1 id="hero-h">Media<span class="amp">&amp;</span>More!</h1>
-    <p class="tagline">Всё на вашем телефоне. <span>Без облака.</span></p>
-    <p class="lede">Приложение для Android с 56 инструментами для фото, видео, музыки и документов в одном месте. Всё происходит на телефоне, поэтому ваши файлы никуда не загружаются.</p>
+    <h1 id="hero-h">Приложение для Android с 56 инструментами для фото, видео, музыки и документов в одном месте.</h1>
+    <p class="lede">Всё происходит на телефоне, поэтому ваши файлы никуда не загружаются.</p>
 
     <!-- Launch notification: a "Notify me" button for browser notifications, sent with OneSignal's free
          web push (setup in README.md). assets/notify.js does the work; nothing is asked until the tap. -->
     <div class="notify" id="notify">
-      <p class="notify-label">Его ещё нет в Google Play. Хотите узнать, когда появится?</p>
       <div class="actions">
         <a class="btn" id="hero-test" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Записаться в тестеры</a>
-        <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>Сообщить о выходе</span></button>
+        <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#bell"/></svg><span>Сообщить о выходе</span></button>
       </div>
-      <p class="note" id="notify-msg" role="status">Браузер покажет одно уведомление, когда приложение выйдет. И всё. <a href="/ru/website-privacy.html">Конфиденциальность сайта</a></p>
       <p class="hero-next" id="hero-next" hidden>Уже в группе? Теперь <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">подтвердите участие в Google Play</a>, чтобы получить приложение. <button class="text-btn" type="button" data-not-joined>Я ещё не в группе</button></p>
+      <p class="note"><b>Бесплатно, для Android 10 и новее.</b> Его ещё нет в Google Play. Хотите узнать, когда появится?</p>
+      <p class="note" id="notify-msg" role="status">Браузер покажет одно уведомление, когда приложение выйдет. И всё. <a href="/ru/website-privacy.html">Конфиденциальность сайта</a></p>
     </div>
-    <p class="small">Бесплатно, для Android 10 и новее.</p>
   </div>
 
   <figure class="trailer" id="video">
@@ -91,339 +92,441 @@
     <figcaption>Трейлер: 58 секунд, с озвучкой на английском и музыкой.</figcaption>
   </figure>
 </section>
+
+<div class="wall wrap" aria-hidden="true">
+<a class="tile c-edit" href="#tool-photo-editor" title="Фоторедактор" tabindex="-1" style="--i:0"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_editor"/></svg></a>
+<a class="tile c-edit" href="#tool-video-editor" title="Видеоредактор" tabindex="-1" style="--i:1"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_editor"/></svg></a>
+<a class="tile c-edit" href="#tool-raw-developer" title="Проявка RAW" tabindex="-1" style="--i:2"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_raw"/></svg></a>
+<a class="tile c-edit" href="#tool-hdr-merge" title="Объединение HDR" tabindex="-1" style="--i:3"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr"/></svg></a>
+<a class="tile c-edit" href="#tool-hdr-camera" title="HDR-камера" tabindex="-1" style="--i:4"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr_camera"/></svg></a>
+<a class="tile c-edit" href="#tool-magic-eraser" title="Волшебный ластик" tabindex="-1" style="--i:5"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_eraser"/></svg></a>
+<a class="tile c-edit" href="#tool-background-remover" title="Удаление фона" tabindex="-1" style="--i:6"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_cutout"/></svg></a>
+<a class="tile c-edit" href="#tool-auto-enhance" title="Автоулучшение" tabindex="-1" style="--i:7"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_enhance"/></svg></a>
+<a class="tile c-edit" href="#tool-denoiser" title="Шумоподавление" tabindex="-1" style="--i:8"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_denoise"/></svg></a>
+<a class="tile c-images" href="#tool-image-compressor" title="Сжатие изображений" tabindex="-1" style="--i:9"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_image_compress"/></svg></a>
+<a class="tile c-images" href="#tool-lossless-image-optimizer" title="Оптимизатор изображений без потерь" tabindex="-1" style="--i:10"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_lossless"/></svg></a>
+<a class="tile c-images" href="#tool-convert-images" title="Конвертация изображений" tabindex="-1" style="--i:11"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_convert"/></svg></a>
+<a class="tile c-images" href="#tool-merge-images" title="Объединение изображений" tabindex="-1" style="--i:12"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge"/></svg></a>
+<a class="tile c-images" href="#tool-multi-shot-stitcher" title="Сшивание фото" tabindex="-1" style="--i:13"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stitch"/></svg></a>
+<a class="tile c-images" href="#tool-bulk-watermark" title="Пакетный водяной знак" tabindex="-1" style="--i:14"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_watermark"/></svg></a>
+<a class="tile c-video" href="#tool-auto-reframe" title="Автокадрирование" tabindex="-1" style="--i:15"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#crop"/></svg></a>
+<a class="tile c-video" href="#tool-auto-subtitles" title="Автоматические субтитры" tabindex="-1" style="--i:16"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_subtitles"/></svg></a>
+<a class="tile c-video" href="#tool-highlight-video" title="Видео из лучших моментов" tabindex="-1" style="--i:17"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_highlight"/></svg></a>
+<a class="tile c-video" href="#tool-split-videos" title="Разделение видео" tabindex="-1" style="--i:18"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_split"/></svg></a>
+<a class="tile c-video" href="#tool-trim-rotate-video" title="Обрезка и поворот видео" tabindex="-1" style="--i:19"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_trim"/></svg></a>
+<a class="tile c-video" href="#tool-lossless-video-optimizer" title="Оптимизатор видео без потерь" tabindex="-1" style="--i:20"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_optimize"/></svg></a>
+<a class="tile c-video" href="#tool-video-compressor" title="Сжатие видео" tabindex="-1" style="--i:21"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_compress"/></svg></a>
+<a class="tile c-video" href="#tool-merge-videos" title="Объединение видео" tabindex="-1" style="--i:22"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_merge"/></svg></a>
+<a class="tile c-video" href="#tool-speed-timelapse" title="Скорость и таймлапс" tabindex="-1" style="--i:23"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_speed"/></svg></a>
+<a class="tile c-video" href="#tool-remove-video-audio" title="Удаление звука из видео" tabindex="-1" style="--i:24"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_mute"/></svg></a>
+<a class="tile c-video" href="#tool-video-gif" title="Видео → GIF" tabindex="-1" style="--i:25"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_gif"/></svg></a>
+<a class="tile c-video" href="#tool-gif-compressor" title="Сжатие GIF" tabindex="-1" style="--i:26"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_compress"/></svg></a>
+<a class="tile c-video" href="#tool-gif-optimizer" title="Оптимизатор GIF" tabindex="-1" style="--i:27"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_optimize"/></svg></a>
+<a class="tile c-video" href="#tool-video-stabiliser" title="Стабилизатор видео" tabindex="-1" style="--i:28"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stabilize"/></svg></a>
+<a class="tile c-audio" href="#tool-trim-audio" title="Обрезка аудио" tabindex="-1" style="--i:29"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_trim"/></svg></a>
+<a class="tile c-audio" href="#tool-merge-audio" title="Объединение аудио" tabindex="-1" style="--i:30"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_merge"/></svg></a>
+<a class="tile c-audio" href="#tool-convert-audio" title="Конвертация аудио" tabindex="-1" style="--i:31"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_convert"/></svg></a>
+<a class="tile c-audio" href="#tool-volume-normalize" title="Громкость и нормализация" tabindex="-1" style="--i:32"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_volume"/></svg></a>
+<a class="tile c-audio" href="#tool-speed-pitch" title="Скорость и высота тона" tabindex="-1" style="--i:33"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_speed"/></svg></a>
+<a class="tile c-audio" href="#tool-split-audio" title="Разделение аудио" tabindex="-1" style="--i:34"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_split"/></svg></a>
+<a class="tile c-audio" href="#tool-remove-background-noise" title="Удалить фоновый шум" tabindex="-1" style="--i:35"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_noise"/></svg></a>
+<a class="tile c-audio" href="#tool-remove-silence" title="Удаление тишины" tabindex="-1" style="--i:36"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_silence"/></svg></a>
+<a class="tile c-audio" href="#tool-speech-to-text" title="Речь в текст" tabindex="-1" style="--i:37"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_transcribe"/></svg></a>
+<a class="tile c-audio" href="#tool-text-to-speech" title="Синтез речи" tabindex="-1" style="--i:38"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_tts"/></svg></a>
+<a class="tile c-audio" href="#tool-voice-cloning" title="Клонирование голоса" tabindex="-1" style="--i:39"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_voice_clone"/></svg></a>
+<a class="tile c-audio" href="#tool-extract-audio" title="Извлечение звука" tabindex="-1" style="--i:40"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio"/></svg></a>
+<a class="tile c-documents" href="#tool-pdf-editor" title="Редактор PDF" tabindex="-1" style="--i:41"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_edit"/></svg></a>
+<a class="tile c-documents" href="#tool-pdf-images" title="PDF → изображения" tabindex="-1" style="--i:42"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_images"/></svg></a>
+<a class="tile c-documents" href="#tool-images-pdf" title="Изображения → PDF" tabindex="-1" style="--i:43"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_images_pdf"/></svg></a>
+<a class="tile c-documents" href="#tool-merge-pdfs" title="Объединение PDF" tabindex="-1" style="--i:44"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge_pdf"/></svg></a>
+<a class="tile c-documents" href="#tool-extract-pdf-pages" title="Извлечение страниц PDF" tabindex="-1" style="--i:45"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_pages"/></svg></a>
+<a class="tile c-privacy" href="#tool-blur-faces-private-info" title="Размытие лиц и личных данных" tabindex="-1" style="--i:46"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_faceblur"/></svg></a>
+<a class="tile c-privacy" href="#tool-blur-pixelate" title="Размытие и пикселизация" tabindex="-1" style="--i:47"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_redact"/></svg></a>
+<a class="tile c-privacy" href="#tool-metadata-viewer" title="Просмотр метаданных" tabindex="-1" style="--i:48"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_inspect"/></svg></a>
+<a class="tile c-privacy" href="#tool-remove-metadata" title="Удаление метаданных" tabindex="-1" style="--i:49"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_metadata"/></svg></a>
+<a class="tile c-privacy" href="#tool-pdf-scanner" title="Сканер PDF" tabindex="-1" style="--i:50"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_scanner"/></svg></a>
+<a class="tile c-privacy" href="#tool-print" title="Печать" tabindex="-1" style="--i:51"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_print"/></svg></a>
+<a class="tile c-privacy" href="#tool-screen-recorder" title="Запись экрана" tabindex="-1" style="--i:52"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_screen_record"/></svg></a>
+<a class="tile c-privacy" href="#tool-qr-codes-barcodes" title="QR-коды и штрихкоды" tabindex="-1" style="--i:53"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_qr"/></svg></a>
+<a class="tile c-privacy" href="#tool-duplicate-finder" title="Поиск дубликатов" tabindex="-1" style="--i:54"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_duplicates"/></svg></a>
+<a class="tile c-stack" href="#tool-tool-stack" title="Цепочка инструментов" tabindex="-1" style="--i:55"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stack"/></svg></a>
+</div>
 </div>
 
-<section class="features wrap" id="features" aria-labelledby="features-h">
-  <h2 id="features-h">Что оно умеет</h2>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-teal">Галерея</span>
-      <h3>Найдите любое фото. Просто опишите его.</h3>
-      <p>Ищите в галерее обычными словами, например «собака на пляже», или по месту съёмки. Ещё она группирует лица на ваших фото по людям.</p>
-    </div>
-    <div class="feature-shot short"><img src="/assets/screens/feature-gallery-search.webp" width="618" height="1089" alt="Поиск «собака на пляже» в Галерее и найденные фото" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-blue">ИИ-чат</span>
-      <h3>ИИ, который сначала спрашивает</h3>
-      <p>Спросите о содержании PDF, найдите фото или скажите «напоминай каждую пятницу в 10». Он работает на телефоне, и ничего не изменится, пока вы не нажмёте «Разрешить».</p>
-    </div>
-    <div class="feature-shot short"><img src="/assets/screens/feature-chat.webp" width="530" height="934" alt="Чат предлагает добавить еженедельное напоминание в планы, с кнопками «разрешить» и «не разрешать»" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-amber">Планы</span>
-      <h3>Планы, дела, заметки и будильники вместе</h3>
-      <p>Календарь, дела с шагами, привычки, будильники и таймеры, а ещё заметки, которые можно написать, нарисовать или надиктовать. Аккаунт не нужен.</p>
-    </div>
-    <div class="feature-shot"><img src="/assets/screens/planner-calendar.webp?v=4" width="618" height="1372" alt="Планы с календарём на месяц и делами на сегодня" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-pink">Видео</span>
-      <h3>Настоящий видеоредактор</h3>
-      <p>Таймлайн с текстом, субтитрами, музыкой и наложениями, а также кадрирование под вертикальный формат.</p>
-    </div>
-    <div class="feature-shot dark short"><img src="/assets/screens/feature-video-editor.webp" width="530" height="934" alt="Видеоредактор с таймлайном" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-violet">Конфиденциальность</span>
-      <h3>Встроенные инструменты приватности</h3>
-      <p>Размывайте или пикселизируйте лица и номера перед отправкой и смотрите, что метаданные файла говорят о вас.</p>
-    </div>
-    <div class="feature-shot dark short"><img src="/assets/screens/feature-blur-face.webp" width="530" height="934" alt="Фото в приложении с пикселизированным лицом" loading="lazy" decoding="async"></div>
-  </article>
+<section class="chest" id="tools" aria-labelledby="tools-h">
+  <div class="chest-head wrap">
+    <h2 id="tools-h" lang="en">Media</h2>
+    <p>Все 56 инструментов</p>
+    <form class="find" role="search" id="find" hidden>
+      <label class="sr" for="find-q">Поиск инструментов</label>
+      <svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#search"/></svg>
+      <input id="find-q" type="search" placeholder="Поиск инструментов" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="found">
+      <button type="reset" id="find-x" aria-label="Очистить поиск" hidden><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#close"/></svg></button>
+    </form>
+  </div>
+  <div id="found" hidden>
+    <p class="wrap found-n" role="status" data-none="Нет подходящих инструментов."></p>
+    <ul class="tools wrap"></ul>
+  </div>
+  <div id="drawers">
+<details class="drawer c-edit" id="tools-edit">
+<summary><div class="wrap">
+  <h3>Правка и ИИ&nbsp;<span class="n">9</span></h3>
+  <p>Ретушь, вырезание и улучшение с ИИ</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_editor"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_editor"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_raw"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr_camera"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_eraser"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_cutout"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_enhance"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_denoise"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-edit" id="tool-photo-editor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_editor"/></svg></span><div><b>Фоторедактор</b><p>Кадрирование, выравнивание, свет, цвет и стили</p></div></li>
+<li class="tool c-edit" id="tool-video-editor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_editor"/></svg></span><div><b><a href="/assets/screens/video-editor.webp?v=4" data-open="video-editor">Видеоредактор</a></b><p>Резка, склейка, кадрирование, цвет, тексты и музыка</p></div></li>
+<li class="tool c-edit" id="tool-raw-developer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_raw"/></svg></span><div><b>Проявка RAW</b><p>Тонкая настройка фото RAW, затем редактирование</p></div></li>
+<li class="tool c-edit" id="tool-hdr-merge"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr"/></svg></span><div><b>Объединение HDR</b><p>Объединяйте фото, которые вы уже сняли с разной яркостью</p></div></li>
+<li class="tool c-edit" id="tool-hdr-camera"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr_camera"/></svg></span><div><b>HDR-камера</b><p>Снимайте фото с разной яркостью, объединяемые в одно HDR-фото</p></div></li>
+<li class="tool c-edit" id="tool-magic-eraser"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_eraser"/></svg></span><div><b>Волшебный ластик</b><p>Убирайте людей и предметы с помощью ИИ</p></div></li>
+<li class="tool c-edit" id="tool-background-remover"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_cutout"/></svg></span><div><b>Удаление фона</b><p>Вырезайте объект в прозрачный PNG</p></div></li>
+<li class="tool c-edit" id="tool-auto-enhance"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_enhance"/></svg></span><div><b>Автоулучшение</b><p>Одно касание: свет, цвет и детали с помощью ИИ</p></div></li>
+<li class="tool c-edit" id="tool-denoiser"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_denoise"/></svg></span><div><b><a href="/assets/screens/denoiser.webp?v=4" data-open="denoiser">Шумоподавление</a></b><p>Очищайте фото, RAW-файлы и видео от зернистости</p></div></li>
+</ul>
+<div class="intro"><h4>Настоящий видеоредактор</h4><p>Таймлайн с текстом, субтитрами, музыкой и наложениями, а также кадрирование под вертикальный формат.</p></div>
+<ul class="strip" aria-label="Правка и ИИ">
+<li class="shot" style="--r:530/934"><a href="/assets/screens/feature-video-editor.webp?v=4" data-shot="feature-video-editor" data-title="Видеоредактор" data-desc="Видеоредактор с таймлайном" data-bg="dark"><span class="pic"><img src="/assets/screens/feature-video-editor.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Видеоредактор</b> <span class="what">Видеоредактор с таймлайном</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor.webp?v=4" data-shot="video-editor" data-title="Видеоредактор" data-desc="Резка, склейка, кадрирование, цвет, тексты и музыка." data-credit="Видео Global Lives Project (CC BY 3.0) и фото под CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Видеоредактор</b> <span class="what">Резка, склейка, кадрирование, цвет, тексты и музыка.</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor-overlay.webp?v=4" data-shot="video-editor-overlay" data-title="Видеоредактор: наложение" data-desc="Картинка поверх видео, с удалённым зелёным фоном." data-credit="Видео Global Lives Project (CC BY 3.0) и фото под CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor-overlay.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Видеоредактор: наложение</b> <span class="what">Картинка поверх видео, с удалённым зелёным фоном.</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor-captions.webp?v=4" data-shot="video-editor-captions" data-title="Видеоредактор: субтитры" data-desc="Субтитры по тому, что говорят в клипах." data-credit="Видео Global Lives Project (CC BY 3.0) и фото под CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor-captions.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Видеоредактор: субтитры</b> <span class="what">Субтитры по тому, что говорят в клипах.</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor-reframe.webp?v=4" data-shot="video-editor-reframe" data-title="Видеоредактор: кадр" data-desc="Стабилизация дрожащих клипов или кадрирование под вертикаль." data-credit="Видео Global Lives Project (CC BY 3.0) и фото под CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor-reframe.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Видеоредактор: кадр</b> <span class="what">Стабилизация дрожащих клипов или кадрирование под вертикаль.</span></a></li>
+<li class="shot"><a href="/assets/screens/denoiser.webp?v=4" data-shot="denoiser" data-title="Шумоподавление" data-desc="Очищайте фото, RAW-файлы и видео от зернистости." data-credit="Шумное фото с телефона из набора данных SIDD (лицензия MIT)." data-credit-href="/credits.html#denoise"><span class="pic"><img src="/assets/screens/denoiser.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Шумоподавление</b> <span class="what">Очищайте фото, RAW-файлы и видео от зернистости.</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-images" id="tools-images">
+<summary><div class="wrap">
+  <h3>Изображения&nbsp;<span class="n">6</span></h3>
+  <p>Сжатие, конвертация, объединение и подпись фото</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_image_compress"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_lossless"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_convert"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stitch"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_watermark"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-images" id="tool-image-compressor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_image_compress"/></svg></span><div><b>Сжатие изображений</b><p>JPEG или WebP с ограничениями качества и размера</p></div></li>
+<li class="tool c-images" id="tool-lossless-image-optimizer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_lossless"/></svg></span><div><b>Оптимизатор изображений без потерь</b><p>Меньшие фото и скриншоты с сохранением каждого пикселя</p></div></li>
+<li class="tool c-images" id="tool-convert-images"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_convert"/></svg></span><div><b>Конвертация изображений</b><p>PNG, JPEG или WebP из большинства форматов</p></div></li>
+<li class="tool c-images" id="tool-merge-images"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge"/></svg></span><div><b>Объединение изображений</b><p>Складывайте, выравнивайте или упаковывайте изображения в один PNG</p></div></li>
+<li class="tool c-images" id="tool-multi-shot-stitcher"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stitch"/></svg></span><div><b>Сшивание фото</b><p>Соединяйте перекрывающиеся фото в панораму</p></div></li>
+<li class="tool c-images" id="tool-bulk-watermark"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_watermark"/></svg></span><div><b>Пакетный водяной знак</b><p>Текст или логотип на каждом фото партии</p></div></li>
+</ul>
+
+</div>
+</details>
+<details class="drawer c-video" id="tools-video">
+<summary><div class="wrap">
+  <h3>Видео и GIF&nbsp;<span class="n">14</span></h3>
+  <p>Редактируйте, обрезайте, уменьшайте и превращайте видео в GIF</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#crop"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_subtitles"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_highlight"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_split"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_trim"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_optimize"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_compress"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_merge"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_speed"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_mute"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_gif"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_compress"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_optimize"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stabilize"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-video" id="tool-auto-reframe"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#crop"/></svg></span><div><b>Автокадрирование</b><p>Вертикальный или квадратный, объект остаётся в кадре</p></div></li>
+<li class="tool c-video" id="tool-auto-subtitles"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_subtitles"/></svg></span><div><b><a href="/assets/screens/auto-subtitles.webp?v=4" data-open="auto-subtitles">Автоматические субтитры</a></b><p>Субтитры по сказанному, на 99 языках</p></div></li>
+<li class="tool c-video" id="tool-highlight-video"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_highlight"/></svg></span><div><b><a href="/assets/screens/highlight.webp?v=4" data-open="highlight">Видео из лучших моментов</a></b><p>Ваши лучшие моменты, смонтированные под музыку, автоматически</p></div></li>
+<li class="tool c-video" id="tool-split-videos"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_split"/></svg></span><div><b>Разделение видео</b><p>Нарезка на части равной длины без перекодирования</p></div></li>
+<li class="tool c-video" id="tool-trim-rotate-video"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_trim"/></svg></span><div><b>Обрезка и поворот видео</b><p>Обрежьте начало и конец, исправьте видео, снятые набок</p></div></li>
+<li class="tool c-video" id="tool-lossless-video-optimizer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_optimize"/></svg></span><div><b>Оптимизатор видео без потерь</b><p>Переупаковка для быстрого старта; качество не меняется</p></div></li>
+<li class="tool c-video" id="tool-video-compressor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_compress"/></svg></span><div><b>Сжатие видео</b><p>Перекодирование в файлы H.264 MP4 меньшего размера</p></div></li>
+<li class="tool c-video" id="tool-merge-videos"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_merge"/></svg></span><div><b>Объединение видео</b><p>Соединяйте клипы в одно видео в нужном порядке</p></div></li>
+<li class="tool c-video" id="tool-speed-timelapse"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_speed"/></svg></span><div><b><a href="/assets/screens/speed.webp?v=4" data-open="speed">Скорость и таймлапс</a></b><p>Замедленная съёмка, ускорение, таймлапсы</p></div></li>
+<li class="tool c-video" id="tool-remove-video-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_mute"/></svg></span><div><b>Удаление звука из видео</b><p>Беззвучные копии, видео без изменений</p></div></li>
+<li class="tool c-video" id="tool-video-gif"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_gif"/></svg></span><div><b>Видео → GIF</b><p>Анимированные GIF с адаптивными цветами</p></div></li>
+<li class="tool c-video" id="tool-gif-compressor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_compress"/></svg></span><div><b>Сжатие GIF</b><p>GIF меньше: размер, частота кадров, цвета</p></div></li>
+<li class="tool c-video" id="tool-gif-optimizer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_optimize"/></svg></span><div><b>Оптимизатор GIF</b><p>Меньшие GIF; при желании измените размер или замедлите их</p></div></li>
+<li class="tool c-video" id="tool-video-stabiliser"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stabilize"/></svg></span><div><b>Стабилизатор видео</b><p>Убирает дрожание из видео, снятых от руки</p></div></li>
+</ul>
+<ul class="strip" aria-label="Видео и GIF">
+<li class="shot"><a href="/assets/screens/highlight.webp?v=4" data-shot="highlight" data-title="Видео из лучших моментов" data-desc="Ваши лучшие моменты, смонтированные под музыку, автоматически." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/highlight.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Видео из лучших моментов<span aria-hidden="true">*</span></b> <span class="what">Ваши лучшие моменты, смонтированные под музыку, автоматически.</span></a></li>
+<li class="shot"><a href="/assets/screens/highlight-ai.webp?v=4" data-shot="highlight-ai" data-title="Видео из лучших моментов: монтаж ИИ" data-desc="Скажите ИИ, что вы хотите, или пусть он выберет сам." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/highlight-ai.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Видео из лучших моментов: монтаж ИИ<span aria-hidden="true">*</span></b> <span class="what">Скажите ИИ, что вы хотите, или пусть он выберет сам.</span></a></li>
+<li class="shot"><a href="/assets/screens/highlight-ai-editor.webp?v=4" data-shot="highlight-ai-editor" data-title="Видео из лучших моментов: монтаж" data-desc="Откройте монтаж ИИ в видеоредакторе, чтобы изменить его." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark"><span class="pic"><img src="/assets/screens/highlight-ai-editor.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Видео из лучших моментов: монтаж<span aria-hidden="true">*</span></b> <span class="what">Откройте монтаж ИИ в видеоредакторе, чтобы изменить его.</span></a></li>
+<li class="shot"><a href="/assets/screens/auto-subtitles.webp?v=4" data-shot="auto-subtitles" data-title="Автоматические субтитры" data-desc="Субтитры по сказанному, на 99 языках."><span class="pic"><img src="/assets/screens/auto-subtitles.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Автоматические субтитры</b> <span class="what">Субтитры по сказанному, на 99 языках.</span></a></li>
+<li class="shot"><a href="/assets/screens/speed.webp?v=4" data-shot="speed" data-title="Скорость и таймлапс" data-desc="Замедленная съёмка, ускорение, таймлапсы."><span class="pic"><img src="/assets/screens/speed.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Скорость и таймлапс</b> <span class="what">Замедленная съёмка, ускорение, таймлапсы.</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-audio" id="tools-audio">
+<summary><div class="wrap">
+  <h3>Аудио&nbsp;<span class="n">12</span></h3>
+  <p>Обрезка, объединение, конвертация и настройка аудиофайлов</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_trim"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_merge"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_convert"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_volume"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_speed"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_split"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_noise"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_silence"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_transcribe"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_tts"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_voice_clone"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-audio" id="tool-trim-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_trim"/></svg></span><div><b><a href="/assets/screens/trim-audio.webp?v=4" data-open="trim-audio">Обрезка аудио</a></b><p>Сохраните нужный фрагмент, с плавным нарастанием и затуханием</p></div></li>
+<li class="tool c-audio" id="tool-merge-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_merge"/></svg></span><div><b>Объединение аудио</b><p>Соедините аудиофайлы, с кроссфейдами</p></div></li>
+<li class="tool c-audio" id="tool-convert-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_convert"/></svg></span><div><b>Конвертация аудио</b><p>MP3, M4A, Opus, FLAC или WAV</p></div></li>
+<li class="tool c-audio" id="tool-volume-normalize"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_volume"/></svg></span><div><b><a href="/assets/screens/volume.webp?v=4" data-open="volume">Громкость и нормализация</a></b><p>Одинаковая громкость, громче или тише</p></div></li>
+<li class="tool c-audio" id="tool-speed-pitch"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_speed"/></svg></span><div><b>Скорость и высота тона</b><p>Быстрее или медленнее, выше или ниже</p></div></li>
+<li class="tool c-audio" id="tool-split-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_split"/></svg></span><div><b>Разделение аудио</b><p>На части: по длительности или по паузам</p></div></li>
+<li class="tool c-audio" id="tool-remove-background-noise"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_noise"/></svg></span><div><b><a href="/assets/screens/noise-remover.webp?v=4" data-open="noise-remover">Удалить фоновый шум</a></b><p>Чистые голоса; убрать шипение, гул и шум</p></div></li>
+<li class="tool c-audio" id="tool-remove-silence"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_silence"/></svg></span><div><b><a href="/assets/screens/remove-silence.webp?v=4" data-open="remove-silence">Удаление тишины</a></b><p>Обрезка тихого начала и конца и длинных пауз</p></div></li>
+<li class="tool c-audio" id="tool-speech-to-text"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_transcribe"/></svg></span><div><b><a href="/assets/screens/speech-to-text.webp?v=4" data-open="speech-to-text">Речь в текст</a></b><p>Расшифровка записей, голосовых заметок и видео</p></div></li>
+<li class="tool c-audio" id="tool-text-to-speech"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_tts"/></svg></span><div><b><a href="/assets/screens/text-to-speech.webp?v=4" data-open="text-to-speech">Синтез речи</a></b><p>Озвучивает текст: реалистичным или роботизированным голосом</p></div></li>
+<li class="tool c-audio" id="tool-voice-cloning"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_voice_clone"/></svg></span><div><b>Клонирование голоса</b><p>Создайте реалистичный голос из записи</p></div></li>
+<li class="tool c-audio" id="tool-extract-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio"/></svg></span><div><b>Извлечение звука</b><p>Сохранение звука из видео</p></div></li>
+</ul>
+<ul class="strip" aria-label="Аудио">
+<li class="shot"><a href="/assets/screens/trim-audio.webp?v=4" data-shot="trim-audio" data-title="Обрезка аудио" data-desc="Сохраните нужный фрагмент, с плавным нарастанием и затуханием." data-credit="Музыка под CC BY 3.0 и чтение под CC BY 4.0." data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/trim-audio.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Обрезка аудио</b> <span class="what">Сохраните нужный фрагмент, с плавным нарастанием и затуханием.</span></a></li>
+<li class="shot"><a href="/assets/screens/remove-silence.webp?v=4" data-shot="remove-silence" data-title="Удаление тишины" data-desc="Обрезка тихого начала и конца и длинных пауз." data-credit="Музыка под CC BY 3.0 и чтение под CC BY 4.0." data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/remove-silence.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Удаление тишины</b> <span class="what">Обрезка тихого начала и конца и длинных пауз.</span></a></li>
+<li class="shot"><a href="/assets/screens/volume.webp?v=4" data-shot="volume" data-title="Громкость и нормализация" data-desc="Одинаковая громкость, громче или тише." data-credit="Музыка под CC BY 3.0 и чтение под CC BY 4.0." data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/volume.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Громкость и нормализация</b> <span class="what">Одинаковая громкость, громче или тише.</span></a></li>
+<li class="shot"><a href="/assets/screens/noise-remover.webp?v=4" data-shot="noise-remover" data-title="Удалить фоновый шум" data-desc="Чистые голоса; убрать шипение, гул и шум." data-credit="Записи под CC BY 3.0 и CC BY 4.0." data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/noise-remover.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Удалить фоновый шум</b> <span class="what">Чистые голоса; убрать шипение, гул и шум.</span></a></li>
+<li class="shot"><a href="/assets/screens/speech-to-text.webp?v=4" data-shot="speech-to-text" data-title="Речь в текст" data-desc="Расшифровка записей, голосовых заметок и видео."><span class="pic"><img src="/assets/screens/speech-to-text.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Речь в текст</b> <span class="what">Расшифровка записей, голосовых заметок и видео.</span></a></li>
+<li class="shot"><a href="/assets/screens/text-to-speech.webp?v=4" data-shot="text-to-speech" data-title="Синтез речи" data-desc="Озвучивает текст: реалистичным или роботизированным голосом."><span class="pic"><img src="/assets/screens/text-to-speech.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Синтез речи</b> <span class="what">Озвучивает текст: реалистичным или роботизированным голосом.</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-documents" id="tools-documents">
+<summary><div class="wrap">
+  <h3>Документы&nbsp;<span class="n">5</span></h3>
+  <p>Чтение, редактирование, конвертация и объединение документов</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_edit"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_images"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_images_pdf"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge_pdf"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_pages"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-documents" id="tool-pdf-editor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_edit"/></svg></span><div><b>Редактор PDF</b><p>Меняйте порядок, поворачивайте, подписывайте, пишите и заполняйте PDF</p></div></li>
+<li class="tool c-documents" id="tool-pdf-images"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_images"/></svg></span><div><b>PDF → изображения</b><p>Каждая страница как PNG или JPEG</p></div></li>
+<li class="tool c-documents" id="tool-images-pdf"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_images_pdf"/></svg></span><div><b>Изображения → PDF</b><p>Одна страница A4 на изображение, в вашем порядке</p></div></li>
+<li class="tool c-documents" id="tool-merge-pdfs"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge_pdf"/></svg></span><div><b>Объединение PDF</b><p>Объединение PDF с сохранением текста и ссылок</p></div></li>
+<li class="tool c-documents" id="tool-extract-pdf-pages"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_pages"/></svg></span><div><b>Извлечение страниц PDF</b><p>Выберите страницы для нового PDF или отдельных файлов</p></div></li>
+</ul>
+
+</div>
+</details>
+<details class="drawer c-privacy" id="tools-privacy">
+<summary><div class="wrap">
+  <h3>Приватность и утилиты&nbsp;<span class="n">9</span></h3>
+  <p>Скрытие лиц, очистка файлов, печать, сканирование и запись</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_faceblur"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_redact"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_inspect"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_metadata"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_scanner"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_print"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_screen_record"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_qr"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_duplicates"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-privacy" id="tool-blur-faces-private-info"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_faceblur"/></svg></span><div><b><a href="/assets/screens/face-blur.webp?v=4" data-open="face-blur">Размытие лиц и личных данных</a></b><p>Скрыть лица, номерные знаки, текст с личными данными и коды</p></div></li>
+<li class="tool c-privacy" id="tool-blur-pixelate"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_redact"/></svg></span><div><b><a href="/assets/screens/feature-blur-face.webp?v=4" data-open="feature-blur-face">Размытие и пикселизация</a></b><p>Скрывайте лица, номера и личные детали</p></div></li>
+<li class="tool c-privacy" id="tool-metadata-viewer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_inspect"/></svg></span><div><b><a href="/assets/screens/metadata.webp?v=4" data-open="metadata">Просмотр метаданных</a></b><p>Посмотрите всё, что файл сообщает о вас, и измените это</p></div></li>
+<li class="tool c-privacy" id="tool-remove-metadata"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_metadata"/></svg></span><div><b>Удаление метаданных</b><p>Удалить местоположение, данные камеры, автора и даты из любого файла</p></div></li>
+<li class="tool c-privacy" id="tool-pdf-scanner"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_scanner"/></svg></span><div><b>Сканер PDF</b><p>Страницы с камеры или из галереи в PDF</p></div></li>
+<li class="tool c-privacy" id="tool-print"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_print"/></svg></span><div><b><a href="/assets/screens/print.webp?v=4" data-open="print">Печать</a></b><p>Фото и PDF на принтере в вашей сети Wi-Fi, без приложения принтера</p></div></li>
+<li class="tool c-privacy" id="tool-screen-recorder"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_screen_record"/></svg></span><div><b>Запись экрана</b><p>Запишите экран, затем обрежьте запись в видеоредакторе</p></div></li>
+<li class="tool c-privacy" id="tool-qr-codes-barcodes"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_qr"/></svg></span><div><b>QR-коды и штрихкоды</b><p>Считывайте коды камерой или с фото и создавайте их</p></div></li>
+<li class="tool c-privacy" id="tool-duplicate-finder"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_duplicates"/></svg></span><div><b><a href="/assets/screens/duplicates.webp?v=4" data-open="duplicates">Поиск дубликатов</a></b><p>Копии фото, видео, музыки и файлов</p></div></li>
+</ul>
+<div class="intro"><h4>Встроенные инструменты приватности</h4><p>Размывайте или пикселизируйте лица и номера перед отправкой и смотрите, что метаданные файла говорят о вас.</p></div>
+<ul class="strip" aria-label="Приватность и утилиты">
+<li class="shot" style="--r:530/934"><a href="/assets/screens/feature-blur-face.webp?v=4" data-shot="feature-blur-face" data-title="Размытие и пикселизация" data-desc="Фото в приложении с пикселизированным лицом" data-bg="dark"><span class="pic"><img src="/assets/screens/feature-blur-face.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Размытие и пикселизация</b> <span class="what">Фото в приложении с пикселизированным лицом</span></a></li>
+<li class="shot"><a href="/assets/screens/face-blur.webp?v=4" data-shot="face-blur" data-title="Размытие лиц и личных данных" data-desc="Скрыть лица, номерные знаки, текст с личными данными и коды." data-credit="Фото под CC BY 2.0." data-credit-href="/credits.html#privacy"><span class="pic"><img src="/assets/screens/face-blur.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Размытие лиц и личных данных</b> <span class="what">Скрыть лица, номерные знаки, текст с личными данными и коды.</span></a></li>
+<li class="shot"><a href="/assets/screens/face-censor-looks.webp?v=4" data-shot="face-censor-looks" data-title="Размытие лиц и личных данных: свой вид для каждого" data-desc="Размытие, пиксели, эмодзи или картинка — для каждого человека отдельно." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/face-censor-looks.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Размытие лиц и личных данных: свой вид для каждого<span aria-hidden="true">*</span></b> <span class="what">Размытие, пиксели, эмодзи или картинка — для каждого человека отдельно.</span></a></li>
+<li class="shot" style="--r:530/934"><a href="/assets/screens/face-censor-result.webp?v=4" data-shot="face-censor-result" data-title="Размытие лиц и личных данных: сохранённое фото" data-desc="Один человек в пикселях, другой под эмодзи, третий размыт." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" data-bg="black"><span class="pic"><img src="/assets/screens/face-censor-result.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Размытие лиц и личных данных: сохранённое фото<span aria-hidden="true">*</span></b> <span class="what">Один человек в пикселях, другой под эмодзи, третий размыт.</span></a></li>
+<li class="shot"><a href="/assets/screens/face-censor-lip-sync.webp?v=4" data-shot="face-censor-lip-sync" data-title="Размытие лиц и личных данных: синхронизация губ" data-desc="Закройте лицо двумя картинками, которые следуют за ртом." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/face-censor-lip-sync.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Размытие лиц и личных данных: синхронизация губ<span aria-hidden="true">*</span></b> <span class="what">Закройте лицо двумя картинками, которые следуют за ртом.</span></a></li>
+<li class="shot"><a href="/assets/screens/metadata.webp?v=4" data-shot="metadata" data-title="Просмотр метаданных" data-desc="Посмотрите всё, что файл сообщает о вас, и измените это." data-credit="Тестовые файлы, сделанные для приложения; имена и места выдуманы." data-credit-href="/credits.html#meta"><span class="pic"><img src="/assets/screens/metadata.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Просмотр метаданных</b> <span class="what">Посмотрите всё, что файл сообщает о вас, и измените это.</span></a></li>
+<li class="shot"><a href="/assets/screens/metadata-docx.webp?v=4" data-shot="metadata-docx" data-title="Просмотр метаданных: файл Word" data-desc="Авторы, даты и скрытые свойства документа." data-credit="Тестовые файлы, сделанные для приложения; имена и места выдуманы." data-credit-href="/credits.html#meta"><span class="pic"><img src="/assets/screens/metadata-docx.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Просмотр метаданных: файл Word</b> <span class="what">Авторы, даты и скрытые свойства документа.</span></a></li>
+<li class="shot"><a href="/assets/screens/metadata-doc.webp?v=4" data-shot="metadata-doc" data-title="Просмотр метаданных: старый файл Word" data-desc="Что файл .doc рассказывает другим о том, кто его написал." data-credit="Общедоступные документы NASA, USDA и EPA." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/metadata-doc.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Просмотр метаданных: старый файл Word</b> <span class="what">Что файл .doc рассказывает другим о том, кто его написал.</span></a></li>
+<li class="shot"><a href="/assets/screens/print.webp?v=4" data-shot="print" data-title="Печать" data-desc="Фото и PDF на принтере в вашей сети Wi-Fi, без приложения принтера." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/print.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Печать<span aria-hidden="true">*</span></b> <span class="what">Фото и PDF на принтере в вашей сети Wi-Fi, без приложения принтера.</span></a></li>
+<li class="shot" style="--r:530/934"><a href="/assets/screens/print-printers.webp?v=4" data-shot="print-printers" data-title="Печать: выбор принтера" data-desc="Принтеры в вашей сети Wi-Fi появляются сами." data-bg="black"><span class="pic"><img src="/assets/screens/print-printers.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Печать: выбор принтера</b> <span class="what">Принтеры в вашей сети Wi-Fi появляются сами.</span></a></li>
+<li class="shot"><a href="/assets/screens/duplicates.webp?v=4" data-shot="duplicates" data-title="Поиск дубликатов" data-desc="Копии фото, видео, музыки и файлов." data-credit="Фото под CC BY 2.0." data-credit-href="/credits.html#duplicates"><span class="pic"><img src="/assets/screens/duplicates.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Поиск дубликатов</b> <span class="what">Копии фото, видео, музыки и файлов.</span></a></li>
+<li class="shot"><a href="/assets/screens/duplicates-review.webp?v=4" data-shot="duplicates-review" data-title="Поиск дубликатов: просмотр" data-desc="Оставьте лучшую копию, по одной группе." data-credit="Фото под CC BY 2.0." data-credit-href="/credits.html#duplicates"><span class="pic"><img src="/assets/screens/duplicates-review.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Поиск дубликатов: просмотр</b> <span class="what">Оставьте лучшую копию, по одной группе.</span></a></li>
+<li class="shot"><a href="/assets/screens/duplicates-videos.webp?v=4" data-shot="duplicates-videos" data-title="Поиск дубликатов: видео" data-desc="Одно и то же видео, сохранённое повторно, совпадает от начала до конца." data-credit="Условные показания и файлы теста, а не настоящего телефона."><span class="pic"><img src="/assets/screens/duplicates-videos.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Поиск дубликатов: видео</b> <span class="what">Одно и то же видео, сохранённое повторно, совпадает от начала до конца.</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-stack" id="tools-stack">
+<summary><div class="wrap">
+  <h3>Цепочка инструментов</h3>
+  <p>Запуск нескольких инструментов подряд</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#stack"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<div class="intro first"><p>Соединяйте инструменты в цепочку, чтобы каждый работал с тем, что сделал предыдущий, и сохраняйте её для повторного запуска. Например: размыть лица в видео, уменьшить его, превратить в GIF, а затем сжать GIF.</p></div>
+<ul class="tools wrap">
+<li class="tool c-stack" id="tool-tool-stack"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stack"/></svg></span><div><b><a href="/assets/screens/tool-stack.webp?v=4" data-open="tool-stack">Цепочка инструментов</a></b><p>Запуск нескольких инструментов подряд</p></div></li>
+</ul>
+<ul class="strip" aria-label="Цепочка инструментов">
+<li class="shot"><a href="/assets/screens/tool-stack.webp?v=4" data-shot="tool-stack" data-title="Цепочка инструментов" data-desc="Цепочка инструментов: каждый работает с результатом предыдущего."><span class="pic"><img src="/assets/screens/tool-stack.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Цепочка инструментов</b> <span class="what">Цепочка инструментов: каждый работает с результатом предыдущего.</span></a></li>
+<li class="shot"><a href="/assets/screens/stack-step.webp?v=4" data-shot="stack-step" data-title="Цепочка инструментов: один шаг" data-desc="Настройки одного шага, сохранённые вместе с цепочкой."><span class="pic"><img src="/assets/screens/stack-step.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Цепочка инструментов: один шаг</b> <span class="what">Настройки одного шага, сохранённые вместе с цепочкой.</span></a></li>
+<li class="shot"><a href="/assets/screens/stack-picker.webp?v=4" data-shot="stack-picker" data-title="Цепочка инструментов: добавить шаг" data-desc="Выберите следующий инструмент из любой категории."><span class="pic"><img src="/assets/screens/stack-picker.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Цепочка инструментов: добавить шаг</b> <span class="what">Выберите следующий инструмент из любой категории.</span></a></li>
+</ul>
+</div>
+</details>
+  </div>
 </section>
 
-<section class="explore-wrap wrap" id="screens" aria-labelledby="screens-h">
-  <div class="explore">
-    <h2 id="screens-h">Осмотритесь</h2>
-    <p class="hint">Это настоящие экраны приложения. Выберите один и прокрутите внутри телефона, чтобы увидеть остальное.</p>
-    <div class="tabbar" role="group" aria-label="Разделы приложения">
-<button type="button" class="tab" data-tab="tools" aria-pressed="true">Инструменты</button>
-<button type="button" class="tab" data-tab="gallery" aria-pressed="false">Галерея</button>
-<button type="button" class="tab" data-tab="files" aria-pressed="false">Файлы</button>
-<button type="button" class="tab" data-tab="planner" aria-pressed="false">Планы</button>
-<button type="button" class="tab" data-tab="chat" aria-pressed="false">Чат</button>
-<button type="button" class="tab" data-tab="phone" aria-pressed="false">Телефон</button>
-    </div>
-    <div class="panels">
-      <div class="panel" data-panel="tools">
-        <div class="groups" role="group" aria-label="Категории">
-<button type="button" class="group" data-group="home" aria-pressed="true">Главная и настройки</button>
-<button type="button" class="group" data-group="edit" aria-pressed="false">Правка и ИИ</button>
-<button type="button" class="group" data-group="video" aria-pressed="false">Видео и GIF</button>
-<button type="button" class="group" data-group="audio" aria-pressed="false">Аудио</button>
-<button type="button" class="group" data-group="privacy" aria-pressed="false">Приватность и утилиты</button>
-<button type="button" class="group" data-group="stack" aria-pressed="false">Цепочка инструментов</button>
-        </div>
-<div class="pages" data-pages="home" role="group" aria-label="Главная и настройки">
-<button type="button" class="page" data-shot="home" data-title="Инструменты" data-desc="Все 56 инструментов по категориям, с поиском, закреплёнными и недавними инструментами." aria-pressed="true">Инструменты</button>
-<button type="button" class="page" data-shot="home-dark" data-title="Инструменты, тёмная тема" data-desc="Тот же экран, когда на телефоне включена тёмная тема." data-bg="dark" aria-pressed="false">Инструменты, тёмная тема</button>
-<button type="button" class="page" data-shot="home-pt-BR" data-title="Инструменты на португальском" data-desc="Приложение следует языку телефона." aria-pressed="false">Инструменты на португальском</button>
-<button type="button" class="page" data-shot="home-zh-Hans" data-title="Инструменты на китайском" data-desc="Приложение следует языку телефона." aria-pressed="false">Инструменты на китайском</button>
-<button type="button" class="page" data-shot="home-ja" data-title="Инструменты на японском" data-desc="Приложение следует языку телефона." aria-pressed="false">Инструменты на японском</button>
-<button type="button" class="page" data-shot="home-ru" data-title="Инструменты на русском" data-desc="Приложение следует языку телефона." aria-pressed="false">Инструменты на русском</button>
-<button type="button" class="page" data-shot="settings" data-title="Настройки" data-desc="Тема, язык, умные функции, галерея, хранилище и лицензии." aria-pressed="false">Настройки</button>
-<button type="button" class="page" data-shot="settings-dark" data-title="Настройки, тёмная тема" data-desc="Тот же экран, когда на телефоне включена тёмная тема." data-bg="dark" aria-pressed="false">Настройки, тёмная тема</button>
-</div>
-<div class="pages" data-pages="edit" role="group" aria-label="Правка и ИИ">
-<button type="button" class="page" data-shot="video-editor" data-title="Видеоредактор" data-desc="Резка, склейка, кадрирование, цвет, тексты и музыка." data-credit="Видео Global Lives Project (CC BY 3.0) и фото под CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">Видеоредактор</button>
-<button type="button" class="page" data-shot="video-editor-overlay" data-title="Видеоредактор: наложение" data-desc="Картинка поверх видео, с удалённым зелёным фоном." data-credit="Видео Global Lives Project (CC BY 3.0) и фото под CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">Видеоредактор: наложение</button>
-<button type="button" class="page" data-shot="video-editor-captions" data-title="Видеоредактор: субтитры" data-desc="Субтитры по тому, что говорят в клипах." data-credit="Видео Global Lives Project (CC BY 3.0) и фото под CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">Видеоредактор: субтитры</button>
-<button type="button" class="page" data-shot="video-editor-reframe" data-title="Видеоредактор: кадр" data-desc="Стабилизация дрожащих клипов или кадрирование под вертикаль." data-credit="Видео Global Lives Project (CC BY 3.0) и фото под CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">Видеоредактор: кадр</button>
-<button type="button" class="page" data-shot="denoiser" data-title="Шумоподавление" data-desc="Очищайте фото, RAW-файлы и видео от зернистости." data-credit="Шумное фото с телефона из набора данных SIDD (лицензия MIT)." data-credit-href="/credits.html#denoise" aria-pressed="false">Шумоподавление</button>
-</div>
-<div class="pages" data-pages="video" role="group" aria-label="Видео и GIF">
-<button type="button" class="page" data-shot="highlight" data-title="Видео из лучших моментов" data-desc="Ваши лучшие моменты, смонтированные под музыку, автоматически." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Видео из лучших моментов</button>
-<button type="button" class="page" data-shot="highlight-ai" data-title="Видео из лучших моментов: монтаж ИИ" data-desc="Скажите ИИ, что вы хотите, или пусть он выберет сам." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Видео из лучших моментов: монтаж ИИ</button>
-<button type="button" class="page" data-shot="highlight-ai-editor" data-title="Видео из лучших моментов: монтаж" data-desc="Откройте монтаж ИИ в видеоредакторе, чтобы изменить его." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">Видео из лучших моментов: монтаж</button>
-<button type="button" class="page" data-shot="auto-subtitles" data-title="Автоматические субтитры" data-desc="Субтитры по сказанному, на 99 языках." aria-pressed="false">Автоматические субтитры</button>
-<button type="button" class="page" data-shot="speed" data-title="Скорость и таймлапс" data-desc="Замедленная съёмка, ускорение, таймлапсы." aria-pressed="false">Скорость и таймлапс</button>
-</div>
-<div class="pages" data-pages="audio" role="group" aria-label="Аудио">
-<button type="button" class="page" data-shot="trim-audio" data-title="Обрезка аудио" data-desc="Сохраните нужный фрагмент, с плавным нарастанием и затуханием." data-credit="Музыка под CC BY 3.0 и чтение под CC BY 4.0." data-credit-href="/credits.html#audio" aria-pressed="false">Обрезка аудио</button>
-<button type="button" class="page" data-shot="remove-silence" data-title="Удаление тишины" data-desc="Обрезка тихого начала и конца и длинных пауз." data-credit="Музыка под CC BY 3.0 и чтение под CC BY 4.0." data-credit-href="/credits.html#audio" aria-pressed="false">Удаление тишины</button>
-<button type="button" class="page" data-shot="volume" data-title="Громкость и нормализация" data-desc="Одинаковая громкость, громче или тише." data-credit="Музыка под CC BY 3.0 и чтение под CC BY 4.0." data-credit-href="/credits.html#audio" aria-pressed="false">Громкость и нормализация</button>
-<button type="button" class="page" data-shot="noise-remover" data-title="Удалить фоновый шум" data-desc="Чистые голоса; убрать шипение, гул и шум." data-credit="Записи под CC BY 3.0 и CC BY 4.0." data-credit-href="/credits.html#audio" aria-pressed="false">Удалить фоновый шум</button>
-<button type="button" class="page" data-shot="speech-to-text" data-title="Речь в текст" data-desc="Расшифровка записей, голосовых заметок и видео." aria-pressed="false">Речь в текст</button>
-<button type="button" class="page" data-shot="text-to-speech" data-title="Синтез речи" data-desc="Озвучивает текст: реалистичным или роботизированным голосом." aria-pressed="false">Синтез речи</button>
-</div>
-<div class="pages" data-pages="privacy" role="group" aria-label="Приватность и утилиты">
-<button type="button" class="page" data-shot="face-blur" data-title="Размытие лиц и личных данных" data-desc="Скрыть лица, номерные знаки, текст с личными данными и коды." data-credit="Фото под CC BY 2.0." data-credit-href="/credits.html#privacy" aria-pressed="false">Размытие лиц и личных данных</button>
-<button type="button" class="page" data-shot="face-censor-looks" data-title="Размытие лиц и личных данных: свой вид для каждого" data-desc="Размытие, пиксели, эмодзи или картинка — для каждого человека отдельно." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Размытие лиц и личных данных: свой вид для каждого</button>
-<button type="button" class="page" data-shot="face-censor-result" data-title="Размытие лиц и личных данных: сохранённое фото" data-desc="Один человек в пикселях, другой под эмодзи, третий размыт." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" data-bg="black" aria-pressed="false">Размытие лиц и личных данных: сохранённое фото</button>
-<button type="button" class="page" data-shot="face-censor-lip-sync" data-title="Размытие лиц и личных данных: синхронизация губ" data-desc="Закройте лицо двумя картинками, которые следуют за ртом." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Размытие лиц и личных данных: синхронизация губ</button>
-<button type="button" class="page" data-shot="metadata" data-title="Просмотр метаданных" data-desc="Посмотрите всё, что файл сообщает о вас, и измените это." data-credit="Тестовые файлы, сделанные для приложения; имена и места выдуманы." data-credit-href="/credits.html#meta" aria-pressed="false">Просмотр метаданных</button>
-<button type="button" class="page" data-shot="metadata-docx" data-title="Просмотр метаданных: файл Word" data-desc="Авторы, даты и скрытые свойства документа." data-credit="Тестовые файлы, сделанные для приложения; имена и места выдуманы." data-credit-href="/credits.html#meta" aria-pressed="false">Просмотр метаданных: файл Word</button>
-<button type="button" class="page" data-shot="metadata-doc" data-title="Просмотр метаданных: старый файл Word" data-desc="Что файл .doc рассказывает другим о том, кто его написал." data-credit="Общедоступные документы NASA, USDA и EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Просмотр метаданных: старый файл Word</button>
-<button type="button" class="page" data-shot="print" data-title="Печать" data-desc="Фото и PDF на принтере в вашей сети Wi-Fi, без приложения принтера." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Печать</button>
-<button type="button" class="page" data-shot="print-printers" data-title="Печать: выбор принтера" data-desc="Принтеры в вашей сети Wi-Fi появляются сами." data-bg="black" aria-pressed="false">Печать: выбор принтера</button>
-<button type="button" class="page" data-shot="duplicates" data-title="Поиск дубликатов" data-desc="Копии фото, видео, музыки и файлов." data-credit="Фото под CC BY 2.0." data-credit-href="/credits.html#duplicates" aria-pressed="false">Поиск дубликатов</button>
-<button type="button" class="page" data-shot="duplicates-review" data-title="Поиск дубликатов: просмотр" data-desc="Оставьте лучшую копию, по одной группе." data-credit="Фото под CC BY 2.0." data-credit-href="/credits.html#duplicates" aria-pressed="false">Поиск дубликатов: просмотр</button>
-<button type="button" class="page" data-shot="duplicates-videos" data-title="Поиск дубликатов: видео" data-desc="Одно и то же видео, сохранённое повторно, совпадает от начала до конца." data-credit="Условные показания и файлы теста, а не настоящего телефона." aria-pressed="false">Поиск дубликатов: видео</button>
-</div>
-<div class="pages" data-pages="stack" role="group" aria-label="Цепочка инструментов">
-<button type="button" class="page" data-shot="tool-stack" data-title="Цепочка инструментов" data-desc="Цепочка инструментов: каждый работает с результатом предыдущего." aria-pressed="false">Цепочка инструментов</button>
-<button type="button" class="page" data-shot="stack-step" data-title="Цепочка инструментов: один шаг" data-desc="Настройки одного шага, сохранённые вместе с цепочкой." aria-pressed="false">Цепочка инструментов: один шаг</button>
-<button type="button" class="page" data-shot="stack-picker" data-title="Цепочка инструментов: добавить шаг" data-desc="Выберите следующий инструмент из любой категории." aria-pressed="false">Цепочка инструментов: добавить шаг</button>
-</div>
-      </div>
-<div class="panel" data-panel="gallery">
-<div class="pages" data-pages="gallery" role="group" aria-label="Галерея">
-<button type="button" class="page" data-shot="gallery-photos" data-title="Фото" data-desc="Ваши фото и видео, день за днём." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Фото</button>
-<button type="button" class="page" data-shot="gallery-people" data-title="Люди" data-desc="Лица с ваших фото, сгруппированные по людям." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Люди</button>
-<button type="button" class="page" data-shot="gallery-person" data-title="Один человек" data-desc="Все фото и видео человека, которому вы дали имя." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Один человек</button>
-<button type="button" class="page" data-shot="gallery-faces" data-title="Все лица" data-desc="Все найденные лица, с именами и без." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Все лица</button>
-<button type="button" class="page" data-shot="name-people" data-title="Назвать людей" data-desc="Дайте имена группам лиц, одной за другой." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Назвать людей</button>
-<button type="button" class="page" data-shot="gallery-things" data-title="Предметы" data-desc="Фото, сгруппированные по тому, что на них." data-credit="Фото под CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Предметы</button>
-<button type="button" class="page" data-shot="gallery-search" data-title="Поиск" data-desc="Ищите фото по тому, кто и что на них: Каролина на теннисе." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Поиск</button>
-<button type="button" class="page" data-shot="gallery-search-describe" data-title="Поиск по описанию" data-desc="Опишите своими словами фото, которое помните." data-credit="Фото под CC BY 2.0." data-credit-href="/credits.html#search" aria-pressed="false">Поиск по описанию</button>
-<button type="button" class="page" data-shot="gallery-viewer" data-title="Просмотр фото" data-desc="Имена на лицах и инструменты для фото." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">Просмотр фото</button>
-<button type="button" class="page" data-shot="gallery-video" data-title="Просмотр видео" data-desc="Когда каждый человек появляется в видео." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">Просмотр видео</button>
-</div>
-</div>
-<div class="panel" data-panel="files">
-<div class="pages" data-pages="files" role="group" aria-label="Файлы">
-<button type="button" class="page" data-shot="reader" data-title="Файлы" data-desc="Откройте любой документ; недавние всегда под рукой." data-credit="Общедоступные документы NASA, USDA и EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Файлы</button>
-<button type="button" class="page" data-shot="reader-search" data-title="Поиск в файлах" data-desc="Находите документы по словам внутри них." data-credit="Общедоступные документы NASA, USDA и EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Поиск в файлах</button>
-<button type="button" class="page" data-shot="reader-word" data-title="Документ Word" data-desc="Читайте файлы Word, OpenDocument и RTF." data-credit="Общедоступные документы NASA, USDA и EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Документ Word</button>
-<button type="button" class="page" data-shot="reader-sheet" data-title="Таблица" data-desc="Таблицы Excel, OpenDocument и CSV." data-credit="Общедоступные документы NASA, USDA и EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Таблица</button>
-<button type="button" class="page" data-shot="reader-slides" data-title="Презентация" data-desc="Слайды PowerPoint и OpenDocument." data-credit="Пример презентации из Apache POI (Apache 2.0)." data-credit-href="/credits.html#docs" aria-pressed="false">Презентация</button>
-<button type="button" class="page" data-shot="reader-pdf" data-title="PDF" data-desc="Найдите слово в PDF, страница за страницей." data-credit="Общедоступные документы NASA, USDA и EPA." data-credit-href="/credits.html#docs" aria-pressed="false">PDF</button>
-</div>
-</div>
-<div class="panel" data-panel="planner">
-<div class="pages" data-pages="planner" role="group" aria-label="Планы">
-<button type="button" class="page" data-shot="planner-calendar" data-title="Календарь" data-desc="Ваши события, дела и привычки по дням." aria-pressed="false">Календарь</button>
-<button type="button" class="page" data-shot="planner-todos" data-title="Дела" data-desc="Списки с шагами, датами и напоминаниями." aria-pressed="false">Дела</button>
-<button type="button" class="page" data-shot="planner-notes" data-title="Заметки" data-desc="Пишите, рисуйте или диктуйте, с фото, ярлыками и напоминаниями." aria-pressed="false">Заметки</button>
-<button type="button" class="page" data-shot="planner-habits" data-title="Привычки" data-desc="Отмечайте каждый день и следите за серией." aria-pressed="false">Привычки</button>
-<button type="button" class="page" data-shot="planner-alarms" data-title="Будильники" data-desc="Будильники и таймеры в одном месте." aria-pressed="false">Будильники</button>
-</div>
-</div>
-<div class="panel" data-panel="chat">
-<div class="pages" data-pages="chat" role="group" aria-label="Чат">
-<button type="button" class="page" data-shot="chat" data-title="Чат" data-desc="Задавайте вопросы, находите файлы и создавайте напоминания на телефоне." aria-pressed="false">Чат</button>
-</div>
-</div>
-<div class="panel" data-panel="phone">
-<div class="pages" data-pages="phone" role="group" aria-label="Телефон">
-<button type="button" class="page" data-shot="phone" data-title="Телефон" data-desc="Память, температура и ОЗУ, и что требует внимания." data-credit="Условные показания и файлы теста, а не настоящего телефона." aria-pressed="false">Телефон</button>
-<button type="button" class="page" data-shot="phone-assistant" data-title="Помощник по обслуживанию" data-desc="Советы, чтобы телефон работал хорошо." data-credit="Условные показания и файлы теста, а не настоящего телефона." aria-pressed="false">Помощник по обслуживанию</button>
-<button type="button" class="page" data-shot="phone-storage" data-title="Анализатор хранилища" data-desc="Что занимает место и где его освободить." data-credit="Условные показания и файлы теста, а не настоящего телефона." aria-pressed="false">Анализатор хранилища</button>
-<button type="button" class="page" data-shot="phone-large-files" data-title="Поиск больших файлов" data-desc="Самые большие видео, загрузки и файлы." data-credit="Условные показания и файлы теста, а не настоящего телефона." aria-pressed="false">Поиск больших файлов</button>
-<button type="button" class="page" data-shot="phone-device" data-title="Устройство и температура" data-desc="Батарея, процессор и память в реальном времени." data-credit="Условные показания и файлы теста, а не настоящего телефона." aria-pressed="false">Устройство и температура</button>
-</div>
-</div>
-    </div>
-    <div class="caption-row">
-      <div class="caption" id="caption">
-        <h3 id="cap-title">Инструменты</h3>
-        <p id="cap-desc">Все 56 инструментов по категориям, с поиском, закреплёнными и недавними инструментами.</p>
-        <p id="cap-credit" class="credit" hidden></p>
-      </div>
-      <div class="stepper">
-        <button type="button" class="round" id="prev" aria-label="Предыдущий экран"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
-        <button type="button" class="round next" id="next" aria-label="Следующий экран"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
-      </div>
+<section class="more" id="screens" aria-labelledby="screens-h">
+  <div class="more-head wrap" id="features">
+    <h2 id="screens-h" lang="en">&amp;More<span class="bang">!</span></h2>
+    <p>Это настоящие экраны приложения. Выберите один и прокрутите внутри телефона, чтобы увидеть остальное.</p>
+  </div>
+<section class="part" id="part-gallery" aria-labelledby="part-gallery-h">
+  <div class="part-text">
+    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span>Галерея</h3>
+    <p class="big">Найдите любое фото. Просто опишите его.</p>
+    <p>Ищите в галерее обычными словами, например «собака на пляже», или по месту съёмки. Ещё она группирует лица на ваших фото по людям.</p>
+  </div>
+  <ul class="strip" aria-label="Галерея">
+<li class="shot" style="--r:618/1089"><a href="/assets/screens/feature-gallery-search.webp?v=4" data-shot="feature-gallery-search" data-title="Поиск по описанию" data-desc="Поиск «собака на пляже» в Галерее и найденные фото"><span class="pic"><img src="/assets/screens/feature-gallery-search.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Поиск по описанию</b> <span class="what">Поиск «собака на пляже» в Галерее и найденные фото</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-photos.webp?v=4" data-shot="gallery-photos" data-title="Фото" data-desc="Ваши фото и видео, день за днём." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-photos.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Фото<span aria-hidden="true">*</span></b> <span class="what">Ваши фото и видео, день за днём.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-people.webp?v=4" data-shot="gallery-people" data-title="Люди" data-desc="Лица с ваших фото, сгруппированные по людям." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-people.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Люди<span aria-hidden="true">*</span></b> <span class="what">Лица с ваших фото, сгруппированные по людям.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-person.webp?v=4" data-shot="gallery-person" data-title="Один человек" data-desc="Все фото и видео человека, которому вы дали имя." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-person.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Один человек<span aria-hidden="true">*</span></b> <span class="what">Все фото и видео человека, которому вы дали имя.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-faces.webp?v=4" data-shot="gallery-faces" data-title="Все лица" data-desc="Все найденные лица, с именами и без." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-faces.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Все лица<span aria-hidden="true">*</span></b> <span class="what">Все найденные лица, с именами и без.</span></a></li>
+<li class="shot"><a href="/assets/screens/name-people.webp?v=4" data-shot="name-people" data-title="Назвать людей" data-desc="Дайте имена группам лиц, одной за другой." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/name-people.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Назвать людей<span aria-hidden="true">*</span></b> <span class="what">Дайте имена группам лиц, одной за другой.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-things.webp?v=4" data-shot="gallery-things" data-title="Предметы" data-desc="Фото, сгруппированные по тому, что на них." data-credit="Фото под CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-things.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Предметы<span aria-hidden="true">*</span></b> <span class="what">Фото, сгруппированные по тому, что на них.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-search.webp?v=4" data-shot="gallery-search" data-title="Поиск" data-desc="Ищите фото по тому, кто и что на них: Каролина на теннисе." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-search.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Поиск<span aria-hidden="true">*</span></b> <span class="what">Ищите фото по тому, кто и что на них: Каролина на теннисе.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-search-describe.webp?v=4" data-shot="gallery-search-describe" data-title="Поиск по описанию" data-desc="Опишите своими словами фото, которое помните." data-credit="Фото под CC BY 2.0." data-credit-href="/credits.html#search"><span class="pic"><img src="/assets/screens/gallery-search-describe.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Поиск по описанию</b> <span class="what">Опишите своими словами фото, которое помните.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-viewer.webp?v=4" data-shot="gallery-viewer" data-title="Просмотр фото" data-desc="Имена на лицах и инструменты для фото." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark"><span class="pic"><img src="/assets/screens/gallery-viewer.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Просмотр фото<span aria-hidden="true">*</span></b> <span class="what">Имена на лицах и инструменты для фото.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-video.webp?v=4" data-shot="gallery-video" data-title="Просмотр видео" data-desc="Когда каждый человек появляется в видео." data-credit="Фото людей под CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark"><span class="pic"><img src="/assets/screens/gallery-video.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Просмотр видео<span aria-hidden="true">*</span></b> <span class="what">Когда каждый человек появляется в видео.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-chat" aria-labelledby="part-chat-h">
+  <div class="part-text">
+    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span>Чат</h3>
+    <p class="big">ИИ, который сначала спрашивает</p>
+    <p>Спросите о содержании PDF, найдите фото или скажите «напоминай каждую пятницу в 10». Он работает на телефоне, и ничего не изменится, пока вы не нажмёте «Разрешить».</p>
+  </div>
+  <ul class="strip" aria-label="Чат">
+<li class="shot" style="--r:530/934"><a href="/assets/screens/feature-chat.webp?v=4" data-shot="feature-chat" data-title="Чат" data-desc="Чат предлагает добавить еженедельное напоминание в планы, с кнопками «разрешить» и «не разрешать»"><span class="pic"><img src="/assets/screens/feature-chat.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Чат</b> <span class="what">Чат предлагает добавить еженедельное напоминание в планы, с кнопками «разрешить» и «не разрешать»</span></a></li>
+<li class="shot"><a href="/assets/screens/chat.webp?v=4" data-shot="chat" data-title="Чат" data-desc="Задавайте вопросы, находите файлы и создавайте напоминания на телефоне."><span class="pic"><img src="/assets/screens/chat.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Чат</b> <span class="what">Задавайте вопросы, находите файлы и создавайте напоминания на телефоне.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-planner" aria-labelledby="part-planner-h">
+  <div class="part-text">
+    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span>Планы</h3>
+    <p class="big">Планы, дела, заметки и будильники вместе</p>
+    <p>Календарь, дела с шагами, привычки, будильники и таймеры, а ещё заметки, которые можно написать, нарисовать или надиктовать. Аккаунт не нужен.</p>
+  </div>
+  <ul class="strip" aria-label="Планы">
+<li class="shot"><a href="/assets/screens/planner-calendar.webp?v=4" data-shot="planner-calendar" data-title="Календарь" data-desc="Ваши события, дела и привычки по дням."><span class="pic"><img src="/assets/screens/planner-calendar.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Календарь</b> <span class="what">Ваши события, дела и привычки по дням.</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-todos.webp?v=4" data-shot="planner-todos" data-title="Дела" data-desc="Списки с шагами, датами и напоминаниями."><span class="pic"><img src="/assets/screens/planner-todos.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Дела</b> <span class="what">Списки с шагами, датами и напоминаниями.</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-notes.webp?v=4" data-shot="planner-notes" data-title="Заметки" data-desc="Пишите, рисуйте или диктуйте, с фото, ярлыками и напоминаниями."><span class="pic"><img src="/assets/screens/planner-notes.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Заметки</b> <span class="what">Пишите, рисуйте или диктуйте, с фото, ярлыками и напоминаниями.</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-habits.webp?v=4" data-shot="planner-habits" data-title="Привычки" data-desc="Отмечайте каждый день и следите за серией."><span class="pic"><img src="/assets/screens/planner-habits.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Привычки</b> <span class="what">Отмечайте каждый день и следите за серией.</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-alarms.webp?v=4" data-shot="planner-alarms" data-title="Будильники" data-desc="Будильники и таймеры в одном месте."><span class="pic"><img src="/assets/screens/planner-alarms.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Будильники</b> <span class="what">Будильники и таймеры в одном месте.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-files" aria-labelledby="part-files-h">
+  <div class="part-text">
+    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span>Файлы</h3>
+    <p class="big">Откройте любой документ; недавние всегда под рукой.</p>
+  </div>
+  <ul class="strip" aria-label="Файлы">
+<li class="shot"><a href="/assets/screens/reader.webp?v=4" data-shot="reader" data-title="Файлы" data-desc="Откройте любой документ; недавние всегда под рукой." data-credit="Общедоступные документы NASA, USDA и EPA." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Файлы</b> <span class="what">Откройте любой документ; недавние всегда под рукой.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-search.webp?v=4" data-shot="reader-search" data-title="Поиск в файлах" data-desc="Находите документы по словам внутри них." data-credit="Общедоступные документы NASA, USDA и EPA." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-search.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Поиск в файлах</b> <span class="what">Находите документы по словам внутри них.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-word.webp?v=4" data-shot="reader-word" data-title="Документ Word" data-desc="Читайте файлы Word, OpenDocument и RTF." data-credit="Общедоступные документы NASA, USDA и EPA." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-word.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Документ Word</b> <span class="what">Читайте файлы Word, OpenDocument и RTF.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-sheet.webp?v=4" data-shot="reader-sheet" data-title="Таблица" data-desc="Таблицы Excel, OpenDocument и CSV." data-credit="Общедоступные документы NASA, USDA и EPA." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-sheet.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Таблица</b> <span class="what">Таблицы Excel, OpenDocument и CSV.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-slides.webp?v=4" data-shot="reader-slides" data-title="Презентация" data-desc="Слайды PowerPoint и OpenDocument." data-credit="Пример презентации из Apache POI (Apache 2.0)." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-slides.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Презентация</b> <span class="what">Слайды PowerPoint и OpenDocument.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-pdf.webp?v=4" data-shot="reader-pdf" data-title="PDF" data-desc="Найдите слово в PDF, страница за страницей." data-credit="Общедоступные документы NASA, USDA и EPA." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-pdf.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>PDF</b> <span class="what">Найдите слово в PDF, страница за страницей.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-phone" aria-labelledby="part-phone-h">
+  <div class="part-text">
+    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span>Телефон</h3>
+    <p class="big">Память, температура и ОЗУ, и что требует внимания.</p>
+  </div>
+  <ul class="strip" aria-label="Телефон">
+<li class="shot"><a href="/assets/screens/phone.webp?v=4" data-shot="phone" data-title="Телефон" data-desc="Память, температура и ОЗУ, и что требует внимания." data-credit="Условные показания и файлы теста, а не настоящего телефона."><span class="pic"><img src="/assets/screens/phone.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Телефон</b> <span class="what">Память, температура и ОЗУ, и что требует внимания.</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-assistant.webp?v=4" data-shot="phone-assistant" data-title="Помощник по обслуживанию" data-desc="Советы, чтобы телефон работал хорошо." data-credit="Условные показания и файлы теста, а не настоящего телефона."><span class="pic"><img src="/assets/screens/phone-assistant.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Помощник по обслуживанию</b> <span class="what">Советы, чтобы телефон работал хорошо.</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-storage.webp?v=4" data-shot="phone-storage" data-title="Анализатор хранилища" data-desc="Что занимает место и где его освободить." data-credit="Условные показания и файлы теста, а не настоящего телефона."><span class="pic"><img src="/assets/screens/phone-storage.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Анализатор хранилища</b> <span class="what">Что занимает место и где его освободить.</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-large-files.webp?v=4" data-shot="phone-large-files" data-title="Поиск больших файлов" data-desc="Самые большие видео, загрузки и файлы." data-credit="Условные показания и файлы теста, а не настоящего телефона."><span class="pic"><img src="/assets/screens/phone-large-files.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Поиск больших файлов</b> <span class="what">Самые большие видео, загрузки и файлы.</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-device.webp?v=4" data-shot="phone-device" data-title="Устройство и температура" data-desc="Батарея, процессор и память в реальном времени." data-credit="Условные показания и файлы теста, а не настоящего телефона."><span class="pic"><img src="/assets/screens/phone-device.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Устройство и температура</b> <span class="what">Батарея, процессор и память в реальном времени.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-home" aria-labelledby="part-home-h">
+  <div class="part-text">
+    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span>Главная и настройки</h3>
+    <p class="big">Все 56 инструментов по категориям, с поиском, закреплёнными и недавними инструментами.</p>
+  </div>
+  <ul class="strip" aria-label="Главная и настройки">
+<li class="shot"><a href="/assets/screens/home-ru.webp?v=4" data-shot="home-ru" data-title="Инструменты на русском" data-desc="Приложение следует языку телефона."><span class="pic"><img src="/assets/screens/home-ru.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Инструменты на русском</b> <span class="what">Приложение следует языку телефона.</span></a></li>
+<li class="shot"><a href="/assets/screens/home.webp?v=4" data-shot="home" data-title="Инструменты" data-desc="Все 56 инструментов по категориям, с поиском, закреплёнными и недавними инструментами."><span class="pic"><img src="/assets/screens/home.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Инструменты</b> <span class="what">Все 56 инструментов по категориям, с поиском, закреплёнными и недавними инструментами.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-dark.webp?v=4" data-shot="home-dark" data-title="Инструменты, тёмная тема" data-desc="Тот же экран, когда на телефоне включена тёмная тема." data-bg="dark"><span class="pic"><img src="/assets/screens/home-dark.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Инструменты, тёмная тема</b> <span class="what">Тот же экран, когда на телефоне включена тёмная тема.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-pt-BR.webp?v=4" data-shot="home-pt-BR" data-title="Инструменты на португальском" data-desc="Приложение следует языку телефона."><span class="pic"><img src="/assets/screens/home-pt-BR.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Инструменты на португальском</b> <span class="what">Приложение следует языку телефона.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-zh-Hans.webp?v=4" data-shot="home-zh-Hans" data-title="Инструменты на китайском" data-desc="Приложение следует языку телефона."><span class="pic"><img src="/assets/screens/home-zh-Hans.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Инструменты на китайском</b> <span class="what">Приложение следует языку телефона.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-ja.webp?v=4" data-shot="home-ja" data-title="Инструменты на японском" data-desc="Приложение следует языку телефона."><span class="pic"><img src="/assets/screens/home-ja.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Инструменты на японском</b> <span class="what">Приложение следует языку телефона.</span></a></li>
+<li class="shot"><a href="/assets/screens/settings.webp?v=4" data-shot="settings" data-title="Настройки" data-desc="Тема, язык, умные функции, галерея, хранилище и лицензии."><span class="pic"><img src="/assets/screens/settings.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Настройки</b> <span class="what">Тема, язык, умные функции, галерея, хранилище и лицензии.</span></a></li>
+<li class="shot"><a href="/assets/screens/settings-dark.webp?v=4" data-shot="settings-dark" data-title="Настройки, тёмная тема" data-desc="Тот же экран, когда на телефоне включена тёмная тема." data-bg="dark"><span class="pic"><img src="/assets/screens/settings-dark.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Настройки, тёмная тема</b> <span class="what">Тот же экран, когда на телефоне включена тёмная тема.</span></a></li>
+</ul>
+</section>
+</section>
+
+<section class="facts" aria-labelledby="privacy-h">
+  <div class="wrap">
+    <h2 id="privacy-h">Ваши файлы остаются на телефоне</h2>
+    <div>
+      <ul>
+<li>Фото, видео, документы, записи, заметки, планы и чаты обрабатываются прямо на телефоне. Приложение никогда их не загружает.</li>
+<li>Не нужно создавать аккаунт. У разработчика нет серверов, он не собирает данные о вас и не получает ни аналитики, ни отчётов о сбоях, ни данных отслеживания.</li>
+<li>Лица сравниваются только с другими лицами на ваших же фото.</li>
+<li>Оно выходит в интернет, только когда нужно: для рекламы в версии из Google Play, для ИИ-моделей, которые вы решите скачать, для веб-поиска в Чате, если вы его включите или согласитесь на поиск, для входа в Wi-Fi, если вы его включите, и чтобы связаться с принтером.</li>
+      </ul>
+      <p><a href="/ru/privacy.html">Читать политику конфиденциальности полностью</a></p>
     </div>
   </div>
-  <figure class="device" aria-live="polite">
-    <div class="screen" tabindex="0" aria-label="Снимок экрана. Прокрутите, чтобы увидеть всю страницу." data-first="home-ru" data-v="4">
-      <img id="shot" src="/assets/screens/home-ru.webp?v=4" width="618" height="1598" alt="Снимок экрана «Инструменты»: Все 56 инструментов по категориям, с поиском, закреплёнными и недавними инструментами.">
-    </div>
-  </figure>
 </section>
 
-<section class="join wrap" id="test" aria-labelledby="test-h">
-  <div class="join-card">
-    <h2 id="test-h">Попробуйте раньше всех</h2>
-    <p>Закрытый тест Media&amp;More! в Google Play уже открыт, ещё до запуска. Я ищу людей, которые пару недель будут по-настоящему пользоваться приложением со своими фото, видео и файлами и расскажут, что сломано, непонятно или чего не хватает.</p>
-    <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Записаться в тестеры</a></p>
-    <p class="join-after">Вступите в группу с тем аккаунтом Google, который вы используете в Google Play.</p>
+<section class="join" id="test" aria-labelledby="test-h">
+  <div class="wrap">
+    <div>
+      <h2 id="test-h">Попробуйте раньше всех</h2>
+      <p>Закрытый тест Media&amp;More! в Google Play уже открыт, ещё до запуска. Я ищу людей, которые пару недель будут по-настоящему пользоваться приложением со своими фото, видео и файлами и расскажут, что сломано, непонятно или чего не хватает.</p>
+    </div>
+    <div class="join-do">
+      <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Записаться в тестеры</a></p>
+      <p class="join-after">Вступите в группу с тем аккаунтом Google, который вы используете в Google Play.</p>
     <div class="join-step2" id="join-step2" hidden>
       <p>Затем подтвердите участие в Google Play с тем же аккаунтом, чтобы получить приложение.</p>
       <p class="join-cta"><a class="btn" id="optin-link" href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Подтвердить участие в Google Play</a></p>
       <p class="join-undo"><button class="text-btn" type="button" data-not-joined>Я ещё не в группе</button></p>
     </div>
     <p class="join-already" id="join-already">Уже в группе? <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Подтвердить участие в Google Play</a></p>
-  </div>
-</section>
-
-<section class="facts wrap" aria-labelledby="privacy-h">
-  <h2 id="privacy-h">Ваши файлы остаются на телефоне</h2>
-  <ul>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg><span>Фото, видео, документы, записи, заметки, планы и чаты обрабатываются прямо на телефоне. Приложение никогда их не загружает.</span></li>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#shield"/></svg><span>Не нужно создавать аккаунт. У разработчика нет серверов, он не собирает данные о вас и не получает ни аналитики, ни отчётов о сбоях, ни данных отслеживания.</span></li>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#person"/></svg><span>Лица сравниваются только с другими лицами на ваших же фото.</span></li>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#download"/></svg><span>Оно выходит в интернет, только когда нужно: для рекламы в версии из Google Play, для ИИ-моделей, которые вы решите скачать, для веб-поиска в Чате, если вы его включите или согласитесь на поиск, для входа в Wi-Fi, если вы его включите, и чтобы связаться с принтером.</span></li>
-  </ul>
-  <p><a href="/ru/privacy.html">Читать политику конфиденциальности полностью</a></p>
-</section>
-
-<section class="all-tools wrap" id="tools">
-  <details>
-    <summary>Все 56 инструментов</summary>
-    <div class="cats">
-<div class="cat">
-<h3>Правка и ИИ</h3>
-<ul>
-<li><b>Фоторедактор</b> Кадрирование, выравнивание, свет, цвет и стили</li>
-<li><b>Видеоредактор</b> Резка, склейка, кадрирование, цвет, тексты и музыка</li>
-<li><b>Проявка RAW</b> Тонкая настройка фото RAW, затем редактирование</li>
-<li><b>Объединение HDR</b> Объединяйте фото, которые вы уже сняли с разной яркостью</li>
-<li><b>HDR-камера</b> Снимайте фото с разной яркостью, объединяемые в одно HDR-фото</li>
-<li><b>Волшебный ластик</b> Убирайте людей и предметы с помощью ИИ</li>
-<li><b>Удаление фона</b> Вырезайте объект в прозрачный PNG</li>
-<li><b>Автоулучшение</b> Одно касание: свет, цвет и детали с помощью ИИ</li>
-<li><b>Шумоподавление</b> Очищайте фото, RAW-файлы и видео от зернистости</li>
-</ul>
-</div>
-<div class="cat">
-<h3>Изображения</h3>
-<ul>
-<li><b>Сжатие изображений</b> JPEG или WebP с ограничениями качества и размера</li>
-<li><b>Оптимизатор изображений без потерь</b> Меньшие фото и скриншоты с сохранением каждого пикселя</li>
-<li><b>Конвертация изображений</b> PNG, JPEG или WebP из большинства форматов</li>
-<li><b>Объединение изображений</b> Складывайте, выравнивайте или упаковывайте изображения в один PNG</li>
-<li><b>Сшивание фото</b> Соединяйте перекрывающиеся фото в панораму</li>
-<li><b>Пакетный водяной знак</b> Текст или логотип на каждом фото партии</li>
-</ul>
-</div>
-<div class="cat">
-<h3>Видео и GIF</h3>
-<ul>
-<li><b>Автокадрирование</b> Вертикальный или квадратный, объект остаётся в кадре</li>
-<li><b>Автоматические субтитры</b> Субтитры по сказанному, на 99 языках</li>
-<li><b>Видео из лучших моментов</b> Ваши лучшие моменты, смонтированные под музыку, автоматически</li>
-<li><b>Разделение видео</b> Нарезка на части равной длины без перекодирования</li>
-<li><b>Обрезка и поворот видео</b> Обрежьте начало и конец, исправьте видео, снятые набок</li>
-<li><b>Оптимизатор видео без потерь</b> Переупаковка для быстрого старта; качество не меняется</li>
-<li><b>Сжатие видео</b> Перекодирование в файлы H.264 MP4 меньшего размера</li>
-<li><b>Объединение видео</b> Соединяйте клипы в одно видео в нужном порядке</li>
-<li><b>Скорость и таймлапс</b> Замедленная съёмка, ускорение, таймлапсы</li>
-<li><b>Удаление звука из видео</b> Беззвучные копии, видео без изменений</li>
-<li><b>Видео → GIF</b> Анимированные GIF с адаптивными цветами</li>
-<li><b>Сжатие GIF</b> GIF меньше: размер, частота кадров, цвета</li>
-<li><b>Оптимизатор GIF</b> Меньшие GIF; при желании измените размер или замедлите их</li>
-<li><b>Стабилизатор видео</b> Убирает дрожание из видео, снятых от руки</li>
-</ul>
-</div>
-<div class="cat">
-<h3>Аудио</h3>
-<ul>
-<li><b>Обрезка аудио</b> Сохраните нужный фрагмент, с плавным нарастанием и затуханием</li>
-<li><b>Объединение аудио</b> Соедините аудиофайлы, с кроссфейдами</li>
-<li><b>Конвертация аудио</b> MP3, M4A, Opus, FLAC или WAV</li>
-<li><b>Громкость и нормализация</b> Одинаковая громкость, громче или тише</li>
-<li><b>Скорость и высота тона</b> Быстрее или медленнее, выше или ниже</li>
-<li><b>Разделение аудио</b> На части: по длительности или по паузам</li>
-<li><b>Удалить фоновый шум</b> Чистые голоса; убрать шипение, гул и шум</li>
-<li><b>Удаление тишины</b> Обрезка тихого начала и конца и длинных пауз</li>
-<li><b>Речь в текст</b> Расшифровка записей, голосовых заметок и видео</li>
-<li><b>Синтез речи</b> Озвучивает текст: реалистичным или роботизированным голосом</li>
-<li><b>Клонирование голоса</b> Создайте реалистичный голос из записи</li>
-<li><b>Извлечение звука</b> Сохранение звука из видео</li>
-</ul>
-</div>
-<div class="cat">
-<h3>Документы</h3>
-<ul>
-<li><b>Редактор PDF</b> Меняйте порядок, поворачивайте, подписывайте, пишите и заполняйте PDF</li>
-<li><b>PDF → изображения</b> Каждая страница как PNG или JPEG</li>
-<li><b>Изображения → PDF</b> Одна страница A4 на изображение, в вашем порядке</li>
-<li><b>Объединение PDF</b> Объединение PDF с сохранением текста и ссылок</li>
-<li><b>Извлечение страниц PDF</b> Выберите страницы для нового PDF или отдельных файлов</li>
-</ul>
-</div>
-<div class="cat">
-<h3>Приватность и утилиты</h3>
-<ul>
-<li><b>Размытие лиц и личных данных</b> Скрыть лица, номерные знаки, текст с личными данными и коды</li>
-<li><b>Размытие и пикселизация</b> Скрывайте лица, номера и личные детали</li>
-<li><b>Просмотр метаданных</b> Посмотрите всё, что файл сообщает о вас, и измените это</li>
-<li><b>Удаление метаданных</b> Удалить местоположение, данные камеры, автора и даты из любого файла</li>
-<li><b>Сканер PDF</b> Страницы с камеры или из галереи в PDF</li>
-<li><b>Печать</b> Фото и PDF на принтере в вашей сети Wi-Fi, без приложения принтера</li>
-<li><b>Запись экрана</b> Запишите экран, затем обрежьте запись в видеоредакторе</li>
-<li><b>QR-коды и штрихкоды</b> Считывайте коды камерой или с фото и создавайте их</li>
-<li><b>Поиск дубликатов</b> Копии фото, видео, музыки и файлов</li>
-</ul>
-</div>
-<div class="cat">
-<h3>Цепочка инструментов</h3>
-<p>Соединяйте инструменты в цепочку, чтобы каждый работал с тем, что сделал предыдущий, и сохраняйте её для повторного запуска. Например: размыть лица в видео, уменьшить его, превратить в GIF, а затем сжать GIF.</p>
-</div>
     </div>
-  </details>
+  </div>
 </section>
 
 </main>
 
 <footer>
   <div class="wrap">
-    <p class="row">
-      <span>Media&amp;More! создаёт MateusGSM.</span>
-      <a href="/ru/privacy.html">Политика конфиденциальности</a>
-      <a href="/ru/licenses.html">Лицензии</a>
-      <a href="/ru/terms.html">Условия использования</a>
-      <a href="/ru/website-privacy.html">Конфиденциальность сайта</a>
-      <a href="/credits.html">Источники фото</a> <span class="en-only">(на английском)</span>
-      <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">Связаться</a>
-      <span>Google Play: скоро</span>
-    </p>
+    <p class="made"><b>Media&amp;More! создаёт MateusGSM.</b> <span>Google Play: скоро</span></p>
+    <ul class="links">
+      <li><a href="/ru/privacy.html">Политика конфиденциальности</a></li>
+      <li><a href="/ru/licenses.html">Лицензии</a></li>
+      <li><a href="/ru/terms.html">Условия использования</a></li>
+      <li><a href="/ru/website-privacy.html">Конфиденциальность сайта</a></li>
+      <li><a href="/credits.html">Источники фото</a> <span class="en-only">(на английском)</span></li>
+      <li><a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">Связаться</a></li>
+    </ul>
     <p class="fine" id="people-note"><span aria-hidden="true">*</span> Известные люди на снимках галереи никак не связаны с Media&amp;More! и не рекламируют его. Их фото взяты из тестовых наборов под открытыми лицензиями и нужны только чтобы показать возможности приложения. Все фото, видео и записи на снимках настоящие и используются по свободным лицензиям, перечисленным в разделе <a href="/credits.html">источники фото</a> <span class="en-only">(на английском)</span>.</p>
     <p class="fine machine">Эта страница автоматически переведена с английского. <a href="/" hreflang="en" data-lang="en">English</a></p>
   </div>
 </footer>
 
+<dialog id="viewer" aria-labelledby="cap-title">
+  <div class="v-screen" id="v-screen" tabindex="0" role="group" aria-label="Снимок экрана. Прокрутите, чтобы увидеть всю страницу."><img id="v-img" alt=""></div>
+  <div class="v-side">
+    <div aria-live="polite">
+      <h2 id="cap-title"></h2>
+      <p id="cap-desc"></p>
+      <p id="cap-credit" class="credit" hidden></p>
+    </div>
+    <div class="v-step">
+      <button type="button" class="round" id="prev" aria-label="Предыдущий экран"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg></button>
+      <button type="button" class="round" id="next" aria-label="Следующий экран"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg></button>
+    </div>
+  </div>
+  <button type="button" class="round v-close" id="v-close" aria-label="Закрыть"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#close"/></svg></button>
+</dialog>
+
 <script type="application/json" id="strings">{"button": "Сообщить о выходе", "on": "Вы получите уведомление", "done": "Готово. Вы получите одно уведомление на этом устройстве, когда приложение выйдет.", "off": "Отключить", "turnedOff": "Отключено. Вы не получите уведомлений от этого сайта.", "failed": "Не удалось включить уведомления ({why}). Попробуйте позже.", "notYet": "Уведомления на этом сайте пока не включены. Загляните позже.", "ios": "На iPhone и iPad для уведомлений сайт сначала нужно добавить на экран «Домой»: нажмите «Поделиться», затем <strong>«На экран „Домой“»<\/strong>, откройте Media&amp;More! оттуда и снова нажмите эту кнопку.", "unsupported": "Этот браузер не умеет показывать уведомления от сайтов. Попробуйте Chrome, Firefox, Edge или Safari.", "blocked": "Уведомления для этого сайта заблокированы. Разрешите их в настройках сайта в браузере и нажмите снова.", "stuck": "Браузер разрешил уведомления, но OneSignal не закончил регистрацию устройства. Попробуйте через минуту.", "noProblem": "Хорошо, ничего не включено.", "alt": "Снимок экрана «{title}»: {desc}", "seeCredits": "Источники", "aboutPeople": "О людях на этих фото"}</script>
-<script src="/assets/explorer.js?v=4" defer></script>
+<script src="/assets/explorer.js?v=5" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=3" defer></script>
+<script src="/assets/site.js?v=4" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>

@@ -372,7 +372,8 @@
    "Agenda",
    "Chat",
    "Celular"
-  ]
+  ],
+  "close": "Fechar"
  },
  "credits": {
   "video": "Um vídeo do Global Lives Project (CC BY 3.0) e fotos sob CC BY 2.0.",
@@ -413,9 +414,13 @@
  },
  "tools": {
   "summary": "Todas as 56 ferramentas",
+  "search": "Pesquisar ferramentas",
+  "clear": "Limpar pesquisa",
+  "none": "Nenhuma ferramenta encontrada.",
   "cats": [
    {
     "name": "Edição e IA",
+    "sub": "Retoque, recorte e melhore com IA",
     "items": [
      [
       "Editor de fotos",
@@ -457,6 +462,7 @@
    },
    {
     "name": "Imagens",
+    "sub": "Comprima, converta, combine e personalize fotos",
     "items": [
      [
       "Compressor de imagens",
@@ -486,6 +492,7 @@
    },
    {
     "name": "Vídeo e GIF",
+    "sub": "Edite, corte, reduza e transforme vídeos em GIFs",
     "items": [
      [
       "Reenquadrar automaticamente",
@@ -547,6 +554,7 @@
    },
    {
     "name": "Áudio",
+    "sub": "Corte, una, converta e ajuste arquivos de áudio",
     "items": [
      [
       "Cortar áudio",
@@ -600,6 +608,7 @@
    },
    {
     "name": "Documentos",
+    "sub": "Leia, edite, converta e junte documentos",
     "items": [
      [
       "Editor de PDF",
@@ -625,6 +634,7 @@
    },
    {
     "name": "Privacidade e utilitários",
+    "sub": "Oculte rostos, limpe arquivos, imprima, digitalize e grave",
     "items": [
      [
       "Desfocar rostos e dados privados",
@@ -666,6 +676,7 @@
    },
    {
     "name": "Pilha de ferramentas",
+    "sub": "Execute várias ferramentas em sequência",
     "items": [],
     "text": "Encadeie ferramentas, para que cada uma trabalhe no que a anterior fez, e salve a sequência para usar de novo. Por exemplo: desfoque os rostos de um vídeo, diminua o tamanho, transforme em GIF e depois deixe o GIF menor."
    }

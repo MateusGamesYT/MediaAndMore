@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Media&amp;More!（Android）：在手机上运行的 56 款媒体工具</title>
 <meta name="description" content="56 款处理照片、视频、音频、文档和文件的工具，一个能找到人和物的图库，一个带笔记和闹钟的计划功能，一个文件阅读器，还能打印到 Wi-Fi 打印机。文件在手机上处理，从不上传。">
-<meta name="theme-color" content="#0B0B10">
 <meta property="og:title" content="Media&amp;More!（Android）">
 <meta property="og:description" content="56 款在手机上运行的媒体工具。你的文件从不上传。">
 <meta property="og:image" content="https://mediaandmore.mateusgsmdev.workers.dev/assets/img/promo-poster.webp?v=3">
@@ -21,25 +20,30 @@
 <link rel="alternate" hreflang="ko" href="https://mediaandmore.mateusgsmdev.workers.dev/ko/">
 <link rel="alternate" hreflang="zh-Hans" href="https://mediaandmore.mateusgsmdev.workers.dev/zh/">
 <link rel="alternate" hreflang="x-default" href="https://mediaandmore.mateusgsmdev.workers.dev/">
+<meta name="theme-color" content="#FFD84A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#251C70" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=13">
+<link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=14">
 
 </head>
 <body class="home">
+<script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">跳到正文</a>
 
-<div class="band">
-<header class="site-head on-band">
+<div class="top">
+<header class="site-head">
   <div class="wrap">
-    <a class="brand" href="/zh/"><img src="/assets/img/icon-192.png" alt="" width="32" height="32"><span>Media&amp;More!</span></a>
+    <a class="brand" href="/zh/"><img src="/assets/img/icon-192.png" alt="" width="36" height="36"><span>Media&amp;More!</span></a>
     <nav aria-label="主菜单">
-      <a class="wide" href="/zh/#screens">界面</a>
+      <a class="wide" href="#tools">工具</a>
+      <a class="wide" href="#screens">界面</a>
       <a class="mid" href="/zh/privacy.html">隐私</a>
       <details class="lang">
-        <summary aria-label="语言: 简体中文"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#globe"/></svg><span>ZH</span></summary>
+        <summary><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#globe"/></svg><span class="sr">语言: </span><span>ZH</span></summary>
         <ul>
 <li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li>
 <li><a href="/pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a></li>
@@ -63,23 +67,20 @@
 <main id="main">
 <section class="hero wrap" aria-labelledby="hero-h">
   <div class="hero-text">
-    <p class="kicker">Android 应用 · 免费</p>
-    <h1 id="hero-h">Media<span class="amp">&amp;</span>More!</h1>
-    <p class="tagline">全部在你的手机上。<span>不用云端。</span></p>
-    <p class="lede">一款 Android 应用，把 56 款处理照片、视频、音乐和文档的工具集中在一起。一切都在手机上完成，所以你的文件从不会被上传到任何地方。</p>
+    <h1 id="hero-h">一款 Android 应用，把 56 款处理照片、视频、音乐和文档的工具集中在一起。</h1>
+    <p class="lede">一切都在手机上完成，所以你的文件从不会被上传到任何地方。</p>
 
     <!-- Launch notification: a "Notify me" button for browser notifications, sent with OneSignal's free
          web push (setup in README.md). assets/notify.js does the work; nothing is asked until the tap. -->
     <div class="notify" id="notify">
-      <p class="notify-label">还没有上架 Google Play。想在上架时收到通知吗？</p>
       <div class="actions">
         <a class="btn" id="hero-test" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">报名参加测试</a>
-        <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>上架时通知我</span></button>
+        <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#bell"/></svg><span>上架时通知我</span></button>
       </div>
-      <p class="note" id="notify-msg" role="status">应用上架时，浏览器会显示一条通知。仅此而已。 <a href="/zh/website-privacy.html">网站隐私政策</a></p>
       <p class="hero-next" id="hero-next" hidden>已加入群组？接下来<a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">在 Google Play 上选择加入测试</a>即可获取应用。 <button class="text-btn" type="button" data-not-joined>我没有加入群组</button></p>
+      <p class="note"><b>免费，适用于 Android 10 及以上版本。</b> 还没有上架 Google Play。想在上架时收到通知吗？</p>
+      <p class="note" id="notify-msg" role="status">应用上架时，浏览器会显示一条通知。仅此而已。 <a href="/zh/website-privacy.html">网站隐私政策</a></p>
     </div>
-    <p class="small">免费，适用于 Android 10 及以上版本。</p>
   </div>
 
   <figure class="trailer" id="video">
@@ -91,339 +92,441 @@
     <figcaption>预告片：58 秒，配英语旁白和音乐。</figcaption>
   </figure>
 </section>
+
+<div class="wall wrap" aria-hidden="true">
+<a class="tile c-edit" href="#tool-photo-editor" title="照片编辑器" tabindex="-1" style="--i:0"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_editor"/></svg></a>
+<a class="tile c-edit" href="#tool-video-editor" title="视频编辑器" tabindex="-1" style="--i:1"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_editor"/></svg></a>
+<a class="tile c-edit" href="#tool-raw-developer" title="RAW 冲印" tabindex="-1" style="--i:2"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_raw"/></svg></a>
+<a class="tile c-edit" href="#tool-hdr-merge" title="HDR 合成" tabindex="-1" style="--i:3"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr"/></svg></a>
+<a class="tile c-edit" href="#tool-hdr-camera" title="HDR 相机" tabindex="-1" style="--i:4"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr_camera"/></svg></a>
+<a class="tile c-edit" href="#tool-magic-eraser" title="魔法消除" tabindex="-1" style="--i:5"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_eraser"/></svg></a>
+<a class="tile c-edit" href="#tool-background-remover" title="背景移除" tabindex="-1" style="--i:6"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_cutout"/></svg></a>
+<a class="tile c-edit" href="#tool-auto-enhance" title="自动增强" tabindex="-1" style="--i:7"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_enhance"/></svg></a>
+<a class="tile c-edit" href="#tool-denoiser" title="降噪" tabindex="-1" style="--i:8"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_denoise"/></svg></a>
+<a class="tile c-images" href="#tool-image-compressor" title="图片压缩" tabindex="-1" style="--i:9"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_image_compress"/></svg></a>
+<a class="tile c-images" href="#tool-lossless-image-optimizer" title="无损图片优化器" tabindex="-1" style="--i:10"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_lossless"/></svg></a>
+<a class="tile c-images" href="#tool-convert-images" title="转换图片" tabindex="-1" style="--i:11"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_convert"/></svg></a>
+<a class="tile c-images" href="#tool-merge-images" title="合并图片" tabindex="-1" style="--i:12"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge"/></svg></a>
+<a class="tile c-images" href="#tool-multi-shot-stitcher" title="多图拼接" tabindex="-1" style="--i:13"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stitch"/></svg></a>
+<a class="tile c-images" href="#tool-bulk-watermark" title="批量水印" tabindex="-1" style="--i:14"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_watermark"/></svg></a>
+<a class="tile c-video" href="#tool-auto-reframe" title="自动构图" tabindex="-1" style="--i:15"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#crop"/></svg></a>
+<a class="tile c-video" href="#tool-auto-subtitles" title="自动字幕" tabindex="-1" style="--i:16"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_subtitles"/></svg></a>
+<a class="tile c-video" href="#tool-highlight-video" title="精彩视频" tabindex="-1" style="--i:17"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_highlight"/></svg></a>
+<a class="tile c-video" href="#tool-split-videos" title="视频分割" tabindex="-1" style="--i:18"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_split"/></svg></a>
+<a class="tile c-video" href="#tool-trim-rotate-video" title="剪辑并旋转视频" tabindex="-1" style="--i:19"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_trim"/></svg></a>
+<a class="tile c-video" href="#tool-lossless-video-optimizer" title="无损视频优化器" tabindex="-1" style="--i:20"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_optimize"/></svg></a>
+<a class="tile c-video" href="#tool-video-compressor" title="视频压缩" tabindex="-1" style="--i:21"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_compress"/></svg></a>
+<a class="tile c-video" href="#tool-merge-videos" title="合并视频" tabindex="-1" style="--i:22"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_merge"/></svg></a>
+<a class="tile c-video" href="#tool-speed-timelapse" title="变速和延时摄影" tabindex="-1" style="--i:23"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_speed"/></svg></a>
+<a class="tile c-video" href="#tool-remove-video-audio" title="移除视频音频" tabindex="-1" style="--i:24"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_mute"/></svg></a>
+<a class="tile c-video" href="#tool-video-gif" title="视频转 GIF" tabindex="-1" style="--i:25"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_gif"/></svg></a>
+<a class="tile c-video" href="#tool-gif-compressor" title="GIF 压缩" tabindex="-1" style="--i:26"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_compress"/></svg></a>
+<a class="tile c-video" href="#tool-gif-optimizer" title="GIF 优化器" tabindex="-1" style="--i:27"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_optimize"/></svg></a>
+<a class="tile c-video" href="#tool-video-stabiliser" title="视频防抖" tabindex="-1" style="--i:28"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stabilize"/></svg></a>
+<a class="tile c-audio" href="#tool-trim-audio" title="剪辑音频" tabindex="-1" style="--i:29"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_trim"/></svg></a>
+<a class="tile c-audio" href="#tool-merge-audio" title="合并音频" tabindex="-1" style="--i:30"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_merge"/></svg></a>
+<a class="tile c-audio" href="#tool-convert-audio" title="转换音频" tabindex="-1" style="--i:31"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_convert"/></svg></a>
+<a class="tile c-audio" href="#tool-volume-normalize" title="音量与标准化" tabindex="-1" style="--i:32"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_volume"/></svg></a>
+<a class="tile c-audio" href="#tool-speed-pitch" title="变速与变调" tabindex="-1" style="--i:33"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_speed"/></svg></a>
+<a class="tile c-audio" href="#tool-split-audio" title="分割音频" tabindex="-1" style="--i:34"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_split"/></svg></a>
+<a class="tile c-audio" href="#tool-remove-background-noise" title="去除背景噪声" tabindex="-1" style="--i:35"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_noise"/></svg></a>
+<a class="tile c-audio" href="#tool-remove-silence" title="移除静音" tabindex="-1" style="--i:36"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_silence"/></svg></a>
+<a class="tile c-audio" href="#tool-speech-to-text" title="语音转文字" tabindex="-1" style="--i:37"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_transcribe"/></svg></a>
+<a class="tile c-audio" href="#tool-text-to-speech" title="文字转语音" tabindex="-1" style="--i:38"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_tts"/></svg></a>
+<a class="tile c-audio" href="#tool-voice-cloning" title="声音克隆" tabindex="-1" style="--i:39"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_voice_clone"/></svg></a>
+<a class="tile c-audio" href="#tool-extract-audio" title="提取音频" tabindex="-1" style="--i:40"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio"/></svg></a>
+<a class="tile c-documents" href="#tool-pdf-editor" title="PDF 编辑器" tabindex="-1" style="--i:41"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_edit"/></svg></a>
+<a class="tile c-documents" href="#tool-pdf-images" title="PDF 转图片" tabindex="-1" style="--i:42"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_images"/></svg></a>
+<a class="tile c-documents" href="#tool-images-pdf" title="图片转 PDF" tabindex="-1" style="--i:43"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_images_pdf"/></svg></a>
+<a class="tile c-documents" href="#tool-merge-pdfs" title="合并 PDF" tabindex="-1" style="--i:44"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge_pdf"/></svg></a>
+<a class="tile c-documents" href="#tool-extract-pdf-pages" title="提取 PDF 页面" tabindex="-1" style="--i:45"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_pages"/></svg></a>
+<a class="tile c-privacy" href="#tool-blur-faces-private-info" title="人脸模糊和隐私信息" tabindex="-1" style="--i:46"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_faceblur"/></svg></a>
+<a class="tile c-privacy" href="#tool-blur-pixelate" title="模糊和像素化" tabindex="-1" style="--i:47"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_redact"/></svg></a>
+<a class="tile c-privacy" href="#tool-metadata-viewer" title="元数据查看器" tabindex="-1" style="--i:48"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_inspect"/></svg></a>
+<a class="tile c-privacy" href="#tool-remove-metadata" title="移除元数据" tabindex="-1" style="--i:49"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_metadata"/></svg></a>
+<a class="tile c-privacy" href="#tool-pdf-scanner" title="PDF 扫描" tabindex="-1" style="--i:50"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_scanner"/></svg></a>
+<a class="tile c-privacy" href="#tool-print" title="打印" tabindex="-1" style="--i:51"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_print"/></svg></a>
+<a class="tile c-privacy" href="#tool-screen-recorder" title="屏幕录制" tabindex="-1" style="--i:52"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_screen_record"/></svg></a>
+<a class="tile c-privacy" href="#tool-qr-codes-barcodes" title="二维码和条形码" tabindex="-1" style="--i:53"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_qr"/></svg></a>
+<a class="tile c-privacy" href="#tool-duplicate-finder" title="重复项查找器" tabindex="-1" style="--i:54"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_duplicates"/></svg></a>
+<a class="tile c-stack" href="#tool-tool-stack" title="工具组合" tabindex="-1" style="--i:55"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stack"/></svg></a>
+</div>
 </div>
 
-<section class="features wrap" id="features" aria-labelledby="features-h">
-  <h2 id="features-h">它能做什么</h2>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-teal">图库</span>
-      <h3>任何照片，描述一下就能找到。</h3>
-      <p>用平常的话搜索图库，比如“海滩上的狗”，也可以按拍摄地点搜索。它还会把照片里的人脸按人分组。</p>
-    </div>
-    <div class="feature-shot short"><img src="/assets/screens/feature-gallery-search.webp" width="618" height="1089" alt="在图库中搜索“海滩上的狗”找到的照片" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-blue">AI 聊天</span>
-      <h3>行动前会先问你的 AI</h3>
-      <p>询问 PDF 的内容、查找照片，或者说“每周五 10 点提醒我”。它在手机上运行，在你点“允许”之前，什么都不会改变。</p>
-    </div>
-    <div class="feature-shot short"><img src="/assets/screens/feature-chat.webp" width="530" height="934" alt="聊天询问是否把每周提醒添加到计划，并显示允许和不允许的按钮" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-amber">计划</span>
-      <h3>日程、待办、笔记和闹钟，都在一处</h3>
-      <p>日历、带步骤的待办、习惯、闹钟和计时器，还有可以打字、绘画或口述的笔记。无需注册账号。</p>
-    </div>
-    <div class="feature-shot"><img src="/assets/screens/planner-calendar.webp?v=4" width="618" height="1372" alt="计划功能，显示本月日历和今天的安排" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-pink">视频</span>
-      <h3>真正的视频编辑器</h3>
-      <p>带文字、字幕、音乐和叠加层的时间轴，还能重新构图为竖屏。</p>
-    </div>
-    <div class="feature-shot dark short"><img src="/assets/screens/feature-video-editor.webp" width="530" height="934" alt="带时间轴的视频编辑器" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-violet">隐私</span>
-      <h3>内置隐私工具</h3>
-      <p>分享前给人脸和车牌打码或模糊处理，还能看看文件的元数据透露了你的哪些信息。</p>
-    </div>
-    <div class="feature-shot dark short"><img src="/assets/screens/feature-blur-face.webp" width="530" height="934" alt="应用中人脸已打码的照片" loading="lazy" decoding="async"></div>
-  </article>
+<section class="chest" id="tools" aria-labelledby="tools-h">
+  <div class="chest-head wrap">
+    <h2 id="tools-h" lang="en">Media</h2>
+    <p>全部 56 款工具</p>
+    <form class="find" role="search" id="find" hidden>
+      <label class="sr" for="find-q">搜索工具</label>
+      <svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#search"/></svg>
+      <input id="find-q" type="search" placeholder="搜索工具" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="found">
+      <button type="reset" id="find-x" aria-label="清除搜索" hidden><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#close"/></svg></button>
+    </form>
+  </div>
+  <div id="found" hidden>
+    <p class="wrap found-n" role="status" data-none="没有匹配的工具。"></p>
+    <ul class="tools wrap"></ul>
+  </div>
+  <div id="drawers">
+<details class="drawer c-edit" id="tools-edit">
+<summary><div class="wrap">
+  <h3>编辑和 AI&nbsp;<span class="n">9</span></h3>
+  <p>用 AI 修图、抠图和增强</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_editor"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_editor"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_raw"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr_camera"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_eraser"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_cutout"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_enhance"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_denoise"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-edit" id="tool-photo-editor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_editor"/></svg></span><div><b>照片编辑器</b><p>裁剪、矫正、调光、调色和滤镜</p></div></li>
+<li class="tool c-edit" id="tool-video-editor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_editor"/></svg></span><div><b><a href="/assets/screens/video-editor.webp?v=4" data-open="video-editor">视频编辑器</a></b><p>剪切、拼接、构图、调色、文字和音乐</p></div></li>
+<li class="tool c-edit" id="tool-raw-developer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_raw"/></svg></span><div><b>RAW 冲印</b><p>精细调整相机 RAW 照片，然后编辑</p></div></li>
+<li class="tool c-edit" id="tool-hdr-merge"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr"/></svg></span><div><b>HDR 合成</b><p>合并你之前在不同亮度下拍摄的照片</p></div></li>
+<li class="tool c-edit" id="tool-hdr-camera"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr_camera"/></svg></span><div><b>HDR 相机</b><p>以不同亮度拍摄多张照片，合成为一张 HDR 照片</p></div></li>
+<li class="tool c-edit" id="tool-magic-eraser"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_eraser"/></svg></span><div><b>魔法消除</b><p>用 AI 抹去人物和物体</p></div></li>
+<li class="tool c-edit" id="tool-background-remover"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_cutout"/></svg></span><div><b>背景移除</b><p>将主体抠成透明 PNG</p></div></li>
+<li class="tool c-edit" id="tool-auto-enhance"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_enhance"/></svg></span><div><b>自动增强</b><p>一键：用 AI 调整光线、颜色和细节</p></div></li>
+<li class="tool c-edit" id="tool-denoiser"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_denoise"/></svg></span><div><b><a href="/assets/screens/denoiser.webp?v=4" data-open="denoiser">降噪</a></b><p>清除照片、RAW 文件和视频中的颗粒噪点</p></div></li>
+</ul>
+<div class="intro"><h4>真正的视频编辑器</h4><p>带文字、字幕、音乐和叠加层的时间轴，还能重新构图为竖屏。</p></div>
+<ul class="strip" aria-label="编辑和 AI">
+<li class="shot" style="--r:530/934"><a href="/assets/screens/feature-video-editor.webp?v=4" data-shot="feature-video-editor" data-title="视频编辑器" data-desc="带时间轴的视频编辑器" data-bg="dark"><span class="pic"><img src="/assets/screens/feature-video-editor.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>视频编辑器</b> <span class="what">带时间轴的视频编辑器</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor.webp?v=4" data-shot="video-editor" data-title="视频编辑器" data-desc="剪切、拼接、构图、调色、文字和音乐。" data-credit="Global Lives Project 的视频（CC BY 3.0）和 CC BY 2.0 照片。" data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>视频编辑器</b> <span class="what">剪切、拼接、构图、调色、文字和音乐。</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor-overlay.webp?v=4" data-shot="video-editor-overlay" data-title="视频编辑器：叠加" data-desc="视频上方的一张图片，已去除绿幕。" data-credit="Global Lives Project 的视频（CC BY 3.0）和 CC BY 2.0 照片。" data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor-overlay.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>视频编辑器：叠加</b> <span class="what">视频上方的一张图片，已去除绿幕。</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor-captions.webp?v=4" data-shot="video-editor-captions" data-title="视频编辑器：字幕" data-desc="根据片段里说的话生成的字幕。" data-credit="Global Lives Project 的视频（CC BY 3.0）和 CC BY 2.0 照片。" data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor-captions.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>视频编辑器：字幕</b> <span class="what">根据片段里说的话生成的字幕。</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor-reframe.webp?v=4" data-shot="video-editor-reframe" data-title="视频编辑器：构图" data-desc="稳定抖动的片段，或重新构图为竖屏。" data-credit="Global Lives Project 的视频（CC BY 3.0）和 CC BY 2.0 照片。" data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor-reframe.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>视频编辑器：构图</b> <span class="what">稳定抖动的片段，或重新构图为竖屏。</span></a></li>
+<li class="shot"><a href="/assets/screens/denoiser.webp?v=4" data-shot="denoiser" data-title="降噪" data-desc="清除照片、RAW 文件和视频中的颗粒噪点。" data-credit="SIDD 数据集中的一张有噪点的手机照片（MIT 许可）。" data-credit-href="/credits.html#denoise"><span class="pic"><img src="/assets/screens/denoiser.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>降噪</b> <span class="what">清除照片、RAW 文件和视频中的颗粒噪点。</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-images" id="tools-images">
+<summary><div class="wrap">
+  <h3>图片&nbsp;<span class="n">6</span></h3>
+  <p>压缩、转换、合并图片，并为照片加上标识</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_image_compress"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_lossless"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_convert"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stitch"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_watermark"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-images" id="tool-image-compressor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_image_compress"/></svg></span><div><b>图片压缩</b><p>JPEG 或 WebP，可限制质量和尺寸</p></div></li>
+<li class="tool c-images" id="tool-lossless-image-optimizer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_lossless"/></svg></span><div><b>无损图片优化器</b><p>更小的照片和截图，保留每个像素</p></div></li>
+<li class="tool c-images" id="tool-convert-images"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_convert"/></svg></span><div><b>转换图片</b><p>从大多数格式转为 PNG、JPEG 或 WebP</p></div></li>
+<li class="tool c-images" id="tool-merge-images"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge"/></svg></span><div><b>合并图片</b><p>把图片堆叠、对齐或紧凑拼成一张 PNG</p></div></li>
+<li class="tool c-images" id="tool-multi-shot-stitcher"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stitch"/></svg></span><div><b>多图拼接</b><p>将有重叠的照片拼成全景图</p></div></li>
+<li class="tool c-images" id="tool-bulk-watermark"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_watermark"/></svg></span><div><b>批量水印</b><p>为批次中的每张照片添加文字或徽标</p></div></li>
+</ul>
+
+</div>
+</details>
+<details class="drawer c-video" id="tools-video">
+<summary><div class="wrap">
+  <h3>视频与 GIF&nbsp;<span class="n">14</span></h3>
+  <p>编辑、剪切、压缩视频并将视频转为 GIF</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#crop"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_subtitles"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_highlight"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_split"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_trim"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_optimize"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_compress"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_merge"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_speed"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_mute"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_gif"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_compress"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_optimize"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stabilize"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-video" id="tool-auto-reframe"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#crop"/></svg></span><div><b>自动构图</b><p>竖屏或方形，主体保留在画面中</p></div></li>
+<li class="tool c-video" id="tool-auto-subtitles"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_subtitles"/></svg></span><div><b><a href="/assets/screens/auto-subtitles.webp?v=4" data-open="auto-subtitles">自动字幕</a></b><p>根据所说内容生成的字幕，支持 99 种语言</p></div></li>
+<li class="tool c-video" id="tool-highlight-video"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_highlight"/></svg></span><div><b><a href="/assets/screens/highlight.webp?v=4" data-open="highlight">精彩视频</a></b><p>你的最佳瞬间，自动配乐剪辑</p></div></li>
+<li class="tool c-video" id="tool-split-videos"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_split"/></svg></span><div><b>视频分割</b><p>不重新编码，切成等长的部分</p></div></li>
+<li class="tool c-video" id="tool-trim-rotate-video"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_trim"/></svg></span><div><b>剪辑并旋转视频</b><p>裁掉开头和结尾，修正横着录制的视频</p></div></li>
+<li class="tool c-video" id="tool-lossless-video-optimizer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_optimize"/></svg></span><div><b>无损视频优化器</b><p>重新封装以便快速启动；画质不变</p></div></li>
+<li class="tool c-video" id="tool-video-compressor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_compress"/></svg></span><div><b>视频压缩</b><p>重新编码为更小的 H.264 MP4 文件</p></div></li>
+<li class="tool c-video" id="tool-merge-videos"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_merge"/></svg></span><div><b>合并视频</b><p>按你的顺序将片段连成一个视频</p></div></li>
+<li class="tool c-video" id="tool-speed-timelapse"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_speed"/></svg></span><div><b><a href="/assets/screens/speed.webp?v=4" data-open="speed">变速和延时摄影</a></b><p>慢动作、快进、延时摄影</p></div></li>
+<li class="tool c-video" id="tool-remove-video-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_mute"/></svg></span><div><b>移除视频音频</b><p>得到无声副本，画面保持不变</p></div></li>
+<li class="tool c-video" id="tool-video-gif"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_gif"/></svg></span><div><b>视频转 GIF</b><p>自适应颜色的动态 GIF</p></div></li>
+<li class="tool c-video" id="tool-gif-compressor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_compress"/></svg></span><div><b>GIF 压缩</b><p>更小的 GIF：尺寸、帧率、颜色</p></div></li>
+<li class="tool c-video" id="tool-gif-optimizer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_optimize"/></svg></span><div><b>GIF 优化器</b><p>生成更小的 GIF；如需要，可调整大小或放慢速度</p></div></li>
+<li class="tool c-video" id="tool-video-stabiliser"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stabilize"/></svg></span><div><b>视频防抖</b><p>去除手持视频中的抖动</p></div></li>
+</ul>
+<ul class="strip" aria-label="视频与 GIF">
+<li class="shot"><a href="/assets/screens/highlight.webp?v=4" data-shot="highlight" data-title="精彩视频" data-desc="你的最佳瞬间，自动配乐剪辑。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/highlight.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>精彩视频<span aria-hidden="true">*</span></b> <span class="what">你的最佳瞬间，自动配乐剪辑。</span></a></li>
+<li class="shot"><a href="/assets/screens/highlight-ai.webp?v=4" data-shot="highlight-ai" data-title="精彩视频：AI 剪辑" data-desc="告诉 AI 你想要什么，或者让它来选。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/highlight-ai.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>精彩视频：AI 剪辑<span aria-hidden="true">*</span></b> <span class="what">告诉 AI 你想要什么，或者让它来选。</span></a></li>
+<li class="shot"><a href="/assets/screens/highlight-ai-editor.webp?v=4" data-shot="highlight-ai-editor" data-title="精彩视频：剪辑结果" data-desc="在视频编辑器里打开 AI 的剪辑进行修改。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" data-bg="dark"><span class="pic"><img src="/assets/screens/highlight-ai-editor.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>精彩视频：剪辑结果<span aria-hidden="true">*</span></b> <span class="what">在视频编辑器里打开 AI 的剪辑进行修改。</span></a></li>
+<li class="shot"><a href="/assets/screens/auto-subtitles.webp?v=4" data-shot="auto-subtitles" data-title="自动字幕" data-desc="根据所说内容生成的字幕，支持 99 种语言。"><span class="pic"><img src="/assets/screens/auto-subtitles.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>自动字幕</b> <span class="what">根据所说内容生成的字幕，支持 99 种语言。</span></a></li>
+<li class="shot"><a href="/assets/screens/speed.webp?v=4" data-shot="speed" data-title="变速和延时摄影" data-desc="慢动作、快进、延时摄影。"><span class="pic"><img src="/assets/screens/speed.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>变速和延时摄影</b> <span class="what">慢动作、快进、延时摄影。</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-audio" id="tools-audio">
+<summary><div class="wrap">
+  <h3>音频&nbsp;<span class="n">12</span></h3>
+  <p>剪辑、合并、转换和调整音频文件</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_trim"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_merge"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_convert"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_volume"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_speed"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_split"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_noise"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_silence"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_transcribe"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_tts"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_voice_clone"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-audio" id="tool-trim-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_trim"/></svg></span><div><b><a href="/assets/screens/trim-audio.webp?v=4" data-open="trim-audio">剪辑音频</a></b><p>保留想要的片段，并添加淡入淡出</p></div></li>
+<li class="tool c-audio" id="tool-merge-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_merge"/></svg></span><div><b>合并音频</b><p>连接音频文件，可添加交叉淡化</p></div></li>
+<li class="tool c-audio" id="tool-convert-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_convert"/></svg></span><div><b>转换音频</b><p>MP3、M4A、Opus、FLAC 或 WAV</p></div></li>
+<li class="tool c-audio" id="tool-volume-normalize"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_volume"/></svg></span><div><b><a href="/assets/screens/volume.webp?v=4" data-open="volume">音量与标准化</a></b><p>统一响度，更响或更轻</p></div></li>
+<li class="tool c-audio" id="tool-speed-pitch"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_speed"/></svg></span><div><b>变速与变调</b><p>更快或更慢，更高或更低</p></div></li>
+<li class="tool c-audio" id="tool-split-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_split"/></svg></span><div><b>分割音频</b><p>按时长或静音处分割成若干部分</p></div></li>
+<li class="tool c-audio" id="tool-remove-background-noise"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_noise"/></svg></span><div><b><a href="/assets/screens/noise-remover.webp?v=4" data-open="noise-remover">去除背景噪声</a></b><p>清晰人声；去除嘶嘶声、嗡嗡声和噪声</p></div></li>
+<li class="tool c-audio" id="tool-remove-silence"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_silence"/></svg></span><div><b><a href="/assets/screens/remove-silence.webp?v=4" data-open="remove-silence">移除静音</a></b><p>剪去开头、结尾的静音和长停顿</p></div></li>
+<li class="tool c-audio" id="tool-speech-to-text"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_transcribe"/></svg></span><div><b><a href="/assets/screens/speech-to-text.webp?v=4" data-open="speech-to-text">语音转文字</a></b><p>转写录音、语音备忘和视频</p></div></li>
+<li class="tool c-audio" id="tool-text-to-speech"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_tts"/></svg></span><div><b><a href="/assets/screens/text-to-speech.webp?v=4" data-open="text-to-speech">文字转语音</a></b><p>朗读文字：真实或机器人语音</p></div></li>
+<li class="tool c-audio" id="tool-voice-cloning"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_voice_clone"/></svg></span><div><b>声音克隆</b><p>从录音创建真实声音</p></div></li>
+<li class="tool c-audio" id="tool-extract-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio"/></svg></span><div><b>提取音频</b><p>保存视频中的声音</p></div></li>
+</ul>
+<ul class="strip" aria-label="音频">
+<li class="shot"><a href="/assets/screens/trim-audio.webp?v=4" data-shot="trim-audio" data-title="剪辑音频" data-desc="保留想要的片段，并添加淡入淡出。" data-credit="CC BY 3.0 音乐和 CC BY 4.0 朗读。" data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/trim-audio.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>剪辑音频</b> <span class="what">保留想要的片段，并添加淡入淡出。</span></a></li>
+<li class="shot"><a href="/assets/screens/remove-silence.webp?v=4" data-shot="remove-silence" data-title="移除静音" data-desc="剪去开头、结尾的静音和长停顿。" data-credit="CC BY 3.0 音乐和 CC BY 4.0 朗读。" data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/remove-silence.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>移除静音</b> <span class="what">剪去开头、结尾的静音和长停顿。</span></a></li>
+<li class="shot"><a href="/assets/screens/volume.webp?v=4" data-shot="volume" data-title="音量与标准化" data-desc="统一响度，更响或更轻。" data-credit="CC BY 3.0 音乐和 CC BY 4.0 朗读。" data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/volume.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>音量与标准化</b> <span class="what">统一响度，更响或更轻。</span></a></li>
+<li class="shot"><a href="/assets/screens/noise-remover.webp?v=4" data-shot="noise-remover" data-title="去除背景噪声" data-desc="清晰人声；去除嘶嘶声、嗡嗡声和噪声。" data-credit="CC BY 3.0 和 CC BY 4.0 录音。" data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/noise-remover.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>去除背景噪声</b> <span class="what">清晰人声；去除嘶嘶声、嗡嗡声和噪声。</span></a></li>
+<li class="shot"><a href="/assets/screens/speech-to-text.webp?v=4" data-shot="speech-to-text" data-title="语音转文字" data-desc="转写录音、语音备忘和视频。"><span class="pic"><img src="/assets/screens/speech-to-text.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>语音转文字</b> <span class="what">转写录音、语音备忘和视频。</span></a></li>
+<li class="shot"><a href="/assets/screens/text-to-speech.webp?v=4" data-shot="text-to-speech" data-title="文字转语音" data-desc="朗读文字：真实或机器人语音。"><span class="pic"><img src="/assets/screens/text-to-speech.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>文字转语音</b> <span class="what">朗读文字：真实或机器人语音。</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-documents" id="tools-documents">
+<summary><div class="wrap">
+  <h3>文档&nbsp;<span class="n">5</span></h3>
+  <p>阅读、编辑、转换和合并文档</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_edit"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_images"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_images_pdf"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge_pdf"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_pages"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-documents" id="tool-pdf-editor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_edit"/></svg></span><div><b>PDF 编辑器</b><p>排序、旋转、签名、书写和填写 PDF</p></div></li>
+<li class="tool c-documents" id="tool-pdf-images"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_images"/></svg></span><div><b>PDF 转图片</b><p>每一页导出为 PNG 或 JPEG</p></div></li>
+<li class="tool c-documents" id="tool-images-pdf"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_images_pdf"/></svg></span><div><b>图片转 PDF</b><p>每张图片一页 A4，按你的顺序</p></div></li>
+<li class="tool c-documents" id="tool-merge-pdfs"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge_pdf"/></svg></span><div><b>合并 PDF</b><p>合并 PDF，保留文字和链接</p></div></li>
+<li class="tool c-documents" id="tool-extract-pdf-pages"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_pages"/></svg></span><div><b>提取 PDF 页面</b><p>将选定页面存为新 PDF 或单独的文件</p></div></li>
+</ul>
+
+</div>
+</details>
+<details class="drawer c-privacy" id="tools-privacy">
+<summary><div class="wrap">
+  <h3>隐私与实用工具&nbsp;<span class="n">9</span></h3>
+  <p>隐藏人脸、清理文件、打印、扫描和录制</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_faceblur"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_redact"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_inspect"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_metadata"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_scanner"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_print"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_screen_record"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_qr"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_duplicates"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-privacy" id="tool-blur-faces-private-info"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_faceblur"/></svg></span><div><b><a href="/assets/screens/face-blur.webp?v=4" data-open="face-blur">人脸模糊和隐私信息</a></b><p>隐藏人脸、车牌、含隐私信息的文字、二维码和条形码</p></div></li>
+<li class="tool c-privacy" id="tool-blur-pixelate"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_redact"/></svg></span><div><b><a href="/assets/screens/feature-blur-face.webp?v=4" data-open="feature-blur-face">模糊和像素化</a></b><p>隐藏人脸、车牌和私人细节</p></div></li>
+<li class="tool c-privacy" id="tool-metadata-viewer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_inspect"/></svg></span><div><b><a href="/assets/screens/metadata.webp?v=4" data-open="metadata">元数据查看器</a></b><p>查看文件透露的关于你的一切，并加以更改</p></div></li>
+<li class="tool c-privacy" id="tool-remove-metadata"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_metadata"/></svg></span><div><b>移除元数据</b><p>从任何文件中去除位置、相机、作者和日期信息</p></div></li>
+<li class="tool c-privacy" id="tool-pdf-scanner"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_scanner"/></svg></span><div><b>PDF 扫描</b><p>将相机或图库中的页面做成 PDF</p></div></li>
+<li class="tool c-privacy" id="tool-print"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_print"/></svg></span><div><b><a href="/assets/screens/print.webp?v=4" data-open="print">打印</a></b><p>在你的 Wi-Fi 打印机上打印照片和 PDF，无需打印机应用</p></div></li>
+<li class="tool c-privacy" id="tool-screen-recorder"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_screen_record"/></svg></span><div><b>屏幕录制</b><p>录制屏幕，然后在视频编辑器中剪辑</p></div></li>
+<li class="tool c-privacy" id="tool-qr-codes-barcodes"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_qr"/></svg></span><div><b>二维码和条形码</b><p>通过相机或照片读取代码，也可以制作代码</p></div></li>
+<li class="tool c-privacy" id="tool-duplicate-finder"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_duplicates"/></svg></span><div><b><a href="/assets/screens/duplicates.webp?v=4" data-open="duplicates">重复项查找器</a></b><p>照片、视频、音乐和文件的副本</p></div></li>
+</ul>
+<div class="intro"><h4>内置隐私工具</h4><p>分享前给人脸和车牌打码或模糊处理，还能看看文件的元数据透露了你的哪些信息。</p></div>
+<ul class="strip" aria-label="隐私与实用工具">
+<li class="shot" style="--r:530/934"><a href="/assets/screens/feature-blur-face.webp?v=4" data-shot="feature-blur-face" data-title="模糊和像素化" data-desc="应用中人脸已打码的照片" data-bg="dark"><span class="pic"><img src="/assets/screens/feature-blur-face.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>模糊和像素化</b> <span class="what">应用中人脸已打码的照片</span></a></li>
+<li class="shot"><a href="/assets/screens/face-blur.webp?v=4" data-shot="face-blur" data-title="人脸模糊和隐私信息" data-desc="隐藏人脸、车牌、含隐私信息的文字、二维码和条形码。" data-credit="CC BY 2.0 照片。" data-credit-href="/credits.html#privacy"><span class="pic"><img src="/assets/screens/face-blur.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>人脸模糊和隐私信息</b> <span class="what">隐藏人脸、车牌、含隐私信息的文字、二维码和条形码。</span></a></li>
+<li class="shot"><a href="/assets/screens/face-censor-looks.webp?v=4" data-shot="face-censor-looks" data-title="人脸模糊和隐私信息：每人一种效果" data-desc="模糊、马赛克、表情符号或图片，按人选择。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/face-censor-looks.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>人脸模糊和隐私信息：每人一种效果<span aria-hidden="true">*</span></b> <span class="what">模糊、马赛克、表情符号或图片，按人选择。</span></a></li>
+<li class="shot" style="--r:530/934"><a href="/assets/screens/face-censor-result.webp?v=4" data-shot="face-censor-result" data-title="人脸模糊和隐私信息：保存的照片" data-desc="一人打马赛克，一人盖上表情符号，一人模糊。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" data-bg="black"><span class="pic"><img src="/assets/screens/face-censor-result.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>人脸模糊和隐私信息：保存的照片<span aria-hidden="true">*</span></b> <span class="what">一人打马赛克，一人盖上表情符号，一人模糊。</span></a></li>
+<li class="shot"><a href="/assets/screens/face-censor-lip-sync.webp?v=4" data-shot="face-censor-lip-sync" data-title="人脸模糊和隐私信息：对口型" data-desc="用两张跟随嘴巴的图片遮住一张脸。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/face-censor-lip-sync.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>人脸模糊和隐私信息：对口型<span aria-hidden="true">*</span></b> <span class="what">用两张跟随嘴巴的图片遮住一张脸。</span></a></li>
+<li class="shot"><a href="/assets/screens/metadata.webp?v=4" data-shot="metadata" data-title="元数据查看器" data-desc="查看文件透露的关于你的一切，并加以更改。" data-credit="为应用制作的测试文件；姓名和地点都是虚构的。" data-credit-href="/credits.html#meta"><span class="pic"><img src="/assets/screens/metadata.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>元数据查看器</b> <span class="what">查看文件透露的关于你的一切，并加以更改。</span></a></li>
+<li class="shot"><a href="/assets/screens/metadata-docx.webp?v=4" data-shot="metadata-docx" data-title="元数据查看器：Word 文件" data-desc="文档的作者、日期和隐藏属性。" data-credit="为应用制作的测试文件；姓名和地点都是虚构的。" data-credit-href="/credits.html#meta"><span class="pic"><img src="/assets/screens/metadata-docx.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>元数据查看器：Word 文件</b> <span class="what">文档的作者、日期和隐藏属性。</span></a></li>
+<li class="shot"><a href="/assets/screens/metadata-doc.webp?v=4" data-shot="metadata-doc" data-title="元数据查看器：旧版 Word 文件" data-desc=".doc 文件向别人透露了作者的哪些信息。" data-credit="NASA、USDA 和 EPA 的公有领域文档。" data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/metadata-doc.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>元数据查看器：旧版 Word 文件</b> <span class="what">.doc 文件向别人透露了作者的哪些信息。</span></a></li>
+<li class="shot"><a href="/assets/screens/print.webp?v=4" data-shot="print" data-title="打印" data-desc="在你的 Wi-Fi 打印机上打印照片和 PDF，无需打印机应用。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/print.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>打印<span aria-hidden="true">*</span></b> <span class="what">在你的 Wi-Fi 打印机上打印照片和 PDF，无需打印机应用。</span></a></li>
+<li class="shot" style="--r:530/934"><a href="/assets/screens/print-printers.webp?v=4" data-shot="print-printers" data-title="打印：选择打印机" data-desc="Wi-Fi 网络里的打印机会自动出现。" data-bg="black"><span class="pic"><img src="/assets/screens/print-printers.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>打印：选择打印机</b> <span class="what">Wi-Fi 网络里的打印机会自动出现。</span></a></li>
+<li class="shot"><a href="/assets/screens/duplicates.webp?v=4" data-shot="duplicates" data-title="重复项查找器" data-desc="照片、视频、音乐和文件的副本。" data-credit="CC BY 2.0 照片。" data-credit-href="/credits.html#duplicates"><span class="pic"><img src="/assets/screens/duplicates.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>重复项查找器</b> <span class="what">照片、视频、音乐和文件的副本。</span></a></li>
+<li class="shot"><a href="/assets/screens/duplicates-review.webp?v=4" data-shot="duplicates-review" data-title="重复项查找器：查看" data-desc="一组一组地保留最好的副本。" data-credit="CC BY 2.0 照片。" data-credit-href="/credits.html#duplicates"><span class="pic"><img src="/assets/screens/duplicates-review.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>重复项查找器：查看</b> <span class="what">一组一组地保留最好的副本。</span></a></li>
+<li class="shot"><a href="/assets/screens/duplicates-videos.webp?v=4" data-shot="duplicates-videos" data-title="重复项查找器：视频" data-desc="重复保存的同一个视频，从头到尾都一样。" data-credit="测试用的替代数值和文件，并非真实手机的数据。"><span class="pic"><img src="/assets/screens/duplicates-videos.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>重复项查找器：视频</b> <span class="what">重复保存的同一个视频，从头到尾都一样。</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-stack" id="tools-stack">
+<summary><div class="wrap">
+  <h3>工具组合</h3>
+  <p>依次运行多个工具</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#stack"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<div class="intro first"><p>把工具串联起来，让每个工具处理上一个工具的成果，并保存这个组合以便再次运行。例如：模糊视频中的人脸，缩小视频，转成 GIF，然后再把 GIF 压小。</p></div>
+<ul class="tools wrap">
+<li class="tool c-stack" id="tool-tool-stack"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stack"/></svg></span><div><b><a href="/assets/screens/tool-stack.webp?v=4" data-open="tool-stack">工具组合</a></b><p>依次运行多个工具</p></div></li>
+</ul>
+<ul class="strip" aria-label="工具组合">
+<li class="shot"><a href="/assets/screens/tool-stack.webp?v=4" data-shot="tool-stack" data-title="工具组合" data-desc="串联工具：每个工具处理上一个的结果。"><span class="pic"><img src="/assets/screens/tool-stack.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>工具组合</b> <span class="what">串联工具：每个工具处理上一个的结果。</span></a></li>
+<li class="shot"><a href="/assets/screens/stack-step.webp?v=4" data-shot="stack-step" data-title="工具组合：一个步骤" data-desc="一个步骤的设置，随工具组合一起保存。"><span class="pic"><img src="/assets/screens/stack-step.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>工具组合：一个步骤</b> <span class="what">一个步骤的设置，随工具组合一起保存。</span></a></li>
+<li class="shot"><a href="/assets/screens/stack-picker.webp?v=4" data-shot="stack-picker" data-title="工具组合：添加步骤" data-desc="从任意类别选择下一个工具。"><span class="pic"><img src="/assets/screens/stack-picker.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>工具组合：添加步骤</b> <span class="what">从任意类别选择下一个工具。</span></a></li>
+</ul>
+</div>
+</details>
+  </div>
 </section>
 
-<section class="explore-wrap wrap" id="screens" aria-labelledby="screens-h">
-  <div class="explore">
-    <h2 id="screens-h">四处看看</h2>
-    <p class="hint">这些都是应用的真实界面。选一个，然后在手机里滚动查看其余部分。</p>
-    <div class="tabbar" role="group" aria-label="应用的各个部分">
-<button type="button" class="tab" data-tab="tools" aria-pressed="true">工具</button>
-<button type="button" class="tab" data-tab="gallery" aria-pressed="false">图库</button>
-<button type="button" class="tab" data-tab="files" aria-pressed="false">文件</button>
-<button type="button" class="tab" data-tab="planner" aria-pressed="false">计划</button>
-<button type="button" class="tab" data-tab="chat" aria-pressed="false">聊天</button>
-<button type="button" class="tab" data-tab="phone" aria-pressed="false">手机</button>
-    </div>
-    <div class="panels">
-      <div class="panel" data-panel="tools">
-        <div class="groups" role="group" aria-label="类别">
-<button type="button" class="group" data-group="home" aria-pressed="true">主页和设置</button>
-<button type="button" class="group" data-group="edit" aria-pressed="false">编辑和 AI</button>
-<button type="button" class="group" data-group="video" aria-pressed="false">视频与 GIF</button>
-<button type="button" class="group" data-group="audio" aria-pressed="false">音频</button>
-<button type="button" class="group" data-group="privacy" aria-pressed="false">隐私与实用工具</button>
-<button type="button" class="group" data-group="stack" aria-pressed="false">工具组合</button>
-        </div>
-<div class="pages" data-pages="home" role="group" aria-label="主页和设置">
-<button type="button" class="page" data-shot="home" data-title="工具" data-desc="按类别列出全部 56 款工具，带搜索以及你固定和最近使用的工具。" aria-pressed="true">工具</button>
-<button type="button" class="page" data-shot="home-dark" data-title="工具，深色主题" data-desc="手机设为深色模式时的同一界面。" data-bg="dark" aria-pressed="false">工具，深色主题</button>
-<button type="button" class="page" data-shot="home-pt-BR" data-title="工具（葡萄牙语）" data-desc="应用跟随手机的语言。" aria-pressed="false">工具（葡萄牙语）</button>
-<button type="button" class="page" data-shot="home-zh-Hans" data-title="工具（中文）" data-desc="应用跟随手机的语言。" aria-pressed="false">工具（中文）</button>
-<button type="button" class="page" data-shot="home-ja" data-title="工具（日语）" data-desc="应用跟随手机的语言。" aria-pressed="false">工具（日语）</button>
-<button type="button" class="page" data-shot="home-ru" data-title="工具（俄语）" data-desc="应用跟随手机的语言。" aria-pressed="false">工具（俄语）</button>
-<button type="button" class="page" data-shot="settings" data-title="设置" data-desc="主题、语言、智能功能、图库、存储和许可。" aria-pressed="false">设置</button>
-<button type="button" class="page" data-shot="settings-dark" data-title="设置，深色主题" data-desc="手机设为深色模式时的同一界面。" data-bg="dark" aria-pressed="false">设置，深色主题</button>
-</div>
-<div class="pages" data-pages="edit" role="group" aria-label="编辑和 AI">
-<button type="button" class="page" data-shot="video-editor" data-title="视频编辑器" data-desc="剪切、拼接、构图、调色、文字和音乐。" data-credit="Global Lives Project 的视频（CC BY 3.0）和 CC BY 2.0 照片。" data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">视频编辑器</button>
-<button type="button" class="page" data-shot="video-editor-overlay" data-title="视频编辑器：叠加" data-desc="视频上方的一张图片，已去除绿幕。" data-credit="Global Lives Project 的视频（CC BY 3.0）和 CC BY 2.0 照片。" data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">视频编辑器：叠加</button>
-<button type="button" class="page" data-shot="video-editor-captions" data-title="视频编辑器：字幕" data-desc="根据片段里说的话生成的字幕。" data-credit="Global Lives Project 的视频（CC BY 3.0）和 CC BY 2.0 照片。" data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">视频编辑器：字幕</button>
-<button type="button" class="page" data-shot="video-editor-reframe" data-title="视频编辑器：构图" data-desc="稳定抖动的片段，或重新构图为竖屏。" data-credit="Global Lives Project 的视频（CC BY 3.0）和 CC BY 2.0 照片。" data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">视频编辑器：构图</button>
-<button type="button" class="page" data-shot="denoiser" data-title="降噪" data-desc="清除照片、RAW 文件和视频中的颗粒噪点。" data-credit="SIDD 数据集中的一张有噪点的手机照片（MIT 许可）。" data-credit-href="/credits.html#denoise" aria-pressed="false">降噪</button>
-</div>
-<div class="pages" data-pages="video" role="group" aria-label="视频与 GIF">
-<button type="button" class="page" data-shot="highlight" data-title="精彩视频" data-desc="你的最佳瞬间，自动配乐剪辑。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" aria-pressed="false">精彩视频</button>
-<button type="button" class="page" data-shot="highlight-ai" data-title="精彩视频：AI 剪辑" data-desc="告诉 AI 你想要什么，或者让它来选。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" aria-pressed="false">精彩视频：AI 剪辑</button>
-<button type="button" class="page" data-shot="highlight-ai-editor" data-title="精彩视频：剪辑结果" data-desc="在视频编辑器里打开 AI 的剪辑进行修改。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">精彩视频：剪辑结果</button>
-<button type="button" class="page" data-shot="auto-subtitles" data-title="自动字幕" data-desc="根据所说内容生成的字幕，支持 99 种语言。" aria-pressed="false">自动字幕</button>
-<button type="button" class="page" data-shot="speed" data-title="变速和延时摄影" data-desc="慢动作、快进、延时摄影。" aria-pressed="false">变速和延时摄影</button>
-</div>
-<div class="pages" data-pages="audio" role="group" aria-label="音频">
-<button type="button" class="page" data-shot="trim-audio" data-title="剪辑音频" data-desc="保留想要的片段，并添加淡入淡出。" data-credit="CC BY 3.0 音乐和 CC BY 4.0 朗读。" data-credit-href="/credits.html#audio" aria-pressed="false">剪辑音频</button>
-<button type="button" class="page" data-shot="remove-silence" data-title="移除静音" data-desc="剪去开头、结尾的静音和长停顿。" data-credit="CC BY 3.0 音乐和 CC BY 4.0 朗读。" data-credit-href="/credits.html#audio" aria-pressed="false">移除静音</button>
-<button type="button" class="page" data-shot="volume" data-title="音量与标准化" data-desc="统一响度，更响或更轻。" data-credit="CC BY 3.0 音乐和 CC BY 4.0 朗读。" data-credit-href="/credits.html#audio" aria-pressed="false">音量与标准化</button>
-<button type="button" class="page" data-shot="noise-remover" data-title="去除背景噪声" data-desc="清晰人声；去除嘶嘶声、嗡嗡声和噪声。" data-credit="CC BY 3.0 和 CC BY 4.0 录音。" data-credit-href="/credits.html#audio" aria-pressed="false">去除背景噪声</button>
-<button type="button" class="page" data-shot="speech-to-text" data-title="语音转文字" data-desc="转写录音、语音备忘和视频。" aria-pressed="false">语音转文字</button>
-<button type="button" class="page" data-shot="text-to-speech" data-title="文字转语音" data-desc="朗读文字：真实或机器人语音。" aria-pressed="false">文字转语音</button>
-</div>
-<div class="pages" data-pages="privacy" role="group" aria-label="隐私与实用工具">
-<button type="button" class="page" data-shot="face-blur" data-title="人脸模糊和隐私信息" data-desc="隐藏人脸、车牌、含隐私信息的文字、二维码和条形码。" data-credit="CC BY 2.0 照片。" data-credit-href="/credits.html#privacy" aria-pressed="false">人脸模糊和隐私信息</button>
-<button type="button" class="page" data-shot="face-censor-looks" data-title="人脸模糊和隐私信息：每人一种效果" data-desc="模糊、马赛克、表情符号或图片，按人选择。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" aria-pressed="false">人脸模糊和隐私信息：每人一种效果</button>
-<button type="button" class="page" data-shot="face-censor-result" data-title="人脸模糊和隐私信息：保存的照片" data-desc="一人打马赛克，一人盖上表情符号，一人模糊。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" data-bg="black" aria-pressed="false">人脸模糊和隐私信息：保存的照片</button>
-<button type="button" class="page" data-shot="face-censor-lip-sync" data-title="人脸模糊和隐私信息：对口型" data-desc="用两张跟随嘴巴的图片遮住一张脸。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" aria-pressed="false">人脸模糊和隐私信息：对口型</button>
-<button type="button" class="page" data-shot="metadata" data-title="元数据查看器" data-desc="查看文件透露的关于你的一切，并加以更改。" data-credit="为应用制作的测试文件；姓名和地点都是虚构的。" data-credit-href="/credits.html#meta" aria-pressed="false">元数据查看器</button>
-<button type="button" class="page" data-shot="metadata-docx" data-title="元数据查看器：Word 文件" data-desc="文档的作者、日期和隐藏属性。" data-credit="为应用制作的测试文件；姓名和地点都是虚构的。" data-credit-href="/credits.html#meta" aria-pressed="false">元数据查看器：Word 文件</button>
-<button type="button" class="page" data-shot="metadata-doc" data-title="元数据查看器：旧版 Word 文件" data-desc=".doc 文件向别人透露了作者的哪些信息。" data-credit="NASA、USDA 和 EPA 的公有领域文档。" data-credit-href="/credits.html#docs" aria-pressed="false">元数据查看器：旧版 Word 文件</button>
-<button type="button" class="page" data-shot="print" data-title="打印" data-desc="在你的 Wi-Fi 打印机上打印照片和 PDF，无需打印机应用。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" aria-pressed="false">打印</button>
-<button type="button" class="page" data-shot="print-printers" data-title="打印：选择打印机" data-desc="Wi-Fi 网络里的打印机会自动出现。" data-bg="black" aria-pressed="false">打印：选择打印机</button>
-<button type="button" class="page" data-shot="duplicates" data-title="重复项查找器" data-desc="照片、视频、音乐和文件的副本。" data-credit="CC BY 2.0 照片。" data-credit-href="/credits.html#duplicates" aria-pressed="false">重复项查找器</button>
-<button type="button" class="page" data-shot="duplicates-review" data-title="重复项查找器：查看" data-desc="一组一组地保留最好的副本。" data-credit="CC BY 2.0 照片。" data-credit-href="/credits.html#duplicates" aria-pressed="false">重复项查找器：查看</button>
-<button type="button" class="page" data-shot="duplicates-videos" data-title="重复项查找器：视频" data-desc="重复保存的同一个视频，从头到尾都一样。" data-credit="测试用的替代数值和文件，并非真实手机的数据。" aria-pressed="false">重复项查找器：视频</button>
-</div>
-<div class="pages" data-pages="stack" role="group" aria-label="工具组合">
-<button type="button" class="page" data-shot="tool-stack" data-title="工具组合" data-desc="串联工具：每个工具处理上一个的结果。" aria-pressed="false">工具组合</button>
-<button type="button" class="page" data-shot="stack-step" data-title="工具组合：一个步骤" data-desc="一个步骤的设置，随工具组合一起保存。" aria-pressed="false">工具组合：一个步骤</button>
-<button type="button" class="page" data-shot="stack-picker" data-title="工具组合：添加步骤" data-desc="从任意类别选择下一个工具。" aria-pressed="false">工具组合：添加步骤</button>
-</div>
-      </div>
-<div class="panel" data-panel="gallery">
-<div class="pages" data-pages="gallery" role="group" aria-label="图库">
-<button type="button" class="page" data-shot="gallery-photos" data-title="照片" data-desc="你的照片和视频，按天排列。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" aria-pressed="false">照片</button>
-<button type="button" class="page" data-shot="gallery-people" data-title="人物" data-desc="照片中的人脸，按人分组。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" aria-pressed="false">人物</button>
-<button type="button" class="page" data-shot="gallery-person" data-title="某个人" data-desc="你命名过的人的所有照片和视频。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" aria-pressed="false">某个人</button>
-<button type="button" class="page" data-shot="gallery-faces" data-title="所有人脸" data-desc="找到的所有人脸，无论是否已命名。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" aria-pressed="false">所有人脸</button>
-<button type="button" class="page" data-shot="name-people" data-title="为人物命名" data-desc="逐一给人脸分组命名。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" aria-pressed="false">为人物命名</button>
-<button type="button" class="page" data-shot="gallery-things" data-title="物品" data-desc="按内容分组的照片。" data-credit="CC BY 2.0 照片。" data-credit-href="/credits.html#people" aria-pressed="false">物品</button>
-<button type="button" class="page" data-shot="gallery-search" data-title="搜索" data-desc="按人物和内容找照片：打网球的 Caroline。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" aria-pressed="false">搜索</button>
-<button type="button" class="page" data-shot="gallery-search-describe" data-title="按描述搜索" data-desc="用自己的话描述你记得的那张照片。" data-credit="CC BY 2.0 照片。" data-credit-href="/credits.html#search" aria-pressed="false">按描述搜索</button>
-<button type="button" class="page" data-shot="gallery-viewer" data-title="照片查看器" data-desc="人脸上的名字，以及照片工具。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">照片查看器</button>
-<button type="button" class="page" data-shot="gallery-video" data-title="视频查看器" data-desc="视频中每个人出现的时间。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">视频查看器</button>
-</div>
-</div>
-<div class="panel" data-panel="files">
-<div class="pages" data-pages="files" role="group" aria-label="文件">
-<button type="button" class="page" data-shot="reader" data-title="文件" data-desc="打开任何文档；最近的文档随手可得。" data-credit="NASA、USDA 和 EPA 的公有领域文档。" data-credit-href="/credits.html#docs" aria-pressed="false">文件</button>
-<button type="button" class="page" data-shot="reader-search" data-title="在文件中搜索" data-desc="按文档里的文字查找文档。" data-credit="NASA、USDA 和 EPA 的公有领域文档。" data-credit-href="/credits.html#docs" aria-pressed="false">在文件中搜索</button>
-<button type="button" class="page" data-shot="reader-word" data-title="Word 文档" data-desc="阅读 Word、OpenDocument 和 RTF 文件。" data-credit="NASA、USDA 和 EPA 的公有领域文档。" data-credit-href="/credits.html#docs" aria-pressed="false">Word 文档</button>
-<button type="button" class="page" data-shot="reader-sheet" data-title="电子表格" data-desc="Excel、OpenDocument 和 CSV 表格。" data-credit="NASA、USDA 和 EPA 的公有领域文档。" data-credit-href="/credits.html#docs" aria-pressed="false">电子表格</button>
-<button type="button" class="page" data-shot="reader-slides" data-title="演示文稿" data-desc="PowerPoint 和 OpenDocument 幻灯片。" data-credit="Apache POI 的示例演示文稿（Apache 2.0）。" data-credit-href="/credits.html#docs" aria-pressed="false">演示文稿</button>
-<button type="button" class="page" data-shot="reader-pdf" data-title="PDF" data-desc="在 PDF 中逐页查找文字。" data-credit="NASA、USDA 和 EPA 的公有领域文档。" data-credit-href="/credits.html#docs" aria-pressed="false">PDF</button>
-</div>
-</div>
-<div class="panel" data-panel="planner">
-<div class="pages" data-pages="planner" role="group" aria-label="计划">
-<button type="button" class="page" data-shot="planner-calendar" data-title="日历" data-desc="按天查看你的日程、待办和习惯。" aria-pressed="false">日历</button>
-<button type="button" class="page" data-shot="planner-todos" data-title="待办" data-desc="带步骤、日期和提醒的清单。" aria-pressed="false">待办</button>
-<button type="button" class="page" data-shot="planner-notes" data-title="笔记" data-desc="打字、绘画或口述，还能加照片、标签和提醒。" aria-pressed="false">笔记</button>
-<button type="button" class="page" data-shot="planner-habits" data-title="习惯" data-desc="每天打卡，查看连续天数。" aria-pressed="false">习惯</button>
-<button type="button" class="page" data-shot="planner-alarms" data-title="闹钟" data-desc="闹钟和计时器都在一处。" aria-pressed="false">闹钟</button>
-</div>
-</div>
-<div class="panel" data-panel="chat">
-<div class="pages" data-pages="chat" role="group" aria-label="聊天">
-<button type="button" class="page" data-shot="chat" data-title="聊天" data-desc="提问、查找文件、创建提醒，都在你的手机上。" aria-pressed="false">聊天</button>
-</div>
-</div>
-<div class="panel" data-panel="phone">
-<div class="pages" data-pages="phone" role="group" aria-label="手机">
-<button type="button" class="page" data-shot="phone" data-title="手机" data-desc="存储、温度和内存，以及需要留意的地方。" data-credit="测试用的替代数值和文件，并非真实手机的数据。" aria-pressed="false">手机</button>
-<button type="button" class="page" data-shot="phone-assistant" data-title="维护助手" data-desc="让手机保持良好运行的建议。" data-credit="测试用的替代数值和文件，并非真实手机的数据。" aria-pressed="false">维护助手</button>
-<button type="button" class="page" data-shot="phone-storage" data-title="存储分析" data-desc="什么占了空间，以及在哪里释放空间。" data-credit="测试用的替代数值和文件，并非真实手机的数据。" aria-pressed="false">存储分析</button>
-<button type="button" class="page" data-shot="phone-large-files" data-title="大文件查找" data-desc="最大的视频、下载和文件。" data-credit="测试用的替代数值和文件，并非真实手机的数据。" aria-pressed="false">大文件查找</button>
-<button type="button" class="page" data-shot="phone-device" data-title="设备和温度" data-desc="电池、处理器和内存，实时显示。" data-credit="测试用的替代数值和文件，并非真实手机的数据。" aria-pressed="false">设备和温度</button>
-</div>
-</div>
-    </div>
-    <div class="caption-row">
-      <div class="caption" id="caption">
-        <h3 id="cap-title">工具</h3>
-        <p id="cap-desc">按类别列出全部 56 款工具，带搜索以及你固定和最近使用的工具。</p>
-        <p id="cap-credit" class="credit" hidden></p>
-      </div>
-      <div class="stepper">
-        <button type="button" class="round" id="prev" aria-label="上一个界面"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
-        <button type="button" class="round next" id="next" aria-label="下一个界面"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
-      </div>
+<section class="more" id="screens" aria-labelledby="screens-h">
+  <div class="more-head wrap" id="features">
+    <h2 id="screens-h" lang="en">&amp;More<span class="bang">!</span></h2>
+    <p>这些都是应用的真实界面。选一个，然后在手机里滚动查看其余部分。</p>
+  </div>
+<section class="part" id="part-gallery" aria-labelledby="part-gallery-h">
+  <div class="part-text">
+    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span>图库</h3>
+    <p class="big">任何照片，描述一下就能找到。</p>
+    <p>用平常的话搜索图库，比如“海滩上的狗”，也可以按拍摄地点搜索。它还会把照片里的人脸按人分组。</p>
+  </div>
+  <ul class="strip" aria-label="图库">
+<li class="shot" style="--r:618/1089"><a href="/assets/screens/feature-gallery-search.webp?v=4" data-shot="feature-gallery-search" data-title="按描述搜索" data-desc="在图库中搜索“海滩上的狗”找到的照片"><span class="pic"><img src="/assets/screens/feature-gallery-search.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>按描述搜索</b> <span class="what">在图库中搜索“海滩上的狗”找到的照片</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-photos.webp?v=4" data-shot="gallery-photos" data-title="照片" data-desc="你的照片和视频，按天排列。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-photos.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>照片<span aria-hidden="true">*</span></b> <span class="what">你的照片和视频，按天排列。</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-people.webp?v=4" data-shot="gallery-people" data-title="人物" data-desc="照片中的人脸，按人分组。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-people.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>人物<span aria-hidden="true">*</span></b> <span class="what">照片中的人脸，按人分组。</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-person.webp?v=4" data-shot="gallery-person" data-title="某个人" data-desc="你命名过的人的所有照片和视频。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-person.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>某个人<span aria-hidden="true">*</span></b> <span class="what">你命名过的人的所有照片和视频。</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-faces.webp?v=4" data-shot="gallery-faces" data-title="所有人脸" data-desc="找到的所有人脸，无论是否已命名。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-faces.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>所有人脸<span aria-hidden="true">*</span></b> <span class="what">找到的所有人脸，无论是否已命名。</span></a></li>
+<li class="shot"><a href="/assets/screens/name-people.webp?v=4" data-shot="name-people" data-title="为人物命名" data-desc="逐一给人脸分组命名。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/name-people.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>为人物命名<span aria-hidden="true">*</span></b> <span class="what">逐一给人脸分组命名。</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-things.webp?v=4" data-shot="gallery-things" data-title="物品" data-desc="按内容分组的照片。" data-credit="CC BY 2.0 照片。" data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-things.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>物品<span aria-hidden="true">*</span></b> <span class="what">按内容分组的照片。</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-search.webp?v=4" data-shot="gallery-search" data-title="搜索" data-desc="按人物和内容找照片：打网球的 Caroline。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-search.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>搜索<span aria-hidden="true">*</span></b> <span class="what">按人物和内容找照片：打网球的 Caroline。</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-search-describe.webp?v=4" data-shot="gallery-search-describe" data-title="按描述搜索" data-desc="用自己的话描述你记得的那张照片。" data-credit="CC BY 2.0 照片。" data-credit-href="/credits.html#search"><span class="pic"><img src="/assets/screens/gallery-search-describe.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>按描述搜索</b> <span class="what">用自己的话描述你记得的那张照片。</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-viewer.webp?v=4" data-shot="gallery-viewer" data-title="照片查看器" data-desc="人脸上的名字，以及照片工具。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" data-bg="dark"><span class="pic"><img src="/assets/screens/gallery-viewer.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>照片查看器<span aria-hidden="true">*</span></b> <span class="what">人脸上的名字，以及照片工具。</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-video.webp?v=4" data-shot="gallery-video" data-title="视频查看器" data-desc="视频中每个人出现的时间。" data-credit="CC BY 2.0 人物照片。" data-credit-href="/credits.html#people" data-bg="dark"><span class="pic"><img src="/assets/screens/gallery-video.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>视频查看器<span aria-hidden="true">*</span></b> <span class="what">视频中每个人出现的时间。</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-chat" aria-labelledby="part-chat-h">
+  <div class="part-text">
+    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span>聊天</h3>
+    <p class="big">行动前会先问你的 AI</p>
+    <p>询问 PDF 的内容、查找照片，或者说“每周五 10 点提醒我”。它在手机上运行，在你点“允许”之前，什么都不会改变。</p>
+  </div>
+  <ul class="strip" aria-label="聊天">
+<li class="shot" style="--r:530/934"><a href="/assets/screens/feature-chat.webp?v=4" data-shot="feature-chat" data-title="聊天" data-desc="聊天询问是否把每周提醒添加到计划，并显示允许和不允许的按钮"><span class="pic"><img src="/assets/screens/feature-chat.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>聊天</b> <span class="what">聊天询问是否把每周提醒添加到计划，并显示允许和不允许的按钮</span></a></li>
+<li class="shot"><a href="/assets/screens/chat.webp?v=4" data-shot="chat" data-title="聊天" data-desc="提问、查找文件、创建提醒，都在你的手机上。"><span class="pic"><img src="/assets/screens/chat.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>聊天</b> <span class="what">提问、查找文件、创建提醒，都在你的手机上。</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-planner" aria-labelledby="part-planner-h">
+  <div class="part-text">
+    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span>计划</h3>
+    <p class="big">日程、待办、笔记和闹钟，都在一处</p>
+    <p>日历、带步骤的待办、习惯、闹钟和计时器，还有可以打字、绘画或口述的笔记。无需注册账号。</p>
+  </div>
+  <ul class="strip" aria-label="计划">
+<li class="shot"><a href="/assets/screens/planner-calendar.webp?v=4" data-shot="planner-calendar" data-title="日历" data-desc="按天查看你的日程、待办和习惯。"><span class="pic"><img src="/assets/screens/planner-calendar.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>日历</b> <span class="what">按天查看你的日程、待办和习惯。</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-todos.webp?v=4" data-shot="planner-todos" data-title="待办" data-desc="带步骤、日期和提醒的清单。"><span class="pic"><img src="/assets/screens/planner-todos.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>待办</b> <span class="what">带步骤、日期和提醒的清单。</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-notes.webp?v=4" data-shot="planner-notes" data-title="笔记" data-desc="打字、绘画或口述，还能加照片、标签和提醒。"><span class="pic"><img src="/assets/screens/planner-notes.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>笔记</b> <span class="what">打字、绘画或口述，还能加照片、标签和提醒。</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-habits.webp?v=4" data-shot="planner-habits" data-title="习惯" data-desc="每天打卡，查看连续天数。"><span class="pic"><img src="/assets/screens/planner-habits.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>习惯</b> <span class="what">每天打卡，查看连续天数。</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-alarms.webp?v=4" data-shot="planner-alarms" data-title="闹钟" data-desc="闹钟和计时器都在一处。"><span class="pic"><img src="/assets/screens/planner-alarms.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>闹钟</b> <span class="what">闹钟和计时器都在一处。</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-files" aria-labelledby="part-files-h">
+  <div class="part-text">
+    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span>文件</h3>
+    <p class="big">打开任何文档；最近的文档随手可得。</p>
+  </div>
+  <ul class="strip" aria-label="文件">
+<li class="shot"><a href="/assets/screens/reader.webp?v=4" data-shot="reader" data-title="文件" data-desc="打开任何文档；最近的文档随手可得。" data-credit="NASA、USDA 和 EPA 的公有领域文档。" data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>文件</b> <span class="what">打开任何文档；最近的文档随手可得。</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-search.webp?v=4" data-shot="reader-search" data-title="在文件中搜索" data-desc="按文档里的文字查找文档。" data-credit="NASA、USDA 和 EPA 的公有领域文档。" data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-search.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>在文件中搜索</b> <span class="what">按文档里的文字查找文档。</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-word.webp?v=4" data-shot="reader-word" data-title="Word 文档" data-desc="阅读 Word、OpenDocument 和 RTF 文件。" data-credit="NASA、USDA 和 EPA 的公有领域文档。" data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-word.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Word 文档</b> <span class="what">阅读 Word、OpenDocument 和 RTF 文件。</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-sheet.webp?v=4" data-shot="reader-sheet" data-title="电子表格" data-desc="Excel、OpenDocument 和 CSV 表格。" data-credit="NASA、USDA 和 EPA 的公有领域文档。" data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-sheet.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>电子表格</b> <span class="what">Excel、OpenDocument 和 CSV 表格。</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-slides.webp?v=4" data-shot="reader-slides" data-title="演示文稿" data-desc="PowerPoint 和 OpenDocument 幻灯片。" data-credit="Apache POI 的示例演示文稿（Apache 2.0）。" data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-slides.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>演示文稿</b> <span class="what">PowerPoint 和 OpenDocument 幻灯片。</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-pdf.webp?v=4" data-shot="reader-pdf" data-title="PDF" data-desc="在 PDF 中逐页查找文字。" data-credit="NASA、USDA 和 EPA 的公有领域文档。" data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-pdf.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>PDF</b> <span class="what">在 PDF 中逐页查找文字。</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-phone" aria-labelledby="part-phone-h">
+  <div class="part-text">
+    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span>手机</h3>
+    <p class="big">存储、温度和内存，以及需要留意的地方。</p>
+  </div>
+  <ul class="strip" aria-label="手机">
+<li class="shot"><a href="/assets/screens/phone.webp?v=4" data-shot="phone" data-title="手机" data-desc="存储、温度和内存，以及需要留意的地方。" data-credit="测试用的替代数值和文件，并非真实手机的数据。"><span class="pic"><img src="/assets/screens/phone.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>手机</b> <span class="what">存储、温度和内存，以及需要留意的地方。</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-assistant.webp?v=4" data-shot="phone-assistant" data-title="维护助手" data-desc="让手机保持良好运行的建议。" data-credit="测试用的替代数值和文件，并非真实手机的数据。"><span class="pic"><img src="/assets/screens/phone-assistant.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>维护助手</b> <span class="what">让手机保持良好运行的建议。</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-storage.webp?v=4" data-shot="phone-storage" data-title="存储分析" data-desc="什么占了空间，以及在哪里释放空间。" data-credit="测试用的替代数值和文件，并非真实手机的数据。"><span class="pic"><img src="/assets/screens/phone-storage.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>存储分析</b> <span class="what">什么占了空间，以及在哪里释放空间。</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-large-files.webp?v=4" data-shot="phone-large-files" data-title="大文件查找" data-desc="最大的视频、下载和文件。" data-credit="测试用的替代数值和文件，并非真实手机的数据。"><span class="pic"><img src="/assets/screens/phone-large-files.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>大文件查找</b> <span class="what">最大的视频、下载和文件。</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-device.webp?v=4" data-shot="phone-device" data-title="设备和温度" data-desc="电池、处理器和内存，实时显示。" data-credit="测试用的替代数值和文件，并非真实手机的数据。"><span class="pic"><img src="/assets/screens/phone-device.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>设备和温度</b> <span class="what">电池、处理器和内存，实时显示。</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-home" aria-labelledby="part-home-h">
+  <div class="part-text">
+    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span>主页和设置</h3>
+    <p class="big">按类别列出全部 56 款工具，带搜索以及你固定和最近使用的工具。</p>
+  </div>
+  <ul class="strip" aria-label="主页和设置">
+<li class="shot"><a href="/assets/screens/home-zh-Hans.webp?v=4" data-shot="home-zh-Hans" data-title="工具（中文）" data-desc="应用跟随手机的语言。"><span class="pic"><img src="/assets/screens/home-zh-Hans.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>工具（中文）</b> <span class="what">应用跟随手机的语言。</span></a></li>
+<li class="shot"><a href="/assets/screens/home.webp?v=4" data-shot="home" data-title="工具" data-desc="按类别列出全部 56 款工具，带搜索以及你固定和最近使用的工具。"><span class="pic"><img src="/assets/screens/home.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>工具</b> <span class="what">按类别列出全部 56 款工具，带搜索以及你固定和最近使用的工具。</span></a></li>
+<li class="shot"><a href="/assets/screens/home-dark.webp?v=4" data-shot="home-dark" data-title="工具，深色主题" data-desc="手机设为深色模式时的同一界面。" data-bg="dark"><span class="pic"><img src="/assets/screens/home-dark.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>工具，深色主题</b> <span class="what">手机设为深色模式时的同一界面。</span></a></li>
+<li class="shot"><a href="/assets/screens/home-pt-BR.webp?v=4" data-shot="home-pt-BR" data-title="工具（葡萄牙语）" data-desc="应用跟随手机的语言。"><span class="pic"><img src="/assets/screens/home-pt-BR.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>工具（葡萄牙语）</b> <span class="what">应用跟随手机的语言。</span></a></li>
+<li class="shot"><a href="/assets/screens/home-ja.webp?v=4" data-shot="home-ja" data-title="工具（日语）" data-desc="应用跟随手机的语言。"><span class="pic"><img src="/assets/screens/home-ja.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>工具（日语）</b> <span class="what">应用跟随手机的语言。</span></a></li>
+<li class="shot"><a href="/assets/screens/home-ru.webp?v=4" data-shot="home-ru" data-title="工具（俄语）" data-desc="应用跟随手机的语言。"><span class="pic"><img src="/assets/screens/home-ru.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>工具（俄语）</b> <span class="what">应用跟随手机的语言。</span></a></li>
+<li class="shot"><a href="/assets/screens/settings.webp?v=4" data-shot="settings" data-title="设置" data-desc="主题、语言、智能功能、图库、存储和许可。"><span class="pic"><img src="/assets/screens/settings.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>设置</b> <span class="what">主题、语言、智能功能、图库、存储和许可。</span></a></li>
+<li class="shot"><a href="/assets/screens/settings-dark.webp?v=4" data-shot="settings-dark" data-title="设置，深色主题" data-desc="手机设为深色模式时的同一界面。" data-bg="dark"><span class="pic"><img src="/assets/screens/settings-dark.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>设置，深色主题</b> <span class="what">手机设为深色模式时的同一界面。</span></a></li>
+</ul>
+</section>
+</section>
+
+<section class="facts" aria-labelledby="privacy-h">
+  <div class="wrap">
+    <h2 id="privacy-h">你的文件留在你的手机上</h2>
+    <div>
+      <ul>
+<li>照片、视频、文档、录音、笔记、计划和聊天都直接在手机上处理。应用从不上传它们。</li>
+<li>无需注册账号。开发者不运营服务器，不收集你的数据，也不会收到任何统计分析、崩溃报告或跟踪数据。</li>
+<li>人脸只会和你自己照片中的其他人脸比对。</li>
+<li>只在需要时联网：Google Play 版本中的广告、你选择下载的 AI 模型、在你开启或同意搜索时的聊天网页搜索、你开启后的 Wi-Fi 登录，以及连接打印机。</li>
+      </ul>
+      <p><a href="/zh/privacy.html">阅读完整的隐私政策</a></p>
     </div>
   </div>
-  <figure class="device" aria-live="polite">
-    <div class="screen" tabindex="0" aria-label="截图。滚动查看整个页面。" data-first="home-zh-Hans" data-v="4">
-      <img id="shot" src="/assets/screens/home-zh-Hans.webp?v=4" width="618" height="1542" alt="工具的截图：按类别列出全部 56 款工具，带搜索以及你固定和最近使用的工具。">
-    </div>
-  </figure>
 </section>
 
-<section class="join wrap" id="test" aria-labelledby="test-h">
-  <div class="join-card">
-    <h2 id="test-h">抢先试用</h2>
-    <p>Media&amp;More! 已在上架前于 Google Play 开放封闭测试。我在找愿意用自己的照片、视频和文件真正使用几周，并告诉我哪里坏了、哪里让人困惑、还缺什么的人。</p>
-    <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">报名参加测试</a></p>
-    <p class="join-after">请用你在 Google Play 上使用的 Google 账号加入群组。</p>
+<section class="join" id="test" aria-labelledby="test-h">
+  <div class="wrap">
+    <div>
+      <h2 id="test-h">抢先试用</h2>
+      <p>Media&amp;More! 已在上架前于 Google Play 开放封闭测试。我在找愿意用自己的照片、视频和文件真正使用几周，并告诉我哪里坏了、哪里让人困惑、还缺什么的人。</p>
+    </div>
+    <div class="join-do">
+      <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">报名参加测试</a></p>
+      <p class="join-after">请用你在 Google Play 上使用的 Google 账号加入群组。</p>
     <div class="join-step2" id="join-step2" hidden>
       <p>然后用同一个账号在 Google Play 上选择加入测试，即可获取应用。</p>
       <p class="join-cta"><a class="btn" id="optin-link" href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">在 Google Play 上加入测试</a></p>
       <p class="join-undo"><button class="text-btn" type="button" data-not-joined>我没有加入群组</button></p>
     </div>
     <p class="join-already" id="join-already">已经加入群组了？<a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">在 Google Play 上加入测试</a></p>
-  </div>
-</section>
-
-<section class="facts wrap" aria-labelledby="privacy-h">
-  <h2 id="privacy-h">你的文件留在你的手机上</h2>
-  <ul>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg><span>照片、视频、文档、录音、笔记、计划和聊天都直接在手机上处理。应用从不上传它们。</span></li>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#shield"/></svg><span>无需注册账号。开发者不运营服务器，不收集你的数据，也不会收到任何统计分析、崩溃报告或跟踪数据。</span></li>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#person"/></svg><span>人脸只会和你自己照片中的其他人脸比对。</span></li>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#download"/></svg><span>只在需要时联网：Google Play 版本中的广告、你选择下载的 AI 模型、在你开启或同意搜索时的聊天网页搜索、你开启后的 Wi-Fi 登录，以及连接打印机。</span></li>
-  </ul>
-  <p><a href="/zh/privacy.html">阅读完整的隐私政策</a></p>
-</section>
-
-<section class="all-tools wrap" id="tools">
-  <details>
-    <summary>全部 56 款工具</summary>
-    <div class="cats">
-<div class="cat">
-<h3>编辑和 AI</h3>
-<ul>
-<li><b>照片编辑器</b> 裁剪、矫正、调光、调色和滤镜</li>
-<li><b>视频编辑器</b> 剪切、拼接、构图、调色、文字和音乐</li>
-<li><b>RAW 冲印</b> 精细调整相机 RAW 照片，然后编辑</li>
-<li><b>HDR 合成</b> 合并你之前在不同亮度下拍摄的照片</li>
-<li><b>HDR 相机</b> 以不同亮度拍摄多张照片，合成为一张 HDR 照片</li>
-<li><b>魔法消除</b> 用 AI 抹去人物和物体</li>
-<li><b>背景移除</b> 将主体抠成透明 PNG</li>
-<li><b>自动增强</b> 一键：用 AI 调整光线、颜色和细节</li>
-<li><b>降噪</b> 清除照片、RAW 文件和视频中的颗粒噪点</li>
-</ul>
-</div>
-<div class="cat">
-<h3>图片</h3>
-<ul>
-<li><b>图片压缩</b> JPEG 或 WebP，可限制质量和尺寸</li>
-<li><b>无损图片优化器</b> 更小的照片和截图，保留每个像素</li>
-<li><b>转换图片</b> 从大多数格式转为 PNG、JPEG 或 WebP</li>
-<li><b>合并图片</b> 把图片堆叠、对齐或紧凑拼成一张 PNG</li>
-<li><b>多图拼接</b> 将有重叠的照片拼成全景图</li>
-<li><b>批量水印</b> 为批次中的每张照片添加文字或徽标</li>
-</ul>
-</div>
-<div class="cat">
-<h3>视频与 GIF</h3>
-<ul>
-<li><b>自动构图</b> 竖屏或方形，主体保留在画面中</li>
-<li><b>自动字幕</b> 根据所说内容生成的字幕，支持 99 种语言</li>
-<li><b>精彩视频</b> 你的最佳瞬间，自动配乐剪辑</li>
-<li><b>视频分割</b> 不重新编码，切成等长的部分</li>
-<li><b>剪辑并旋转视频</b> 裁掉开头和结尾，修正横着录制的视频</li>
-<li><b>无损视频优化器</b> 重新封装以便快速启动；画质不变</li>
-<li><b>视频压缩</b> 重新编码为更小的 H.264 MP4 文件</li>
-<li><b>合并视频</b> 按你的顺序将片段连成一个视频</li>
-<li><b>变速和延时摄影</b> 慢动作、快进、延时摄影</li>
-<li><b>移除视频音频</b> 得到无声副本，画面保持不变</li>
-<li><b>视频转 GIF</b> 自适应颜色的动态 GIF</li>
-<li><b>GIF 压缩</b> 更小的 GIF：尺寸、帧率、颜色</li>
-<li><b>GIF 优化器</b> 生成更小的 GIF；如需要，可调整大小或放慢速度</li>
-<li><b>视频防抖</b> 去除手持视频中的抖动</li>
-</ul>
-</div>
-<div class="cat">
-<h3>音频</h3>
-<ul>
-<li><b>剪辑音频</b> 保留想要的片段，并添加淡入淡出</li>
-<li><b>合并音频</b> 连接音频文件，可添加交叉淡化</li>
-<li><b>转换音频</b> MP3、M4A、Opus、FLAC 或 WAV</li>
-<li><b>音量与标准化</b> 统一响度，更响或更轻</li>
-<li><b>变速与变调</b> 更快或更慢，更高或更低</li>
-<li><b>分割音频</b> 按时长或静音处分割成若干部分</li>
-<li><b>去除背景噪声</b> 清晰人声；去除嘶嘶声、嗡嗡声和噪声</li>
-<li><b>移除静音</b> 剪去开头、结尾的静音和长停顿</li>
-<li><b>语音转文字</b> 转写录音、语音备忘和视频</li>
-<li><b>文字转语音</b> 朗读文字：真实或机器人语音</li>
-<li><b>声音克隆</b> 从录音创建真实声音</li>
-<li><b>提取音频</b> 保存视频中的声音</li>
-</ul>
-</div>
-<div class="cat">
-<h3>文档</h3>
-<ul>
-<li><b>PDF 编辑器</b> 排序、旋转、签名、书写和填写 PDF</li>
-<li><b>PDF 转图片</b> 每一页导出为 PNG 或 JPEG</li>
-<li><b>图片转 PDF</b> 每张图片一页 A4，按你的顺序</li>
-<li><b>合并 PDF</b> 合并 PDF，保留文字和链接</li>
-<li><b>提取 PDF 页面</b> 将选定页面存为新 PDF 或单独的文件</li>
-</ul>
-</div>
-<div class="cat">
-<h3>隐私与实用工具</h3>
-<ul>
-<li><b>人脸模糊和隐私信息</b> 隐藏人脸、车牌、含隐私信息的文字、二维码和条形码</li>
-<li><b>模糊和像素化</b> 隐藏人脸、车牌和私人细节</li>
-<li><b>元数据查看器</b> 查看文件透露的关于你的一切，并加以更改</li>
-<li><b>移除元数据</b> 从任何文件中去除位置、相机、作者和日期信息</li>
-<li><b>PDF 扫描</b> 将相机或图库中的页面做成 PDF</li>
-<li><b>打印</b> 在你的 Wi-Fi 打印机上打印照片和 PDF，无需打印机应用</li>
-<li><b>屏幕录制</b> 录制屏幕，然后在视频编辑器中剪辑</li>
-<li><b>二维码和条形码</b> 通过相机或照片读取代码，也可以制作代码</li>
-<li><b>重复项查找器</b> 照片、视频、音乐和文件的副本</li>
-</ul>
-</div>
-<div class="cat">
-<h3>工具组合</h3>
-<p>把工具串联起来，让每个工具处理上一个工具的成果，并保存这个组合以便再次运行。例如：模糊视频中的人脸，缩小视频，转成 GIF，然后再把 GIF 压小。</p>
-</div>
     </div>
-  </details>
+  </div>
 </section>
 
 </main>
 
 <footer>
   <div class="wrap">
-    <p class="row">
-      <span>Media&amp;More! 由 MateusGSM 开发。</span>
-      <a href="/zh/privacy.html">隐私政策</a>
-      <a href="/zh/licenses.html">开源许可</a>
-      <a href="/zh/terms.html">使用条款</a>
-      <a href="/zh/website-privacy.html">网站隐私政策</a>
-      <a href="/credits.html">图片来源</a> <span class="en-only">（英文）</span>
-      <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">联系</a>
-      <span>Google Play：即将推出</span>
-    </p>
+    <p class="made"><b>Media&amp;More! 由 MateusGSM 开发。</b> <span>Google Play：即将推出</span></p>
+    <ul class="links">
+      <li><a href="/zh/privacy.html">隐私政策</a></li>
+      <li><a href="/zh/licenses.html">开源许可</a></li>
+      <li><a href="/zh/terms.html">使用条款</a></li>
+      <li><a href="/zh/website-privacy.html">网站隐私政策</a></li>
+      <li><a href="/credits.html">图片来源</a> <span class="en-only">（英文）</span></li>
+      <li><a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">联系</a></li>
+    </ul>
     <p class="fine" id="people-note"><span aria-hidden="true">*</span> 图库截图中的知名人士与 Media&amp;More! 没有任何关系，也不为其背书。他们的照片来自开放许可的测试数据集，只用于展示应用的功能。截图中的所有照片、视频和录音都是真实的，并按自由许可使用，详见<a href="/credits.html">图片来源</a> <span class="en-only">（英文）</span>。</p>
     <p class="fine machine">本页面由英文自动翻译。 <a href="/" hreflang="en" data-lang="en">English</a></p>
   </div>
 </footer>
 
+<dialog id="viewer" aria-labelledby="cap-title">
+  <div class="v-screen" id="v-screen" tabindex="0" role="group" aria-label="截图。滚动查看整个页面。"><img id="v-img" alt=""></div>
+  <div class="v-side">
+    <div aria-live="polite">
+      <h2 id="cap-title"></h2>
+      <p id="cap-desc"></p>
+      <p id="cap-credit" class="credit" hidden></p>
+    </div>
+    <div class="v-step">
+      <button type="button" class="round" id="prev" aria-label="上一个界面"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg></button>
+      <button type="button" class="round" id="next" aria-label="下一个界面"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg></button>
+    </div>
+  </div>
+  <button type="button" class="round v-close" id="v-close" aria-label="关闭"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#close"/></svg></button>
+</dialog>
+
 <script type="application/json" id="strings">{"button": "上架时通知我", "on": "你会收到通知", "done": "好了。应用上架时，这台设备会收到一条通知。", "off": "关闭", "turnedOff": "已关闭。你不会收到这个网站的通知。", "failed": "无法开启通知（{why}）。请稍后再试。", "notYet": "这个网站的通知还没有开启。请过段时间再来看看。", "ios": "在 iPhone 和 iPad 上，需要先把网站添加到主屏幕才能收到通知：点按“共享”，再点按<strong>“添加到主屏幕”<\/strong>，从那里打开 Media&amp;More!，然后再点一次这个按钮。", "unsupported": "这个浏览器无法显示网站通知。请试试 Chrome、Firefox、Edge 或 Safari。", "blocked": "这个网站的通知已被屏蔽。你可以在浏览器的网站设置中允许通知，然后再点一次。", "stuck": "浏览器已允许，但 OneSignal 没有完成这台设备的注册。请一分钟后再试。", "noProblem": "没关系，什么都没有开启。", "alt": "{title}的截图：{desc}", "seeCredits": "查看来源", "aboutPeople": "关于这些照片中的人"}</script>
-<script src="/assets/explorer.js?v=4" defer></script>
+<script src="/assets/explorer.js?v=5" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=3" defer></script>
+<script src="/assets/site.js?v=4" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>

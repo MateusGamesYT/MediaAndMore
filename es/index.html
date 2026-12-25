@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Media&amp;More! para Android: 56 herramientas multimedia que funcionan en tu teléfono</title>
 <meta name="description" content="56 herramientas para fotos, vídeos, audio, documentos y archivos, una Galería que encuentra personas y cosas, una agenda con notas y alarmas, un lector de archivos e impresión en impresoras Wi-Fi. Tus archivos se procesan en tu teléfono y nunca se suben.">
-<meta name="theme-color" content="#0B0B10">
 <meta property="og:title" content="Media&amp;More! para Android">
 <meta property="og:description" content="56 herramientas multimedia que trabajan en tu teléfono. Tus archivos nunca se suben.">
 <meta property="og:image" content="https://mediaandmore.mateusgsmdev.workers.dev/assets/img/promo-poster.webp?v=3">
@@ -21,25 +20,30 @@
 <link rel="alternate" hreflang="ko" href="https://mediaandmore.mateusgsmdev.workers.dev/ko/">
 <link rel="alternate" hreflang="zh-Hans" href="https://mediaandmore.mateusgsmdev.workers.dev/zh/">
 <link rel="alternate" hreflang="x-default" href="https://mediaandmore.mateusgsmdev.workers.dev/">
+<meta name="theme-color" content="#FFD84A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#251C70" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=13">
+<link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=14">
 
 </head>
 <body class="home">
+<script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">Saltar al contenido</a>
 
-<div class="band">
-<header class="site-head on-band">
+<div class="top">
+<header class="site-head">
   <div class="wrap">
-    <a class="brand" href="/es/"><img src="/assets/img/icon-192.png" alt="" width="32" height="32"><span>Media&amp;More!</span></a>
+    <a class="brand" href="/es/"><img src="/assets/img/icon-192.png" alt="" width="36" height="36"><span>Media&amp;More!</span></a>
     <nav aria-label="Principal">
-      <a class="wide" href="/es/#screens">Pantallas</a>
+      <a class="wide" href="#tools">Herramientas</a>
+      <a class="wide" href="#screens">Pantallas</a>
       <a class="mid" href="/es/privacy.html">Privacidad</a>
       <details class="lang">
-        <summary aria-label="Idioma: Español"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#globe"/></svg><span>ES</span></summary>
+        <summary><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#globe"/></svg><span class="sr">Idioma: </span><span>ES</span></summary>
         <ul>
 <li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li>
 <li><a href="/pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a></li>
@@ -63,23 +67,20 @@
 <main id="main">
 <section class="hero wrap" aria-labelledby="hero-h">
   <div class="hero-text">
-    <p class="kicker">App para Android · Gratis</p>
-    <h1 id="hero-h">Media<span class="amp">&amp;</span>More!</h1>
-    <p class="tagline">Todo en tu teléfono. <span>Sin nube.</span></p>
-    <p class="lede">Una app para Android con 56 herramientas para tus fotos, vídeos, música y documentos, todo en un mismo sitio. Todo ocurre en tu teléfono, así que tus archivos nunca se suben a ninguna parte.</p>
+    <h1 id="hero-h">Una app para Android con 56 herramientas para tus fotos, vídeos, música y documentos, todo en un mismo sitio.</h1>
+    <p class="lede">Todo ocurre en tu teléfono, así que tus archivos nunca se suben a ninguna parte.</p>
 
     <!-- Launch notification: a "Notify me" button for browser notifications, sent with OneSignal's free
          web push (setup in README.md). assets/notify.js does the work; nothing is asked until the tap. -->
     <div class="notify" id="notify">
-      <p class="notify-label">Aún no está en Google Play. ¿Quieres saber cuándo llegue?</p>
       <div class="actions">
         <a class="btn" id="hero-test" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Quiero probarla</a>
-        <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>Avísame cuando salga</span></button>
+        <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#bell"/></svg><span>Avísame cuando salga</span></button>
       </div>
-      <p class="note" id="notify-msg" role="status">Tu navegador mostrará una notificación cuando salga la app. Nada más. <a href="/es/website-privacy.html">Privacidad del sitio web</a></p>
       <p class="hero-next" id="hero-next" hidden>¿Te uniste al grupo? Ahora <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">apúntate en Google Play</a> para descargar la app. <button class="text-btn" type="button" data-not-joined>No me uní al grupo</button></p>
+      <p class="note"><b>Gratis, para Android 10 o posterior.</b> Aún no está en Google Play. ¿Quieres saber cuándo llegue?</p>
+      <p class="note" id="notify-msg" role="status">Tu navegador mostrará una notificación cuando salga la app. Nada más. <a href="/es/website-privacy.html">Privacidad del sitio web</a></p>
     </div>
-    <p class="small">Gratis, para Android 10 o posterior.</p>
   </div>
 
   <figure class="trailer" id="video">
@@ -91,339 +92,441 @@
     <figcaption>El tráiler: 58 segundos, con narración en inglés y música.</figcaption>
   </figure>
 </section>
+
+<div class="wall wrap" aria-hidden="true">
+<a class="tile c-edit" href="#tool-photo-editor" title="Editor de fotos" tabindex="-1" style="--i:0"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_editor"/></svg></a>
+<a class="tile c-edit" href="#tool-video-editor" title="Editor de vídeo" tabindex="-1" style="--i:1"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_editor"/></svg></a>
+<a class="tile c-edit" href="#tool-raw-developer" title="Revelador RAW" tabindex="-1" style="--i:2"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_raw"/></svg></a>
+<a class="tile c-edit" href="#tool-hdr-merge" title="Fusión HDR" tabindex="-1" style="--i:3"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr"/></svg></a>
+<a class="tile c-edit" href="#tool-hdr-camera" title="Cámara HDR" tabindex="-1" style="--i:4"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr_camera"/></svg></a>
+<a class="tile c-edit" href="#tool-magic-eraser" title="Borrador mágico" tabindex="-1" style="--i:5"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_eraser"/></svg></a>
+<a class="tile c-edit" href="#tool-background-remover" title="Eliminador de fondo" tabindex="-1" style="--i:6"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_cutout"/></svg></a>
+<a class="tile c-edit" href="#tool-auto-enhance" title="Mejora automática" tabindex="-1" style="--i:7"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_enhance"/></svg></a>
+<a class="tile c-edit" href="#tool-denoiser" title="Eliminador de ruido" tabindex="-1" style="--i:8"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_denoise"/></svg></a>
+<a class="tile c-images" href="#tool-image-compressor" title="Compresor de imágenes" tabindex="-1" style="--i:9"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_image_compress"/></svg></a>
+<a class="tile c-images" href="#tool-lossless-image-optimizer" title="Optimizador de imágenes sin pérdida" tabindex="-1" style="--i:10"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_lossless"/></svg></a>
+<a class="tile c-images" href="#tool-convert-images" title="Convertir imágenes" tabindex="-1" style="--i:11"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_convert"/></svg></a>
+<a class="tile c-images" href="#tool-merge-images" title="Unir imágenes" tabindex="-1" style="--i:12"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge"/></svg></a>
+<a class="tile c-images" href="#tool-multi-shot-stitcher" title="Ensamblador de fotos" tabindex="-1" style="--i:13"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stitch"/></svg></a>
+<a class="tile c-images" href="#tool-bulk-watermark" title="Marca de agua en lote" tabindex="-1" style="--i:14"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_watermark"/></svg></a>
+<a class="tile c-video" href="#tool-auto-reframe" title="Reencuadre automático" tabindex="-1" style="--i:15"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#crop"/></svg></a>
+<a class="tile c-video" href="#tool-auto-subtitles" title="Subtítulos automáticos" tabindex="-1" style="--i:16"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_subtitles"/></svg></a>
+<a class="tile c-video" href="#tool-highlight-video" title="Vídeo destacado" tabindex="-1" style="--i:17"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_highlight"/></svg></a>
+<a class="tile c-video" href="#tool-split-videos" title="Dividir vídeos" tabindex="-1" style="--i:18"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_split"/></svg></a>
+<a class="tile c-video" href="#tool-trim-rotate-video" title="Recortar y girar vídeo" tabindex="-1" style="--i:19"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_trim"/></svg></a>
+<a class="tile c-video" href="#tool-lossless-video-optimizer" title="Optimizador de vídeo sin pérdida" tabindex="-1" style="--i:20"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_optimize"/></svg></a>
+<a class="tile c-video" href="#tool-video-compressor" title="Compresor de vídeo" tabindex="-1" style="--i:21"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_compress"/></svg></a>
+<a class="tile c-video" href="#tool-merge-videos" title="Unir vídeos" tabindex="-1" style="--i:22"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_merge"/></svg></a>
+<a class="tile c-video" href="#tool-speed-timelapse" title="Velocidad y timelapse" tabindex="-1" style="--i:23"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_speed"/></svg></a>
+<a class="tile c-video" href="#tool-remove-video-audio" title="Quitar audio del vídeo" tabindex="-1" style="--i:24"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_mute"/></svg></a>
+<a class="tile c-video" href="#tool-video-gif" title="Vídeo → GIF" tabindex="-1" style="--i:25"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_gif"/></svg></a>
+<a class="tile c-video" href="#tool-gif-compressor" title="Compresor de GIF" tabindex="-1" style="--i:26"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_compress"/></svg></a>
+<a class="tile c-video" href="#tool-gif-optimizer" title="Optimizador de GIF" tabindex="-1" style="--i:27"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_optimize"/></svg></a>
+<a class="tile c-video" href="#tool-video-stabiliser" title="Estabilizador de vídeo" tabindex="-1" style="--i:28"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stabilize"/></svg></a>
+<a class="tile c-audio" href="#tool-trim-audio" title="Recortar audio" tabindex="-1" style="--i:29"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_trim"/></svg></a>
+<a class="tile c-audio" href="#tool-merge-audio" title="Unir audio" tabindex="-1" style="--i:30"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_merge"/></svg></a>
+<a class="tile c-audio" href="#tool-convert-audio" title="Convertir audio" tabindex="-1" style="--i:31"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_convert"/></svg></a>
+<a class="tile c-audio" href="#tool-volume-normalize" title="Volumen y normalización" tabindex="-1" style="--i:32"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_volume"/></svg></a>
+<a class="tile c-audio" href="#tool-speed-pitch" title="Velocidad y tono" tabindex="-1" style="--i:33"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_speed"/></svg></a>
+<a class="tile c-audio" href="#tool-split-audio" title="Dividir audio" tabindex="-1" style="--i:34"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_split"/></svg></a>
+<a class="tile c-audio" href="#tool-remove-background-noise" title="Quitar ruido de fondo" tabindex="-1" style="--i:35"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_noise"/></svg></a>
+<a class="tile c-audio" href="#tool-remove-silence" title="Quitar silencio" tabindex="-1" style="--i:36"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_silence"/></svg></a>
+<a class="tile c-audio" href="#tool-speech-to-text" title="Voz a texto" tabindex="-1" style="--i:37"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_transcribe"/></svg></a>
+<a class="tile c-audio" href="#tool-text-to-speech" title="Texto a voz" tabindex="-1" style="--i:38"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_tts"/></svg></a>
+<a class="tile c-audio" href="#tool-voice-cloning" title="Clonación de voz" tabindex="-1" style="--i:39"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_voice_clone"/></svg></a>
+<a class="tile c-audio" href="#tool-extract-audio" title="Extraer audio" tabindex="-1" style="--i:40"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio"/></svg></a>
+<a class="tile c-documents" href="#tool-pdf-editor" title="Editor de PDF" tabindex="-1" style="--i:41"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_edit"/></svg></a>
+<a class="tile c-documents" href="#tool-pdf-images" title="PDF → imágenes" tabindex="-1" style="--i:42"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_images"/></svg></a>
+<a class="tile c-documents" href="#tool-images-pdf" title="Imágenes → PDF" tabindex="-1" style="--i:43"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_images_pdf"/></svg></a>
+<a class="tile c-documents" href="#tool-merge-pdfs" title="Unir PDF" tabindex="-1" style="--i:44"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge_pdf"/></svg></a>
+<a class="tile c-documents" href="#tool-extract-pdf-pages" title="Extraer páginas de PDF" tabindex="-1" style="--i:45"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_pages"/></svg></a>
+<a class="tile c-privacy" href="#tool-blur-faces-private-info" title="Desenfocar caras y datos privados" tabindex="-1" style="--i:46"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_faceblur"/></svg></a>
+<a class="tile c-privacy" href="#tool-blur-pixelate" title="Desenfocar y pixelar" tabindex="-1" style="--i:47"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_redact"/></svg></a>
+<a class="tile c-privacy" href="#tool-metadata-viewer" title="Visor de metadatos" tabindex="-1" style="--i:48"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_inspect"/></svg></a>
+<a class="tile c-privacy" href="#tool-remove-metadata" title="Quitar metadatos" tabindex="-1" style="--i:49"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_metadata"/></svg></a>
+<a class="tile c-privacy" href="#tool-pdf-scanner" title="Escáner de PDF" tabindex="-1" style="--i:50"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_scanner"/></svg></a>
+<a class="tile c-privacy" href="#tool-print" title="Imprimir" tabindex="-1" style="--i:51"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_print"/></svg></a>
+<a class="tile c-privacy" href="#tool-screen-recorder" title="Grabador de pantalla" tabindex="-1" style="--i:52"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_screen_record"/></svg></a>
+<a class="tile c-privacy" href="#tool-qr-codes-barcodes" title="Códigos QR y de barras" tabindex="-1" style="--i:53"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_qr"/></svg></a>
+<a class="tile c-privacy" href="#tool-duplicate-finder" title="Buscador de duplicados" tabindex="-1" style="--i:54"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_duplicates"/></svg></a>
+<a class="tile c-stack" href="#tool-tool-stack" title="Cadena de herramientas" tabindex="-1" style="--i:55"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stack"/></svg></a>
+</div>
 </div>
 
-<section class="features wrap" id="features" aria-labelledby="features-h">
-  <h2 id="features-h">Qué hace</h2>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-teal">Galería</span>
-      <h3>Encuentra cualquier foto. Solo descríbela.</h3>
-      <p>Busca en tu galería con palabras normales, como «perro en la playa», o por el lugar donde se hizo la foto. También agrupa por persona las caras de tus fotos.</p>
-    </div>
-    <div class="feature-shot short"><img src="/assets/screens/feature-gallery-search.webp" width="618" height="1089" alt="La búsqueda de «perro en la playa» en la Galería, con las fotos encontradas" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-blue">Chat con IA</span>
-      <h3>Una IA que pregunta antes de actuar</h3>
-      <p>Pregunta sobre un PDF, encuentra fotos o di «recuérdamelo todos los viernes a las 10». Funciona en tu teléfono y nada cambia hasta que tocas Permitir.</p>
-    </div>
-    <div class="feature-shot short"><img src="/assets/screens/feature-chat.webp" width="530" height="934" alt="El Chat ofreciendo añadir un recordatorio semanal a la Agenda, con los botones para permitirlo o no" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-amber">Agenda</span>
-      <h3>Planes, tareas, notas y alarmas en un solo lugar</h3>
-      <p>Un calendario, tareas con pasos, hábitos, alarmas y temporizadores, y notas que puedes escribir, dibujar o dictar. Sin crear una cuenta.</p>
-    </div>
-    <div class="feature-shot"><img src="/assets/screens/planner-calendar.webp?v=4" width="618" height="1372" alt="La Agenda con el calendario del mes y los planes de hoy" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-pink">Vídeo</span>
-      <h3>Un editor de vídeo de verdad</h3>
-      <p>Una línea de tiempo con textos, subtítulos, música y superposiciones, y reencuadre para formato vertical.</p>
-    </div>
-    <div class="feature-shot dark short"><img src="/assets/screens/feature-video-editor.webp" width="530" height="934" alt="El editor de vídeo con su línea de tiempo" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-violet">Privacidad</span>
-      <h3>Herramientas de privacidad incluidas</h3>
-      <p>Difumina o pixela caras y matrículas antes de compartir, y mira lo que los metadatos de un archivo dicen de ti.</p>
-    </div>
-    <div class="feature-shot dark short"><img src="/assets/screens/feature-blur-face.webp" width="530" height="934" alt="Una foto en la app con la cara pixelada" loading="lazy" decoding="async"></div>
-  </article>
+<section class="chest" id="tools" aria-labelledby="tools-h">
+  <div class="chest-head wrap">
+    <h2 id="tools-h" lang="en">Media</h2>
+    <p>Las 56 herramientas</p>
+    <form class="find" role="search" id="find" hidden>
+      <label class="sr" for="find-q">Buscar herramientas</label>
+      <svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#search"/></svg>
+      <input id="find-q" type="search" placeholder="Buscar herramientas" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="found">
+      <button type="reset" id="find-x" aria-label="Borrar búsqueda" hidden><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#close"/></svg></button>
+    </form>
+  </div>
+  <div id="found" hidden>
+    <p class="wrap found-n" role="status" data-none="Ninguna herramienta coincide."></p>
+    <ul class="tools wrap"></ul>
+  </div>
+  <div id="drawers">
+<details class="drawer c-edit" id="tools-edit">
+<summary><div class="wrap">
+  <h3>Edición e IA&nbsp;<span class="n">9</span></h3>
+  <p>Retoca, recorta y mejora con IA</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_editor"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_editor"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_raw"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr_camera"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_eraser"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_cutout"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_enhance"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_denoise"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-edit" id="tool-photo-editor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_editor"/></svg></span><div><b>Editor de fotos</b><p>Recorta, endereza, luz, color y filtros</p></div></li>
+<li class="tool c-edit" id="tool-video-editor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_editor"/></svg></span><div><b><a href="/assets/screens/video-editor.webp?v=4" data-open="video-editor">Editor de vídeo</a></b><p>Cortar, unir, encuadrar, color, textos y música</p></div></li>
+<li class="tool c-edit" id="tool-raw-developer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_raw"/></svg></span><div><b>Revelador RAW</b><p>Ajusta con precisión fotos RAW y luego edítalas</p></div></li>
+<li class="tool c-edit" id="tool-hdr-merge"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr"/></svg></span><div><b>Fusión HDR</b><p>Combina fotos que ya hiciste con distinto brillo</p></div></li>
+<li class="tool c-edit" id="tool-hdr-camera"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr_camera"/></svg></span><div><b>Cámara HDR</b><p>Toma fotos con distinta luminosidad, combinadas en una sola foto HDR</p></div></li>
+<li class="tool c-edit" id="tool-magic-eraser"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_eraser"/></svg></span><div><b>Borrador mágico</b><p>Borra personas y objetos con IA</p></div></li>
+<li class="tool c-edit" id="tool-background-remover"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_cutout"/></svg></span><div><b>Eliminador de fondo</b><p>Recorta el sujeto como un PNG transparente</p></div></li>
+<li class="tool c-edit" id="tool-auto-enhance"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_enhance"/></svg></span><div><b>Mejora automática</b><p>Un toque: luz, color y detalle con IA</p></div></li>
+<li class="tool c-edit" id="tool-denoiser"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_denoise"/></svg></span><div><b><a href="/assets/screens/denoiser.webp?v=4" data-open="denoiser">Eliminador de ruido</a></b><p>Limpia el grano de fotos, archivos RAW y vídeos</p></div></li>
+</ul>
+<div class="intro"><h4>Un editor de vídeo de verdad</h4><p>Una línea de tiempo con textos, subtítulos, música y superposiciones, y reencuadre para formato vertical.</p></div>
+<ul class="strip" aria-label="Edición e IA">
+<li class="shot" style="--r:530/934"><a href="/assets/screens/feature-video-editor.webp?v=4" data-shot="feature-video-editor" data-title="Editor de vídeo" data-desc="El editor de vídeo con su línea de tiempo" data-bg="dark"><span class="pic"><img src="/assets/screens/feature-video-editor.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Editor de vídeo</b> <span class="what">El editor de vídeo con su línea de tiempo</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor.webp?v=4" data-shot="video-editor" data-title="Editor de vídeo" data-desc="Cortar, unir, encuadrar, color, textos y música." data-credit="Un vídeo del Global Lives Project (CC BY 3.0) y fotos con licencia CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Editor de vídeo</b> <span class="what">Cortar, unir, encuadrar, color, textos y música.</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor-overlay.webp?v=4" data-shot="video-editor-overlay" data-title="Editor de vídeo: superposición" data-desc="Una imagen sobre el vídeo, sin su fondo verde." data-credit="Un vídeo del Global Lives Project (CC BY 3.0) y fotos con licencia CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor-overlay.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Editor de vídeo: superposición</b> <span class="what">Una imagen sobre el vídeo, sin su fondo verde.</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor-captions.webp?v=4" data-shot="video-editor-captions" data-title="Editor de vídeo: subtítulos" data-desc="Subtítulos escritos a partir de lo que se dice en los clips." data-credit="Un vídeo del Global Lives Project (CC BY 3.0) y fotos con licencia CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor-captions.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Editor de vídeo: subtítulos</b> <span class="what">Subtítulos escritos a partir de lo que se dice en los clips.</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor-reframe.webp?v=4" data-shot="video-editor-reframe" data-title="Editor de vídeo: encuadre" data-desc="Estabiliza clips movidos o reencuádralos en vertical." data-credit="Un vídeo del Global Lives Project (CC BY 3.0) y fotos con licencia CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor-reframe.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Editor de vídeo: encuadre</b> <span class="what">Estabiliza clips movidos o reencuádralos en vertical.</span></a></li>
+<li class="shot"><a href="/assets/screens/denoiser.webp?v=4" data-shot="denoiser" data-title="Eliminador de ruido" data-desc="Limpia el grano de fotos, archivos RAW y vídeos." data-credit="Una foto de móvil con ruido del conjunto de datos SIDD (licencia MIT)." data-credit-href="/credits.html#denoise"><span class="pic"><img src="/assets/screens/denoiser.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Eliminador de ruido</b> <span class="what">Limpia el grano de fotos, archivos RAW y vídeos.</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-images" id="tools-images">
+<summary><div class="wrap">
+  <h3>Imágenes&nbsp;<span class="n">6</span></h3>
+  <p>Comprime, convierte, combina y marca fotos</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_image_compress"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_lossless"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_convert"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stitch"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_watermark"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-images" id="tool-image-compressor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_image_compress"/></svg></span><div><b>Compresor de imágenes</b><p>JPEG o WebP con límites de calidad y tamaño</p></div></li>
+<li class="tool c-images" id="tool-lossless-image-optimizer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_lossless"/></svg></span><div><b>Optimizador de imágenes sin pérdida</b><p>Fotos y capturas de pantalla más pequeñas, con cada píxel conservado</p></div></li>
+<li class="tool c-images" id="tool-convert-images"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_convert"/></svg></span><div><b>Convertir imágenes</b><p>PNG, JPEG o WebP desde casi cualquier formato</p></div></li>
+<li class="tool c-images" id="tool-merge-images"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge"/></svg></span><div><b>Unir imágenes</b><p>Apila, alinea o empaqueta imágenes en un solo PNG</p></div></li>
+<li class="tool c-images" id="tool-multi-shot-stitcher"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stitch"/></svg></span><div><b>Ensamblador de fotos</b><p>Une fotos solapadas en una panorámica</p></div></li>
+<li class="tool c-images" id="tool-bulk-watermark"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_watermark"/></svg></span><div><b>Marca de agua en lote</b><p>Texto o logotipo en todas las fotos de un lote</p></div></li>
+</ul>
+
+</div>
+</details>
+<details class="drawer c-video" id="tools-video">
+<summary><div class="wrap">
+  <h3>Vídeo y GIF&nbsp;<span class="n">14</span></h3>
+  <p>Edita, corta, reduce y convierte vídeos en GIF</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#crop"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_subtitles"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_highlight"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_split"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_trim"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_optimize"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_compress"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_merge"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_speed"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_mute"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_gif"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_compress"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_optimize"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stabilize"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-video" id="tool-auto-reframe"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#crop"/></svg></span><div><b>Reencuadre automático</b><p>Vertical o cuadrado, con el sujeto dentro de la imagen</p></div></li>
+<li class="tool c-video" id="tool-auto-subtitles"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_subtitles"/></svg></span><div><b><a href="/assets/screens/auto-subtitles.webp?v=4" data-open="auto-subtitles">Subtítulos automáticos</a></b><p>Subtítulos de lo que se dice, en 99 idiomas</p></div></li>
+<li class="tool c-video" id="tool-highlight-video"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_highlight"/></svg></span><div><b><a href="/assets/screens/highlight.webp?v=4" data-open="highlight">Vídeo destacado</a></b><p>Tus mejores momentos, cortados al ritmo de la música, automáticamente</p></div></li>
+<li class="tool c-video" id="tool-split-videos"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_split"/></svg></span><div><b>Dividir vídeos</b><p>Corta en partes de igual duración sin recodificar</p></div></li>
+<li class="tool c-video" id="tool-trim-rotate-video"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_trim"/></svg></span><div><b>Recortar y girar vídeo</b><p>Quita el principio y el final, corrige vídeos grabados de lado</p></div></li>
+<li class="tool c-video" id="tool-lossless-video-optimizer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_optimize"/></svg></span><div><b>Optimizador de vídeo sin pérdida</b><p>Reempaqueta para un inicio rápido; calidad intacta</p></div></li>
+<li class="tool c-video" id="tool-video-compressor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_compress"/></svg></span><div><b>Compresor de vídeo</b><p>Recodifica a archivos MP4 H.264 más pequeños</p></div></li>
+<li class="tool c-video" id="tool-merge-videos"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_merge"/></svg></span><div><b>Unir vídeos</b><p>Une clips en un solo vídeo, en tu orden</p></div></li>
+<li class="tool c-video" id="tool-speed-timelapse"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_speed"/></svg></span><div><b><a href="/assets/screens/speed.webp?v=4" data-open="speed">Velocidad y timelapse</a></b><p>Cámara lenta, avance rápido, timelapses</p></div></li>
+<li class="tool c-video" id="tool-remove-video-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_mute"/></svg></span><div><b>Quitar audio del vídeo</b><p>Copias silenciosas con el vídeo intacto</p></div></li>
+<li class="tool c-video" id="tool-video-gif"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_gif"/></svg></span><div><b>Vídeo → GIF</b><p>GIF animados con colores adaptativos</p></div></li>
+<li class="tool c-video" id="tool-gif-compressor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_compress"/></svg></span><div><b>Compresor de GIF</b><p>GIF más pequeños: tamaño, velocidad de fotogramas, colores</p></div></li>
+<li class="tool c-video" id="tool-gif-optimizer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_optimize"/></svg></span><div><b>Optimizador de GIF</b><p>GIF más pequeños; cambia su tamaño o ralentízalos si quieres</p></div></li>
+<li class="tool c-video" id="tool-video-stabiliser"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stabilize"/></svg></span><div><b>Estabilizador de vídeo</b><p>Quita el temblor de los vídeos grabados a mano</p></div></li>
+</ul>
+<ul class="strip" aria-label="Vídeo y GIF">
+<li class="shot"><a href="/assets/screens/highlight.webp?v=4" data-shot="highlight" data-title="Vídeo destacado" data-desc="Tus mejores momentos, cortados al ritmo de la música, automáticamente." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/highlight.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Vídeo destacado<span aria-hidden="true">*</span></b> <span class="what">Tus mejores momentos, cortados al ritmo de la música, automáticamente.</span></a></li>
+<li class="shot"><a href="/assets/screens/highlight-ai.webp?v=4" data-shot="highlight-ai" data-title="Vídeo destacado: edición con IA" data-desc="Dile a la IA lo que quieres, o deja que elija ella." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/highlight-ai.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Vídeo destacado: edición con IA<span aria-hidden="true">*</span></b> <span class="what">Dile a la IA lo que quieres, o deja que elija ella.</span></a></li>
+<li class="shot"><a href="/assets/screens/highlight-ai-editor.webp?v=4" data-shot="highlight-ai-editor" data-title="Vídeo destacado: la edición" data-desc="Abre la edición de la IA en el editor de vídeo para cambiarla." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark"><span class="pic"><img src="/assets/screens/highlight-ai-editor.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Vídeo destacado: la edición<span aria-hidden="true">*</span></b> <span class="what">Abre la edición de la IA en el editor de vídeo para cambiarla.</span></a></li>
+<li class="shot"><a href="/assets/screens/auto-subtitles.webp?v=4" data-shot="auto-subtitles" data-title="Subtítulos automáticos" data-desc="Subtítulos de lo que se dice, en 99 idiomas."><span class="pic"><img src="/assets/screens/auto-subtitles.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Subtítulos automáticos</b> <span class="what">Subtítulos de lo que se dice, en 99 idiomas.</span></a></li>
+<li class="shot"><a href="/assets/screens/speed.webp?v=4" data-shot="speed" data-title="Velocidad y timelapse" data-desc="Cámara lenta, avance rápido, timelapses."><span class="pic"><img src="/assets/screens/speed.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Velocidad y timelapse</b> <span class="what">Cámara lenta, avance rápido, timelapses.</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-audio" id="tools-audio">
+<summary><div class="wrap">
+  <h3>Audio&nbsp;<span class="n">12</span></h3>
+  <p>Recorta, une, convierte y ajusta archivos de audio</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_trim"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_merge"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_convert"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_volume"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_speed"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_split"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_noise"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_silence"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_transcribe"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_tts"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_voice_clone"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-audio" id="tool-trim-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_trim"/></svg></span><div><b><a href="/assets/screens/trim-audio.webp?v=4" data-open="trim-audio">Recortar audio</a></b><p>Conserva el fragmento que quieras, con fundidos</p></div></li>
+<li class="tool c-audio" id="tool-merge-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_merge"/></svg></span><div><b>Unir audio</b><p>Une archivos de audio, con fundidos cruzados</p></div></li>
+<li class="tool c-audio" id="tool-convert-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_convert"/></svg></span><div><b>Convertir audio</b><p>MP3, M4A, Opus, FLAC o WAV</p></div></li>
+<li class="tool c-audio" id="tool-volume-normalize"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_volume"/></svg></span><div><b><a href="/assets/screens/volume.webp?v=4" data-open="volume">Volumen y normalización</a></b><p>Misma sonoridad, más alto o más bajo</p></div></li>
+<li class="tool c-audio" id="tool-speed-pitch"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_speed"/></svg></span><div><b>Velocidad y tono</b><p>Más rápido o más lento, más agudo o más grave</p></div></li>
+<li class="tool c-audio" id="tool-split-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_split"/></svg></span><div><b>Dividir audio</b><p>En partes, por duración o en los silencios</p></div></li>
+<li class="tool c-audio" id="tool-remove-background-noise"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_noise"/></svg></span><div><b><a href="/assets/screens/noise-remover.webp?v=4" data-open="noise-remover">Quitar ruido de fondo</a></b><p>Voces claras; quita siseo, zumbido y ruido</p></div></li>
+<li class="tool c-audio" id="tool-remove-silence"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_silence"/></svg></span><div><b><a href="/assets/screens/remove-silence.webp?v=4" data-open="remove-silence">Quitar silencio</a></b><p>Recorta silencios al inicio, al final y pausas largas</p></div></li>
+<li class="tool c-audio" id="tool-speech-to-text"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_transcribe"/></svg></span><div><b><a href="/assets/screens/speech-to-text.webp?v=4" data-open="speech-to-text">Voz a texto</a></b><p>Transcribe grabaciones, notas de voz y vídeos</p></div></li>
+<li class="tool c-audio" id="tool-text-to-speech"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_tts"/></svg></span><div><b><a href="/assets/screens/text-to-speech.webp?v=4" data-open="text-to-speech">Texto a voz</a></b><p>Lee el texto en voz alta: con voz realista o de robot</p></div></li>
+<li class="tool c-audio" id="tool-voice-cloning"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_voice_clone"/></svg></span><div><b>Clonación de voz</b><p>Crea una voz realista a partir de una grabación</p></div></li>
+<li class="tool c-audio" id="tool-extract-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio"/></svg></span><div><b>Extraer audio</b><p>Guardar el sonido de vídeos</p></div></li>
+</ul>
+<ul class="strip" aria-label="Audio">
+<li class="shot"><a href="/assets/screens/trim-audio.webp?v=4" data-shot="trim-audio" data-title="Recortar audio" data-desc="Conserva el fragmento que quieras, con fundidos." data-credit="Música con licencia CC BY 3.0 y una lectura con CC BY 4.0." data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/trim-audio.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Recortar audio</b> <span class="what">Conserva el fragmento que quieras, con fundidos.</span></a></li>
+<li class="shot"><a href="/assets/screens/remove-silence.webp?v=4" data-shot="remove-silence" data-title="Quitar silencio" data-desc="Recorta silencios al inicio, al final y pausas largas." data-credit="Música con licencia CC BY 3.0 y una lectura con CC BY 4.0." data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/remove-silence.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Quitar silencio</b> <span class="what">Recorta silencios al inicio, al final y pausas largas.</span></a></li>
+<li class="shot"><a href="/assets/screens/volume.webp?v=4" data-shot="volume" data-title="Volumen y normalización" data-desc="Misma sonoridad, más alto o más bajo." data-credit="Música con licencia CC BY 3.0 y una lectura con CC BY 4.0." data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/volume.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Volumen y normalización</b> <span class="what">Misma sonoridad, más alto o más bajo.</span></a></li>
+<li class="shot"><a href="/assets/screens/noise-remover.webp?v=4" data-shot="noise-remover" data-title="Quitar ruido de fondo" data-desc="Voces claras; quita siseo, zumbido y ruido." data-credit="Grabaciones con licencia CC BY 3.0 y CC BY 4.0." data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/noise-remover.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Quitar ruido de fondo</b> <span class="what">Voces claras; quita siseo, zumbido y ruido.</span></a></li>
+<li class="shot"><a href="/assets/screens/speech-to-text.webp?v=4" data-shot="speech-to-text" data-title="Voz a texto" data-desc="Transcribe grabaciones, notas de voz y vídeos."><span class="pic"><img src="/assets/screens/speech-to-text.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Voz a texto</b> <span class="what">Transcribe grabaciones, notas de voz y vídeos.</span></a></li>
+<li class="shot"><a href="/assets/screens/text-to-speech.webp?v=4" data-shot="text-to-speech" data-title="Texto a voz" data-desc="Lee el texto en voz alta: con voz realista o de robot."><span class="pic"><img src="/assets/screens/text-to-speech.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Texto a voz</b> <span class="what">Lee el texto en voz alta: con voz realista o de robot.</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-documents" id="tools-documents">
+<summary><div class="wrap">
+  <h3>Documentos&nbsp;<span class="n">5</span></h3>
+  <p>Lee, edita, convierte y une documentos</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_edit"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_images"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_images_pdf"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge_pdf"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_pages"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-documents" id="tool-pdf-editor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_edit"/></svg></span><div><b>Editor de PDF</b><p>Reordena, gira, firma, escribe y rellena PDF</p></div></li>
+<li class="tool c-documents" id="tool-pdf-images"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_images"/></svg></span><div><b>PDF → imágenes</b><p>Cada página como PNG o JPEG</p></div></li>
+<li class="tool c-documents" id="tool-images-pdf"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_images_pdf"/></svg></span><div><b>Imágenes → PDF</b><p>Una página A4 por imagen, en tu orden</p></div></li>
+<li class="tool c-documents" id="tool-merge-pdfs"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge_pdf"/></svg></span><div><b>Unir PDF</b><p>Unir PDF conservando texto y enlaces</p></div></li>
+<li class="tool c-documents" id="tool-extract-pdf-pages"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_pages"/></svg></span><div><b>Extraer páginas de PDF</b><p>Elige páginas para un PDF nuevo o archivos separados</p></div></li>
+</ul>
+
+</div>
+</details>
+<details class="drawer c-privacy" id="tools-privacy">
+<summary><div class="wrap">
+  <h3>Privacidad y utilidades&nbsp;<span class="n">9</span></h3>
+  <p>Oculta caras, limpia archivos, imprime, escanea y graba</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_faceblur"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_redact"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_inspect"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_metadata"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_scanner"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_print"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_screen_record"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_qr"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_duplicates"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-privacy" id="tool-blur-faces-private-info"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_faceblur"/></svg></span><div><b><a href="/assets/screens/face-blur.webp?v=4" data-open="face-blur">Desenfocar caras y datos privados</a></b><p>Ocultar caras, matrículas, datos privados en textos y códigos</p></div></li>
+<li class="tool c-privacy" id="tool-blur-pixelate"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_redact"/></svg></span><div><b><a href="/assets/screens/feature-blur-face.webp?v=4" data-open="feature-blur-face">Desenfocar y pixelar</a></b><p>Oculta caras, matrículas y detalles privados</p></div></li>
+<li class="tool c-privacy" id="tool-metadata-viewer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_inspect"/></svg></span><div><b><a href="/assets/screens/metadata.webp?v=4" data-open="metadata">Visor de metadatos</a></b><p>Mira todo lo que un archivo dice de ti, y cámbialo</p></div></li>
+<li class="tool c-privacy" id="tool-remove-metadata"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_metadata"/></svg></span><div><b>Quitar metadatos</b><p>Quitar la ubicación, la cámara, el autor y los datos de fecha de cualquier archivo</p></div></li>
+<li class="tool c-privacy" id="tool-pdf-scanner"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_scanner"/></svg></span><div><b>Escáner de PDF</b><p>Páginas de la cámara o la galería a un PDF</p></div></li>
+<li class="tool c-privacy" id="tool-print"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_print"/></svg></span><div><b><a href="/assets/screens/print.webp?v=4" data-open="print">Imprimir</a></b><p>Fotos y PDF en tu impresora Wi-Fi, sin app de impresora</p></div></li>
+<li class="tool c-privacy" id="tool-screen-recorder"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_screen_record"/></svg></span><div><b>Grabador de pantalla</b><p>Graba tu pantalla y luego recórtala en el editor de vídeo</p></div></li>
+<li class="tool c-privacy" id="tool-qr-codes-barcodes"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_qr"/></svg></span><div><b>Códigos QR y de barras</b><p>Lee códigos con la cámara o desde una foto, y crea códigos</p></div></li>
+<li class="tool c-privacy" id="tool-duplicate-finder"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_duplicates"/></svg></span><div><b><a href="/assets/screens/duplicates.webp?v=4" data-open="duplicates">Buscador de duplicados</a></b><p>Copias de fotos, vídeos, música y archivos</p></div></li>
+</ul>
+<div class="intro"><h4>Herramientas de privacidad incluidas</h4><p>Difumina o pixela caras y matrículas antes de compartir, y mira lo que los metadatos de un archivo dicen de ti.</p></div>
+<ul class="strip" aria-label="Privacidad y utilidades">
+<li class="shot" style="--r:530/934"><a href="/assets/screens/feature-blur-face.webp?v=4" data-shot="feature-blur-face" data-title="Desenfocar y pixelar" data-desc="Una foto en la app con la cara pixelada" data-bg="dark"><span class="pic"><img src="/assets/screens/feature-blur-face.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Desenfocar y pixelar</b> <span class="what">Una foto en la app con la cara pixelada</span></a></li>
+<li class="shot"><a href="/assets/screens/face-blur.webp?v=4" data-shot="face-blur" data-title="Desenfocar caras y datos privados" data-desc="Ocultar caras, matrículas, datos privados en textos y códigos." data-credit="Fotos con licencia CC BY 2.0." data-credit-href="/credits.html#privacy"><span class="pic"><img src="/assets/screens/face-blur.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Desenfocar caras y datos privados</b> <span class="what">Ocultar caras, matrículas, datos privados en textos y códigos.</span></a></li>
+<li class="shot"><a href="/assets/screens/face-censor-looks.webp?v=4" data-shot="face-censor-looks" data-title="Desenfocar caras y datos privados: un estilo por persona" data-desc="Difuminado, pixelado, un emoji o una imagen, elegido para cada persona." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/face-censor-looks.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Desenfocar caras y datos privados: un estilo por persona<span aria-hidden="true">*</span></b> <span class="what">Difuminado, pixelado, un emoji o una imagen, elegido para cada persona.</span></a></li>
+<li class="shot" style="--r:530/934"><a href="/assets/screens/face-censor-result.webp?v=4" data-shot="face-censor-result" data-title="Desenfocar caras y datos privados: la foto guardada" data-desc="Una persona pixelada, otra bajo un emoji y otra difuminada." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" data-bg="black"><span class="pic"><img src="/assets/screens/face-censor-result.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Desenfocar caras y datos privados: la foto guardada<span aria-hidden="true">*</span></b> <span class="what">Una persona pixelada, otra bajo un emoji y otra difuminada.</span></a></li>
+<li class="shot"><a href="/assets/screens/face-censor-lip-sync.webp?v=4" data-shot="face-censor-lip-sync" data-title="Desenfocar caras y datos privados: sincronía labial" data-desc="Cubre una cara con dos imágenes que siguen la boca." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/face-censor-lip-sync.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Desenfocar caras y datos privados: sincronía labial<span aria-hidden="true">*</span></b> <span class="what">Cubre una cara con dos imágenes que siguen la boca.</span></a></li>
+<li class="shot"><a href="/assets/screens/metadata.webp?v=4" data-shot="metadata" data-title="Visor de metadatos" data-desc="Mira todo lo que un archivo dice de ti, y cámbialo." data-credit="Archivos de prueba hechos para la app; los nombres y lugares son inventados." data-credit-href="/credits.html#meta"><span class="pic"><img src="/assets/screens/metadata.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Visor de metadatos</b> <span class="what">Mira todo lo que un archivo dice de ti, y cámbialo.</span></a></li>
+<li class="shot"><a href="/assets/screens/metadata-docx.webp?v=4" data-shot="metadata-docx" data-title="Visor de metadatos: un archivo de Word" data-desc="Autores, fechas y las propiedades ocultas de un documento." data-credit="Archivos de prueba hechos para la app; los nombres y lugares son inventados." data-credit-href="/credits.html#meta"><span class="pic"><img src="/assets/screens/metadata-docx.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Visor de metadatos: un archivo de Word</b> <span class="what">Autores, fechas y las propiedades ocultas de un documento.</span></a></li>
+<li class="shot"><a href="/assets/screens/metadata-doc.webp?v=4" data-shot="metadata-doc" data-title="Visor de metadatos: un archivo antiguo de Word" data-desc="Lo que un archivo .doc cuenta a otros sobre quién lo escribió." data-credit="Documentos de dominio público de la NASA, el USDA y la EPA." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/metadata-doc.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Visor de metadatos: un archivo antiguo de Word</b> <span class="what">Lo que un archivo .doc cuenta a otros sobre quién lo escribió.</span></a></li>
+<li class="shot"><a href="/assets/screens/print.webp?v=4" data-shot="print" data-title="Imprimir" data-desc="Fotos y PDF en tu impresora Wi-Fi, sin app de impresora." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/print.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Imprimir<span aria-hidden="true">*</span></b> <span class="what">Fotos y PDF en tu impresora Wi-Fi, sin app de impresora.</span></a></li>
+<li class="shot" style="--r:530/934"><a href="/assets/screens/print-printers.webp?v=4" data-shot="print-printers" data-title="Imprimir: elegir impresora" data-desc="Las impresoras de tu red Wi-Fi aparecen solas." data-bg="black"><span class="pic"><img src="/assets/screens/print-printers.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Imprimir: elegir impresora</b> <span class="what">Las impresoras de tu red Wi-Fi aparecen solas.</span></a></li>
+<li class="shot"><a href="/assets/screens/duplicates.webp?v=4" data-shot="duplicates" data-title="Buscador de duplicados" data-desc="Copias de fotos, vídeos, música y archivos." data-credit="Fotos con licencia CC BY 2.0." data-credit-href="/credits.html#duplicates"><span class="pic"><img src="/assets/screens/duplicates.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Buscador de duplicados</b> <span class="what">Copias de fotos, vídeos, música y archivos.</span></a></li>
+<li class="shot"><a href="/assets/screens/duplicates-review.webp?v=4" data-shot="duplicates-review" data-title="Buscador de duplicados: revisión" data-desc="Quédate con la mejor copia, un grupo cada vez." data-credit="Fotos con licencia CC BY 2.0." data-credit-href="/credits.html#duplicates"><span class="pic"><img src="/assets/screens/duplicates-review.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Buscador de duplicados: revisión</b> <span class="what">Quédate con la mejor copia, un grupo cada vez.</span></a></li>
+<li class="shot"><a href="/assets/screens/duplicates-videos.webp?v=4" data-shot="duplicates-videos" data-title="Buscador de duplicados: vídeos" data-desc="El mismo vídeo guardado otra vez, igual de principio a fin." data-credit="Lecturas y archivos de ejemplo de la prueba, no de un teléfono real."><span class="pic"><img src="/assets/screens/duplicates-videos.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Buscador de duplicados: vídeos</b> <span class="what">El mismo vídeo guardado otra vez, igual de principio a fin.</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-stack" id="tools-stack">
+<summary><div class="wrap">
+  <h3>Cadena de herramientas</h3>
+  <p>Ejecuta varias herramientas seguidas</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#stack"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<div class="intro first"><p>Encadena herramientas para que cada una trabaje con lo que hizo la anterior, y guarda la cadena para usarla otra vez. Por ejemplo: difumina las caras de un vídeo, redúcelo, conviértelo en GIF y luego haz el GIF más pequeño.</p></div>
+<ul class="tools wrap">
+<li class="tool c-stack" id="tool-tool-stack"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stack"/></svg></span><div><b><a href="/assets/screens/tool-stack.webp?v=4" data-open="tool-stack">Cadena de herramientas</a></b><p>Ejecuta varias herramientas seguidas</p></div></li>
+</ul>
+<ul class="strip" aria-label="Cadena de herramientas">
+<li class="shot"><a href="/assets/screens/tool-stack.webp?v=4" data-shot="tool-stack" data-title="Cadena de herramientas" data-desc="Encadena herramientas: cada una trabaja sobre el resultado de la anterior."><span class="pic"><img src="/assets/screens/tool-stack.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Cadena de herramientas</b> <span class="what">Encadena herramientas: cada una trabaja sobre el resultado de la anterior.</span></a></li>
+<li class="shot"><a href="/assets/screens/stack-step.webp?v=4" data-shot="stack-step" data-title="Cadena de herramientas: un paso" data-desc="Los ajustes de un paso, guardados con la cadena."><span class="pic"><img src="/assets/screens/stack-step.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Cadena de herramientas: un paso</b> <span class="what">Los ajustes de un paso, guardados con la cadena.</span></a></li>
+<li class="shot"><a href="/assets/screens/stack-picker.webp?v=4" data-shot="stack-picker" data-title="Cadena de herramientas: añadir un paso" data-desc="Elige la siguiente herramienta de cualquier categoría."><span class="pic"><img src="/assets/screens/stack-picker.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Cadena de herramientas: añadir un paso</b> <span class="what">Elige la siguiente herramienta de cualquier categoría.</span></a></li>
+</ul>
+</div>
+</details>
+  </div>
 </section>
 
-<section class="explore-wrap wrap" id="screens" aria-labelledby="screens-h">
-  <div class="explore">
-    <h2 id="screens-h">Echa un vistazo</h2>
-    <p class="hint">Son pantallas reales de la app. Elige una y desplázate dentro del teléfono para ver el resto.</p>
-    <div class="tabbar" role="group" aria-label="Partes de la app">
-<button type="button" class="tab" data-tab="tools" aria-pressed="true">Herramientas</button>
-<button type="button" class="tab" data-tab="gallery" aria-pressed="false">Galería</button>
-<button type="button" class="tab" data-tab="files" aria-pressed="false">Archivos</button>
-<button type="button" class="tab" data-tab="planner" aria-pressed="false">Agenda</button>
-<button type="button" class="tab" data-tab="chat" aria-pressed="false">Chat</button>
-<button type="button" class="tab" data-tab="phone" aria-pressed="false">Teléfono</button>
-    </div>
-    <div class="panels">
-      <div class="panel" data-panel="tools">
-        <div class="groups" role="group" aria-label="Categorías">
-<button type="button" class="group" data-group="home" aria-pressed="true">Inicio y ajustes</button>
-<button type="button" class="group" data-group="edit" aria-pressed="false">Edición e IA</button>
-<button type="button" class="group" data-group="video" aria-pressed="false">Vídeo y GIF</button>
-<button type="button" class="group" data-group="audio" aria-pressed="false">Audio</button>
-<button type="button" class="group" data-group="privacy" aria-pressed="false">Privacidad y utilidades</button>
-<button type="button" class="group" data-group="stack" aria-pressed="false">Cadena de herramientas</button>
-        </div>
-<div class="pages" data-pages="home" role="group" aria-label="Inicio y ajustes">
-<button type="button" class="page" data-shot="home" data-title="Herramientas" data-desc="Las 56 herramientas por categoría, con búsqueda y tus herramientas fijadas y recientes." aria-pressed="true">Herramientas</button>
-<button type="button" class="page" data-shot="home-dark" data-title="Herramientas, tema oscuro" data-desc="La misma pantalla con el teléfono en modo oscuro." data-bg="dark" aria-pressed="false">Herramientas, tema oscuro</button>
-<button type="button" class="page" data-shot="home-pt-BR" data-title="Herramientas en portugués" data-desc="La app sigue el idioma de tu teléfono." aria-pressed="false">Herramientas en portugués</button>
-<button type="button" class="page" data-shot="home-zh-Hans" data-title="Herramientas en chino" data-desc="La app sigue el idioma de tu teléfono." aria-pressed="false">Herramientas en chino</button>
-<button type="button" class="page" data-shot="home-ja" data-title="Herramientas en japonés" data-desc="La app sigue el idioma de tu teléfono." aria-pressed="false">Herramientas en japonés</button>
-<button type="button" class="page" data-shot="home-ru" data-title="Herramientas en ruso" data-desc="La app sigue el idioma de tu teléfono." aria-pressed="false">Herramientas en ruso</button>
-<button type="button" class="page" data-shot="settings" data-title="Ajustes" data-desc="Tema, idioma, funciones inteligentes, galería, almacenamiento y licencias." aria-pressed="false">Ajustes</button>
-<button type="button" class="page" data-shot="settings-dark" data-title="Ajustes, tema oscuro" data-desc="La misma pantalla con el teléfono en modo oscuro." data-bg="dark" aria-pressed="false">Ajustes, tema oscuro</button>
-</div>
-<div class="pages" data-pages="edit" role="group" aria-label="Edición e IA">
-<button type="button" class="page" data-shot="video-editor" data-title="Editor de vídeo" data-desc="Cortar, unir, encuadrar, color, textos y música." data-credit="Un vídeo del Global Lives Project (CC BY 3.0) y fotos con licencia CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">Editor de vídeo</button>
-<button type="button" class="page" data-shot="video-editor-overlay" data-title="Editor de vídeo: superposición" data-desc="Una imagen sobre el vídeo, sin su fondo verde." data-credit="Un vídeo del Global Lives Project (CC BY 3.0) y fotos con licencia CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">Editor de vídeo: superposición</button>
-<button type="button" class="page" data-shot="video-editor-captions" data-title="Editor de vídeo: subtítulos" data-desc="Subtítulos escritos a partir de lo que se dice en los clips." data-credit="Un vídeo del Global Lives Project (CC BY 3.0) y fotos con licencia CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">Editor de vídeo: subtítulos</button>
-<button type="button" class="page" data-shot="video-editor-reframe" data-title="Editor de vídeo: encuadre" data-desc="Estabiliza clips movidos o reencuádralos en vertical." data-credit="Un vídeo del Global Lives Project (CC BY 3.0) y fotos con licencia CC BY 2.0." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">Editor de vídeo: encuadre</button>
-<button type="button" class="page" data-shot="denoiser" data-title="Eliminador de ruido" data-desc="Limpia el grano de fotos, archivos RAW y vídeos." data-credit="Una foto de móvil con ruido del conjunto de datos SIDD (licencia MIT)." data-credit-href="/credits.html#denoise" aria-pressed="false">Eliminador de ruido</button>
-</div>
-<div class="pages" data-pages="video" role="group" aria-label="Vídeo y GIF">
-<button type="button" class="page" data-shot="highlight" data-title="Vídeo destacado" data-desc="Tus mejores momentos, cortados al ritmo de la música, automáticamente." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Vídeo destacado</button>
-<button type="button" class="page" data-shot="highlight-ai" data-title="Vídeo destacado: edición con IA" data-desc="Dile a la IA lo que quieres, o deja que elija ella." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Vídeo destacado: edición con IA</button>
-<button type="button" class="page" data-shot="highlight-ai-editor" data-title="Vídeo destacado: la edición" data-desc="Abre la edición de la IA en el editor de vídeo para cambiarla." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">Vídeo destacado: la edición</button>
-<button type="button" class="page" data-shot="auto-subtitles" data-title="Subtítulos automáticos" data-desc="Subtítulos de lo que se dice, en 99 idiomas." aria-pressed="false">Subtítulos automáticos</button>
-<button type="button" class="page" data-shot="speed" data-title="Velocidad y timelapse" data-desc="Cámara lenta, avance rápido, timelapses." aria-pressed="false">Velocidad y timelapse</button>
-</div>
-<div class="pages" data-pages="audio" role="group" aria-label="Audio">
-<button type="button" class="page" data-shot="trim-audio" data-title="Recortar audio" data-desc="Conserva el fragmento que quieras, con fundidos." data-credit="Música con licencia CC BY 3.0 y una lectura con CC BY 4.0." data-credit-href="/credits.html#audio" aria-pressed="false">Recortar audio</button>
-<button type="button" class="page" data-shot="remove-silence" data-title="Quitar silencio" data-desc="Recorta silencios al inicio, al final y pausas largas." data-credit="Música con licencia CC BY 3.0 y una lectura con CC BY 4.0." data-credit-href="/credits.html#audio" aria-pressed="false">Quitar silencio</button>
-<button type="button" class="page" data-shot="volume" data-title="Volumen y normalización" data-desc="Misma sonoridad, más alto o más bajo." data-credit="Música con licencia CC BY 3.0 y una lectura con CC BY 4.0." data-credit-href="/credits.html#audio" aria-pressed="false">Volumen y normalización</button>
-<button type="button" class="page" data-shot="noise-remover" data-title="Quitar ruido de fondo" data-desc="Voces claras; quita siseo, zumbido y ruido." data-credit="Grabaciones con licencia CC BY 3.0 y CC BY 4.0." data-credit-href="/credits.html#audio" aria-pressed="false">Quitar ruido de fondo</button>
-<button type="button" class="page" data-shot="speech-to-text" data-title="Voz a texto" data-desc="Transcribe grabaciones, notas de voz y vídeos." aria-pressed="false">Voz a texto</button>
-<button type="button" class="page" data-shot="text-to-speech" data-title="Texto a voz" data-desc="Lee el texto en voz alta: con voz realista o de robot." aria-pressed="false">Texto a voz</button>
-</div>
-<div class="pages" data-pages="privacy" role="group" aria-label="Privacidad y utilidades">
-<button type="button" class="page" data-shot="face-blur" data-title="Desenfocar caras y datos privados" data-desc="Ocultar caras, matrículas, datos privados en textos y códigos." data-credit="Fotos con licencia CC BY 2.0." data-credit-href="/credits.html#privacy" aria-pressed="false">Desenfocar caras y datos privados</button>
-<button type="button" class="page" data-shot="face-censor-looks" data-title="Desenfocar caras y datos privados: un estilo por persona" data-desc="Difuminado, pixelado, un emoji o una imagen, elegido para cada persona." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Desenfocar caras y datos privados: un estilo por persona</button>
-<button type="button" class="page" data-shot="face-censor-result" data-title="Desenfocar caras y datos privados: la foto guardada" data-desc="Una persona pixelada, otra bajo un emoji y otra difuminada." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" data-bg="black" aria-pressed="false">Desenfocar caras y datos privados: la foto guardada</button>
-<button type="button" class="page" data-shot="face-censor-lip-sync" data-title="Desenfocar caras y datos privados: sincronía labial" data-desc="Cubre una cara con dos imágenes que siguen la boca." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Desenfocar caras y datos privados: sincronía labial</button>
-<button type="button" class="page" data-shot="metadata" data-title="Visor de metadatos" data-desc="Mira todo lo que un archivo dice de ti, y cámbialo." data-credit="Archivos de prueba hechos para la app; los nombres y lugares son inventados." data-credit-href="/credits.html#meta" aria-pressed="false">Visor de metadatos</button>
-<button type="button" class="page" data-shot="metadata-docx" data-title="Visor de metadatos: un archivo de Word" data-desc="Autores, fechas y las propiedades ocultas de un documento." data-credit="Archivos de prueba hechos para la app; los nombres y lugares son inventados." data-credit-href="/credits.html#meta" aria-pressed="false">Visor de metadatos: un archivo de Word</button>
-<button type="button" class="page" data-shot="metadata-doc" data-title="Visor de metadatos: un archivo antiguo de Word" data-desc="Lo que un archivo .doc cuenta a otros sobre quién lo escribió." data-credit="Documentos de dominio público de la NASA, el USDA y la EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Visor de metadatos: un archivo antiguo de Word</button>
-<button type="button" class="page" data-shot="print" data-title="Imprimir" data-desc="Fotos y PDF en tu impresora Wi-Fi, sin app de impresora." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Imprimir</button>
-<button type="button" class="page" data-shot="print-printers" data-title="Imprimir: elegir impresora" data-desc="Las impresoras de tu red Wi-Fi aparecen solas." data-bg="black" aria-pressed="false">Imprimir: elegir impresora</button>
-<button type="button" class="page" data-shot="duplicates" data-title="Buscador de duplicados" data-desc="Copias de fotos, vídeos, música y archivos." data-credit="Fotos con licencia CC BY 2.0." data-credit-href="/credits.html#duplicates" aria-pressed="false">Buscador de duplicados</button>
-<button type="button" class="page" data-shot="duplicates-review" data-title="Buscador de duplicados: revisión" data-desc="Quédate con la mejor copia, un grupo cada vez." data-credit="Fotos con licencia CC BY 2.0." data-credit-href="/credits.html#duplicates" aria-pressed="false">Buscador de duplicados: revisión</button>
-<button type="button" class="page" data-shot="duplicates-videos" data-title="Buscador de duplicados: vídeos" data-desc="El mismo vídeo guardado otra vez, igual de principio a fin." data-credit="Lecturas y archivos de ejemplo de la prueba, no de un teléfono real." aria-pressed="false">Buscador de duplicados: vídeos</button>
-</div>
-<div class="pages" data-pages="stack" role="group" aria-label="Cadena de herramientas">
-<button type="button" class="page" data-shot="tool-stack" data-title="Cadena de herramientas" data-desc="Encadena herramientas: cada una trabaja sobre el resultado de la anterior." aria-pressed="false">Cadena de herramientas</button>
-<button type="button" class="page" data-shot="stack-step" data-title="Cadena de herramientas: un paso" data-desc="Los ajustes de un paso, guardados con la cadena." aria-pressed="false">Cadena de herramientas: un paso</button>
-<button type="button" class="page" data-shot="stack-picker" data-title="Cadena de herramientas: añadir un paso" data-desc="Elige la siguiente herramienta de cualquier categoría." aria-pressed="false">Cadena de herramientas: añadir un paso</button>
-</div>
-      </div>
-<div class="panel" data-panel="gallery">
-<div class="pages" data-pages="gallery" role="group" aria-label="Galería">
-<button type="button" class="page" data-shot="gallery-photos" data-title="Fotos" data-desc="Tus fotos y vídeos, día a día." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Fotos</button>
-<button type="button" class="page" data-shot="gallery-people" data-title="Personas" data-desc="Las caras de tus fotos, agrupadas por persona." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Personas</button>
-<button type="button" class="page" data-shot="gallery-person" data-title="Una persona" data-desc="Todas las fotos y vídeos de alguien a quien pusiste nombre." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Una persona</button>
-<button type="button" class="page" data-shot="gallery-faces" data-title="Todas las caras" data-desc="Todas las caras encontradas, con nombre o sin él." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Todas las caras</button>
-<button type="button" class="page" data-shot="name-people" data-title="Poner nombre a las personas" data-desc="Pon nombre a los grupos de caras, uno tras otro." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Poner nombre a las personas</button>
-<button type="button" class="page" data-shot="gallery-things" data-title="Cosas" data-desc="Fotos agrupadas por lo que aparece en ellas." data-credit="Fotos con licencia CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Cosas</button>
-<button type="button" class="page" data-shot="gallery-search" data-title="Buscar" data-desc="Encuentra fotos por quién y qué aparece en ellas: Caroline en el tenis." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" aria-pressed="false">Buscar</button>
-<button type="button" class="page" data-shot="gallery-search-describe" data-title="Búsqueda por descripción" data-desc="Describe con tus palabras la foto que recuerdas." data-credit="Fotos con licencia CC BY 2.0." data-credit-href="/credits.html#search" aria-pressed="false">Búsqueda por descripción</button>
-<button type="button" class="page" data-shot="gallery-viewer" data-title="Visor de fotos" data-desc="Nombres sobre las caras y herramientas para la foto." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">Visor de fotos</button>
-<button type="button" class="page" data-shot="gallery-video" data-title="Visor de vídeos" data-desc="Cuándo aparece cada persona en un vídeo." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">Visor de vídeos</button>
-</div>
-</div>
-<div class="panel" data-panel="files">
-<div class="pages" data-pages="files" role="group" aria-label="Archivos">
-<button type="button" class="page" data-shot="reader" data-title="Archivos" data-desc="Abre cualquier documento; los recientes quedan a mano." data-credit="Documentos de dominio público de la NASA, el USDA y la EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Archivos</button>
-<button type="button" class="page" data-shot="reader-search" data-title="Búsqueda en archivos" data-desc="Encuentra documentos por las palabras que contienen." data-credit="Documentos de dominio público de la NASA, el USDA y la EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Búsqueda en archivos</button>
-<button type="button" class="page" data-shot="reader-word" data-title="Documento de Word" data-desc="Lee archivos de Word, OpenDocument y RTF." data-credit="Documentos de dominio público de la NASA, el USDA y la EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Documento de Word</button>
-<button type="button" class="page" data-shot="reader-sheet" data-title="Hoja de cálculo" data-desc="Hojas de Excel, OpenDocument y CSV." data-credit="Documentos de dominio público de la NASA, el USDA y la EPA." data-credit-href="/credits.html#docs" aria-pressed="false">Hoja de cálculo</button>
-<button type="button" class="page" data-shot="reader-slides" data-title="Presentación" data-desc="Diapositivas de PowerPoint y OpenDocument." data-credit="Una presentación de ejemplo de Apache POI (Apache 2.0)." data-credit-href="/credits.html#docs" aria-pressed="false">Presentación</button>
-<button type="button" class="page" data-shot="reader-pdf" data-title="PDF" data-desc="Encuentra una palabra en un PDF, página a página." data-credit="Documentos de dominio público de la NASA, el USDA y la EPA." data-credit-href="/credits.html#docs" aria-pressed="false">PDF</button>
-</div>
-</div>
-<div class="panel" data-panel="planner">
-<div class="pages" data-pages="planner" role="group" aria-label="Agenda">
-<button type="button" class="page" data-shot="planner-calendar" data-title="Calendario" data-desc="Tus eventos, tareas y hábitos, día a día." aria-pressed="false">Calendario</button>
-<button type="button" class="page" data-shot="planner-todos" data-title="Tareas" data-desc="Listas con pasos, fechas y recordatorios." aria-pressed="false">Tareas</button>
-<button type="button" class="page" data-shot="planner-notes" data-title="Notas" data-desc="Escribe, dibuja o dicta, con fotos, etiquetas y recordatorios." aria-pressed="false">Notas</button>
-<button type="button" class="page" data-shot="planner-habits" data-title="Hábitos" data-desc="Marca cada día y mira tu racha." aria-pressed="false">Hábitos</button>
-<button type="button" class="page" data-shot="planner-alarms" data-title="Alarmas" data-desc="Alarmas y temporizadores en un solo lugar." aria-pressed="false">Alarmas</button>
-</div>
-</div>
-<div class="panel" data-panel="chat">
-<div class="pages" data-pages="chat" role="group" aria-label="Chat">
-<button type="button" class="page" data-shot="chat" data-title="Chat" data-desc="Haz preguntas, encuentra archivos y crea recordatorios, en tu teléfono." aria-pressed="false">Chat</button>
-</div>
-</div>
-<div class="panel" data-panel="phone">
-<div class="pages" data-pages="phone" role="group" aria-label="Teléfono">
-<button type="button" class="page" data-shot="phone" data-title="Teléfono" data-desc="Almacenamiento, temperatura y memoria, y lo que necesita atención." data-credit="Lecturas y archivos de ejemplo de la prueba, no de un teléfono real." aria-pressed="false">Teléfono</button>
-<button type="button" class="page" data-shot="phone-assistant" data-title="Asistente de mantenimiento" data-desc="Sugerencias para que el teléfono siga funcionando bien." data-credit="Lecturas y archivos de ejemplo de la prueba, no de un teléfono real." aria-pressed="false">Asistente de mantenimiento</button>
-<button type="button" class="page" data-shot="phone-storage" data-title="Analizador de almacenamiento" data-desc="Qué ocupa espacio y dónde liberarlo." data-credit="Lecturas y archivos de ejemplo de la prueba, no de un teléfono real." aria-pressed="false">Analizador de almacenamiento</button>
-<button type="button" class="page" data-shot="phone-large-files" data-title="Buscador de archivos grandes" data-desc="Los vídeos, descargas y archivos más grandes." data-credit="Lecturas y archivos de ejemplo de la prueba, no de un teléfono real." aria-pressed="false">Buscador de archivos grandes</button>
-<button type="button" class="page" data-shot="phone-device" data-title="Dispositivo y temperatura" data-desc="Batería, procesador y memoria, en directo." data-credit="Lecturas y archivos de ejemplo de la prueba, no de un teléfono real." aria-pressed="false">Dispositivo y temperatura</button>
-</div>
-</div>
-    </div>
-    <div class="caption-row">
-      <div class="caption" id="caption">
-        <h3 id="cap-title">Herramientas</h3>
-        <p id="cap-desc">Las 56 herramientas por categoría, con búsqueda y tus herramientas fijadas y recientes.</p>
-        <p id="cap-credit" class="credit" hidden></p>
-      </div>
-      <div class="stepper">
-        <button type="button" class="round" id="prev" aria-label="Pantalla anterior"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
-        <button type="button" class="round next" id="next" aria-label="Pantalla siguiente"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
-      </div>
+<section class="more" id="screens" aria-labelledby="screens-h">
+  <div class="more-head wrap" id="features">
+    <h2 id="screens-h" lang="en">&amp;More<span class="bang">!</span></h2>
+    <p>Son pantallas reales de la app. Elige una y desplázate dentro del teléfono para ver el resto.</p>
+  </div>
+<section class="part" id="part-gallery" aria-labelledby="part-gallery-h">
+  <div class="part-text">
+    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span>Galería</h3>
+    <p class="big">Encuentra cualquier foto. Solo descríbela.</p>
+    <p>Busca en tu galería con palabras normales, como «perro en la playa», o por el lugar donde se hizo la foto. También agrupa por persona las caras de tus fotos.</p>
+  </div>
+  <ul class="strip" aria-label="Galería">
+<li class="shot" style="--r:618/1089"><a href="/assets/screens/feature-gallery-search.webp?v=4" data-shot="feature-gallery-search" data-title="Búsqueda por descripción" data-desc="La búsqueda de «perro en la playa» en la Galería, con las fotos encontradas"><span class="pic"><img src="/assets/screens/feature-gallery-search.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Búsqueda por descripción</b> <span class="what">La búsqueda de «perro en la playa» en la Galería, con las fotos encontradas</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-photos.webp?v=4" data-shot="gallery-photos" data-title="Fotos" data-desc="Tus fotos y vídeos, día a día." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-photos.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Fotos<span aria-hidden="true">*</span></b> <span class="what">Tus fotos y vídeos, día a día.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-people.webp?v=4" data-shot="gallery-people" data-title="Personas" data-desc="Las caras de tus fotos, agrupadas por persona." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-people.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Personas<span aria-hidden="true">*</span></b> <span class="what">Las caras de tus fotos, agrupadas por persona.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-person.webp?v=4" data-shot="gallery-person" data-title="Una persona" data-desc="Todas las fotos y vídeos de alguien a quien pusiste nombre." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-person.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Una persona<span aria-hidden="true">*</span></b> <span class="what">Todas las fotos y vídeos de alguien a quien pusiste nombre.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-faces.webp?v=4" data-shot="gallery-faces" data-title="Todas las caras" data-desc="Todas las caras encontradas, con nombre o sin él." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-faces.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Todas las caras<span aria-hidden="true">*</span></b> <span class="what">Todas las caras encontradas, con nombre o sin él.</span></a></li>
+<li class="shot"><a href="/assets/screens/name-people.webp?v=4" data-shot="name-people" data-title="Poner nombre a las personas" data-desc="Pon nombre a los grupos de caras, uno tras otro." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/name-people.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Poner nombre a las personas<span aria-hidden="true">*</span></b> <span class="what">Pon nombre a los grupos de caras, uno tras otro.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-things.webp?v=4" data-shot="gallery-things" data-title="Cosas" data-desc="Fotos agrupadas por lo que aparece en ellas." data-credit="Fotos con licencia CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-things.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Cosas<span aria-hidden="true">*</span></b> <span class="what">Fotos agrupadas por lo que aparece en ellas.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-search.webp?v=4" data-shot="gallery-search" data-title="Buscar" data-desc="Encuentra fotos por quién y qué aparece en ellas: Caroline en el tenis." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-search.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Buscar<span aria-hidden="true">*</span></b> <span class="what">Encuentra fotos por quién y qué aparece en ellas: Caroline en el tenis.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-search-describe.webp?v=4" data-shot="gallery-search-describe" data-title="Búsqueda por descripción" data-desc="Describe con tus palabras la foto que recuerdas." data-credit="Fotos con licencia CC BY 2.0." data-credit-href="/credits.html#search"><span class="pic"><img src="/assets/screens/gallery-search-describe.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Búsqueda por descripción</b> <span class="what">Describe con tus palabras la foto que recuerdas.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-viewer.webp?v=4" data-shot="gallery-viewer" data-title="Visor de fotos" data-desc="Nombres sobre las caras y herramientas para la foto." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark"><span class="pic"><img src="/assets/screens/gallery-viewer.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Visor de fotos<span aria-hidden="true">*</span></b> <span class="what">Nombres sobre las caras y herramientas para la foto.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-video.webp?v=4" data-shot="gallery-video" data-title="Visor de vídeos" data-desc="Cuándo aparece cada persona en un vídeo." data-credit="Fotos de personas con licencia CC BY 2.0." data-credit-href="/credits.html#people" data-bg="dark"><span class="pic"><img src="/assets/screens/gallery-video.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Visor de vídeos<span aria-hidden="true">*</span></b> <span class="what">Cuándo aparece cada persona en un vídeo.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-chat" aria-labelledby="part-chat-h">
+  <div class="part-text">
+    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span>Chat</h3>
+    <p class="big">Una IA que pregunta antes de actuar</p>
+    <p>Pregunta sobre un PDF, encuentra fotos o di «recuérdamelo todos los viernes a las 10». Funciona en tu teléfono y nada cambia hasta que tocas Permitir.</p>
+  </div>
+  <ul class="strip" aria-label="Chat">
+<li class="shot" style="--r:530/934"><a href="/assets/screens/feature-chat.webp?v=4" data-shot="feature-chat" data-title="Chat" data-desc="El Chat ofreciendo añadir un recordatorio semanal a la Agenda, con los botones para permitirlo o no"><span class="pic"><img src="/assets/screens/feature-chat.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Chat</b> <span class="what">El Chat ofreciendo añadir un recordatorio semanal a la Agenda, con los botones para permitirlo o no</span></a></li>
+<li class="shot"><a href="/assets/screens/chat.webp?v=4" data-shot="chat" data-title="Chat" data-desc="Haz preguntas, encuentra archivos y crea recordatorios, en tu teléfono."><span class="pic"><img src="/assets/screens/chat.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Chat</b> <span class="what">Haz preguntas, encuentra archivos y crea recordatorios, en tu teléfono.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-planner" aria-labelledby="part-planner-h">
+  <div class="part-text">
+    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span>Agenda</h3>
+    <p class="big">Planes, tareas, notas y alarmas en un solo lugar</p>
+    <p>Un calendario, tareas con pasos, hábitos, alarmas y temporizadores, y notas que puedes escribir, dibujar o dictar. Sin crear una cuenta.</p>
+  </div>
+  <ul class="strip" aria-label="Agenda">
+<li class="shot"><a href="/assets/screens/planner-calendar.webp?v=4" data-shot="planner-calendar" data-title="Calendario" data-desc="Tus eventos, tareas y hábitos, día a día."><span class="pic"><img src="/assets/screens/planner-calendar.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Calendario</b> <span class="what">Tus eventos, tareas y hábitos, día a día.</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-todos.webp?v=4" data-shot="planner-todos" data-title="Tareas" data-desc="Listas con pasos, fechas y recordatorios."><span class="pic"><img src="/assets/screens/planner-todos.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Tareas</b> <span class="what">Listas con pasos, fechas y recordatorios.</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-notes.webp?v=4" data-shot="planner-notes" data-title="Notas" data-desc="Escribe, dibuja o dicta, con fotos, etiquetas y recordatorios."><span class="pic"><img src="/assets/screens/planner-notes.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Notas</b> <span class="what">Escribe, dibuja o dicta, con fotos, etiquetas y recordatorios.</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-habits.webp?v=4" data-shot="planner-habits" data-title="Hábitos" data-desc="Marca cada día y mira tu racha."><span class="pic"><img src="/assets/screens/planner-habits.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Hábitos</b> <span class="what">Marca cada día y mira tu racha.</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-alarms.webp?v=4" data-shot="planner-alarms" data-title="Alarmas" data-desc="Alarmas y temporizadores en un solo lugar."><span class="pic"><img src="/assets/screens/planner-alarms.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Alarmas</b> <span class="what">Alarmas y temporizadores en un solo lugar.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-files" aria-labelledby="part-files-h">
+  <div class="part-text">
+    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span>Archivos</h3>
+    <p class="big">Abre cualquier documento; los recientes quedan a mano.</p>
+  </div>
+  <ul class="strip" aria-label="Archivos">
+<li class="shot"><a href="/assets/screens/reader.webp?v=4" data-shot="reader" data-title="Archivos" data-desc="Abre cualquier documento; los recientes quedan a mano." data-credit="Documentos de dominio público de la NASA, el USDA y la EPA." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Archivos</b> <span class="what">Abre cualquier documento; los recientes quedan a mano.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-search.webp?v=4" data-shot="reader-search" data-title="Búsqueda en archivos" data-desc="Encuentra documentos por las palabras que contienen." data-credit="Documentos de dominio público de la NASA, el USDA y la EPA." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-search.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Búsqueda en archivos</b> <span class="what">Encuentra documentos por las palabras que contienen.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-word.webp?v=4" data-shot="reader-word" data-title="Documento de Word" data-desc="Lee archivos de Word, OpenDocument y RTF." data-credit="Documentos de dominio público de la NASA, el USDA y la EPA." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-word.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Documento de Word</b> <span class="what">Lee archivos de Word, OpenDocument y RTF.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-sheet.webp?v=4" data-shot="reader-sheet" data-title="Hoja de cálculo" data-desc="Hojas de Excel, OpenDocument y CSV." data-credit="Documentos de dominio público de la NASA, el USDA y la EPA." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-sheet.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Hoja de cálculo</b> <span class="what">Hojas de Excel, OpenDocument y CSV.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-slides.webp?v=4" data-shot="reader-slides" data-title="Presentación" data-desc="Diapositivas de PowerPoint y OpenDocument." data-credit="Una presentación de ejemplo de Apache POI (Apache 2.0)." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-slides.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Presentación</b> <span class="what">Diapositivas de PowerPoint y OpenDocument.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-pdf.webp?v=4" data-shot="reader-pdf" data-title="PDF" data-desc="Encuentra una palabra en un PDF, página a página." data-credit="Documentos de dominio público de la NASA, el USDA y la EPA." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-pdf.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>PDF</b> <span class="what">Encuentra una palabra en un PDF, página a página.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-phone" aria-labelledby="part-phone-h">
+  <div class="part-text">
+    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span>Teléfono</h3>
+    <p class="big">Almacenamiento, temperatura y memoria, y lo que necesita atención.</p>
+  </div>
+  <ul class="strip" aria-label="Teléfono">
+<li class="shot"><a href="/assets/screens/phone.webp?v=4" data-shot="phone" data-title="Teléfono" data-desc="Almacenamiento, temperatura y memoria, y lo que necesita atención." data-credit="Lecturas y archivos de ejemplo de la prueba, no de un teléfono real."><span class="pic"><img src="/assets/screens/phone.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Teléfono</b> <span class="what">Almacenamiento, temperatura y memoria, y lo que necesita atención.</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-assistant.webp?v=4" data-shot="phone-assistant" data-title="Asistente de mantenimiento" data-desc="Sugerencias para que el teléfono siga funcionando bien." data-credit="Lecturas y archivos de ejemplo de la prueba, no de un teléfono real."><span class="pic"><img src="/assets/screens/phone-assistant.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Asistente de mantenimiento</b> <span class="what">Sugerencias para que el teléfono siga funcionando bien.</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-storage.webp?v=4" data-shot="phone-storage" data-title="Analizador de almacenamiento" data-desc="Qué ocupa espacio y dónde liberarlo." data-credit="Lecturas y archivos de ejemplo de la prueba, no de un teléfono real."><span class="pic"><img src="/assets/screens/phone-storage.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Analizador de almacenamiento</b> <span class="what">Qué ocupa espacio y dónde liberarlo.</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-large-files.webp?v=4" data-shot="phone-large-files" data-title="Buscador de archivos grandes" data-desc="Los vídeos, descargas y archivos más grandes." data-credit="Lecturas y archivos de ejemplo de la prueba, no de un teléfono real."><span class="pic"><img src="/assets/screens/phone-large-files.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Buscador de archivos grandes</b> <span class="what">Los vídeos, descargas y archivos más grandes.</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-device.webp?v=4" data-shot="phone-device" data-title="Dispositivo y temperatura" data-desc="Batería, procesador y memoria, en directo." data-credit="Lecturas y archivos de ejemplo de la prueba, no de un teléfono real."><span class="pic"><img src="/assets/screens/phone-device.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Dispositivo y temperatura</b> <span class="what">Batería, procesador y memoria, en directo.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-home" aria-labelledby="part-home-h">
+  <div class="part-text">
+    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span>Inicio y ajustes</h3>
+    <p class="big">Las 56 herramientas por categoría, con búsqueda y tus herramientas fijadas y recientes.</p>
+  </div>
+  <ul class="strip" aria-label="Inicio y ajustes">
+<li class="shot"><a href="/assets/screens/home.webp?v=4" data-shot="home" data-title="Herramientas" data-desc="Las 56 herramientas por categoría, con búsqueda y tus herramientas fijadas y recientes."><span class="pic"><img src="/assets/screens/home.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Herramientas</b> <span class="what">Las 56 herramientas por categoría, con búsqueda y tus herramientas fijadas y recientes.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-dark.webp?v=4" data-shot="home-dark" data-title="Herramientas, tema oscuro" data-desc="La misma pantalla con el teléfono en modo oscuro." data-bg="dark"><span class="pic"><img src="/assets/screens/home-dark.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Herramientas, tema oscuro</b> <span class="what">La misma pantalla con el teléfono en modo oscuro.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-pt-BR.webp?v=4" data-shot="home-pt-BR" data-title="Herramientas en portugués" data-desc="La app sigue el idioma de tu teléfono."><span class="pic"><img src="/assets/screens/home-pt-BR.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Herramientas en portugués</b> <span class="what">La app sigue el idioma de tu teléfono.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-zh-Hans.webp?v=4" data-shot="home-zh-Hans" data-title="Herramientas en chino" data-desc="La app sigue el idioma de tu teléfono."><span class="pic"><img src="/assets/screens/home-zh-Hans.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Herramientas en chino</b> <span class="what">La app sigue el idioma de tu teléfono.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-ja.webp?v=4" data-shot="home-ja" data-title="Herramientas en japonés" data-desc="La app sigue el idioma de tu teléfono."><span class="pic"><img src="/assets/screens/home-ja.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Herramientas en japonés</b> <span class="what">La app sigue el idioma de tu teléfono.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-ru.webp?v=4" data-shot="home-ru" data-title="Herramientas en ruso" data-desc="La app sigue el idioma de tu teléfono."><span class="pic"><img src="/assets/screens/home-ru.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Herramientas en ruso</b> <span class="what">La app sigue el idioma de tu teléfono.</span></a></li>
+<li class="shot"><a href="/assets/screens/settings.webp?v=4" data-shot="settings" data-title="Ajustes" data-desc="Tema, idioma, funciones inteligentes, galería, almacenamiento y licencias."><span class="pic"><img src="/assets/screens/settings.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Ajustes</b> <span class="what">Tema, idioma, funciones inteligentes, galería, almacenamiento y licencias.</span></a></li>
+<li class="shot"><a href="/assets/screens/settings-dark.webp?v=4" data-shot="settings-dark" data-title="Ajustes, tema oscuro" data-desc="La misma pantalla con el teléfono en modo oscuro." data-bg="dark"><span class="pic"><img src="/assets/screens/settings-dark.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Ajustes, tema oscuro</b> <span class="what">La misma pantalla con el teléfono en modo oscuro.</span></a></li>
+</ul>
+</section>
+</section>
+
+<section class="facts" aria-labelledby="privacy-h">
+  <div class="wrap">
+    <h2 id="privacy-h">Tus archivos se quedan en tu teléfono</h2>
+    <div>
+      <ul>
+<li>Las fotos, vídeos, documentos, grabaciones, notas, planes y chats se procesan en el propio teléfono. La app nunca los sube.</li>
+<li>No hay que crear cuenta. El desarrollador no tiene servidores, no recoge datos sobre ti y no recibe analíticas, informes de fallos ni datos de seguimiento.</li>
+<li>Las caras solo se comparan con otras caras de tus propias fotos.</li>
+<li>Solo se conecta a internet cuando lo necesita: para los anuncios de la versión de Google Play, para los modelos de IA que elijas descargar, para la búsqueda web del Chat cuando la activas o aceptas una búsqueda, para el inicio de sesión en Wi-Fi si lo activas y para llegar a tu impresora.</li>
+      </ul>
+      <p><a href="/es/privacy.html">Leer la política de privacidad completa</a></p>
     </div>
   </div>
-  <figure class="device" aria-live="polite">
-    <div class="screen" tabindex="0" aria-label="Captura de pantalla. Desplázate para ver la página entera." data-first="home" data-v="4">
-      <img id="shot" src="/assets/screens/home.webp?v=4" width="618" height="1852" alt="Captura de Herramientas: Las 56 herramientas por categoría, con búsqueda y tus herramientas fijadas y recientes.">
-    </div>
-  </figure>
 </section>
 
-<section class="join wrap" id="test" aria-labelledby="test-h">
-  <div class="join-card">
-    <h2 id="test-h">Pruébala antes que nadie</h2>
-    <p>La prueba cerrada de Media&amp;More! en Google Play ya está abierta, antes del lanzamiento. Busco personas que de verdad la usen con sus propias fotos, vídeos y archivos durante un par de semanas, y me cuenten qué falla, qué confunde o qué falta.</p>
-    <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Quiero probarla</a></p>
-    <p class="join-after">Únete al grupo con la cuenta de Google que usas en Google Play.</p>
+<section class="join" id="test" aria-labelledby="test-h">
+  <div class="wrap">
+    <div>
+      <h2 id="test-h">Pruébala antes que nadie</h2>
+      <p>La prueba cerrada de Media&amp;More! en Google Play ya está abierta, antes del lanzamiento. Busco personas que de verdad la usen con sus propias fotos, vídeos y archivos durante un par de semanas, y me cuenten qué falla, qué confunde o qué falta.</p>
+    </div>
+    <div class="join-do">
+      <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">Quiero probarla</a></p>
+      <p class="join-after">Únete al grupo con la cuenta de Google que usas en Google Play.</p>
     <div class="join-step2" id="join-step2" hidden>
       <p>Ahora apúntate en Google Play con la misma cuenta para descargar la app.</p>
       <p class="join-cta"><a class="btn" id="optin-link" href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Apuntarme en Google Play</a></p>
       <p class="join-undo"><button class="text-btn" type="button" data-not-joined>No me uní al grupo</button></p>
     </div>
     <p class="join-already" id="join-already">¿Ya te uniste al grupo? <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Apuntarme en Google Play</a></p>
-  </div>
-</section>
-
-<section class="facts wrap" aria-labelledby="privacy-h">
-  <h2 id="privacy-h">Tus archivos se quedan en tu teléfono</h2>
-  <ul>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg><span>Las fotos, vídeos, documentos, grabaciones, notas, planes y chats se procesan en el propio teléfono. La app nunca los sube.</span></li>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#shield"/></svg><span>No hay que crear cuenta. El desarrollador no tiene servidores, no recoge datos sobre ti y no recibe analíticas, informes de fallos ni datos de seguimiento.</span></li>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#person"/></svg><span>Las caras solo se comparan con otras caras de tus propias fotos.</span></li>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#download"/></svg><span>Solo se conecta a internet cuando lo necesita: para los anuncios de la versión de Google Play, para los modelos de IA que elijas descargar, para la búsqueda web del Chat cuando la activas o aceptas una búsqueda, para el inicio de sesión en Wi-Fi si lo activas y para llegar a tu impresora.</span></li>
-  </ul>
-  <p><a href="/es/privacy.html">Leer la política de privacidad completa</a></p>
-</section>
-
-<section class="all-tools wrap" id="tools">
-  <details>
-    <summary>Las 56 herramientas</summary>
-    <div class="cats">
-<div class="cat">
-<h3>Edición e IA</h3>
-<ul>
-<li><b>Editor de fotos</b> Recorta, endereza, luz, color y filtros</li>
-<li><b>Editor de vídeo</b> Cortar, unir, encuadrar, color, textos y música</li>
-<li><b>Revelador RAW</b> Ajusta con precisión fotos RAW y luego edítalas</li>
-<li><b>Fusión HDR</b> Combina fotos que ya hiciste con distinto brillo</li>
-<li><b>Cámara HDR</b> Toma fotos con distinta luminosidad, combinadas en una sola foto HDR</li>
-<li><b>Borrador mágico</b> Borra personas y objetos con IA</li>
-<li><b>Eliminador de fondo</b> Recorta el sujeto como un PNG transparente</li>
-<li><b>Mejora automática</b> Un toque: luz, color y detalle con IA</li>
-<li><b>Eliminador de ruido</b> Limpia el grano de fotos, archivos RAW y vídeos</li>
-</ul>
-</div>
-<div class="cat">
-<h3>Imágenes</h3>
-<ul>
-<li><b>Compresor de imágenes</b> JPEG o WebP con límites de calidad y tamaño</li>
-<li><b>Optimizador de imágenes sin pérdida</b> Fotos y capturas de pantalla más pequeñas, con cada píxel conservado</li>
-<li><b>Convertir imágenes</b> PNG, JPEG o WebP desde casi cualquier formato</li>
-<li><b>Unir imágenes</b> Apila, alinea o empaqueta imágenes en un solo PNG</li>
-<li><b>Ensamblador de fotos</b> Une fotos solapadas en una panorámica</li>
-<li><b>Marca de agua en lote</b> Texto o logotipo en todas las fotos de un lote</li>
-</ul>
-</div>
-<div class="cat">
-<h3>Vídeo y GIF</h3>
-<ul>
-<li><b>Reencuadre automático</b> Vertical o cuadrado, con el sujeto dentro de la imagen</li>
-<li><b>Subtítulos automáticos</b> Subtítulos de lo que se dice, en 99 idiomas</li>
-<li><b>Vídeo destacado</b> Tus mejores momentos, cortados al ritmo de la música, automáticamente</li>
-<li><b>Dividir vídeos</b> Corta en partes de igual duración sin recodificar</li>
-<li><b>Recortar y girar vídeo</b> Quita el principio y el final, corrige vídeos grabados de lado</li>
-<li><b>Optimizador de vídeo sin pérdida</b> Reempaqueta para un inicio rápido; calidad intacta</li>
-<li><b>Compresor de vídeo</b> Recodifica a archivos MP4 H.264 más pequeños</li>
-<li><b>Unir vídeos</b> Une clips en un solo vídeo, en tu orden</li>
-<li><b>Velocidad y timelapse</b> Cámara lenta, avance rápido, timelapses</li>
-<li><b>Quitar audio del vídeo</b> Copias silenciosas con el vídeo intacto</li>
-<li><b>Vídeo → GIF</b> GIF animados con colores adaptativos</li>
-<li><b>Compresor de GIF</b> GIF más pequeños: tamaño, velocidad de fotogramas, colores</li>
-<li><b>Optimizador de GIF</b> GIF más pequeños; cambia su tamaño o ralentízalos si quieres</li>
-<li><b>Estabilizador de vídeo</b> Quita el temblor de los vídeos grabados a mano</li>
-</ul>
-</div>
-<div class="cat">
-<h3>Audio</h3>
-<ul>
-<li><b>Recortar audio</b> Conserva el fragmento que quieras, con fundidos</li>
-<li><b>Unir audio</b> Une archivos de audio, con fundidos cruzados</li>
-<li><b>Convertir audio</b> MP3, M4A, Opus, FLAC o WAV</li>
-<li><b>Volumen y normalización</b> Misma sonoridad, más alto o más bajo</li>
-<li><b>Velocidad y tono</b> Más rápido o más lento, más agudo o más grave</li>
-<li><b>Dividir audio</b> En partes, por duración o en los silencios</li>
-<li><b>Quitar ruido de fondo</b> Voces claras; quita siseo, zumbido y ruido</li>
-<li><b>Quitar silencio</b> Recorta silencios al inicio, al final y pausas largas</li>
-<li><b>Voz a texto</b> Transcribe grabaciones, notas de voz y vídeos</li>
-<li><b>Texto a voz</b> Lee el texto en voz alta: con voz realista o de robot</li>
-<li><b>Clonación de voz</b> Crea una voz realista a partir de una grabación</li>
-<li><b>Extraer audio</b> Guardar el sonido de vídeos</li>
-</ul>
-</div>
-<div class="cat">
-<h3>Documentos</h3>
-<ul>
-<li><b>Editor de PDF</b> Reordena, gira, firma, escribe y rellena PDF</li>
-<li><b>PDF → imágenes</b> Cada página como PNG o JPEG</li>
-<li><b>Imágenes → PDF</b> Una página A4 por imagen, en tu orden</li>
-<li><b>Unir PDF</b> Unir PDF conservando texto y enlaces</li>
-<li><b>Extraer páginas de PDF</b> Elige páginas para un PDF nuevo o archivos separados</li>
-</ul>
-</div>
-<div class="cat">
-<h3>Privacidad y utilidades</h3>
-<ul>
-<li><b>Desenfocar caras y datos privados</b> Ocultar caras, matrículas, datos privados en textos y códigos</li>
-<li><b>Desenfocar y pixelar</b> Oculta caras, matrículas y detalles privados</li>
-<li><b>Visor de metadatos</b> Mira todo lo que un archivo dice de ti, y cámbialo</li>
-<li><b>Quitar metadatos</b> Quitar la ubicación, la cámara, el autor y los datos de fecha de cualquier archivo</li>
-<li><b>Escáner de PDF</b> Páginas de la cámara o la galería a un PDF</li>
-<li><b>Imprimir</b> Fotos y PDF en tu impresora Wi-Fi, sin app de impresora</li>
-<li><b>Grabador de pantalla</b> Graba tu pantalla y luego recórtala en el editor de vídeo</li>
-<li><b>Códigos QR y de barras</b> Lee códigos con la cámara o desde una foto, y crea códigos</li>
-<li><b>Buscador de duplicados</b> Copias de fotos, vídeos, música y archivos</li>
-</ul>
-</div>
-<div class="cat">
-<h3>Cadena de herramientas</h3>
-<p>Encadena herramientas para que cada una trabaje con lo que hizo la anterior, y guarda la cadena para usarla otra vez. Por ejemplo: difumina las caras de un vídeo, redúcelo, conviértelo en GIF y luego haz el GIF más pequeño.</p>
-</div>
     </div>
-  </details>
+  </div>
 </section>
 
 </main>
 
 <footer>
   <div class="wrap">
-    <p class="row">
-      <span>Media&amp;More! está hecha por MateusGSM.</span>
-      <a href="/es/privacy.html">Política de privacidad</a>
-      <a href="/es/licenses.html">Licencias</a>
-      <a href="/es/terms.html">Términos de uso</a>
-      <a href="/es/website-privacy.html">Privacidad del sitio web</a>
-      <a href="/credits.html">Créditos de las fotos</a> <span class="en-only">(en inglés)</span>
-      <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">Contacto</a>
-      <span>Google Play: próximamente</span>
-    </p>
+    <p class="made"><b>Media&amp;More! está hecha por MateusGSM.</b> <span>Google Play: próximamente</span></p>
+    <ul class="links">
+      <li><a href="/es/privacy.html">Política de privacidad</a></li>
+      <li><a href="/es/licenses.html">Licencias</a></li>
+      <li><a href="/es/terms.html">Términos de uso</a></li>
+      <li><a href="/es/website-privacy.html">Privacidad del sitio web</a></li>
+      <li><a href="/credits.html">Créditos de las fotos</a> <span class="en-only">(en inglés)</span></li>
+      <li><a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">Contacto</a></li>
+    </ul>
     <p class="fine" id="people-note"><span aria-hidden="true">*</span> Las personas conocidas de las capturas de la galería no tienen relación con Media&amp;More! ni la respaldan. Sus fotos vienen de conjuntos de prueba con licencia abierta y solo están ahí para mostrar lo que hace la app. Todas las fotos, vídeos y grabaciones de las capturas son reales y se usan con licencias libres, listadas en los <a href="/credits.html">créditos de las fotos</a> <span class="en-only">(en inglés)</span>.</p>
     <p class="fine machine">Esta página se tradujo automáticamente del inglés. <a href="/" hreflang="en" data-lang="en">English</a></p>
   </div>
 </footer>
 
+<dialog id="viewer" aria-labelledby="cap-title">
+  <div class="v-screen" id="v-screen" tabindex="0" role="group" aria-label="Captura de pantalla. Desplázate para ver la página entera."><img id="v-img" alt=""></div>
+  <div class="v-side">
+    <div aria-live="polite">
+      <h2 id="cap-title"></h2>
+      <p id="cap-desc"></p>
+      <p id="cap-credit" class="credit" hidden></p>
+    </div>
+    <div class="v-step">
+      <button type="button" class="round" id="prev" aria-label="Pantalla anterior"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg></button>
+      <button type="button" class="round" id="next" aria-label="Pantalla siguiente"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg></button>
+    </div>
+  </div>
+  <button type="button" class="round v-close" id="v-close" aria-label="Cerrar"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#close"/></svg></button>
+</dialog>
+
 <script type="application/json" id="strings">{"button": "Avísame cuando salga", "on": "Recibirás una notificación", "done": "Listo. Recibirás una notificación en este dispositivo cuando salga la app.", "off": "Desactivar", "turnedOff": "Desactivado. No recibirás notificaciones de este sitio.", "failed": "No se pudieron activar las notificaciones ({why}). Inténtalo más tarde.", "notYet": "Las notificaciones aún no están activadas en este sitio. Vuelve pronto.", "ios": "En iPhone y iPad, las notificaciones necesitan el sitio en la pantalla de inicio: toca Compartir, luego <strong>Añadir a pantalla de inicio<\/strong>, abre Media&amp;More! desde allí y vuelve a tocar este botón.", "unsupported": "Este navegador no puede mostrar notificaciones de sitios web. Prueba con Chrome, Firefox, Edge o Safari.", "blocked": "Las notificaciones están bloqueadas para este sitio. Puedes permitirlas en los ajustes del sitio de tu navegador y volver a tocar.", "stuck": "Tu navegador dijo que sí, pero OneSignal no terminó de registrar este dispositivo. Inténtalo de nuevo en un minuto.", "noProblem": "Sin problema, no se activó nada.", "alt": "Captura de {title}: {desc}", "seeCredits": "Ver los créditos", "aboutPeople": "Sobre las personas de estas fotos"}</script>
-<script src="/assets/explorer.js?v=4" defer></script>
+<script src="/assets/explorer.js?v=5" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=3" defer></script>
+<script src="/assets/site.js?v=4" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>

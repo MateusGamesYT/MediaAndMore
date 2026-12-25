@@ -372,7 +372,8 @@
    "Planer",
    "Chat",
    "Telefon"
-  ]
+  ],
+  "close": "Schließen"
  },
  "credits": {
   "video": "Ein Video des Global Lives Project (CC BY 3.0) und Fotos unter CC BY 2.0.",
@@ -413,9 +414,13 @@
  },
  "tools": {
   "summary": "Alle 56 Tools",
+  "search": "Werkzeuge suchen",
+  "clear": "Suche löschen",
+  "none": "Kein Werkzeug passt.",
   "cats": [
    {
     "name": "Bearbeiten & KI",
+    "sub": "Retuschieren, freistellen und mit KI verbessern",
     "items": [
      [
       "Foto-Editor",
@@ -457,6 +462,7 @@
    },
    {
     "name": "Bilder",
+    "sub": "Fotos komprimieren, konvertieren, kombinieren und mit Logo versehen",
     "items": [
      [
       "Bildkomprimierer",
@@ -486,6 +492,7 @@
    },
    {
     "name": "Video & GIF",
+    "sub": "Videos bearbeiten, schneiden, verkleinern und in GIFs umwandeln",
     "items": [
      [
       "Auto-Zuschnitt",
@@ -547,6 +554,7 @@
    },
    {
     "name": "Audio",
+    "sub": "Audiodateien kürzen, verbinden, konvertieren und anpassen",
     "items": [
      [
       "Audio kürzen",
@@ -600,6 +608,7 @@
    },
    {
     "name": "Dokumente",
+    "sub": "Dokumente lesen, bearbeiten, umwandeln und zusammenfügen",
     "items": [
      [
       "PDF-Editor",
@@ -625,6 +634,7 @@
    },
    {
     "name": "Datenschutz & Werkzeuge",
+    "sub": "Gesichter verbergen, Dateien aufräumen, drucken, scannen und aufnehmen",
     "items": [
      [
       "Gesichter und private Angaben weichzeichnen",
@@ -666,6 +676,7 @@
    },
    {
     "name": "Werkzeugkette",
+    "sub": "Mehrere Werkzeuge hintereinander ausführen",
     "items": [],
     "text": "Verkette Tools, sodass jedes mit dem arbeitet, was das vorige gemacht hat, und speichere die Kette, um sie wieder zu nutzen. Zum Beispiel: Gesichter in einem Video verwischen, es verkleinern, ein GIF daraus machen und das GIF dann noch kleiner machen."
    }

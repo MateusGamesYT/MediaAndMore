@@ -3,8 +3,8 @@
 The website for the Media&More! Android app. A static site (plain HTML, CSS and a few small scripts). The home pages are made from text files by
 one Python script (see "Languages" below):
 
-- `index.html`: the home page in English, with the trailer and a frame that shows the app's real screens.
-  Pick a tab and a screen to look around. `pt/`, `es/`, `fr/`, `de/`, `it/`, `ru/`, `ja/`, `ko/` and `zh/`
+- `index.html`: the home page in English, with the trailer, every tool by category (with a search), and the app's
+  real screens. `pt/`, `es/`, `fr/`, `de/`, `it/`, `ru/`, `ja/`, `ko/` and `zh/`
   hold the same page in the app's other languages.
 - `assets/video/`: the app's trailer, as MP4 and WebM.
 - `privacy.html`: the app's privacy policy (Google Play and the app link to `/privacy`).
@@ -38,8 +38,10 @@ The words live in `i18n/`:
   with the app's Portuguese catalogue into `i18n/pt.json`.
 - `docs/<code>/privacy.html`, `docs/<code>/website-privacy.html` and `docs/<code>/terms.html`: the translated policies and terms (the article only,
   from its heading), and `docs/meta.json`: each language's page description and the note at the top.
+- `icons.py`: copies the app's own symbols into `assets/icons.svg`.
 - `build.py`: `python3 i18n/build.py` writes every language's `index.html`, `404.html`, `privacy.html` and
-  `terms.html` (for example `/pt/privacy.html`).
+  `terms.html` (for example `/pt/privacy.html`). It also rewrites the header, footer and look of the hand-written English
+  pages (`privacy.html`, `website-privacy.html`, `terms.html`, `credits.html`), never their text.
 
 The tool names and descriptions are the app's own translations. Everything else in the other languages was
 machine-translated by Claude, and the pages say so in the footer. The privacy policy and terms were
@@ -47,6 +49,23 @@ machine-translated too, then checked against the English and corrected. Each tra
 top and links the English, which stays at the same addresses (the app links to `/privacy` and `/terms`) and is
 the version that counts if the two differ. When you change the English policy or terms, change the
 translations in `i18n/docs/` too (or ask Claude to), then run `build.py`. The photo credits are in English only.
+
+A few texts in the words files are left from the earlier design and not shown now: `hero.kicker`, `hero.tagline`,
+`hero.taglineAccent`, `features.heading`, each feature's `chip`, and `explore`'s `heading`, `tabsLabel` and `groupsLabel`.
+
+### A new tool or screen
+
+1. **The words:** add the tool to its category in `en.json` (`tools.cats`), change the counts in the texts, and do the
+   same in `src/<code>.json` where a text names a count. `make_lang.py` fills in the other languages.
+2. **Its symbol:** `python3 i18n/icons.py <app>/app/src/main/res/drawable ic_tool_new`, then add
+   `"English name": "tool_new"` to `toolIcons` in `site.json` and raise `ICONS` in `build.py`. Without it the build
+   says so and uses the category's symbol.
+3. **Its screen, if there is one:** the picture in `assets/screens/`, a line in `screens` in `site.json` and its words in
+   `explore.screens`. `toolScreens` in `site.json` links the tool's name to it.
+4. `python3 i18n/build.py`.
+
+`sections` in `site.json` lists the categories in the order of `tools.cats`: the key (its colour is `.c-<key>` in
+`style.css`), the symbol, and the group of screens it shows.
 
 ## Open-source licences (/licenses)
 

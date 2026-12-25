@@ -24,7 +24,19 @@ PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
 # opt-in page (join.after, join.afterLink).
 # Set to True once Google approves the test, then run this script again.
 TEST_OPEN = True
-CSS = '/assets/style.css?v=13'
+CSS = '/assets/style.css?v=14'
+ICONS = '/assets/icons.svg?v=2'  # raise it when a symbol changes (i18n/icons.py)
+# What every page loads: the two fonts (Sofia Sans, Open Font License; Cyrillic only when a page needs it), and the
+# colour of the browser's bar: the logo's yellow, or its indigo when the reader's device is set to dark.
+LOOK = f'''<meta name="theme-color" content="#FFD84A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#251C70" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{CSS}">'''
+SITE_JS = '<script src="/assets/site.js?v=4" defer></script>'
 # Raise it when pictures in assets/screens/ change under the same name (browsers keep them for a week).
 SHOTS = '4'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
@@ -35,6 +47,7 @@ BEACON = ('<script defer src="https://static.cloudflareinsights.com/beacon.min.j
 
 site = json.load(open(os.path.join(HERE, 'site.json'), encoding='utf-8'))
 LANGS = site['languages']  # [code, html lang, name, folder]
+EN = json.load(open(os.path.join(HERE, 'en.json'), encoding='utf-8'))
 # privacy: the app's policy (Google Play and the app link to /privacy); website-privacy: the website's own.
 DOCS = ('privacy', 'website-privacy', 'terms')
 # The translated policies: i18n/docs/<code>/<doc>.html (the article, from its h1) and i18n/docs/meta.json.
@@ -81,25 +94,30 @@ def alternates():
 
 
 def icon(name):
-    return f'<svg class="i" aria-hidden="true"><use href="/assets/icons.svg#{name}"/></svg>'
+    return f'<svg class="i" aria-hidden="true"><use href="{ICONS}#{name}"/></svg>'
 
 
-def header(t, code, home=True, doc=''):
-    u = t['ui']
+def header(t, code, home=True, doc='', menu=True):
+    """The bar at the top of every page. menu=False: a page that is in English only (the photo credits)."""
+    u, tabs = t['ui'], t['explore']['tabs']
     cur = [l for l in LANGS if l[0] == code][0]
+    here = home_url(cur[3])
+    at = '' if home else here
     privacy_cur = ' aria-current="page"' if doc == 'privacy' else ''
-    return f'''<header class="site-head{' on-band' if home else ''}">
-  <div class="wrap">
-    <a class="brand" href="{home_url(cur[3])}"><img src="/assets/img/icon-192.png" alt="" width="32" height="32"><span>Media&amp;More!</span></a>
-    <nav aria-label="{e(u['navMain'])}">
-      <a class="wide" href="{home_url(cur[3])}#screens">{e(u['navScreens'])}</a>
-      <a class="mid" href="{doc_url(cur[3], 'privacy')}"{privacy_cur}>{e(u['navPrivacy'])}</a>
+    langs = f'''
       <details class="lang">
-        <summary aria-label="{e(u['language'])}: {e(cur[2])}">{icon('globe')}<span>{code.upper()}</span></summary>
+        <summary>{icon('globe')}<span class="sr">{e(u['language'])}: </span><span>{code.upper()}</span></summary>
         <ul>
 {lang_menu(code, doc)}
         </ul>
-      </details>
+      </details>''' if menu else ''
+    return f'''<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="{here}"><img src="/assets/img/icon-192.png" alt="" width="36" height="36"><span>Media&amp;More!</span></a>
+    <nav aria-label="{e(u['navMain'])}">
+      <a class="wide" href="{at}#tools">{e(tabs[0])}</a>
+      <a class="wide" href="{at}#screens">{e(u['navScreens'])}</a>
+      <a class="mid" href="{doc_url(cur[3], 'privacy')}"{privacy_cur}>{e(u['navPrivacy'])}</a>{langs}
       <!-- Google Play: the app isn't published yet. When it is, turn each "soon" badge into a link to
            https://play.google.com/store/apps/details?id=com.mateusgsm.mediaandmore1 (see README.md). -->
       <span class="soon">{e(u['soon'])}</span>
@@ -108,153 +126,219 @@ def header(t, code, home=True, doc=''):
 </header>'''
 
 
-def explorer(t, code):
+# The pictures that go with the texts in "features" (i18n/<code>.json), in the same order: where it goes (a category
+# of tools or a part of the app), the file, its width and height, dark or light behind it, and what names it: one of
+# the screens or a tool.
+FEATURES = [
+    ('gallery', 'feature-gallery-search', 618, 1089, '', 'gallery-search-describe'),
+    ('chat', 'feature-chat', 530, 934, '', 'chat'),
+    ('planner', None, 0, 0, '', ''),  # the calendar, the first of the Planner's own screens
+    ('edit', 'feature-video-editor', 530, 934, 'dark', 'video-editor'),
+    ('privacy', 'feature-blur-face', 530, 934, 'dark', 'Blur & pixelate'),
+]
+# The other parts of the app, after the tools: the part, its symbol, and the screen whose words introduce it
+# when no text in "features" does.
+PARTS = [('gallery', 'gallery', None), ('chat', 'chat', None), ('planner', 'calendar', None),
+         ('files', 'folder', 'reader'), ('phone', 'phone', 'phone'), ('home', 'settings', 'home')]
+
+
+def tool_id(english):
+    """The address of a tool on the page (#tool-photo-editor): the same in every language."""
+    return 'tool-' + re.sub(r'[^a-z0-9]+', '-', english.lower()).strip('-')
+
+
+def feature_of(t, place):
+    for f, item in zip(FEATURES, t['features']['items']):
+        if f[0] == place:
+            return f, item
+    return None, None
+
+
+def shot_link(shot, title, desc, w=618, h=1372, bg='', credit='', href=''):
+    """One screen: a link to the picture, which assets/explorer.js opens in the viewer."""
+    at = [f'href="/assets/screens/{shot}.webp?v={SHOTS}"', f'data-shot="{shot}"', f'data-title="{e(title)}"', f'data-desc="{e(desc)}"']
+    if credit:
+        at.append(f'data-credit="{e(credit)}"')
+    if href:
+        at.append(f'data-credit-href="/credits.html#{href}"')
+    if bg:
+        at.append(f'data-bg="{bg}"')
+    star = '<span aria-hidden="true">*</span>' if href == 'people' else ''  # see the note in the footer
+    size = '' if h >= 1372 else f' style="--r:{w}/{h}"'
+    return (f'<li class="shot"{size}><a {" ".join(at)}><span class="pic"><img src="/assets/screens/{shot}.webp?v={SHOTS}" alt="" '
+            f'loading="lazy" decoding="async"></span><b>{e(title)}{star}</b> <span class="what">{e(desc)}</span></a></li>')
+
+
+def strip(t, code, group, label):
+    """A row of real screens to swipe through: everything in site.json's list with this group."""
     x = t['explore']
-    tabs = site['tabs']
-    groups = site['groups']
-    by_group = {}
-    for s in site['screens']:
-        by_group.setdefault(s['group'], []).append(s)
-    first_shot = site['homeShot'].get(code, 'home')
-
-    def page_button(s, pressed):
+    screens = [s for s in site['screens'] if s['group'] == group]
+    own = site['homeShot'].get(code)  # a few languages have a home screen of their own: it goes first
+    screens.sort(key=lambda s: s['shot'] != own)
+    items = []
+    f, item = feature_of(t, group)
+    if f and f[1]:
+        name = x['screens'][f[5]][0] if f[5] in x['screens'] else [n for english, n, *_ in all_tools(t) if english == f[5]][0]
+        items.append(shot_link(f[1], name, item['alt'], f[2], f[3], f[4]))
+    for s in screens:
         title, desc = x['screens'][s['shot']]
-        attrs = [f'data-shot="{s["shot"]}"', f'data-title="{e(title)}"', f'data-desc="{e(desc)}"']
-        if s.get('credit'):
-            attrs.append(f'data-credit="{e(t["credits"][s["credit"]])}"')
-        if s.get('href'):
-            attrs.append(f'data-credit-href="/credits.html#{s["href"]}"')
-        if s.get('bg'):
-            attrs.append(f'data-bg="{s["bg"]}"')
-        return (f'<button type="button" class="page" {" ".join(attrs)} aria-pressed="{"true" if pressed else "false"}">'
-                f'{e(title)}</button>')
+        size = {'w': 530, 'h': 934} if s.get('bg') == 'black' else {}
+        items.append(shot_link(s['shot'], title, desc, bg=s.get('bg', ''), credit=t['credits'][s['credit']] if s.get('credit') else '',
+                               href=s.get('href', ''), **size))
+    return f'<ul class="strip" aria-label="{e(label)}">\n' + '\n'.join(items) + '\n</ul>'
 
-    tool_groups = [g for g in groups]
-    group_buttons = '\n'.join(
-        f'<button type="button" class="group" data-group="{g}" aria-pressed="{"true" if i == 0 else "false"}">{e(x["groups"][i])}</button>'
-        for i, g in enumerate(tool_groups))
-    tool_lists = '\n'.join(
-        f'<div class="pages" data-pages="{g}" role="group" aria-label="{e(x["groups"][i])}">\n'
-        + '\n'.join(page_button(s, i == 0 and j == 0) for j, s in enumerate(by_group[g]))
-        + '\n</div>' for i, g in enumerate(tool_groups))
-    other_panels = ''
-    for i, tab in enumerate(tabs):
-        if tab == 'tools':
-            continue
-        other_panels += (f'<div class="panel" data-panel="{tab}">\n<div class="pages" data-pages="{tab}" role="group" aria-label="{e(x["tabs"][i])}">\n'
-                         + '\n'.join(page_button(s, False) for s in by_group[tab]) + '\n</div>\n</div>\n')
-    tab_buttons = '\n'.join(
-        f'<button type="button" class="tab" data-tab="{tab}" aria-pressed="{"true" if i == 0 else "false"}">{e(x["tabs"][i])}</button>'
-        for i, tab in enumerate(tabs))
-    # The first screen, shown before scripts run. Localized home screens exist for a few languages.
-    home_title, home_desc = x['screens']['home']
-    alt = x['alt'].replace('{title}', home_title).replace('{desc}', home_desc)
-    return f'''<section class="explore-wrap wrap" id="screens" aria-labelledby="screens-h">
-  <div class="explore">
-    <h2 id="screens-h">{e(x['heading'])}</h2>
-    <p class="hint">{e(x['hint'])}</p>
-    <div class="tabbar" role="group" aria-label="{e(x['tabsLabel'])}">
-{tab_buttons}
+
+def tool_item(english, name, desc, color):
+    symbol = site['toolIcons'].get(english)
+    if not symbol:
+        print('no symbol for', english, 'in site.json (toolIcons): using the category\'s')
+        symbol = [s[1] for s in site['sections'] if s[0] == color][0]
+    shot = site['toolScreens'].get(english)
+    label = f'<a href="/assets/screens/{shot}.webp?v={SHOTS}" data-open="{shot}">{e(name)}</a>' if shot else e(name)
+    return (f'<li class="tool c-{color}" id="{tool_id(english)}"><span class="tile">{icon(symbol)}</span>'
+            f'<div><b>{label}</b><p>{e(desc)}</p></div></li>')
+
+
+def all_tools(t):
+    """Every tool as (English name, name, description, category), the tool stack last."""
+    out = []
+    for (key, symbol, group), en, c in zip(site['sections'], EN['tools']['cats'], t['tools']['cats']):
+        for (english, _), (name, desc) in zip(en['items'], c['items']):
+            out.append((english, name, desc, key))
+        if not c['items']:
+            out.append((en['name'], c['name'], c['sub'], key))
+    return out
+
+
+def wall(t):
+    """Every tool's own symbol from the app, in its category's colour. A shortcut for the eye and the finger: the
+    same tools are listed as text right below, so screen readers and the Tab key skip it."""
+    tiles = '\n'.join(f'<a class="tile c-{key}" href="#{tool_id(english)}" title="{e(name)}" tabindex="-1" style="--i:{i}">'
+                      f'{icon(site["toolIcons"].get(english, "grid"))}</a>' for i, (english, name, desc, key) in enumerate(all_tools(t)))
+    return f'<div class="wall wrap" aria-hidden="true">\n{tiles}\n</div>'
+
+
+def tools(t, code):
+    """The tool chest: a drawer for each category, with its tools and their real screens."""
+    tl = t['tools']
+    drawers = []
+    listed = all_tools(t)
+    for (key, symbol, group), c in zip(site['sections'], tl['cats']):
+        mine = [x for x in listed if x[3] == key]
+        front = ''.join(icon(site['toolIcons'].get(english, symbol)) for english, *_ in mine) if c['items'] else icon(symbol)
+        count = f'<span class="n">{len(mine)}</span>' if c['items'] else ''
+        f, item = feature_of(t, key)
+        # A text from "features" introduces the category's screens; the tool stack's own text comes first.
+        lead = f'<div class="intro"><h4>{e(item["title"])}</h4><p>{e(item["text"])}</p></div>\n' if item else ''
+        about = f'<div class="intro first"><p>{e(c["text"])}</p></div>\n' if c.get('text') else ''
+        items = '\n'.join(tool_item(*x) for x in mine)
+        drawers.append(f'''<details class="drawer c-{key}" id="tools-{key}">
+<summary><div class="wrap">
+  <h3>{e(c['name'])}{'&nbsp;' + count if count else ''}</h3>
+  <p>{e(c['sub'])}</p>
+  <span class="front" aria-hidden="true">{front}</span>
+  <svg class="i pull" aria-hidden="true"><use href="{ICONS}#chevron"/></svg>
+</div></summary>
+<div class="inside">
+{about}<ul class="tools wrap">
+{items}
+</ul>
+{lead}{strip(t, code, group, c['name']) if group else ''}
+</div>
+</details>''')
+    return f'''<section class="chest" id="tools" aria-labelledby="tools-h">
+  <div class="chest-head wrap">
+    <h2 id="tools-h" lang="en">Media</h2>
+    <p>{e(tl['summary'])}</p>
+    <form class="find" role="search" id="find" hidden>
+      <label class="sr" for="find-q">{e(tl['search'])}</label>
+      {icon('search')}
+      <input id="find-q" type="search" placeholder="{e(tl['search'])}" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="found">
+      <button type="reset" id="find-x" aria-label="{e(tl['clear'])}" hidden>{icon('close')}</button>
+    </form>
+  </div>
+  <div id="found" hidden>
+    <p class="wrap found-n" role="status" data-none="{e(tl['none'])}"></p>
+    <ul class="tools wrap"></ul>
+  </div>
+  <div id="drawers">
+{chr(10).join(drawers)}
+  </div>
+</section>'''
+
+
+def more(t, code):
+    """The rest of the app, "&More!": what each part does, beside its real screens."""
+    x = t['explore']
+    parts = []
+    for key, symbol, words in PARTS:
+        name = x['groups'][0] if key == 'home' else x['tabs'][site['tabs'].index(key)]
+        f, item = feature_of(t, key)
+        text = (f'<p class="big">{e(item["title"])}</p>\n    <p>{e(item["text"])}</p>' if item
+                else f'<p class="big">{e(x["screens"][words][1])}</p>')
+        parts.append(f'''<section class="part" id="part-{key}" aria-labelledby="part-{key}-h">
+  <div class="part-text">
+    <h3 id="part-{key}-h"><span class="tile">{icon(symbol)}</span>{e(name)}</h3>
+    {text}
+  </div>
+  {strip(t, code, key, name)}
+</section>''')
+    return f'''<section class="more" id="screens" aria-labelledby="screens-h">
+  <div class="more-head wrap" id="features">
+    <h2 id="screens-h" lang="en">&amp;More<span class="bang">!</span></h2>
+    <p>{e(x['hint'])}</p>
+  </div>
+{chr(10).join(parts)}
+</section>'''
+
+
+def viewer(t):
+    """One screen at full size, opened from a strip or a tool. Filled by assets/explorer.js."""
+    x = t['explore']
+    return f'''<dialog id="viewer" aria-labelledby="cap-title">
+  <div class="v-screen" id="v-screen" tabindex="0" role="group" aria-label="{e(x['screenLabel'])}"><img id="v-img" alt=""></div>
+  <div class="v-side">
+    <div aria-live="polite">
+      <h2 id="cap-title"></h2>
+      <p id="cap-desc"></p>
+      <p id="cap-credit" class="credit" hidden></p>
     </div>
-    <div class="panels">
-      <div class="panel" data-panel="tools">
-        <div class="groups" role="group" aria-label="{e(x['groupsLabel'])}">
-{group_buttons}
-        </div>
-{tool_lists}
-      </div>
-{other_panels}    </div>
-    <div class="caption-row">
-      <div class="caption" id="caption">
-        <h3 id="cap-title">{e(home_title)}</h3>
-        <p id="cap-desc">{e(home_desc)}</p>
-        <p id="cap-credit" class="credit" hidden></p>
-      </div>
-      <div class="stepper">
-        <button type="button" class="round" id="prev" aria-label="{e(x['prev'])}"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
-        <button type="button" class="round next" id="next" aria-label="{e(x['next'])}"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
-      </div>
+    <div class="v-step">
+      <button type="button" class="round" id="prev" aria-label="{e(x['prev'])}">{icon('chevron')}</button>
+      <button type="button" class="round" id="next" aria-label="{e(x['next'])}">{icon('chevron')}</button>
     </div>
   </div>
-  <figure class="device" aria-live="polite">
-    <div class="screen" tabindex="0" aria-label="{e(x['screenLabel'])}" data-first="{first_shot}" data-v="{SHOTS}">
-      <img id="shot" src="/assets/screens/{first_shot}.webp?v={SHOTS}" width="618" height="{site["homeHeight"][first_shot]}" alt="{e(alt)}">
-    </div>
-  </figure>
-</section>'''
+  <button type="button" class="round v-close" id="v-close" aria-label="{e(x['close'])}">{icon('close')}</button>
+</dialog>'''
 
 
-FEATURES = [  # chip colour, screenshot, its width and height, dark background
-    ('teal', '/assets/screens/feature-gallery-search.webp', 618, 1089, False),
-    ('blue', '/assets/screens/feature-chat.webp', 530, 934, False),
-    ('amber', f'/assets/screens/planner-calendar.webp?v={SHOTS}', 618, 1372, False),
-    ('pink', '/assets/screens/feature-video-editor.webp', 530, 934, True),
-    ('violet', '/assets/screens/feature-blur-face.webp', 530, 934, True),
-]
-
-
-def features(t):
-    f = t['features']
-    rows = []
-    for (color, src, w, h, dark), item in zip(FEATURES, f['items']):
-        rows.append(f'''  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-{color}">{e(item['chip'])}</span>
-      <h3>{e(item['title'])}</h3>
-      <p>{e(item['text'])}</p>
-    </div>
-    <div class="feature-shot{' dark' if dark else ''}{' short' if h / w < 2 else ''}"><img src="{src}" width="{w}" height="{h}" alt="{e(item['alt'])}" loading="lazy" decoding="async"></div>
-  </article>''')
-    return f'''<section class="features wrap" id="features" aria-labelledby="features-h">
-  <h2 id="features-h">{e(f['heading'])}</h2>
-{chr(10).join(rows)}
-</section>'''
-
-
-FACT_ICONS = ['phone', 'shield', 'person', 'download']
-
-
-def tools(t):
-    tl = t['tools']
-    cats = []
-    for c in tl['cats']:
-        inner = ''
-        if c['items']:
-            inner = '<ul>\n' + '\n'.join(f'<li><b>{e(n)}</b> {e(d)}</li>' for n, d in c['items']) + '\n</ul>'
-        if c.get('text'):
-            inner += f'<p>{e(c["text"])}</p>'
-        cats.append(f'<div class="cat">\n<h3>{e(c["name"])}</h3>\n{inner}\n</div>')
-    return f'''<section class="all-tools wrap" id="tools">
-  <details>
-    <summary>{e(tl['summary'])}</summary>
-    <div class="cats">
-{chr(10).join(cats)}
-    </div>
-  </details>
-</section>'''
-
-
-def footer(t, code):
+def footer(t, code, doc=None):
+    """The same footer everywhere; the home page (doc=None) also has the Play line and the note about people."""
     fo = t['footer']
     folder = [l for l in LANGS if l[0] == code][0][3]
     en_only = '' if code == 'en' else f' <span class="en-only">{e(fo["englishOnly"])}</span>'
     # The policies are translated (the English text is the one that counts); the photo credits are in English only.
-    privacy, terms = doc_url(folder, 'privacy'), doc_url(folder, 'terms')
-    people = e(fo['people']).replace('{link}', f'<a href="/credits.html">{e(fo["peopleLink"])}</a>{en_only}')
-    machine = '' if code == 'en' else f'\n    <p class="fine machine">{e(t["ui"]["machine"])} <a href="/" hreflang="en" data-lang="en">English</a></p>'
+    links = [('', home_url(folder), 'Home' if code == 'en' else DOC_META[code]['home']),
+             ('privacy', doc_url(folder, 'privacy'), fo['privacy']),
+             ('licenses', doc_url(folder, 'licenses'), LIC_I18N['ui'][code]['footer']),
+             ('terms', doc_url(folder, 'terms'), fo['terms']),
+             ('website-privacy', doc_url(folder, 'website-privacy'), fo['sitePrivacy']),
+             ('credits', '/credits.html', fo['credits'])]
+    row = '\n'.join(f'      <li><a href="{href}">{e(words)}</a>{en_only if key == "credits" else ""}</li>'
+                    for key, href, words in links if key != (doc or ''))
+    notes = ''
+    if doc is None:
+        people = e(fo['people']).replace('{link}', f'<a href="/credits.html">{e(fo["peopleLink"])}</a>{en_only}')
+        machine = '' if code == 'en' else f'\n    <p class="fine machine">{e(t["ui"]["machine"])} <a href="/" hreflang="en" data-lang="en">English</a></p>'
+        notes = f'\n    <p class="fine" id="people-note"><span aria-hidden="true">*</span> {people}</p>{machine}'
+    play = f' <span>{e(fo["play"])}</span>' if doc is None else ''
     return f'''<footer>
   <div class="wrap">
-    <p class="row">
-      <span>{e(fo['madeBy'])}</span>
-      <a href="{privacy}">{e(fo['privacy'])}</a>
-      <a href="{doc_url(folder, 'licenses')}">{e(LIC_I18N['ui'][code]['footer'])}</a>
-      <a href="{terms}">{e(fo['terms'])}</a>
-      <a href="{doc_url(folder, 'website-privacy')}">{e(fo['sitePrivacy'])}</a>
-      <a href="/credits.html">{e(fo['credits'])}</a>{en_only}
-      <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">{e(fo['contact'])}</a>
-      <span>{e(fo['play'])}</span>
-    </p>
-    <p class="fine" id="people-note"><span aria-hidden="true">*</span> {people}</p>{machine}
+    <p class="made"><b>{e(fo['madeBy'])}</b>{play}</p>
+    <ul class="links">
+{row}
+      <li><a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">{e(fo['contact'])}</a></li>
+    </ul>{notes}
   </div>
 </footer>'''
 
@@ -314,7 +398,10 @@ def page(code):
         join_after = f'<p class="join-after">{e(j["soonText"])}</p>'
     folder = [l for l in LANGS if l[0] == code][0][3]
     redirect = REDIRECT % json.dumps([l[0] for l in LANGS if l[0] != 'en']) if code == 'en' else ''
-    facts = '\n'.join(f'<li>{icon(ic)}<span>{e(item)}</span></li>' for ic, item in zip(FACT_ICONS, t['facts']['items']))
+    facts = '\n'.join(f'<li>{e(item)}</li>' for item in t['facts']['items'])
+    # The first sentence of the introduction is the heading: it says what the app is.
+    headline, rest = re.match(r'(.*?[.。])\s*(.*)', h['lede'], re.S).groups()
+    headline = re.sub(r'(\d+) ', '\\1\u00a0', headline)  # the number of tools stays on the line of what it counts
     privacy = doc_url(folder, 'privacy')
     return f'''<!doctype html>
 <html lang="{hl}">
@@ -323,45 +410,38 @@ def page(code):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{e(m['title'])}</title>
 <meta name="description" content="{e(m['description'])}">
-<meta name="theme-color" content="#0B0B10">
 <meta property="og:title" content="{e(m['ogTitle'])}">
 <meta property="og:description" content="{e(m['ogDescription'])}">
 <meta property="og:image" content="{SITE_URL}/assets/img/promo-poster.webp?v=3">
 <link rel="canonical" href="{SITE_URL}{home_url(folder)}">
 {alternates()}
-<link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
-<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{CSS}">
+{LOOK}
 {redirect}
 </head>
 <body class="home">
+<script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">{e(t['ui']['skip'])}</a>
 
-<div class="band">
+<div class="top">
 {header(t, code)}
 
 <main id="main">
 <section class="hero wrap" aria-labelledby="hero-h">
   <div class="hero-text">
-    <p class="kicker">{e(h['kicker'])}</p>
-    <h1 id="hero-h">Media<span class="amp">&amp;</span>More!</h1>
-    <p class="tagline">{e(h['tagline'])}{'' if code in ('ja','zh') else ' '}<span>{e(h['taglineAccent'])}</span></p>
-    <p class="lede">{e(h['lede'])}</p>
+    <h1 id="hero-h">{e(headline)}</h1>
+    <p class="lede">{e(rest)}</p>
 
     <!-- Launch notification: a "Notify me" button for browser notifications, sent with OneSignal's free
          web push (setup in README.md). assets/notify.js does the work; nothing is asked until the tap. -->
     <div class="notify" id="notify">
-      <p class="notify-label">{e(n['label'])}</p>
       <div class="actions">
         {hero_test}
         <button class="btn ghost" id="notify-btn" type="button">{icon('bell')}<span>{e(n['button'])}</span></button>
       </div>
-      <p class="note" id="notify-msg" role="status">{e(n['note'])} <a href="{doc_url(folder, 'website-privacy')}">{e(t["footer"]["sitePrivacy"])}</a></p>
       {hero_next}
+      <p class="note"><b>{e(h['small'])}</b> {e(n['label'])}</p>
+      <p class="note" id="notify-msg" role="status">{e(n['note'])} <a href="{doc_url(folder, 'website-privacy')}">{e(t["footer"]["sitePrivacy"])}</a></p>
     </div>
-    <p class="small">{e(h['small'])}</p>
   </div>
 
   <figure class="trailer" id="video">
@@ -373,39 +453,49 @@ def page(code):
     <figcaption>{e(v['caption'])}</figcaption>
   </figure>
 </section>
+
+{wall(t)}
 </div>
 
-{features(t)}
+{tools(t, code)}
 
-{explorer(t, code)}
+{more(t, code)}
 
-<section class="join wrap" id="test" aria-labelledby="test-h">
-  <div class="join-card">
-    <h2 id="test-h">{e(j['heading'])}</h2>
-    <p>{e(j['text'])}</p>
-    <p class="join-cta">{join_button}</p>
-    {join_after}
+<section class="facts" aria-labelledby="privacy-h">
+  <div class="wrap">
+    <h2 id="privacy-h">{e(t['facts']['heading'])}</h2>
+    <div>
+      <ul>
+{facts}
+      </ul>
+      <p><a href="{privacy}">{e(t['facts']['link'])}</a></p>
+    </div>
   </div>
 </section>
 
-<section class="facts wrap" aria-labelledby="privacy-h">
-  <h2 id="privacy-h">{e(t['facts']['heading'])}</h2>
-  <ul>
-{facts}
-  </ul>
-  <p><a href="{privacy}">{e(t['facts']['link'])}</a></p>
+<section class="join" id="test" aria-labelledby="test-h">
+  <div class="wrap">
+    <div>
+      <h2 id="test-h">{e(j['heading'])}</h2>
+      <p>{e(j['text'])}</p>
+    </div>
+    <div class="join-do">
+      <p class="join-cta">{join_button}</p>
+      {join_after}
+    </div>
+  </div>
 </section>
-
-{tools(t)}
 
 </main>
 
 {footer(t, code)}
 
+{viewer(t)}
+
 <script type="application/json" id="strings">{js_strings(t)}</script>
-<script src="/assets/explorer.js?v=4" defer></script>
+<script src="/assets/explorer.js?v=5" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=3" defer></script>
+{SITE_JS}
 {BEACON}
 </body>
 </html>
@@ -427,12 +517,12 @@ def not_found(code):
 <link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
 <link rel="stylesheet" href="{CSS}">
 </head>
-<body>
-<main class="doc" style="min-height:70vh;display:grid;place-content:center;text-align:center;gap:12px">
-  <img src="/assets/img/icon-192.png" alt="" width="56" height="56" style="margin:0 auto;border-radius:14px">
+<body class="lost">
+<main>
+  <img src="/assets/img/icon-192.png" alt="" width="72" height="72">
   <h1>{e(nf['heading'])}</h1>
-  <p style="margin:0;color:var(--text2)">{e(nf['text'])}</p>
-  <p><a href="{home_url(folder)}">{e(nf['home'])}</a></p>
+  <p>{e(nf['text'])}</p>
+  <p><a class="btn" href="{home_url(folder)}">{e(nf['home'])}</a></p>
 </main>
 {BEACON}
 </body>
@@ -456,7 +546,7 @@ def doc_page(code, doc):
     t = load(code)
     hl, folder = [(l[1], l[3]) for l in LANGS if l[0] == code][0]
     meta = DOC_META[code]
-    fo, u = t['footer'], t['ui']
+    u = t['ui']
     body = open(os.path.join(HERE, 'docs', code, doc + '.html'), encoding='utf-8').read().strip()
     if code == 'fr':
         body = fr_spaces(body)
@@ -468,9 +558,6 @@ def doc_page(code, doc):
     body = re.sub(r'(<p class="meta">.*?</p>)', lambda m: m[1] + '\n' + notice, body, count=1, flags=re.S)
     alts = '\n'.join(f'<link rel="alternate" hreflang="{h}" href="{SITE_URL}{doc_url(f, doc)}">' for c, h, n, f in LANGS)
     alts += f'\n<link rel="alternate" hreflang="x-default" href="{SITE_URL}{english}">'
-    other = 'terms' if doc == 'privacy' else 'privacy'
-    site_link = '' if doc == 'website-privacy' else f'\n      <a href="{doc_url(folder, "website-privacy")}">{e(fo["sitePrivacy"])}</a>'
-    en_only = f' <span class="en-only">{e(fo["englishOnly"])}</span>'
     return f'''<!doctype html>
 <html lang="{hl}">
 <head>
@@ -478,14 +565,9 @@ def doc_page(code, doc):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(meta[doc + 'Desc'])}">
-<meta name="theme-color" content="#4F46E5">
 <link rel="canonical" href="{SITE_URL}{doc_url(folder, doc)}">
 {alts}
-<link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
-<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{CSS}">
+{LOOK}
 </head>
 <body>
 <a class="skip" href="#main">{e(u['skip'])}</a>
@@ -499,19 +581,8 @@ def doc_page(code, doc):
 </article>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p class="row">
-      <span>{e(fo['madeBy'])}</span>
-      <a href="{home_url(folder)}">{e(meta['home'])}</a>
-      <a href="{doc_url(folder, other)}">{e(fo[other])}</a>{site_link}
-      <a href="{doc_url(folder, 'licenses')}">{e(LIC_I18N['ui'][code]['footer'])}</a>
-      <a href="/credits.html">{e(fo['credits'])}</a>{en_only}
-      <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">{e(fo['contact'])}</a>
-    </p>
-  </div>
-</footer>
-<script src="/assets/site.js?v=3" defer></script>
+{footer(t, code, doc)}
+{SITE_JS}
 {BEACON}
 </body>
 </html>
@@ -530,7 +601,7 @@ def licenses_page(code):
     what it does in the app, its licence and its full licence text. The texts stay in English."""
     t = load(code)
     hl, folder = [(l[1], l[3]) for l in LANGS if l[0] == code][0]
-    fo, u = t['footer'], t['ui']
+    u = t['ui']
     w = LIC_I18N['ui'][code]
     fr = (lambda x: fr_spaces(x)) if code == 'fr' else (lambda x: x)
     tr = lambda text: LIC_I18N['tr'].get(text, {}).get(code, text) if code != 'en' else text
@@ -571,8 +642,6 @@ def licenses_page(code):
     jump = ' '.join(f'<a href="#{g["id"]}">{e(w[g["id"]])}</a>' for g in LICENSES['groups'])
     alts = '\n'.join(f'<link rel="alternate" hreflang="{h}" href="{SITE_URL}{doc_url(f, "licenses")}">' for c, h, n, f in LANGS)
     alts += f'\n<link rel="alternate" hreflang="x-default" href="{SITE_URL}/licenses.html">'
-    en_only = '' if code == 'en' else f' <span class="en-only">{e(fo["englishOnly"])}</span>'
-    home = DOC_META[code]['home'] if code != 'en' else 'Home'
     machine = '' if code == 'en' else f'\n<p class="notice">{e(u["machine"])} <a href="/licenses.html" hreflang="en" lang="en">English</a></p>'
     return f'''<!doctype html>
 <html lang="{hl}">
@@ -581,14 +650,9 @@ def licenses_page(code):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(w['title'])} · Media&amp;More!</title>
 <meta name="description" content="{e(w['desc'])}">
-<meta name="theme-color" content="#4F46E5">
 <link rel="canonical" href="{SITE_URL}{doc_url(folder, 'licenses')}">
 {alts}
-<link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
-<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{CSS}">
+{LOOK}
 </head>
 <body>
 <a class="skip" href="#main">{e(u['skip'])}</a>
@@ -606,26 +670,31 @@ def licenses_page(code):
 </article>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p class="row">
-      <span>{e(fo['madeBy'])}</span>
-      <a href="{home_url(folder)}">{e(home)}</a>
-      <a href="{doc_url(folder, 'privacy')}">{e(fo['privacy'])}</a>
-      <a href="{doc_url(folder, 'terms')}">{e(fo['terms'])}</a>
-      <a href="/credits.html">{e(fo['credits'])}</a>{en_only}
-      <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">{e(fo['contact'])}</a>
-    </p>
-  </div>
-</footer>
-<script src="/assets/site.js?v=3" defer></script>
+{footer(t, code, 'licenses')}
+{SITE_JS}
 {BEACON}
 </body>
 </html>
 '''
 
 
+def english_page(doc):
+    """The hand-written English pages (the policies, the terms, the photo credits) keep every word: only what is
+    around the text (fonts and colours, the header, the footer) is written again here, so all pages match."""
+    path = os.path.join(ROOT, doc + '.html')
+    t = load('en')
+    text = open(path, encoding='utf-8').read()
+    article = text[text.index('<main'):text.index('</main>')]
+    text = re.sub(r'(<meta name="theme-color"|<link rel="icon").*?<link rel="stylesheet"[^>]*>', lambda m: LOOK, text, count=1, flags=re.S)
+    text = re.sub(r'<header class="site-head.*?</header>', lambda m: header(t, 'en', home=False, doc=doc, menu=doc != 'credits'), text, count=1, flags=re.S)
+    text = re.sub(r'<footer>.*?</footer>(\s*<script src="[^"]*site\.js[^>]*></script>)?', lambda m: footer(t, 'en', doc) + '\n' + SITE_JS, text, count=1, flags=re.S)
+    assert article in text, doc
+    open(path, 'w', encoding='utf-8').write(text)
+
+
 def main():
+    for doc in DOCS + ('credits',):
+        english_page(doc)
     for code, hl, name, folder in LANGS:
         if not os.path.exists(os.path.join(HERE, code + '.json')):
             print('skipped', code, '(no strings yet)')

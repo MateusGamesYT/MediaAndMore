@@ -372,7 +372,8 @@
     "Device and temperature",
     "Battery, processor and memory, live."
    ]
-  }
+  },
+  "close": "Close"
  },
  "credits": {
   "video": "A Global Lives Project video (CC BY 3.0) and photos under CC BY 2.0.",
@@ -413,9 +414,13 @@
  },
  "tools": {
   "summary": "All 56 tools",
+  "search": "Search tools",
+  "clear": "Clear search",
+  "none": "No tool matches.",
   "cats": [
    {
     "name": "Edit & AI",
+    "sub": "Retouch, cut out and enhance with AI",
     "items": [
      [
       "Photo editor",
@@ -457,6 +462,7 @@
    },
    {
     "name": "Images",
+    "sub": "Compress, convert, combine and brand photos",
     "items": [
      [
       "Image compressor",
@@ -486,6 +492,7 @@
    },
    {
     "name": "Video & GIF",
+    "sub": "Edit, cut, shrink and turn videos into GIFs",
     "items": [
      [
       "Auto reframe",
@@ -547,6 +554,7 @@
    },
    {
     "name": "Audio",
+    "sub": "Trim, join, convert and tune sound files",
     "items": [
      [
       "Trim audio",
@@ -600,6 +608,7 @@
    },
    {
     "name": "Documents",
+    "sub": "Read, edit, convert and join documents",
     "items": [
      [
       "PDF editor",
@@ -625,6 +634,7 @@
    },
    {
     "name": "Privacy & utility",
+    "sub": "Hide faces, clean files, print, scan and record",
     "items": [
      [
       "Blur faces & private info",
@@ -666,6 +676,7 @@
    },
    {
     "name": "Tool stack",
+    "sub": "Run several tools in a row",
     "items": [],
     "text": "Chain tools together, so each one works on what the last one made, and save the chain to run again. For example: blur the faces in a video, shrink it, turn it into a GIF, then make the GIF smaller."
    }

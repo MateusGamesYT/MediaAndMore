@@ -449,13 +449,118 @@
    "credit": "standin"
   }
  ],
- "toolCounts": [
-  9,
-  6,
-  14,
-  12,
-  5,
-  9,
-  0
- ]
+ "sections": [
+  [
+   "edit",
+   "wand",
+   "edit"
+  ],
+  [
+   "images",
+   "image",
+   null
+  ],
+  [
+   "video",
+   "tool_video_editor",
+   "video"
+  ],
+  [
+   "audio",
+   "music",
+   "audio"
+  ],
+  [
+   "documents",
+   "tool_reader",
+   null
+  ],
+  [
+   "privacy",
+   "shield_wrench",
+   "privacy"
+  ],
+  [
+   "stack",
+   "stack",
+   "stack"
+  ]
+ ],
+ "toolIcons": {
+  "Photo editor": "tool_editor",
+  "Video editor": "tool_video_editor",
+  "RAW developer": "tool_raw",
+  "HDR merge": "tool_hdr",
+  "HDR camera": "tool_hdr_camera",
+  "Magic eraser": "tool_eraser",
+  "Background remover": "tool_cutout",
+  "Auto enhance": "tool_enhance",
+  "Denoiser": "tool_denoise",
+  "Image compressor": "tool_image_compress",
+  "Lossless image optimizer": "tool_lossless",
+  "Convert images": "tool_convert",
+  "Merge images": "tool_merge",
+  "Multi-shot stitcher": "tool_stitch",
+  "Bulk watermark": "tool_watermark",
+  "Auto reframe": "crop",
+  "Auto subtitles": "tool_subtitles",
+  "Highlight video": "tool_highlight",
+  "Split videos": "tool_split",
+  "Trim & rotate video": "tool_trim",
+  "Lossless video optimizer": "tool_video_optimize",
+  "Video compressor": "tool_video_compress",
+  "Merge videos": "tool_video_merge",
+  "Speed & timelapse": "tool_speed",
+  "Remove video audio": "tool_mute",
+  "Video → GIF": "tool_video_gif",
+  "GIF compressor": "tool_gif_compress",
+  "GIF optimizer": "tool_gif_optimize",
+  "Video stabiliser": "tool_stabilize",
+  "Trim audio": "tool_audio_trim",
+  "Merge audio": "tool_audio_merge",
+  "Convert audio": "tool_audio_convert",
+  "Volume & normalize": "tool_volume",
+  "Speed & pitch": "tool_audio_speed",
+  "Split audio": "tool_audio_split",
+  "Remove background noise": "tool_noise",
+  "Remove silence": "tool_silence",
+  "Speech to text": "tool_transcribe",
+  "Text to speech": "tool_tts",
+  "Voice cloning": "tool_voice_clone",
+  "Extract audio": "tool_audio",
+  "PDF editor": "tool_pdf_edit",
+  "PDF → images": "tool_pdf_images",
+  "Images → PDF": "tool_images_pdf",
+  "Merge PDFs": "tool_merge_pdf",
+  "Extract PDF pages": "tool_pdf_pages",
+  "Blur faces & private info": "tool_faceblur",
+  "Blur & pixelate": "tool_redact",
+  "Metadata viewer": "tool_inspect",
+  "Remove metadata": "tool_metadata",
+  "PDF scanner": "tool_scanner",
+  "Print": "tool_print",
+  "Screen recorder": "tool_screen_record",
+  "QR codes & barcodes": "tool_qr",
+  "Duplicate finder": "tool_duplicates",
+  "Tool stack": "tool_stack"
+ },
+ "toolScreens": {
+  "Video editor": "video-editor",
+  "Denoiser": "denoiser",
+  "Auto subtitles": "auto-subtitles",
+  "Highlight video": "highlight",
+  "Speed & timelapse": "speed",
+  "Trim audio": "trim-audio",
+  "Volume & normalize": "volume",
+  "Remove background noise": "noise-remover",
+  "Remove silence": "remove-silence",
+  "Speech to text": "speech-to-text",
+  "Text to speech": "text-to-speech",
+  "Blur faces & private info": "face-blur",
+  "Blur & pixelate": "feature-blur-face",
+  "Metadata viewer": "metadata",
+  "Print": "print",
+  "Duplicate finder": "duplicates",
+  "Tool stack": "tool-stack"
+ }
 }

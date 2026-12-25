@@ -372,7 +372,8 @@
    "Agenda",
    "Chat",
    "Teléfono"
-  ]
+  ],
+  "close": "Cerrar"
  },
  "credits": {
   "video": "Un vídeo del Global Lives Project (CC BY 3.0) y fotos con licencia CC BY 2.0.",
@@ -413,9 +414,13 @@
  },
  "tools": {
   "summary": "Las 56 herramientas",
+  "search": "Buscar herramientas",
+  "clear": "Borrar búsqueda",
+  "none": "Ninguna herramienta coincide.",
   "cats": [
    {
     "name": "Edición e IA",
+    "sub": "Retoca, recorta y mejora con IA",
     "items": [
      [
       "Editor de fotos",
@@ -457,6 +462,7 @@
    },
    {
     "name": "Imágenes",
+    "sub": "Comprime, convierte, combina y marca fotos",
     "items": [
      [
       "Compresor de imágenes",
@@ -486,6 +492,7 @@
    },
    {
     "name": "Vídeo y GIF",
+    "sub": "Edita, corta, reduce y convierte vídeos en GIF",
     "items": [
      [
       "Reencuadre automático",
@@ -547,6 +554,7 @@
    },
    {
     "name": "Audio",
+    "sub": "Recorta, une, convierte y ajusta archivos de audio",
     "items": [
      [
       "Recortar audio",
@@ -600,6 +608,7 @@
    },
    {
     "name": "Documentos",
+    "sub": "Lee, edita, convierte y une documentos",
     "items": [
      [
       "Editor de PDF",
@@ -625,6 +634,7 @@
    },
    {
     "name": "Privacidad y utilidades",
+    "sub": "Oculta caras, limpia archivos, imprime, escanea y graba",
     "items": [
      [
       "Desenfocar caras y datos privados",
@@ -666,6 +676,7 @@
    },
    {
     "name": "Cadena de herramientas",
+    "sub": "Ejecuta varias herramientas seguidas",
     "items": [],
     "text": "Encadena herramientas para que cada una trabaje con lo que hizo la anterior, y guarda la cadena para usarla otra vez. Por ejemplo: difumina las caras de un vídeo, redúcelo, conviértelo en GIF y luego haz el GIF más pequeño."
    }

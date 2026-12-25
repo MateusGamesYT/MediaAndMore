@@ -5,22 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Photo credits · Media&amp;More!</title>
 <meta name="description" content="Where every photo, video and recording in the Media&amp;More! screenshots comes from, and its licence.">
-<meta name="theme-color" content="#4F46E5">
-<link rel="icon" href="assets/img/favicon-48.png" type="image/png">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="preload" href="assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=13">
+<meta name="theme-color" content="#FFD84A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#251C70" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=14">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-head">
   <div class="wrap">
-    <a class="brand" href="./"><img src="assets/img/icon-192.png" alt="" width="32" height="32"><span>Media&amp;More!</span></a>
+    <a class="brand" href="/"><img src="/assets/img/icon-192.png" alt="" width="36" height="36"><span>Media&amp;More!</span></a>
     <nav aria-label="Main">
-      <a href="./#screens" class="wide">Screens</a>
-      <a href="privacy.html">Privacy</a>
+      <a class="wide" href="/#tools">Tools</a>
+      <a class="wide" href="/#screens">Screens</a>
+      <a class="mid" href="/privacy.html">Privacy</a>
+      <!-- Google Play: the app isn't published yet. When it is, turn each "soon" badge into a link to
+           https://play.google.com/store/apps/details?id=com.mateusgsm.mediaandmore1 (see README.md). -->
       <span class="soon">Coming soon</span>
     </nav>
   </div>
@@ -233,8 +238,8 @@
 <tr><td><a href="https://datashare.ed.ac.uk/handle/10283/2791">Noisy speech (VoiceBank-DEMAND test set)</a></td><td>Cassia Valentini-Botinhao, University of Edinburgh</td><td><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td><td>none</td></tr>
 </table></div>
 
-<h2 id="trailer">The trailer and “What it does”</h2>
-<p>The photos and clips in the trailer, and in the Gallery, Video and Privacy pictures under “What it does”, come from <a href="https://www.pexels.com/">Pexels</a> and are used under the <a href="https://www.pexels.com/license/">Pexels License</a>. They are cropped and resized, and edited where the app is shown editing them.</p>
+<h2 id="trailer">The trailer and three pictures on the home page</h2>
+<p>The photos and clips in the trailer, and in the first picture of the Gallery, of Edit &amp; AI and of Privacy &amp; utility on the home page, come from <a href="https://www.pexels.com/">Pexels</a> and are used under the <a href="https://www.pexels.com/license/">Pexels License</a>. They are cropped and resized, and edited where the app is shown editing them.</p>
 
 <h2 id="docs">Documents</h2>
 <p>In Files and the Metadata viewer. U.S. government works are in the public domain.</p>
@@ -256,17 +261,18 @@
 
 <footer>
   <div class="wrap">
-    <p class="row">
-      <span>Media&amp;More! is made by MateusGSM.</span>
-      <a href="./">Home</a>
-      <a href="privacy.html">Privacy policy</a>
-      <a href="licenses.html">Licences</a>
-      <a href="terms.html">Terms of use</a>
-      <a href="website-privacy.html">Website privacy</a>
-      <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">Contact</a>
-    </p>
+    <p class="made"><b>Media&amp;More! is made by MateusGSM.</b></p>
+    <ul class="links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/privacy.html">Privacy policy</a></li>
+      <li><a href="/licenses.html">Licences</a></li>
+      <li><a href="/terms.html">Terms of use</a></li>
+      <li><a href="/website-privacy.html">Website privacy</a></li>
+      <li><a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">Contact</a></li>
+    </ul>
   </div>
 </footer>
+<script src="/assets/site.js?v=4" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>

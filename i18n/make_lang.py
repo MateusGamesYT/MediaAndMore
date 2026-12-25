@@ -58,11 +58,12 @@ def main(code, cat_path):
     ex['screens'] = screens
     cats = []
     for c in en['tools']['cats']:
-        cat = {'name': look(c['name']), 'items': [[look(n), look(d)] for n, d in c['items']]}
+        cat = {'name': look(c['name']), 'sub': look(c['sub']), 'items': [[look(n), look(d)] for n, d in c['items']]}
         if c.get('text'):
             cat['text'] = src['tools']['stackText']
         cats.append(cat)
-    out['tools'] = {'summary': src['tools']['summary'], 'cats': cats}
+    out['tools'] = {'summary': src['tools']['summary'], **{k: look(en['tools'][k]) for k in ('search', 'clear', 'none')}, 'cats': cats}
+    ex['close'] = look(en['explore']['close'])
     for k in ('features', 'hero', 'meta'):
         out[k] = json.loads(fill(json.dumps(out[k], ensure_ascii=False)))
     missing = [k for k in en if k not in out]

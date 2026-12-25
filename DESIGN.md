@@ -1,65 +1,57 @@
 # Media&More! website: design
 
-A site for the app as a whole: what it is, every screen of it, and a way to hear when it's out.
+A site for the app as a whole: what it is, every tool and every screen of it, and a way to try it or hear when it's out.
 
-## Third version: built around the trailer
+## Fourth version: the yellow toolbox (December 25, 2026)
 
-The app's Play Store trailer (`assets/video/promo.mp4`; since December 25, 2026 the 58-second one made for
-version 26.12.25) set the look for this version, made with the UI/UX Pro Max design skill (pattern "Product demo + features").
+The third version still looked like any AI-made page: a dark top with glows, purple on black, a small label in a
+pill above every heading, pastel tags, pictures left and right in turns, boxed cards with an icon each, and the
+56 tools, the thing people come for, folded away at the bottom. Mateus asked for a new one from scratch.
 
-- **A dark top band** with the same dark navy and soft glows as the trailer. It holds the header, the
-  heading, the two buttons (Sign up to test, Notify me) and the trailer itself. Everything below it stays
-  on the plain white (or dark, in dark mode) page of the second version.
-- **The app's indigo stays** as the main colour. Green is only used for "No cloud.".
-- **The trailer plays only when tapped** (nothing loads until then), has a still from its end card as the
-  picture before it starts, and pauses when it is scrolled out of view. It is a 13 MB 1080p copy of the
-  original (29 MB, which is over Cloudflare's 25 MiB limit per file), with a WebM copy for browsers
-  that can't play the MP4.
-- **Five feature rows**, each a real screenshot beside a short paragraph, alternating sides on a computer and
-  stacked on a phone.
-- **Bigger touch targets:** every button, tab and menu row is at least 44 px tall. Focus rings show for
-  keyboard users, and motion stops when the reader asks for reduced motion.
-- **Ten languages**, picked from the globe menu (see README.md). The first visit to the English page goes to
-  the reader's own language if the site has it; once someone picks a language, that choice is kept.
+**The idea.** The app is a toolbox, and its logo has one tile that isn't white: the yellow one with "&!" on it.
+That yellow is the page, the "&"'s deep indigo is the ink, and the red of the "!" is used once, on the "!" of
+"&More!". In dark mode the two swap: yellow words on indigo.
 
-## Second version: plainer, on purpose
+**The order of the page.** The app's name is the outline:
 
-The first version looked like a lot of other sites made the same way: a gradient banner with symbols
-drifting across it, frosted-glass bars, a row of identical rounded cards with coloured icon tiles, a phone
-mock-up and smooth, slightly salesy copy. Mateus said it looked obviously AI-made, and he was right.
+1. **The top:** one plain sentence says what the app is (the first sentence of `hero.lede`), then the sign-up, the
+   notification button, the trailer, and a wall with the app's own symbol for every tool: 56 make 4 rows of 14, or
+   7 rows of 8 on a phone. A tap on a symbol goes to that tool.
+2. **Media:** the tools, in seven full-width drawers, one for each category in its colour from the app
+   (`Palette.DEEP`). A drawer holds its tools and then its real screens. Above them, a search over all the tools.
+3. **&More!:** Gallery, Chat, Planner, Files, Phone, and Home & settings, each beside a row of its real screens.
+4. **Privacy**, on indigo, as plain sentences. **The closed test**, on yellow again.
 
-This version keeps the parts that were useful and drops the decoration:
+**Type.** Sofia Sans Extra Condensed for headings and Sofia Sans for the rest (both Open Font License,
+`assets/fonts/SofiaSans-OFL.txt`). They have Cyrillic, and the narrow one keeps long German and Russian words
+big. Japanese, Korean and Chinese use the device's own font, with smaller headings.
 
-- **A white page.** No gradients, glows, glass or shadows. Thin grey lines separate things. The app's
-  indigo `#4F46E5` is used for links and the one real button (Notify me), nothing else.
-- **Inter**, the app's own font, at normal sizes: one big heading, everything else close to body size.
-- **The screenshots do the talking.** The real app screens sit in a simple rounded frame (no fake phone
-  body), and you can scroll inside one like on the phone.
-- **Picking a screen is a plain menu:** six text tabs (Tools, Gallery, Files, Planner, Chat, Phone), small category
-  buttons, then a list of screen names. The caption under it says what the screen is and where its photos
-  come from.
-- **Words like a person would write them.** Short sentences, no hype, no claims the privacy policy doesn't
-  back up. The footer says who made it.
-- **The tool list** is folded away under "All 56 tools", in plain columns.
+**Screens.** Pictures sit side by side in a row to swipe through (arrows on a computer) with what they show under
+them. A tap opens one at full size: scroll inside it, go on with the arrows, close with X, Escape or Back. Every
+screen still has its address (`#gallery-people`), and so does every tool (`#tool-print`).
+
+**Kept plain.** No gradients, glows, soft shadows, cards or small labels above headings. One thing moves by itself:
+the symbols pop onto the wall when the page opens. It doesn't for people who ask for less motion.
+
+**The other pages** (privacy, terms, licences, credits) have the same bar and type, and a list of their parts beside
+the text on a wide screen.
+
+**Checked:** text contrast in light and dark, the Tab key, 320 to 1920 px wide, all 10 languages, and no scripts (the
+drawers open, and a screen is a link to its picture).
 
 ## The asterisk
 
-Some gallery screenshots show well-known people, because their photos are in the openly licensed test sets
-the app's screenshots use. Those screens get a "*" after the photo credit that points to a note in the
-footer: the people have no connection to Media&More!, don't endorse it, and are only there to show what the
-app can do. The photo credits page says the same.
-
-## Layout
-
-On a computer, the words, the notify box and the screen picker are on the left, and the screenshot stays in
-view on the right. On a phone the order is: words, notify box, picker, screenshot, caption. The header drops
-"Screens" under 420 px and the Privacy link under 380 px (it is still in the footer), so the name and the
-"Coming soon" badge always fit.
-
-Motion: the screenshot fades when it changes, and that's all. It stops when the reader asks for reduced
-motion. Light and dark follow the phone or computer's setting.
+Some screenshots show well-known people, because their photos are in the openly licensed test sets the app's
+screenshots use. Those screens have a "*" after their name that points to a note in the footer: the people have no
+connection to Media&More!, don't endorse it, and are only there to show what the app can do. The photo credits page
+says the same.
 
 ## Keeping it in step with the app
 
 When the app changes (a new tool, a new count, new screenshots), change the text in `i18n/` and run
-`python3 i18n/build.py` (see README.md). Don't edit the generated `index.html` pages by hand.
+`python3 i18n/build.py` (see README.md, "A new tool or screen"). Don't edit the generated `index.html` pages by hand.
+
+## Earlier versions
+
+The third (December 2026, a dark top made around the trailer) and the second (plain white) are in the repository's
+history. The third version's last commit is `bfb23c4`.

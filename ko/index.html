@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Android용 Media&amp;More!: 휴대폰 안에서 작동하는 미디어 도구 56가지</title>
 <meta name="description" content="사진, 동영상, 오디오, 문서, 파일을 위한 56가지 도구와 사람과 사물을 찾아 주는 갤러리, 메모와 알람이 있는 플래너, 파일 뷰어, Wi-Fi 프린터 인쇄까지. 파일은 휴대폰에서 처리되며 업로드되지 않습니다.">
-<meta name="theme-color" content="#0B0B10">
 <meta property="og:title" content="Android용 Media&amp;More!">
 <meta property="og:description" content="휴대폰 안에서 작동하는 미디어 도구 56가지. 파일은 업로드되지 않습니다.">
 <meta property="og:image" content="https://mediaandmore.mateusgsmdev.workers.dev/assets/img/promo-poster.webp?v=3">
@@ -21,25 +20,30 @@
 <link rel="alternate" hreflang="ko" href="https://mediaandmore.mateusgsmdev.workers.dev/ko/">
 <link rel="alternate" hreflang="zh-Hans" href="https://mediaandmore.mateusgsmdev.workers.dev/zh/">
 <link rel="alternate" hreflang="x-default" href="https://mediaandmore.mateusgsmdev.workers.dev/">
+<meta name="theme-color" content="#FFD84A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#251C70" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/img/favicon-48.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=13">
+<link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SofiaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=14">
 
 </head>
 <body class="home">
+<script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 
-<div class="band">
-<header class="site-head on-band">
+<div class="top">
+<header class="site-head">
   <div class="wrap">
-    <a class="brand" href="/ko/"><img src="/assets/img/icon-192.png" alt="" width="32" height="32"><span>Media&amp;More!</span></a>
+    <a class="brand" href="/ko/"><img src="/assets/img/icon-192.png" alt="" width="36" height="36"><span>Media&amp;More!</span></a>
     <nav aria-label="메인">
-      <a class="wide" href="/ko/#screens">화면</a>
+      <a class="wide" href="#tools">도구</a>
+      <a class="wide" href="#screens">화면</a>
       <a class="mid" href="/ko/privacy.html">개인정보</a>
       <details class="lang">
-        <summary aria-label="언어: 한국어"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#globe"/></svg><span>KO</span></summary>
+        <summary><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#globe"/></svg><span class="sr">언어: </span><span>KO</span></summary>
         <ul>
 <li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li>
 <li><a href="/pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a></li>
@@ -63,23 +67,20 @@
 <main id="main">
 <section class="hero wrap" aria-labelledby="hero-h">
   <div class="hero-text">
-    <p class="kicker">Android 앱 · 무료</p>
-    <h1 id="hero-h">Media<span class="amp">&amp;</span>More!</h1>
-    <p class="tagline">모든 것이 휴대폰 안에서. <span>클라우드 없이.</span></p>
-    <p class="lede">사진, 동영상, 음악, 문서를 위한 56가지 도구를 한곳에 모은 Android 앱입니다. 모든 작업이 휴대폰에서 이루어지므로 파일이 어디에도 업로드되지 않습니다.</p>
+    <h1 id="hero-h">사진, 동영상, 음악, 문서를 위한 56가지 도구를 한곳에 모은 Android 앱입니다.</h1>
+    <p class="lede">모든 작업이 휴대폰에서 이루어지므로 파일이 어디에도 업로드되지 않습니다.</p>
 
     <!-- Launch notification: a "Notify me" button for browser notifications, sent with OneSignal's free
          web push (setup in README.md). assets/notify.js does the work; nothing is asked until the tap. -->
     <div class="notify" id="notify">
-      <p class="notify-label">아직 Google Play에 없습니다. 출시되면 알려 드릴까요?</p>
       <div class="actions">
         <a class="btn" id="hero-test" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">테스트 신청하기</a>
-        <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#bell"/></svg><span>출시되면 알려 주세요</span></button>
+        <button class="btn ghost" id="notify-btn" type="button"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#bell"/></svg><span>출시되면 알려 주세요</span></button>
       </div>
-      <p class="note" id="notify-msg" role="status">앱이 출시되면 브라우저에 알림이 한 번 표시됩니다. 그게 전부입니다. <a href="/ko/website-privacy.html">웹사이트 개인정보처리방침</a></p>
       <p class="hero-next" id="hero-next" hidden>그룹에 가입하셨나요? 이제 <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Google Play에서 테스트에 참여하면</a> 앱을 받을 수 있습니다. <button class="text-btn" type="button" data-not-joined>그룹에 가입하지 않았어요</button></p>
+      <p class="note"><b>무료, Android 10 이상.</b> 아직 Google Play에 없습니다. 출시되면 알려 드릴까요?</p>
+      <p class="note" id="notify-msg" role="status">앱이 출시되면 브라우저에 알림이 한 번 표시됩니다. 그게 전부입니다. <a href="/ko/website-privacy.html">웹사이트 개인정보처리방침</a></p>
     </div>
-    <p class="small">무료, Android 10 이상.</p>
   </div>
 
   <figure class="trailer" id="video">
@@ -91,339 +92,441 @@
     <figcaption>트레일러: 58초, 영어 내레이션과 음악 포함.</figcaption>
   </figure>
 </section>
+
+<div class="wall wrap" aria-hidden="true">
+<a class="tile c-edit" href="#tool-photo-editor" title="사진 편집기" tabindex="-1" style="--i:0"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_editor"/></svg></a>
+<a class="tile c-edit" href="#tool-video-editor" title="동영상 편집기" tabindex="-1" style="--i:1"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_editor"/></svg></a>
+<a class="tile c-edit" href="#tool-raw-developer" title="RAW 현상" tabindex="-1" style="--i:2"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_raw"/></svg></a>
+<a class="tile c-edit" href="#tool-hdr-merge" title="HDR 병합" tabindex="-1" style="--i:3"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr"/></svg></a>
+<a class="tile c-edit" href="#tool-hdr-camera" title="HDR 카메라" tabindex="-1" style="--i:4"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr_camera"/></svg></a>
+<a class="tile c-edit" href="#tool-magic-eraser" title="매직 지우개" tabindex="-1" style="--i:5"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_eraser"/></svg></a>
+<a class="tile c-edit" href="#tool-background-remover" title="배경 제거" tabindex="-1" style="--i:6"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_cutout"/></svg></a>
+<a class="tile c-edit" href="#tool-auto-enhance" title="자동 보정" tabindex="-1" style="--i:7"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_enhance"/></svg></a>
+<a class="tile c-edit" href="#tool-denoiser" title="노이즈 제거" tabindex="-1" style="--i:8"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_denoise"/></svg></a>
+<a class="tile c-images" href="#tool-image-compressor" title="이미지 압축" tabindex="-1" style="--i:9"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_image_compress"/></svg></a>
+<a class="tile c-images" href="#tool-lossless-image-optimizer" title="무손실 이미지 최적화" tabindex="-1" style="--i:10"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_lossless"/></svg></a>
+<a class="tile c-images" href="#tool-convert-images" title="이미지 변환" tabindex="-1" style="--i:11"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_convert"/></svg></a>
+<a class="tile c-images" href="#tool-merge-images" title="이미지 병합" tabindex="-1" style="--i:12"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge"/></svg></a>
+<a class="tile c-images" href="#tool-multi-shot-stitcher" title="여러 장 이어붙이기" tabindex="-1" style="--i:13"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stitch"/></svg></a>
+<a class="tile c-images" href="#tool-bulk-watermark" title="워터마크 일괄 추가" tabindex="-1" style="--i:14"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_watermark"/></svg></a>
+<a class="tile c-video" href="#tool-auto-reframe" title="자동 리프레임" tabindex="-1" style="--i:15"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#crop"/></svg></a>
+<a class="tile c-video" href="#tool-auto-subtitles" title="자동 자막" tabindex="-1" style="--i:16"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_subtitles"/></svg></a>
+<a class="tile c-video" href="#tool-highlight-video" title="하이라이트 영상" tabindex="-1" style="--i:17"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_highlight"/></svg></a>
+<a class="tile c-video" href="#tool-split-videos" title="동영상 분할" tabindex="-1" style="--i:18"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_split"/></svg></a>
+<a class="tile c-video" href="#tool-trim-rotate-video" title="동영상 자르기 및 회전" tabindex="-1" style="--i:19"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_trim"/></svg></a>
+<a class="tile c-video" href="#tool-lossless-video-optimizer" title="무손실 동영상 최적화" tabindex="-1" style="--i:20"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_optimize"/></svg></a>
+<a class="tile c-video" href="#tool-video-compressor" title="동영상 압축" tabindex="-1" style="--i:21"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_compress"/></svg></a>
+<a class="tile c-video" href="#tool-merge-videos" title="동영상 병합" tabindex="-1" style="--i:22"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_merge"/></svg></a>
+<a class="tile c-video" href="#tool-speed-timelapse" title="속도 및 타임랩스" tabindex="-1" style="--i:23"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_speed"/></svg></a>
+<a class="tile c-video" href="#tool-remove-video-audio" title="동영상 소리 제거" tabindex="-1" style="--i:24"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_mute"/></svg></a>
+<a class="tile c-video" href="#tool-video-gif" title="동영상→GIF" tabindex="-1" style="--i:25"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_gif"/></svg></a>
+<a class="tile c-video" href="#tool-gif-compressor" title="GIF 압축" tabindex="-1" style="--i:26"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_compress"/></svg></a>
+<a class="tile c-video" href="#tool-gif-optimizer" title="GIF 최적화" tabindex="-1" style="--i:27"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_optimize"/></svg></a>
+<a class="tile c-video" href="#tool-video-stabiliser" title="동영상 손떨림 보정" tabindex="-1" style="--i:28"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stabilize"/></svg></a>
+<a class="tile c-audio" href="#tool-trim-audio" title="오디오 자르기" tabindex="-1" style="--i:29"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_trim"/></svg></a>
+<a class="tile c-audio" href="#tool-merge-audio" title="오디오 병합" tabindex="-1" style="--i:30"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_merge"/></svg></a>
+<a class="tile c-audio" href="#tool-convert-audio" title="오디오 변환" tabindex="-1" style="--i:31"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_convert"/></svg></a>
+<a class="tile c-audio" href="#tool-volume-normalize" title="볼륨 &amp; 노멀라이즈" tabindex="-1" style="--i:32"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_volume"/></svg></a>
+<a class="tile c-audio" href="#tool-speed-pitch" title="속도 &amp; 피치" tabindex="-1" style="--i:33"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_speed"/></svg></a>
+<a class="tile c-audio" href="#tool-split-audio" title="오디오 분할" tabindex="-1" style="--i:34"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_split"/></svg></a>
+<a class="tile c-audio" href="#tool-remove-background-noise" title="배경 노이즈 제거" tabindex="-1" style="--i:35"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_noise"/></svg></a>
+<a class="tile c-audio" href="#tool-remove-silence" title="무음 제거" tabindex="-1" style="--i:36"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_silence"/></svg></a>
+<a class="tile c-audio" href="#tool-speech-to-text" title="음성을 텍스트로" tabindex="-1" style="--i:37"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_transcribe"/></svg></a>
+<a class="tile c-audio" href="#tool-text-to-speech" title="텍스트 음성 변환" tabindex="-1" style="--i:38"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_tts"/></svg></a>
+<a class="tile c-audio" href="#tool-voice-cloning" title="음성 복제" tabindex="-1" style="--i:39"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_voice_clone"/></svg></a>
+<a class="tile c-audio" href="#tool-extract-audio" title="오디오 추출" tabindex="-1" style="--i:40"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio"/></svg></a>
+<a class="tile c-documents" href="#tool-pdf-editor" title="PDF 편집기" tabindex="-1" style="--i:41"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_edit"/></svg></a>
+<a class="tile c-documents" href="#tool-pdf-images" title="PDF→이미지" tabindex="-1" style="--i:42"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_images"/></svg></a>
+<a class="tile c-documents" href="#tool-images-pdf" title="이미지→PDF" tabindex="-1" style="--i:43"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_images_pdf"/></svg></a>
+<a class="tile c-documents" href="#tool-merge-pdfs" title="PDF 병합" tabindex="-1" style="--i:44"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge_pdf"/></svg></a>
+<a class="tile c-documents" href="#tool-extract-pdf-pages" title="PDF 페이지 추출" tabindex="-1" style="--i:45"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_pages"/></svg></a>
+<a class="tile c-privacy" href="#tool-blur-faces-private-info" title="얼굴 블러 및 개인 정보" tabindex="-1" style="--i:46"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_faceblur"/></svg></a>
+<a class="tile c-privacy" href="#tool-blur-pixelate" title="블러 및 모자이크" tabindex="-1" style="--i:47"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_redact"/></svg></a>
+<a class="tile c-privacy" href="#tool-metadata-viewer" title="메타데이터 뷰어" tabindex="-1" style="--i:48"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_inspect"/></svg></a>
+<a class="tile c-privacy" href="#tool-remove-metadata" title="메타데이터 제거" tabindex="-1" style="--i:49"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_metadata"/></svg></a>
+<a class="tile c-privacy" href="#tool-pdf-scanner" title="PDF 스캐너" tabindex="-1" style="--i:50"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_scanner"/></svg></a>
+<a class="tile c-privacy" href="#tool-print" title="인쇄" tabindex="-1" style="--i:51"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_print"/></svg></a>
+<a class="tile c-privacy" href="#tool-screen-recorder" title="화면 녹화" tabindex="-1" style="--i:52"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_screen_record"/></svg></a>
+<a class="tile c-privacy" href="#tool-qr-codes-barcodes" title="QR 코드와 바코드" tabindex="-1" style="--i:53"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_qr"/></svg></a>
+<a class="tile c-privacy" href="#tool-duplicate-finder" title="중복 찾기" tabindex="-1" style="--i:54"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_duplicates"/></svg></a>
+<a class="tile c-stack" href="#tool-tool-stack" title="도구 스택" tabindex="-1" style="--i:55"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stack"/></svg></a>
+</div>
 </div>
 
-<section class="features wrap" id="features" aria-labelledby="features-h">
-  <h2 id="features-h">할 수 있는 일</h2>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-teal">갤러리</span>
-      <h3>어떤 사진이든, 설명만 하면 찾아요.</h3>
-      <p>‘해변의 강아지’처럼 평소 쓰는 말이나 사진을 찍은 장소로 갤러리를 검색하세요. 사진 속 얼굴을 사람별로 모아 주기도 합니다.</p>
-    </div>
-    <div class="feature-shot short"><img src="/assets/screens/feature-gallery-search.webp" width="618" height="1089" alt="갤러리에서 ‘해변의 강아지’를 검색해 찾은 사진들" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-blue">AI 채팅</span>
-      <h3>먼저 물어보고 움직이는 AI</h3>
-      <p>PDF에 대해 묻고, 사진을 찾고, “매주 금요일 10시에 알려 줘”라고 말해 보세요. 휴대폰에서 작동하며, ‘허용’을 누르기 전에는 아무것도 바뀌지 않습니다.</p>
-    </div>
-    <div class="feature-shot short"><img src="/assets/screens/feature-chat.webp" width="530" height="934" alt="매주 반복되는 알림을 플래너에 추가할지 묻는 채팅과 허용 여부를 고르는 버튼" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-amber">플래너</span>
-      <h3>일정, 할 일, 메모, 알람을 한곳에</h3>
-      <p>캘린더, 단계가 있는 할 일, 습관, 알람과 타이머, 그리고 쓰거나 그리거나 말로 남기는 메모까지. 계정은 필요 없습니다.</p>
-    </div>
-    <div class="feature-shot"><img src="/assets/screens/planner-calendar.webp?v=4" width="618" height="1372" alt="이번 달 캘린더와 오늘의 계획이 보이는 플래너" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-pink">동영상</span>
-      <h3>제대로 된 동영상 편집기</h3>
-      <p>텍스트, 자막, 음악, 오버레이를 넣는 타임라인과 세로 화면용 리프레임까지.</p>
-    </div>
-    <div class="feature-shot dark short"><img src="/assets/screens/feature-video-editor.webp" width="530" height="934" alt="타임라인이 있는 동영상 편집기" loading="lazy" decoding="async"></div>
-  </article>
-  <article class="feature">
-    <div class="feature-text">
-      <span class="chip chip-violet">개인정보 보호</span>
-      <h3>개인정보 보호 도구 내장</h3>
-      <p>공유하기 전에 얼굴과 번호판을 흐리게 하거나 모자이크 처리하고, 파일의 메타데이터가 나에 대해 무엇을 말하는지 확인하세요.</p>
-    </div>
-    <div class="feature-shot dark short"><img src="/assets/screens/feature-blur-face.webp" width="530" height="934" alt="앱에서 얼굴을 모자이크 처리한 사진" loading="lazy" decoding="async"></div>
-  </article>
+<section class="chest" id="tools" aria-labelledby="tools-h">
+  <div class="chest-head wrap">
+    <h2 id="tools-h" lang="en">Media</h2>
+    <p>도구 56가지 전체</p>
+    <form class="find" role="search" id="find" hidden>
+      <label class="sr" for="find-q">도구 검색</label>
+      <svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#search"/></svg>
+      <input id="find-q" type="search" placeholder="도구 검색" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="found">
+      <button type="reset" id="find-x" aria-label="검색어 지우기" hidden><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#close"/></svg></button>
+    </form>
+  </div>
+  <div id="found" hidden>
+    <p class="wrap found-n" role="status" data-none="맞는 도구가 없어요."></p>
+    <ul class="tools wrap"></ul>
+  </div>
+  <div id="drawers">
+<details class="drawer c-edit" id="tools-edit">
+<summary><div class="wrap">
+  <h3>편집 및 AI&nbsp;<span class="n">9</span></h3>
+  <p>AI로 리터치, 누끼, 보정</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_editor"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_editor"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_raw"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr_camera"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_eraser"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_cutout"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_enhance"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_denoise"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-edit" id="tool-photo-editor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_editor"/></svg></span><div><b>사진 편집기</b><p>자르기, 수평 맞추기, 밝기, 색상, 필터</p></div></li>
+<li class="tool c-edit" id="tool-video-editor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_editor"/></svg></span><div><b><a href="/assets/screens/video-editor.webp?v=4" data-open="video-editor">동영상 편집기</a></b><p>자르기, 합치기, 프레임, 색, 텍스트, 음악</p></div></li>
+<li class="tool c-edit" id="tool-raw-developer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_raw"/></svg></span><div><b>RAW 현상</b><p>카메라 RAW 사진을 세밀하게 조정한 뒤 편집</p></div></li>
+<li class="tool c-edit" id="tool-hdr-merge"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr"/></svg></span><div><b>HDR 병합</b><p>밝기가 다르게 찍은 사진 합치기</p></div></li>
+<li class="tool c-edit" id="tool-hdr-camera"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_hdr_camera"/></svg></span><div><b>HDR 카메라</b><p>밝기를 다르게 찍은 사진을 합쳐 하나의 HDR 사진을 만들어요</p></div></li>
+<li class="tool c-edit" id="tool-magic-eraser"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_eraser"/></svg></span><div><b>매직 지우개</b><p>AI로 사람과 사물을 브러시로 지우기</p></div></li>
+<li class="tool c-edit" id="tool-background-remover"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_cutout"/></svg></span><div><b>배경 제거</b><p>피사체를 투명 PNG로 오려내기</p></div></li>
+<li class="tool c-edit" id="tool-auto-enhance"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_enhance"/></svg></span><div><b>자동 보정</b><p>탭 한 번으로 AI가 밝기, 색상, 디테일을 보정</p></div></li>
+<li class="tool c-edit" id="tool-denoiser"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_denoise"/></svg></span><div><b><a href="/assets/screens/denoiser.webp?v=4" data-open="denoiser">노이즈 제거</a></b><p>사진, RAW 파일, 동영상의 입자 노이즈 지우기</p></div></li>
+</ul>
+<div class="intro"><h4>제대로 된 동영상 편집기</h4><p>텍스트, 자막, 음악, 오버레이를 넣는 타임라인과 세로 화면용 리프레임까지.</p></div>
+<ul class="strip" aria-label="편집 및 AI">
+<li class="shot" style="--r:530/934"><a href="/assets/screens/feature-video-editor.webp?v=4" data-shot="feature-video-editor" data-title="동영상 편집기" data-desc="타임라인이 있는 동영상 편집기" data-bg="dark"><span class="pic"><img src="/assets/screens/feature-video-editor.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>동영상 편집기</b> <span class="what">타임라인이 있는 동영상 편집기</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor.webp?v=4" data-shot="video-editor" data-title="동영상 편집기" data-desc="자르기, 합치기, 프레임, 색, 텍스트, 음악." data-credit="Global Lives Project 동영상(CC BY 3.0)과 CC BY 2.0 사진." data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>동영상 편집기</b> <span class="what">자르기, 합치기, 프레임, 색, 텍스트, 음악.</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor-overlay.webp?v=4" data-shot="video-editor-overlay" data-title="동영상 편집기: 오버레이" data-desc="동영상 위에 얹은 그림, 그린 스크린은 제거됨." data-credit="Global Lives Project 동영상(CC BY 3.0)과 CC BY 2.0 사진." data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor-overlay.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>동영상 편집기: 오버레이</b> <span class="what">동영상 위에 얹은 그림, 그린 스크린은 제거됨.</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor-captions.webp?v=4" data-shot="video-editor-captions" data-title="동영상 편집기: 자막" data-desc="클립에서 말한 내용으로 만든 자막." data-credit="Global Lives Project 동영상(CC BY 3.0)과 CC BY 2.0 사진." data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor-captions.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>동영상 편집기: 자막</b> <span class="what">클립에서 말한 내용으로 만든 자막.</span></a></li>
+<li class="shot"><a href="/assets/screens/video-editor-reframe.webp?v=4" data-shot="video-editor-reframe" data-title="동영상 편집기: 프레임" data-desc="흔들린 클립을 안정화하거나 세로 화면으로 리프레임." data-credit="Global Lives Project 동영상(CC BY 3.0)과 CC BY 2.0 사진." data-credit-href="/credits.html#video" data-bg="dark"><span class="pic"><img src="/assets/screens/video-editor-reframe.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>동영상 편집기: 프레임</b> <span class="what">흔들린 클립을 안정화하거나 세로 화면으로 리프레임.</span></a></li>
+<li class="shot"><a href="/assets/screens/denoiser.webp?v=4" data-shot="denoiser" data-title="노이즈 제거" data-desc="사진, RAW 파일, 동영상의 입자 노이즈 지우기." data-credit="SIDD 데이터셋의 노이즈 있는 휴대폰 사진(MIT 라이선스)." data-credit-href="/credits.html#denoise"><span class="pic"><img src="/assets/screens/denoiser.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>노이즈 제거</b> <span class="what">사진, RAW 파일, 동영상의 입자 노이즈 지우기.</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-images" id="tools-images">
+<summary><div class="wrap">
+  <h3>이미지&nbsp;<span class="n">6</span></h3>
+  <p>사진 압축, 변환, 병합, 로고 삽입</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_image_compress"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_lossless"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_convert"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stitch"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_watermark"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-images" id="tool-image-compressor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_image_compress"/></svg></span><div><b>이미지 압축</b><p>품질과 크기 제한을 지정해 JPEG 또는 WebP로</p></div></li>
+<li class="tool c-images" id="tool-lossless-image-optimizer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_lossless"/></svg></span><div><b>무손실 이미지 최적화</b><p>모든 픽셀을 유지하면서 사진과 스크린샷을 더 작게</p></div></li>
+<li class="tool c-images" id="tool-convert-images"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_convert"/></svg></span><div><b>이미지 변환</b><p>대부분의 형식에서 PNG, JPEG, WebP로</p></div></li>
+<li class="tool c-images" id="tool-merge-images"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge"/></svg></span><div><b>이미지 병합</b><p>이미지를 쌓거나, 나란히 놓거나, 촘촘히 배치해 PNG 하나로</p></div></li>
+<li class="tool c-images" id="tool-multi-shot-stitcher"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stitch"/></svg></span><div><b>여러 장 이어붙이기</b><p>겹치는 사진을 파노라마로 이어 붙이기</p></div></li>
+<li class="tool c-images" id="tool-bulk-watermark"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_watermark"/></svg></span><div><b>워터마크 일괄 추가</b><p>일괄로 모든 사진에 텍스트나 로고 삽입</p></div></li>
+</ul>
+
+</div>
+</details>
+<details class="drawer c-video" id="tools-video">
+<summary><div class="wrap">
+  <h3>동영상 &amp; GIF&nbsp;<span class="n">14</span></h3>
+  <p>동영상을 편집, 자르기, 줄이기, GIF로 만들기</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#crop"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_subtitles"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_highlight"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_split"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_trim"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_optimize"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_compress"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_merge"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_speed"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_mute"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_gif"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_compress"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_optimize"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stabilize"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-video" id="tool-auto-reframe"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#crop"/></svg></span><div><b>자동 리프레임</b><p>세로 또는 정사각형, 피사체가 화면에 남아요</p></div></li>
+<li class="tool c-video" id="tool-auto-subtitles"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_subtitles"/></svg></span><div><b><a href="/assets/screens/auto-subtitles.webp?v=4" data-open="auto-subtitles">자동 자막</a></b><p>말한 내용으로 만드는 자막, 99개 언어 지원</p></div></li>
+<li class="tool c-video" id="tool-highlight-video"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_highlight"/></svg></span><div><b><a href="/assets/screens/highlight.webp?v=4" data-open="highlight">하이라이트 영상</a></b><p>가장 좋았던 순간을 음악에 맞춰 자동으로 편집</p></div></li>
+<li class="tool c-video" id="tool-split-videos"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_split"/></svg></span><div><b>동영상 분할</b><p>다시 인코딩하지 않고 같은 길이로 나누기</p></div></li>
+<li class="tool c-video" id="tool-trim-rotate-video"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_trim"/></svg></span><div><b>동영상 자르기 및 회전</b><p>앞뒤를 자르고 옆으로 찍힌 동영상 바로잡기</p></div></li>
+<li class="tool c-video" id="tool-lossless-video-optimizer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_optimize"/></svg></span><div><b>무손실 동영상 최적화</b><p>빠른 시작을 위해 재패키징, 화질은 그대로</p></div></li>
+<li class="tool c-video" id="tool-video-compressor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_compress"/></svg></span><div><b>동영상 압축</b><p>더 작은 H.264 MP4 파일로 다시 인코딩</p></div></li>
+<li class="tool c-video" id="tool-merge-videos"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_merge"/></svg></span><div><b>동영상 병합</b><p>클립을 원하는 순서대로 하나의 동영상으로 이어 붙이기</p></div></li>
+<li class="tool c-video" id="tool-speed-timelapse"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_speed"/></svg></span><div><b><a href="/assets/screens/speed.webp?v=4" data-open="speed">속도 및 타임랩스</a></b><p>슬로 모션, 빨리 감기, 타임랩스</p></div></li>
+<li class="tool c-video" id="tool-remove-video-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_mute"/></svg></span><div><b>동영상 소리 제거</b><p>영상은 그대로 두고 소리만 없앤 사본</p></div></li>
+<li class="tool c-video" id="tool-video-gif"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_video_gif"/></svg></span><div><b>동영상→GIF</b><p>적응형 색상의 애니메이션 GIF</p></div></li>
+<li class="tool c-video" id="tool-gif-compressor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_compress"/></svg></span><div><b>GIF 압축</b><p>더 작은 GIF: 크기, 프레임 속도, 색상</p></div></li>
+<li class="tool c-video" id="tool-gif-optimizer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_gif_optimize"/></svg></span><div><b>GIF 최적화</b><p>GIF 크기를 줄여요. 원하면 크기를 바꾸거나 느리게 할 수 있어요</p></div></li>
+<li class="tool c-video" id="tool-video-stabiliser"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stabilize"/></svg></span><div><b>동영상 손떨림 보정</b><p>손으로 찍은 동영상의 흔들림을 없애요</p></div></li>
+</ul>
+<ul class="strip" aria-label="동영상 &amp; GIF">
+<li class="shot"><a href="/assets/screens/highlight.webp?v=4" data-shot="highlight" data-title="하이라이트 영상" data-desc="가장 좋았던 순간을 음악에 맞춰 자동으로 편집." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/highlight.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>하이라이트 영상<span aria-hidden="true">*</span></b> <span class="what">가장 좋았던 순간을 음악에 맞춰 자동으로 편집.</span></a></li>
+<li class="shot"><a href="/assets/screens/highlight-ai.webp?v=4" data-shot="highlight-ai" data-title="하이라이트 영상: AI 편집" data-desc="원하는 것을 AI에 말하거나, AI가 고르게 하세요." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/highlight-ai.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>하이라이트 영상: AI 편집<span aria-hidden="true">*</span></b> <span class="what">원하는 것을 AI에 말하거나, AI가 고르게 하세요.</span></a></li>
+<li class="shot"><a href="/assets/screens/highlight-ai-editor.webp?v=4" data-shot="highlight-ai-editor" data-title="하이라이트 영상: 편집 결과" data-desc="AI의 편집을 동영상 편집기에서 열어 바꿀 수 있습니다." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" data-bg="dark"><span class="pic"><img src="/assets/screens/highlight-ai-editor.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>하이라이트 영상: 편집 결과<span aria-hidden="true">*</span></b> <span class="what">AI의 편집을 동영상 편집기에서 열어 바꿀 수 있습니다.</span></a></li>
+<li class="shot"><a href="/assets/screens/auto-subtitles.webp?v=4" data-shot="auto-subtitles" data-title="자동 자막" data-desc="말한 내용으로 만드는 자막, 99개 언어 지원."><span class="pic"><img src="/assets/screens/auto-subtitles.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>자동 자막</b> <span class="what">말한 내용으로 만드는 자막, 99개 언어 지원.</span></a></li>
+<li class="shot"><a href="/assets/screens/speed.webp?v=4" data-shot="speed" data-title="속도 및 타임랩스" data-desc="슬로 모션, 빨리 감기, 타임랩스."><span class="pic"><img src="/assets/screens/speed.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>속도 및 타임랩스</b> <span class="what">슬로 모션, 빨리 감기, 타임랩스.</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-audio" id="tools-audio">
+<summary><div class="wrap">
+  <h3>오디오&nbsp;<span class="n">12</span></h3>
+  <p>오디오 파일 자르기, 병합, 변환, 조정</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_trim"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_merge"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_convert"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_volume"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_speed"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_split"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_noise"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_silence"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_transcribe"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_tts"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_voice_clone"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-audio" id="tool-trim-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_trim"/></svg></span><div><b><a href="/assets/screens/trim-audio.webp?v=4" data-open="trim-audio">오디오 자르기</a></b><p>원하는 구간만 남기고 페이드를 넣어요</p></div></li>
+<li class="tool c-audio" id="tool-merge-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_merge"/></svg></span><div><b>오디오 병합</b><p>오디오 파일을 크로스페이드와 함께 이어 붙여요</p></div></li>
+<li class="tool c-audio" id="tool-convert-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_convert"/></svg></span><div><b>오디오 변환</b><p>MP3, M4A, Opus, FLAC, WAV</p></div></li>
+<li class="tool c-audio" id="tool-volume-normalize"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_volume"/></svg></span><div><b><a href="/assets/screens/volume.webp?v=4" data-open="volume">볼륨 &amp; 노멀라이즈</a></b><p>같은 라우드니스, 더 크게 또는 더 작게</p></div></li>
+<li class="tool c-audio" id="tool-speed-pitch"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_speed"/></svg></span><div><b>속도 &amp; 피치</b><p>더 빠르게 또는 느리게, 더 높게 또는 낮게</p></div></li>
+<li class="tool c-audio" id="tool-split-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio_split"/></svg></span><div><b>오디오 분할</b><p>길이 또는 무음 지점에 따라 구간으로 나누기</p></div></li>
+<li class="tool c-audio" id="tool-remove-background-noise"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_noise"/></svg></span><div><b><a href="/assets/screens/noise-remover.webp?v=4" data-open="noise-remover">배경 노이즈 제거</a></b><p>목소리를 선명하게; 쉭쉭거림, 웅웅거림, 노이즈 제거</p></div></li>
+<li class="tool c-audio" id="tool-remove-silence"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_silence"/></svg></span><div><b><a href="/assets/screens/remove-silence.webp?v=4" data-open="remove-silence">무음 제거</a></b><p>무음 시작·끝과 긴 일시정지 자르기</p></div></li>
+<li class="tool c-audio" id="tool-speech-to-text"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_transcribe"/></svg></span><div><b><a href="/assets/screens/speech-to-text.webp?v=4" data-open="speech-to-text">음성을 텍스트로</a></b><p>녹음, 음성 메모, 동영상을 받아 적기</p></div></li>
+<li class="tool c-audio" id="tool-text-to-speech"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_tts"/></svg></span><div><b><a href="/assets/screens/text-to-speech.webp?v=4" data-open="text-to-speech">텍스트 음성 변환</a></b><p>텍스트를 소리 내어 읽기: 사실적인 목소리 또는 로봇 목소리</p></div></li>
+<li class="tool c-audio" id="tool-voice-cloning"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_voice_clone"/></svg></span><div><b>음성 복제</b><p>녹음으로 사실적인 목소리 만들기</p></div></li>
+<li class="tool c-audio" id="tool-extract-audio"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_audio"/></svg></span><div><b>오디오 추출</b><p>동영상 소리 저장</p></div></li>
+</ul>
+<ul class="strip" aria-label="오디오">
+<li class="shot"><a href="/assets/screens/trim-audio.webp?v=4" data-shot="trim-audio" data-title="오디오 자르기" data-desc="원하는 구간만 남기고 페이드를 넣어요." data-credit="CC BY 3.0 음악과 CC BY 4.0 낭독." data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/trim-audio.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>오디오 자르기</b> <span class="what">원하는 구간만 남기고 페이드를 넣어요.</span></a></li>
+<li class="shot"><a href="/assets/screens/remove-silence.webp?v=4" data-shot="remove-silence" data-title="무음 제거" data-desc="무음 시작·끝과 긴 일시정지 자르기." data-credit="CC BY 3.0 음악과 CC BY 4.0 낭독." data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/remove-silence.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>무음 제거</b> <span class="what">무음 시작·끝과 긴 일시정지 자르기.</span></a></li>
+<li class="shot"><a href="/assets/screens/volume.webp?v=4" data-shot="volume" data-title="볼륨 &amp; 노멀라이즈" data-desc="같은 라우드니스, 더 크게 또는 더 작게." data-credit="CC BY 3.0 음악과 CC BY 4.0 낭독." data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/volume.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>볼륨 &amp; 노멀라이즈</b> <span class="what">같은 라우드니스, 더 크게 또는 더 작게.</span></a></li>
+<li class="shot"><a href="/assets/screens/noise-remover.webp?v=4" data-shot="noise-remover" data-title="배경 노이즈 제거" data-desc="목소리를 선명하게; 쉭쉭거림, 웅웅거림, 노이즈 제거." data-credit="CC BY 3.0 및 CC BY 4.0 녹음." data-credit-href="/credits.html#audio"><span class="pic"><img src="/assets/screens/noise-remover.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>배경 노이즈 제거</b> <span class="what">목소리를 선명하게; 쉭쉭거림, 웅웅거림, 노이즈 제거.</span></a></li>
+<li class="shot"><a href="/assets/screens/speech-to-text.webp?v=4" data-shot="speech-to-text" data-title="음성을 텍스트로" data-desc="녹음, 음성 메모, 동영상을 받아 적기."><span class="pic"><img src="/assets/screens/speech-to-text.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>음성을 텍스트로</b> <span class="what">녹음, 음성 메모, 동영상을 받아 적기.</span></a></li>
+<li class="shot"><a href="/assets/screens/text-to-speech.webp?v=4" data-shot="text-to-speech" data-title="텍스트 음성 변환" data-desc="텍스트를 소리 내어 읽기: 사실적인 목소리 또는 로봇 목소리."><span class="pic"><img src="/assets/screens/text-to-speech.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>텍스트 음성 변환</b> <span class="what">텍스트를 소리 내어 읽기: 사실적인 목소리 또는 로봇 목소리.</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-documents" id="tools-documents">
+<summary><div class="wrap">
+  <h3>문서&nbsp;<span class="n">5</span></h3>
+  <p>문서를 읽고, 편집하고, 변환하고, 합치기</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_edit"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_images"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_images_pdf"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge_pdf"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_pages"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-documents" id="tool-pdf-editor"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_edit"/></svg></span><div><b>PDF 편집기</b><p>PDF 순서 변경, 회전, 서명, 쓰기, 양식 작성</p></div></li>
+<li class="tool c-documents" id="tool-pdf-images"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_images"/></svg></span><div><b>PDF→이미지</b><p>모든 페이지를 PNG 또는 JPEG로</p></div></li>
+<li class="tool c-documents" id="tool-images-pdf"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_images_pdf"/></svg></span><div><b>이미지→PDF</b><p>이미지마다 A4 한 페이지씩, 원하는 순서대로</p></div></li>
+<li class="tool c-documents" id="tool-merge-pdfs"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_merge_pdf"/></svg></span><div><b>PDF 병합</b><p>PDF를 병합하고 텍스트와 링크 유지</p></div></li>
+<li class="tool c-documents" id="tool-extract-pdf-pages"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_pdf_pages"/></svg></span><div><b>PDF 페이지 추출</b><p>페이지를 골라 새 PDF나 별도 파일로</p></div></li>
+</ul>
+
+</div>
+</details>
+<details class="drawer c-privacy" id="tools-privacy">
+<summary><div class="wrap">
+  <h3>개인정보 보호 및 유틸리티&nbsp;<span class="n">9</span></h3>
+  <p>얼굴 가리기, 파일 정리, 인쇄, 스캔, 녹화</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_faceblur"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_redact"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_inspect"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_metadata"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_scanner"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_print"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_screen_record"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_qr"/></svg><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_duplicates"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<ul class="tools wrap">
+<li class="tool c-privacy" id="tool-blur-faces-private-info"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_faceblur"/></svg></span><div><b><a href="/assets/screens/face-blur.webp?v=4" data-open="face-blur">얼굴 블러 및 개인 정보</a></b><p>얼굴, 번호판, 텍스트 속 개인 정보, 코드 가리기</p></div></li>
+<li class="tool c-privacy" id="tool-blur-pixelate"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_redact"/></svg></span><div><b><a href="/assets/screens/feature-blur-face.webp?v=4" data-open="feature-blur-face">블러 및 모자이크</a></b><p>얼굴, 번호판, 개인 정보 가리기</p></div></li>
+<li class="tool c-privacy" id="tool-metadata-viewer"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_inspect"/></svg></span><div><b><a href="/assets/screens/metadata.webp?v=4" data-open="metadata">메타데이터 뷰어</a></b><p>파일이 나에 대해 알려 주는 모든 것을 보고 변경하세요</p></div></li>
+<li class="tool c-privacy" id="tool-remove-metadata"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_metadata"/></svg></span><div><b>메타데이터 제거</b><p>모든 파일에서 위치, 카메라, 작성자, 날짜 정보 제거</p></div></li>
+<li class="tool c-privacy" id="tool-pdf-scanner"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_scanner"/></svg></span><div><b>PDF 스캐너</b><p>카메라나 갤러리의 페이지를 PDF로</p></div></li>
+<li class="tool c-privacy" id="tool-print"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_print"/></svg></span><div><b><a href="/assets/screens/print.webp?v=4" data-open="print">인쇄</a></b><p>프린터 앱 없이 Wi-Fi 프린터로 사진과 PDF 인쇄</p></div></li>
+<li class="tool c-privacy" id="tool-screen-recorder"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_screen_record"/></svg></span><div><b>화면 녹화</b><p>화면을 녹화한 뒤 동영상 편집기에서 자르기</p></div></li>
+<li class="tool c-privacy" id="tool-qr-codes-barcodes"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_qr"/></svg></span><div><b>QR 코드와 바코드</b><p>카메라나 사진으로 코드를 읽고, 만들기도 해요</p></div></li>
+<li class="tool c-privacy" id="tool-duplicate-finder"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_duplicates"/></svg></span><div><b><a href="/assets/screens/duplicates.webp?v=4" data-open="duplicates">중복 찾기</a></b><p>사진, 동영상, 음악, 파일의 복사본</p></div></li>
+</ul>
+<div class="intro"><h4>개인정보 보호 도구 내장</h4><p>공유하기 전에 얼굴과 번호판을 흐리게 하거나 모자이크 처리하고, 파일의 메타데이터가 나에 대해 무엇을 말하는지 확인하세요.</p></div>
+<ul class="strip" aria-label="개인정보 보호 및 유틸리티">
+<li class="shot" style="--r:530/934"><a href="/assets/screens/feature-blur-face.webp?v=4" data-shot="feature-blur-face" data-title="블러 및 모자이크" data-desc="앱에서 얼굴을 모자이크 처리한 사진" data-bg="dark"><span class="pic"><img src="/assets/screens/feature-blur-face.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>블러 및 모자이크</b> <span class="what">앱에서 얼굴을 모자이크 처리한 사진</span></a></li>
+<li class="shot"><a href="/assets/screens/face-blur.webp?v=4" data-shot="face-blur" data-title="얼굴 블러 및 개인 정보" data-desc="얼굴, 번호판, 텍스트 속 개인 정보, 코드 가리기." data-credit="CC BY 2.0 사진." data-credit-href="/credits.html#privacy"><span class="pic"><img src="/assets/screens/face-blur.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>얼굴 블러 및 개인 정보</b> <span class="what">얼굴, 번호판, 텍스트 속 개인 정보, 코드 가리기.</span></a></li>
+<li class="shot"><a href="/assets/screens/face-censor-looks.webp?v=4" data-shot="face-censor-looks" data-title="얼굴 블러 및 개인 정보: 사람마다 다른 모양" data-desc="흐림, 모자이크, 이모지 또는 그림을 사람마다 선택." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/face-censor-looks.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>얼굴 블러 및 개인 정보: 사람마다 다른 모양<span aria-hidden="true">*</span></b> <span class="what">흐림, 모자이크, 이모지 또는 그림을 사람마다 선택.</span></a></li>
+<li class="shot" style="--r:530/934"><a href="/assets/screens/face-censor-result.webp?v=4" data-shot="face-censor-result" data-title="얼굴 블러 및 개인 정보: 저장된 사진" data-desc="한 사람은 모자이크, 한 사람은 이모지, 한 사람은 흐림." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" data-bg="black"><span class="pic"><img src="/assets/screens/face-censor-result.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>얼굴 블러 및 개인 정보: 저장된 사진<span aria-hidden="true">*</span></b> <span class="what">한 사람은 모자이크, 한 사람은 이모지, 한 사람은 흐림.</span></a></li>
+<li class="shot"><a href="/assets/screens/face-censor-lip-sync.webp?v=4" data-shot="face-censor-lip-sync" data-title="얼굴 블러 및 개인 정보: 립싱크" data-desc="입 모양을 따라가는 그림 두 장으로 얼굴을 가립니다." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/face-censor-lip-sync.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>얼굴 블러 및 개인 정보: 립싱크<span aria-hidden="true">*</span></b> <span class="what">입 모양을 따라가는 그림 두 장으로 얼굴을 가립니다.</span></a></li>
+<li class="shot"><a href="/assets/screens/metadata.webp?v=4" data-shot="metadata" data-title="메타데이터 뷰어" data-desc="파일이 나에 대해 알려 주는 모든 것을 보고 변경하세요." data-credit="앱을 위해 만든 테스트 파일이며, 이름과 장소는 지어낸 것입니다." data-credit-href="/credits.html#meta"><span class="pic"><img src="/assets/screens/metadata.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>메타데이터 뷰어</b> <span class="what">파일이 나에 대해 알려 주는 모든 것을 보고 변경하세요.</span></a></li>
+<li class="shot"><a href="/assets/screens/metadata-docx.webp?v=4" data-shot="metadata-docx" data-title="메타데이터 뷰어: Word 파일" data-desc="작성자, 날짜, 문서의 숨겨진 속성." data-credit="앱을 위해 만든 테스트 파일이며, 이름과 장소는 지어낸 것입니다." data-credit-href="/credits.html#meta"><span class="pic"><img src="/assets/screens/metadata-docx.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>메타데이터 뷰어: Word 파일</b> <span class="what">작성자, 날짜, 문서의 숨겨진 속성.</span></a></li>
+<li class="shot"><a href="/assets/screens/metadata-doc.webp?v=4" data-shot="metadata-doc" data-title="메타데이터 뷰어: 예전 Word 파일" data-desc=".doc 파일이 작성자에 대해 다른 사람에게 알려 주는 것." data-credit="NASA, USDA, EPA의 퍼블릭 도메인 문서." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/metadata-doc.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>메타데이터 뷰어: 예전 Word 파일</b> <span class="what">.doc 파일이 작성자에 대해 다른 사람에게 알려 주는 것.</span></a></li>
+<li class="shot"><a href="/assets/screens/print.webp?v=4" data-shot="print" data-title="인쇄" data-desc="프린터 앱 없이 Wi-Fi 프린터로 사진과 PDF 인쇄." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/print.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>인쇄<span aria-hidden="true">*</span></b> <span class="what">프린터 앱 없이 Wi-Fi 프린터로 사진과 PDF 인쇄.</span></a></li>
+<li class="shot" style="--r:530/934"><a href="/assets/screens/print-printers.webp?v=4" data-shot="print-printers" data-title="인쇄: 프린터 선택" data-desc="Wi-Fi 네트워크의 프린터가 자동으로 나타납니다." data-bg="black"><span class="pic"><img src="/assets/screens/print-printers.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>인쇄: 프린터 선택</b> <span class="what">Wi-Fi 네트워크의 프린터가 자동으로 나타납니다.</span></a></li>
+<li class="shot"><a href="/assets/screens/duplicates.webp?v=4" data-shot="duplicates" data-title="중복 찾기" data-desc="사진, 동영상, 음악, 파일의 복사본." data-credit="CC BY 2.0 사진." data-credit-href="/credits.html#duplicates"><span class="pic"><img src="/assets/screens/duplicates.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>중복 찾기</b> <span class="what">사진, 동영상, 음악, 파일의 복사본.</span></a></li>
+<li class="shot"><a href="/assets/screens/duplicates-review.webp?v=4" data-shot="duplicates-review" data-title="중복 찾기: 검토" data-desc="한 그룹씩, 가장 좋은 사본을 남기세요." data-credit="CC BY 2.0 사진." data-credit-href="/credits.html#duplicates"><span class="pic"><img src="/assets/screens/duplicates-review.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>중복 찾기: 검토</b> <span class="what">한 그룹씩, 가장 좋은 사본을 남기세요.</span></a></li>
+<li class="shot"><a href="/assets/screens/duplicates-videos.webp?v=4" data-shot="duplicates-videos" data-title="중복 찾기: 동영상" data-desc="다시 저장된 같은 동영상, 처음부터 끝까지 동일." data-credit="테스트용 임시 수치와 파일이며, 실제 휴대폰의 것이 아닙니다."><span class="pic"><img src="/assets/screens/duplicates-videos.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>중복 찾기: 동영상</b> <span class="what">다시 저장된 같은 동영상, 처음부터 끝까지 동일.</span></a></li>
+</ul>
+</div>
+</details>
+<details class="drawer c-stack" id="tools-stack">
+<summary><div class="wrap">
+  <h3>도구 스택</h3>
+  <p>여러 도구를 연달아 실행</p>
+  <span class="front" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#stack"/></svg></span>
+  <svg class="i pull" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg>
+</div></summary>
+<div class="inside">
+<div class="intro first"><p>도구를 연결해 각 도구가 이전 도구의 결과로 작업하게 하고, 그 연결을 저장해 다시 실행할 수 있습니다. 예를 들어 동영상의 얼굴을 흐리게 하고, 크기를 줄이고, GIF로 만든 다음, GIF를 더 작게 만드는 식입니다.</p></div>
+<ul class="tools wrap">
+<li class="tool c-stack" id="tool-tool-stack"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#tool_stack"/></svg></span><div><b><a href="/assets/screens/tool-stack.webp?v=4" data-open="tool-stack">도구 스택</a></b><p>여러 도구를 연달아 실행</p></div></li>
+</ul>
+<ul class="strip" aria-label="도구 스택">
+<li class="shot"><a href="/assets/screens/tool-stack.webp?v=4" data-shot="tool-stack" data-title="도구 스택" data-desc="도구를 연결하세요. 각 도구가 이전 결과로 작업합니다."><span class="pic"><img src="/assets/screens/tool-stack.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>도구 스택</b> <span class="what">도구를 연결하세요. 각 도구가 이전 결과로 작업합니다.</span></a></li>
+<li class="shot"><a href="/assets/screens/stack-step.webp?v=4" data-shot="stack-step" data-title="도구 스택: 한 단계" data-desc="스택과 함께 저장되는 한 단계의 설정."><span class="pic"><img src="/assets/screens/stack-step.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>도구 스택: 한 단계</b> <span class="what">스택과 함께 저장되는 한 단계의 설정.</span></a></li>
+<li class="shot"><a href="/assets/screens/stack-picker.webp?v=4" data-shot="stack-picker" data-title="도구 스택: 단계 추가" data-desc="어느 카테고리에서든 다음 도구를 고르세요."><span class="pic"><img src="/assets/screens/stack-picker.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>도구 스택: 단계 추가</b> <span class="what">어느 카테고리에서든 다음 도구를 고르세요.</span></a></li>
+</ul>
+</div>
+</details>
+  </div>
 </section>
 
-<section class="explore-wrap wrap" id="screens" aria-labelledby="screens-h">
-  <div class="explore">
-    <h2 id="screens-h">둘러보기</h2>
-    <p class="hint">앱의 실제 화면입니다. 하나를 고른 다음 휴대폰 안을 스크롤하면 나머지를 볼 수 있습니다.</p>
-    <div class="tabbar" role="group" aria-label="앱 구성">
-<button type="button" class="tab" data-tab="tools" aria-pressed="true">도구</button>
-<button type="button" class="tab" data-tab="gallery" aria-pressed="false">갤러리</button>
-<button type="button" class="tab" data-tab="files" aria-pressed="false">파일</button>
-<button type="button" class="tab" data-tab="planner" aria-pressed="false">플래너</button>
-<button type="button" class="tab" data-tab="chat" aria-pressed="false">채팅</button>
-<button type="button" class="tab" data-tab="phone" aria-pressed="false">휴대전화</button>
-    </div>
-    <div class="panels">
-      <div class="panel" data-panel="tools">
-        <div class="groups" role="group" aria-label="카테고리">
-<button type="button" class="group" data-group="home" aria-pressed="true">홈 및 설정</button>
-<button type="button" class="group" data-group="edit" aria-pressed="false">편집 및 AI</button>
-<button type="button" class="group" data-group="video" aria-pressed="false">동영상 &amp; GIF</button>
-<button type="button" class="group" data-group="audio" aria-pressed="false">오디오</button>
-<button type="button" class="group" data-group="privacy" aria-pressed="false">개인정보 보호 및 유틸리티</button>
-<button type="button" class="group" data-group="stack" aria-pressed="false">도구 스택</button>
-        </div>
-<div class="pages" data-pages="home" role="group" aria-label="홈 및 설정">
-<button type="button" class="page" data-shot="home" data-title="도구" data-desc="56가지 도구를 카테고리별로, 검색과 고정한 도구, 최근 도구와 함께." aria-pressed="true">도구</button>
-<button type="button" class="page" data-shot="home-dark" data-title="도구, 어두운 테마" data-desc="휴대폰을 어두운 모드로 설정했을 때의 같은 화면." data-bg="dark" aria-pressed="false">도구, 어두운 테마</button>
-<button type="button" class="page" data-shot="home-pt-BR" data-title="도구, 포르투갈어" data-desc="앱은 휴대폰의 언어를 따릅니다." aria-pressed="false">도구, 포르투갈어</button>
-<button type="button" class="page" data-shot="home-zh-Hans" data-title="도구, 중국어" data-desc="앱은 휴대폰의 언어를 따릅니다." aria-pressed="false">도구, 중국어</button>
-<button type="button" class="page" data-shot="home-ja" data-title="도구, 일본어" data-desc="앱은 휴대폰의 언어를 따릅니다." aria-pressed="false">도구, 일본어</button>
-<button type="button" class="page" data-shot="home-ru" data-title="도구, 러시아어" data-desc="앱은 휴대폰의 언어를 따릅니다." aria-pressed="false">도구, 러시아어</button>
-<button type="button" class="page" data-shot="settings" data-title="설정" data-desc="테마, 언어, 스마트 기능, 갤러리, 저장 공간, 라이선스." aria-pressed="false">설정</button>
-<button type="button" class="page" data-shot="settings-dark" data-title="설정, 어두운 테마" data-desc="휴대폰을 어두운 모드로 설정했을 때의 같은 화면." data-bg="dark" aria-pressed="false">설정, 어두운 테마</button>
-</div>
-<div class="pages" data-pages="edit" role="group" aria-label="편집 및 AI">
-<button type="button" class="page" data-shot="video-editor" data-title="동영상 편집기" data-desc="자르기, 합치기, 프레임, 색, 텍스트, 음악." data-credit="Global Lives Project 동영상(CC BY 3.0)과 CC BY 2.0 사진." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">동영상 편집기</button>
-<button type="button" class="page" data-shot="video-editor-overlay" data-title="동영상 편집기: 오버레이" data-desc="동영상 위에 얹은 그림, 그린 스크린은 제거됨." data-credit="Global Lives Project 동영상(CC BY 3.0)과 CC BY 2.0 사진." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">동영상 편집기: 오버레이</button>
-<button type="button" class="page" data-shot="video-editor-captions" data-title="동영상 편집기: 자막" data-desc="클립에서 말한 내용으로 만든 자막." data-credit="Global Lives Project 동영상(CC BY 3.0)과 CC BY 2.0 사진." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">동영상 편집기: 자막</button>
-<button type="button" class="page" data-shot="video-editor-reframe" data-title="동영상 편집기: 프레임" data-desc="흔들린 클립을 안정화하거나 세로 화면으로 리프레임." data-credit="Global Lives Project 동영상(CC BY 3.0)과 CC BY 2.0 사진." data-credit-href="/credits.html#video" data-bg="dark" aria-pressed="false">동영상 편집기: 프레임</button>
-<button type="button" class="page" data-shot="denoiser" data-title="노이즈 제거" data-desc="사진, RAW 파일, 동영상의 입자 노이즈 지우기." data-credit="SIDD 데이터셋의 노이즈 있는 휴대폰 사진(MIT 라이선스)." data-credit-href="/credits.html#denoise" aria-pressed="false">노이즈 제거</button>
-</div>
-<div class="pages" data-pages="video" role="group" aria-label="동영상 &amp; GIF">
-<button type="button" class="page" data-shot="highlight" data-title="하이라이트 영상" data-desc="가장 좋았던 순간을 음악에 맞춰 자동으로 편집." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" aria-pressed="false">하이라이트 영상</button>
-<button type="button" class="page" data-shot="highlight-ai" data-title="하이라이트 영상: AI 편집" data-desc="원하는 것을 AI에 말하거나, AI가 고르게 하세요." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" aria-pressed="false">하이라이트 영상: AI 편집</button>
-<button type="button" class="page" data-shot="highlight-ai-editor" data-title="하이라이트 영상: 편집 결과" data-desc="AI의 편집을 동영상 편집기에서 열어 바꿀 수 있습니다." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">하이라이트 영상: 편집 결과</button>
-<button type="button" class="page" data-shot="auto-subtitles" data-title="자동 자막" data-desc="말한 내용으로 만드는 자막, 99개 언어 지원." aria-pressed="false">자동 자막</button>
-<button type="button" class="page" data-shot="speed" data-title="속도 및 타임랩스" data-desc="슬로 모션, 빨리 감기, 타임랩스." aria-pressed="false">속도 및 타임랩스</button>
-</div>
-<div class="pages" data-pages="audio" role="group" aria-label="오디오">
-<button type="button" class="page" data-shot="trim-audio" data-title="오디오 자르기" data-desc="원하는 구간만 남기고 페이드를 넣어요." data-credit="CC BY 3.0 음악과 CC BY 4.0 낭독." data-credit-href="/credits.html#audio" aria-pressed="false">오디오 자르기</button>
-<button type="button" class="page" data-shot="remove-silence" data-title="무음 제거" data-desc="무음 시작·끝과 긴 일시정지 자르기." data-credit="CC BY 3.0 음악과 CC BY 4.0 낭독." data-credit-href="/credits.html#audio" aria-pressed="false">무음 제거</button>
-<button type="button" class="page" data-shot="volume" data-title="볼륨 &amp; 노멀라이즈" data-desc="같은 라우드니스, 더 크게 또는 더 작게." data-credit="CC BY 3.0 음악과 CC BY 4.0 낭독." data-credit-href="/credits.html#audio" aria-pressed="false">볼륨 &amp; 노멀라이즈</button>
-<button type="button" class="page" data-shot="noise-remover" data-title="배경 노이즈 제거" data-desc="목소리를 선명하게; 쉭쉭거림, 웅웅거림, 노이즈 제거." data-credit="CC BY 3.0 및 CC BY 4.0 녹음." data-credit-href="/credits.html#audio" aria-pressed="false">배경 노이즈 제거</button>
-<button type="button" class="page" data-shot="speech-to-text" data-title="음성을 텍스트로" data-desc="녹음, 음성 메모, 동영상을 받아 적기." aria-pressed="false">음성을 텍스트로</button>
-<button type="button" class="page" data-shot="text-to-speech" data-title="텍스트 음성 변환" data-desc="텍스트를 소리 내어 읽기: 사실적인 목소리 또는 로봇 목소리." aria-pressed="false">텍스트 음성 변환</button>
-</div>
-<div class="pages" data-pages="privacy" role="group" aria-label="개인정보 보호 및 유틸리티">
-<button type="button" class="page" data-shot="face-blur" data-title="얼굴 블러 및 개인 정보" data-desc="얼굴, 번호판, 텍스트 속 개인 정보, 코드 가리기." data-credit="CC BY 2.0 사진." data-credit-href="/credits.html#privacy" aria-pressed="false">얼굴 블러 및 개인 정보</button>
-<button type="button" class="page" data-shot="face-censor-looks" data-title="얼굴 블러 및 개인 정보: 사람마다 다른 모양" data-desc="흐림, 모자이크, 이모지 또는 그림을 사람마다 선택." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" aria-pressed="false">얼굴 블러 및 개인 정보: 사람마다 다른 모양</button>
-<button type="button" class="page" data-shot="face-censor-result" data-title="얼굴 블러 및 개인 정보: 저장된 사진" data-desc="한 사람은 모자이크, 한 사람은 이모지, 한 사람은 흐림." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" data-bg="black" aria-pressed="false">얼굴 블러 및 개인 정보: 저장된 사진</button>
-<button type="button" class="page" data-shot="face-censor-lip-sync" data-title="얼굴 블러 및 개인 정보: 립싱크" data-desc="입 모양을 따라가는 그림 두 장으로 얼굴을 가립니다." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" aria-pressed="false">얼굴 블러 및 개인 정보: 립싱크</button>
-<button type="button" class="page" data-shot="metadata" data-title="메타데이터 뷰어" data-desc="파일이 나에 대해 알려 주는 모든 것을 보고 변경하세요." data-credit="앱을 위해 만든 테스트 파일이며, 이름과 장소는 지어낸 것입니다." data-credit-href="/credits.html#meta" aria-pressed="false">메타데이터 뷰어</button>
-<button type="button" class="page" data-shot="metadata-docx" data-title="메타데이터 뷰어: Word 파일" data-desc="작성자, 날짜, 문서의 숨겨진 속성." data-credit="앱을 위해 만든 테스트 파일이며, 이름과 장소는 지어낸 것입니다." data-credit-href="/credits.html#meta" aria-pressed="false">메타데이터 뷰어: Word 파일</button>
-<button type="button" class="page" data-shot="metadata-doc" data-title="메타데이터 뷰어: 예전 Word 파일" data-desc=".doc 파일이 작성자에 대해 다른 사람에게 알려 주는 것." data-credit="NASA, USDA, EPA의 퍼블릭 도메인 문서." data-credit-href="/credits.html#docs" aria-pressed="false">메타데이터 뷰어: 예전 Word 파일</button>
-<button type="button" class="page" data-shot="print" data-title="인쇄" data-desc="프린터 앱 없이 Wi-Fi 프린터로 사진과 PDF 인쇄." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" aria-pressed="false">인쇄</button>
-<button type="button" class="page" data-shot="print-printers" data-title="인쇄: 프린터 선택" data-desc="Wi-Fi 네트워크의 프린터가 자동으로 나타납니다." data-bg="black" aria-pressed="false">인쇄: 프린터 선택</button>
-<button type="button" class="page" data-shot="duplicates" data-title="중복 찾기" data-desc="사진, 동영상, 음악, 파일의 복사본." data-credit="CC BY 2.0 사진." data-credit-href="/credits.html#duplicates" aria-pressed="false">중복 찾기</button>
-<button type="button" class="page" data-shot="duplicates-review" data-title="중복 찾기: 검토" data-desc="한 그룹씩, 가장 좋은 사본을 남기세요." data-credit="CC BY 2.0 사진." data-credit-href="/credits.html#duplicates" aria-pressed="false">중복 찾기: 검토</button>
-<button type="button" class="page" data-shot="duplicates-videos" data-title="중복 찾기: 동영상" data-desc="다시 저장된 같은 동영상, 처음부터 끝까지 동일." data-credit="테스트용 임시 수치와 파일이며, 실제 휴대폰의 것이 아닙니다." aria-pressed="false">중복 찾기: 동영상</button>
-</div>
-<div class="pages" data-pages="stack" role="group" aria-label="도구 스택">
-<button type="button" class="page" data-shot="tool-stack" data-title="도구 스택" data-desc="도구를 연결하세요. 각 도구가 이전 결과로 작업합니다." aria-pressed="false">도구 스택</button>
-<button type="button" class="page" data-shot="stack-step" data-title="도구 스택: 한 단계" data-desc="스택과 함께 저장되는 한 단계의 설정." aria-pressed="false">도구 스택: 한 단계</button>
-<button type="button" class="page" data-shot="stack-picker" data-title="도구 스택: 단계 추가" data-desc="어느 카테고리에서든 다음 도구를 고르세요." aria-pressed="false">도구 스택: 단계 추가</button>
-</div>
-      </div>
-<div class="panel" data-panel="gallery">
-<div class="pages" data-pages="gallery" role="group" aria-label="갤러리">
-<button type="button" class="page" data-shot="gallery-photos" data-title="사진" data-desc="사진과 동영상을 날짜별로." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" aria-pressed="false">사진</button>
-<button type="button" class="page" data-shot="gallery-people" data-title="인물" data-desc="사진 속 얼굴을 사람별로 묶어서." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" aria-pressed="false">인물</button>
-<button type="button" class="page" data-shot="gallery-person" data-title="한 사람" data-desc="이름을 붙인 사람의 모든 사진과 동영상." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" aria-pressed="false">한 사람</button>
-<button type="button" class="page" data-shot="gallery-faces" data-title="모든 얼굴" data-desc="이름이 있든 없든, 찾은 모든 얼굴." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" aria-pressed="false">모든 얼굴</button>
-<button type="button" class="page" data-shot="name-people" data-title="인물 이름 지정" data-desc="얼굴 그룹에 하나씩 이름을 붙이세요." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" aria-pressed="false">인물 이름 지정</button>
-<button type="button" class="page" data-shot="gallery-things" data-title="사물" data-desc="담긴 내용별로 묶은 사진." data-credit="CC BY 2.0 사진." data-credit-href="/credits.html#people" aria-pressed="false">사물</button>
-<button type="button" class="page" data-shot="gallery-search" data-title="검색" data-desc="사진 속 사람과 사물로 찾기: 테니스 치는 Caroline." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" aria-pressed="false">검색</button>
-<button type="button" class="page" data-shot="gallery-search-describe" data-title="설명으로 검색" data-desc="기억나는 사진을 내 말로 설명하세요." data-credit="CC BY 2.0 사진." data-credit-href="/credits.html#search" aria-pressed="false">설명으로 검색</button>
-<button type="button" class="page" data-shot="gallery-viewer" data-title="사진 뷰어" data-desc="얼굴 위의 이름과 사진을 위한 도구." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">사진 뷰어</button>
-<button type="button" class="page" data-shot="gallery-video" data-title="동영상 뷰어" data-desc="동영상에서 각 사람이 나오는 때." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" data-bg="dark" aria-pressed="false">동영상 뷰어</button>
-</div>
-</div>
-<div class="panel" data-panel="files">
-<div class="pages" data-pages="files" role="group" aria-label="파일">
-<button type="button" class="page" data-shot="reader" data-title="파일" data-desc="어떤 문서든 열고, 최근 문서는 바로 곁에." data-credit="NASA, USDA, EPA의 퍼블릭 도메인 문서." data-credit-href="/credits.html#docs" aria-pressed="false">파일</button>
-<button type="button" class="page" data-shot="reader-search" data-title="파일 안에서 검색" data-desc="문서 안의 단어로 문서를 찾으세요." data-credit="NASA, USDA, EPA의 퍼블릭 도메인 문서." data-credit-href="/credits.html#docs" aria-pressed="false">파일 안에서 검색</button>
-<button type="button" class="page" data-shot="reader-word" data-title="Word 문서" data-desc="Word, OpenDocument, RTF 파일 읽기." data-credit="NASA, USDA, EPA의 퍼블릭 도메인 문서." data-credit-href="/credits.html#docs" aria-pressed="false">Word 문서</button>
-<button type="button" class="page" data-shot="reader-sheet" data-title="스프레드시트" data-desc="Excel, OpenDocument, CSV 시트." data-credit="NASA, USDA, EPA의 퍼블릭 도메인 문서." data-credit-href="/credits.html#docs" aria-pressed="false">스프레드시트</button>
-<button type="button" class="page" data-shot="reader-slides" data-title="프레젠테이션" data-desc="PowerPoint 및 OpenDocument 슬라이드." data-credit="Apache POI의 예제 프레젠테이션(Apache 2.0)." data-credit-href="/credits.html#docs" aria-pressed="false">프레젠테이션</button>
-<button type="button" class="page" data-shot="reader-pdf" data-title="PDF" data-desc="PDF에서 단어를 페이지별로 찾기." data-credit="NASA, USDA, EPA의 퍼블릭 도메인 문서." data-credit-href="/credits.html#docs" aria-pressed="false">PDF</button>
-</div>
-</div>
-<div class="panel" data-panel="planner">
-<div class="pages" data-pages="planner" role="group" aria-label="플래너">
-<button type="button" class="page" data-shot="planner-calendar" data-title="캘린더" data-desc="일정, 할 일, 습관을 날짜별로." aria-pressed="false">캘린더</button>
-<button type="button" class="page" data-shot="planner-todos" data-title="할 일" data-desc="단계, 날짜, 알림이 있는 목록." aria-pressed="false">할 일</button>
-<button type="button" class="page" data-shot="planner-notes" data-title="메모" data-desc="쓰고, 그리고, 말하세요. 사진, 라벨, 알림도 함께." aria-pressed="false">메모</button>
-<button type="button" class="page" data-shot="planner-habits" data-title="습관" data-desc="매일 체크하고 이어 온 기록을 확인하세요." aria-pressed="false">습관</button>
-<button type="button" class="page" data-shot="planner-alarms" data-title="알람" data-desc="알람과 타이머를 한곳에." aria-pressed="false">알람</button>
-</div>
-</div>
-<div class="panel" data-panel="chat">
-<div class="pages" data-pages="chat" role="group" aria-label="채팅">
-<button type="button" class="page" data-shot="chat" data-title="채팅" data-desc="질문하고, 파일을 찾고, 알림을 만드세요. 모두 휴대폰에서." aria-pressed="false">채팅</button>
-</div>
-</div>
-<div class="panel" data-panel="phone">
-<div class="pages" data-pages="phone" role="group" aria-label="휴대전화">
-<button type="button" class="page" data-shot="phone" data-title="휴대전화" data-desc="저장 공간, 온도, 메모리, 그리고 확인이 필요한 것." data-credit="테스트용 임시 수치와 파일이며, 실제 휴대폰의 것이 아닙니다." aria-pressed="false">휴대전화</button>
-<button type="button" class="page" data-shot="phone-assistant" data-title="유지 관리 도우미" data-desc="휴대폰을 잘 돌아가게 하는 제안." data-credit="테스트용 임시 수치와 파일이며, 실제 휴대폰의 것이 아닙니다." aria-pressed="false">유지 관리 도우미</button>
-<button type="button" class="page" data-shot="phone-storage" data-title="저장 공간 분석" data-desc="무엇이 공간을 차지하고, 어디를 비울 수 있는지." data-credit="테스트용 임시 수치와 파일이며, 실제 휴대폰의 것이 아닙니다." aria-pressed="false">저장 공간 분석</button>
-<button type="button" class="page" data-shot="phone-large-files" data-title="큰 파일 찾기" data-desc="가장 큰 동영상, 다운로드, 파일." data-credit="테스트용 임시 수치와 파일이며, 실제 휴대폰의 것이 아닙니다." aria-pressed="false">큰 파일 찾기</button>
-<button type="button" class="page" data-shot="phone-device" data-title="기기 및 온도" data-desc="배터리, 프로세서, 메모리를 실시간으로." data-credit="테스트용 임시 수치와 파일이며, 실제 휴대폰의 것이 아닙니다." aria-pressed="false">기기 및 온도</button>
-</div>
-</div>
-    </div>
-    <div class="caption-row">
-      <div class="caption" id="caption">
-        <h3 id="cap-title">도구</h3>
-        <p id="cap-desc">56가지 도구를 카테고리별로, 검색과 고정한 도구, 최근 도구와 함께.</p>
-        <p id="cap-credit" class="credit" hidden></p>
-      </div>
-      <div class="stepper">
-        <button type="button" class="round" id="prev" aria-label="이전 화면"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
-        <button type="button" class="round next" id="next" aria-label="다음 화면"><svg aria-hidden="true"><use href="/assets/icons.svg#chevron"/></svg></button>
-      </div>
+<section class="more" id="screens" aria-labelledby="screens-h">
+  <div class="more-head wrap" id="features">
+    <h2 id="screens-h" lang="en">&amp;More<span class="bang">!</span></h2>
+    <p>앱의 실제 화면입니다. 하나를 고른 다음 휴대폰 안을 스크롤하면 나머지를 볼 수 있습니다.</p>
+  </div>
+<section class="part" id="part-gallery" aria-labelledby="part-gallery-h">
+  <div class="part-text">
+    <h3 id="part-gallery-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#gallery"/></svg></span>갤러리</h3>
+    <p class="big">어떤 사진이든, 설명만 하면 찾아요.</p>
+    <p>‘해변의 강아지’처럼 평소 쓰는 말이나 사진을 찍은 장소로 갤러리를 검색하세요. 사진 속 얼굴을 사람별로 모아 주기도 합니다.</p>
+  </div>
+  <ul class="strip" aria-label="갤러리">
+<li class="shot" style="--r:618/1089"><a href="/assets/screens/feature-gallery-search.webp?v=4" data-shot="feature-gallery-search" data-title="설명으로 검색" data-desc="갤러리에서 ‘해변의 강아지’를 검색해 찾은 사진들"><span class="pic"><img src="/assets/screens/feature-gallery-search.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>설명으로 검색</b> <span class="what">갤러리에서 ‘해변의 강아지’를 검색해 찾은 사진들</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-photos.webp?v=4" data-shot="gallery-photos" data-title="사진" data-desc="사진과 동영상을 날짜별로." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-photos.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>사진<span aria-hidden="true">*</span></b> <span class="what">사진과 동영상을 날짜별로.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-people.webp?v=4" data-shot="gallery-people" data-title="인물" data-desc="사진 속 얼굴을 사람별로 묶어서." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-people.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>인물<span aria-hidden="true">*</span></b> <span class="what">사진 속 얼굴을 사람별로 묶어서.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-person.webp?v=4" data-shot="gallery-person" data-title="한 사람" data-desc="이름을 붙인 사람의 모든 사진과 동영상." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-person.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>한 사람<span aria-hidden="true">*</span></b> <span class="what">이름을 붙인 사람의 모든 사진과 동영상.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-faces.webp?v=4" data-shot="gallery-faces" data-title="모든 얼굴" data-desc="이름이 있든 없든, 찾은 모든 얼굴." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-faces.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>모든 얼굴<span aria-hidden="true">*</span></b> <span class="what">이름이 있든 없든, 찾은 모든 얼굴.</span></a></li>
+<li class="shot"><a href="/assets/screens/name-people.webp?v=4" data-shot="name-people" data-title="인물 이름 지정" data-desc="얼굴 그룹에 하나씩 이름을 붙이세요." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/name-people.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>인물 이름 지정<span aria-hidden="true">*</span></b> <span class="what">얼굴 그룹에 하나씩 이름을 붙이세요.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-things.webp?v=4" data-shot="gallery-things" data-title="사물" data-desc="담긴 내용별로 묶은 사진." data-credit="CC BY 2.0 사진." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-things.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>사물<span aria-hidden="true">*</span></b> <span class="what">담긴 내용별로 묶은 사진.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-search.webp?v=4" data-shot="gallery-search" data-title="검색" data-desc="사진 속 사람과 사물로 찾기: 테니스 치는 Caroline." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people"><span class="pic"><img src="/assets/screens/gallery-search.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>검색<span aria-hidden="true">*</span></b> <span class="what">사진 속 사람과 사물로 찾기: 테니스 치는 Caroline.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-search-describe.webp?v=4" data-shot="gallery-search-describe" data-title="설명으로 검색" data-desc="기억나는 사진을 내 말로 설명하세요." data-credit="CC BY 2.0 사진." data-credit-href="/credits.html#search"><span class="pic"><img src="/assets/screens/gallery-search-describe.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>설명으로 검색</b> <span class="what">기억나는 사진을 내 말로 설명하세요.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-viewer.webp?v=4" data-shot="gallery-viewer" data-title="사진 뷰어" data-desc="얼굴 위의 이름과 사진을 위한 도구." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" data-bg="dark"><span class="pic"><img src="/assets/screens/gallery-viewer.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>사진 뷰어<span aria-hidden="true">*</span></b> <span class="what">얼굴 위의 이름과 사진을 위한 도구.</span></a></li>
+<li class="shot"><a href="/assets/screens/gallery-video.webp?v=4" data-shot="gallery-video" data-title="동영상 뷰어" data-desc="동영상에서 각 사람이 나오는 때." data-credit="CC BY 2.0 인물 사진." data-credit-href="/credits.html#people" data-bg="dark"><span class="pic"><img src="/assets/screens/gallery-video.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>동영상 뷰어<span aria-hidden="true">*</span></b> <span class="what">동영상에서 각 사람이 나오는 때.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-chat" aria-labelledby="part-chat-h">
+  <div class="part-text">
+    <h3 id="part-chat-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chat"/></svg></span>채팅</h3>
+    <p class="big">먼저 물어보고 움직이는 AI</p>
+    <p>PDF에 대해 묻고, 사진을 찾고, “매주 금요일 10시에 알려 줘”라고 말해 보세요. 휴대폰에서 작동하며, ‘허용’을 누르기 전에는 아무것도 바뀌지 않습니다.</p>
+  </div>
+  <ul class="strip" aria-label="채팅">
+<li class="shot" style="--r:530/934"><a href="/assets/screens/feature-chat.webp?v=4" data-shot="feature-chat" data-title="채팅" data-desc="매주 반복되는 알림을 플래너에 추가할지 묻는 채팅과 허용 여부를 고르는 버튼"><span class="pic"><img src="/assets/screens/feature-chat.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>채팅</b> <span class="what">매주 반복되는 알림을 플래너에 추가할지 묻는 채팅과 허용 여부를 고르는 버튼</span></a></li>
+<li class="shot"><a href="/assets/screens/chat.webp?v=4" data-shot="chat" data-title="채팅" data-desc="질문하고, 파일을 찾고, 알림을 만드세요. 모두 휴대폰에서."><span class="pic"><img src="/assets/screens/chat.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>채팅</b> <span class="what">질문하고, 파일을 찾고, 알림을 만드세요. 모두 휴대폰에서.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-planner" aria-labelledby="part-planner-h">
+  <div class="part-text">
+    <h3 id="part-planner-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#calendar"/></svg></span>플래너</h3>
+    <p class="big">일정, 할 일, 메모, 알람을 한곳에</p>
+    <p>캘린더, 단계가 있는 할 일, 습관, 알람과 타이머, 그리고 쓰거나 그리거나 말로 남기는 메모까지. 계정은 필요 없습니다.</p>
+  </div>
+  <ul class="strip" aria-label="플래너">
+<li class="shot"><a href="/assets/screens/planner-calendar.webp?v=4" data-shot="planner-calendar" data-title="캘린더" data-desc="일정, 할 일, 습관을 날짜별로."><span class="pic"><img src="/assets/screens/planner-calendar.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>캘린더</b> <span class="what">일정, 할 일, 습관을 날짜별로.</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-todos.webp?v=4" data-shot="planner-todos" data-title="할 일" data-desc="단계, 날짜, 알림이 있는 목록."><span class="pic"><img src="/assets/screens/planner-todos.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>할 일</b> <span class="what">단계, 날짜, 알림이 있는 목록.</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-notes.webp?v=4" data-shot="planner-notes" data-title="메모" data-desc="쓰고, 그리고, 말하세요. 사진, 라벨, 알림도 함께."><span class="pic"><img src="/assets/screens/planner-notes.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>메모</b> <span class="what">쓰고, 그리고, 말하세요. 사진, 라벨, 알림도 함께.</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-habits.webp?v=4" data-shot="planner-habits" data-title="습관" data-desc="매일 체크하고 이어 온 기록을 확인하세요."><span class="pic"><img src="/assets/screens/planner-habits.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>습관</b> <span class="what">매일 체크하고 이어 온 기록을 확인하세요.</span></a></li>
+<li class="shot"><a href="/assets/screens/planner-alarms.webp?v=4" data-shot="planner-alarms" data-title="알람" data-desc="알람과 타이머를 한곳에."><span class="pic"><img src="/assets/screens/planner-alarms.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>알람</b> <span class="what">알람과 타이머를 한곳에.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-files" aria-labelledby="part-files-h">
+  <div class="part-text">
+    <h3 id="part-files-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#folder"/></svg></span>파일</h3>
+    <p class="big">어떤 문서든 열고, 최근 문서는 바로 곁에.</p>
+  </div>
+  <ul class="strip" aria-label="파일">
+<li class="shot"><a href="/assets/screens/reader.webp?v=4" data-shot="reader" data-title="파일" data-desc="어떤 문서든 열고, 최근 문서는 바로 곁에." data-credit="NASA, USDA, EPA의 퍼블릭 도메인 문서." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>파일</b> <span class="what">어떤 문서든 열고, 최근 문서는 바로 곁에.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-search.webp?v=4" data-shot="reader-search" data-title="파일 안에서 검색" data-desc="문서 안의 단어로 문서를 찾으세요." data-credit="NASA, USDA, EPA의 퍼블릭 도메인 문서." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-search.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>파일 안에서 검색</b> <span class="what">문서 안의 단어로 문서를 찾으세요.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-word.webp?v=4" data-shot="reader-word" data-title="Word 문서" data-desc="Word, OpenDocument, RTF 파일 읽기." data-credit="NASA, USDA, EPA의 퍼블릭 도메인 문서." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-word.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>Word 문서</b> <span class="what">Word, OpenDocument, RTF 파일 읽기.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-sheet.webp?v=4" data-shot="reader-sheet" data-title="스프레드시트" data-desc="Excel, OpenDocument, CSV 시트." data-credit="NASA, USDA, EPA의 퍼블릭 도메인 문서." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-sheet.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>스프레드시트</b> <span class="what">Excel, OpenDocument, CSV 시트.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-slides.webp?v=4" data-shot="reader-slides" data-title="프레젠테이션" data-desc="PowerPoint 및 OpenDocument 슬라이드." data-credit="Apache POI의 예제 프레젠테이션(Apache 2.0)." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-slides.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>프레젠테이션</b> <span class="what">PowerPoint 및 OpenDocument 슬라이드.</span></a></li>
+<li class="shot"><a href="/assets/screens/reader-pdf.webp?v=4" data-shot="reader-pdf" data-title="PDF" data-desc="PDF에서 단어를 페이지별로 찾기." data-credit="NASA, USDA, EPA의 퍼블릭 도메인 문서." data-credit-href="/credits.html#docs"><span class="pic"><img src="/assets/screens/reader-pdf.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>PDF</b> <span class="what">PDF에서 단어를 페이지별로 찾기.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-phone" aria-labelledby="part-phone-h">
+  <div class="part-text">
+    <h3 id="part-phone-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#phone"/></svg></span>휴대전화</h3>
+    <p class="big">저장 공간, 온도, 메모리, 그리고 확인이 필요한 것.</p>
+  </div>
+  <ul class="strip" aria-label="휴대전화">
+<li class="shot"><a href="/assets/screens/phone.webp?v=4" data-shot="phone" data-title="휴대전화" data-desc="저장 공간, 온도, 메모리, 그리고 확인이 필요한 것." data-credit="테스트용 임시 수치와 파일이며, 실제 휴대폰의 것이 아닙니다."><span class="pic"><img src="/assets/screens/phone.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>휴대전화</b> <span class="what">저장 공간, 온도, 메모리, 그리고 확인이 필요한 것.</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-assistant.webp?v=4" data-shot="phone-assistant" data-title="유지 관리 도우미" data-desc="휴대폰을 잘 돌아가게 하는 제안." data-credit="테스트용 임시 수치와 파일이며, 실제 휴대폰의 것이 아닙니다."><span class="pic"><img src="/assets/screens/phone-assistant.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>유지 관리 도우미</b> <span class="what">휴대폰을 잘 돌아가게 하는 제안.</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-storage.webp?v=4" data-shot="phone-storage" data-title="저장 공간 분석" data-desc="무엇이 공간을 차지하고, 어디를 비울 수 있는지." data-credit="테스트용 임시 수치와 파일이며, 실제 휴대폰의 것이 아닙니다."><span class="pic"><img src="/assets/screens/phone-storage.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>저장 공간 분석</b> <span class="what">무엇이 공간을 차지하고, 어디를 비울 수 있는지.</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-large-files.webp?v=4" data-shot="phone-large-files" data-title="큰 파일 찾기" data-desc="가장 큰 동영상, 다운로드, 파일." data-credit="테스트용 임시 수치와 파일이며, 실제 휴대폰의 것이 아닙니다."><span class="pic"><img src="/assets/screens/phone-large-files.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>큰 파일 찾기</b> <span class="what">가장 큰 동영상, 다운로드, 파일.</span></a></li>
+<li class="shot"><a href="/assets/screens/phone-device.webp?v=4" data-shot="phone-device" data-title="기기 및 온도" data-desc="배터리, 프로세서, 메모리를 실시간으로." data-credit="테스트용 임시 수치와 파일이며, 실제 휴대폰의 것이 아닙니다."><span class="pic"><img src="/assets/screens/phone-device.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>기기 및 온도</b> <span class="what">배터리, 프로세서, 메모리를 실시간으로.</span></a></li>
+</ul>
+</section>
+<section class="part" id="part-home" aria-labelledby="part-home-h">
+  <div class="part-text">
+    <h3 id="part-home-h"><span class="tile"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#settings"/></svg></span>홈 및 설정</h3>
+    <p class="big">56가지 도구를 카테고리별로, 검색과 고정한 도구, 최근 도구와 함께.</p>
+  </div>
+  <ul class="strip" aria-label="홈 및 설정">
+<li class="shot"><a href="/assets/screens/home.webp?v=4" data-shot="home" data-title="도구" data-desc="56가지 도구를 카테고리별로, 검색과 고정한 도구, 최근 도구와 함께."><span class="pic"><img src="/assets/screens/home.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>도구</b> <span class="what">56가지 도구를 카테고리별로, 검색과 고정한 도구, 최근 도구와 함께.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-dark.webp?v=4" data-shot="home-dark" data-title="도구, 어두운 테마" data-desc="휴대폰을 어두운 모드로 설정했을 때의 같은 화면." data-bg="dark"><span class="pic"><img src="/assets/screens/home-dark.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>도구, 어두운 테마</b> <span class="what">휴대폰을 어두운 모드로 설정했을 때의 같은 화면.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-pt-BR.webp?v=4" data-shot="home-pt-BR" data-title="도구, 포르투갈어" data-desc="앱은 휴대폰의 언어를 따릅니다."><span class="pic"><img src="/assets/screens/home-pt-BR.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>도구, 포르투갈어</b> <span class="what">앱은 휴대폰의 언어를 따릅니다.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-zh-Hans.webp?v=4" data-shot="home-zh-Hans" data-title="도구, 중국어" data-desc="앱은 휴대폰의 언어를 따릅니다."><span class="pic"><img src="/assets/screens/home-zh-Hans.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>도구, 중국어</b> <span class="what">앱은 휴대폰의 언어를 따릅니다.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-ja.webp?v=4" data-shot="home-ja" data-title="도구, 일본어" data-desc="앱은 휴대폰의 언어를 따릅니다."><span class="pic"><img src="/assets/screens/home-ja.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>도구, 일본어</b> <span class="what">앱은 휴대폰의 언어를 따릅니다.</span></a></li>
+<li class="shot"><a href="/assets/screens/home-ru.webp?v=4" data-shot="home-ru" data-title="도구, 러시아어" data-desc="앱은 휴대폰의 언어를 따릅니다."><span class="pic"><img src="/assets/screens/home-ru.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>도구, 러시아어</b> <span class="what">앱은 휴대폰의 언어를 따릅니다.</span></a></li>
+<li class="shot"><a href="/assets/screens/settings.webp?v=4" data-shot="settings" data-title="설정" data-desc="테마, 언어, 스마트 기능, 갤러리, 저장 공간, 라이선스."><span class="pic"><img src="/assets/screens/settings.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>설정</b> <span class="what">테마, 언어, 스마트 기능, 갤러리, 저장 공간, 라이선스.</span></a></li>
+<li class="shot"><a href="/assets/screens/settings-dark.webp?v=4" data-shot="settings-dark" data-title="설정, 어두운 테마" data-desc="휴대폰을 어두운 모드로 설정했을 때의 같은 화면." data-bg="dark"><span class="pic"><img src="/assets/screens/settings-dark.webp?v=4" alt="" loading="lazy" decoding="async"></span><b>설정, 어두운 테마</b> <span class="what">휴대폰을 어두운 모드로 설정했을 때의 같은 화면.</span></a></li>
+</ul>
+</section>
+</section>
+
+<section class="facts" aria-labelledby="privacy-h">
+  <div class="wrap">
+    <h2 id="privacy-h">파일은 휴대폰에 그대로 남습니다</h2>
+    <div>
+      <ul>
+<li>사진, 동영상, 문서, 녹음, 메모, 일정, 채팅은 휴대폰 안에서 바로 처리됩니다. 앱은 이를 절대 업로드하지 않습니다.</li>
+<li>계정을 만들 필요가 없습니다. 개발자는 서버를 운영하지 않고, 사용자에 대한 데이터를 수집하지 않으며, 사용 분석, 오류 보고서, 추적 데이터도 받지 않습니다.</li>
+<li>얼굴은 내 사진 속 다른 얼굴과만 비교됩니다.</li>
+<li>꼭 필요할 때만 인터넷에 연결합니다: Google Play 버전의 광고, 직접 다운로드하기로 한 AI 모델, 켜 두었거나 검색에 동의한 경우 채팅의 웹 검색, 켜 둔 경우 Wi-Fi 로그인, 그리고 프린터 연결.</li>
+      </ul>
+      <p><a href="/ko/privacy.html">개인정보처리방침 전문 읽기</a></p>
     </div>
   </div>
-  <figure class="device" aria-live="polite">
-    <div class="screen" tabindex="0" aria-label="스크린샷. 스크롤하면 전체 페이지를 볼 수 있습니다." data-first="home" data-v="4">
-      <img id="shot" src="/assets/screens/home.webp?v=4" width="618" height="1852" alt="도구 스크린샷: 56가지 도구를 카테고리별로, 검색과 고정한 도구, 최근 도구와 함께.">
-    </div>
-  </figure>
 </section>
 
-<section class="join wrap" id="test" aria-labelledby="test-h">
-  <div class="join-card">
-    <h2 id="test-h">누구보다 먼저 써 보세요</h2>
-    <p>Media&amp;More!의 Google Play 비공개 테스트가 출시에 앞서 시작되었습니다. 몇 주 동안 자신의 사진, 동영상, 파일로 실제로 사용해 보고, 고장 난 곳, 헷갈리는 곳, 부족한 점을 알려 줄 분을 찾고 있습니다.</p>
-    <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">테스트 신청하기</a></p>
-    <p class="join-after">Google Play에서 사용하는 Google 계정으로 그룹에 가입해 주세요.</p>
+<section class="join" id="test" aria-labelledby="test-h">
+  <div class="wrap">
+    <div>
+      <h2 id="test-h">누구보다 먼저 써 보세요</h2>
+      <p>Media&amp;More!의 Google Play 비공개 테스트가 출시에 앞서 시작되었습니다. 몇 주 동안 자신의 사진, 동영상, 파일로 실제로 사용해 보고, 고장 난 곳, 헷갈리는 곳, 부족한 점을 알려 줄 분을 찾고 있습니다.</p>
+    </div>
+    <div class="join-do">
+      <p class="join-cta"><a class="btn" id="join-link" href="https://groups.google.com/g/mediamore-closed-testing" target="_blank" rel="noopener">테스트 신청하기</a></p>
+      <p class="join-after">Google Play에서 사용하는 Google 계정으로 그룹에 가입해 주세요.</p>
     <div class="join-step2" id="join-step2" hidden>
       <p>그다음 같은 계정으로 Google Play에서 테스트에 참여하면 앱을 받을 수 있습니다.</p>
       <p class="join-cta"><a class="btn" id="optin-link" href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Google Play에서 테스트 참여</a></p>
       <p class="join-undo"><button class="text-btn" type="button" data-not-joined>그룹에 가입하지 않았어요</button></p>
     </div>
     <p class="join-already" id="join-already">이미 그룹에 가입하셨나요? <a href="https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1" target="_blank" rel="noopener">Google Play에서 테스트 참여</a></p>
-  </div>
-</section>
-
-<section class="facts wrap" aria-labelledby="privacy-h">
-  <h2 id="privacy-h">파일은 휴대폰에 그대로 남습니다</h2>
-  <ul>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg><span>사진, 동영상, 문서, 녹음, 메모, 일정, 채팅은 휴대폰 안에서 바로 처리됩니다. 앱은 이를 절대 업로드하지 않습니다.</span></li>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#shield"/></svg><span>계정을 만들 필요가 없습니다. 개발자는 서버를 운영하지 않고, 사용자에 대한 데이터를 수집하지 않으며, 사용 분석, 오류 보고서, 추적 데이터도 받지 않습니다.</span></li>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#person"/></svg><span>얼굴은 내 사진 속 다른 얼굴과만 비교됩니다.</span></li>
-<li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#download"/></svg><span>꼭 필요할 때만 인터넷에 연결합니다: Google Play 버전의 광고, 직접 다운로드하기로 한 AI 모델, 켜 두었거나 검색에 동의한 경우 채팅의 웹 검색, 켜 둔 경우 Wi-Fi 로그인, 그리고 프린터 연결.</span></li>
-  </ul>
-  <p><a href="/ko/privacy.html">개인정보처리방침 전문 읽기</a></p>
-</section>
-
-<section class="all-tools wrap" id="tools">
-  <details>
-    <summary>도구 56가지 전체</summary>
-    <div class="cats">
-<div class="cat">
-<h3>편집 및 AI</h3>
-<ul>
-<li><b>사진 편집기</b> 자르기, 수평 맞추기, 밝기, 색상, 필터</li>
-<li><b>동영상 편집기</b> 자르기, 합치기, 프레임, 색, 텍스트, 음악</li>
-<li><b>RAW 현상</b> 카메라 RAW 사진을 세밀하게 조정한 뒤 편집</li>
-<li><b>HDR 병합</b> 밝기가 다르게 찍은 사진 합치기</li>
-<li><b>HDR 카메라</b> 밝기를 다르게 찍은 사진을 합쳐 하나의 HDR 사진을 만들어요</li>
-<li><b>매직 지우개</b> AI로 사람과 사물을 브러시로 지우기</li>
-<li><b>배경 제거</b> 피사체를 투명 PNG로 오려내기</li>
-<li><b>자동 보정</b> 탭 한 번으로 AI가 밝기, 색상, 디테일을 보정</li>
-<li><b>노이즈 제거</b> 사진, RAW 파일, 동영상의 입자 노이즈 지우기</li>
-</ul>
-</div>
-<div class="cat">
-<h3>이미지</h3>
-<ul>
-<li><b>이미지 압축</b> 품질과 크기 제한을 지정해 JPEG 또는 WebP로</li>
-<li><b>무손실 이미지 최적화</b> 모든 픽셀을 유지하면서 사진과 스크린샷을 더 작게</li>
-<li><b>이미지 변환</b> 대부분의 형식에서 PNG, JPEG, WebP로</li>
-<li><b>이미지 병합</b> 이미지를 쌓거나, 나란히 놓거나, 촘촘히 배치해 PNG 하나로</li>
-<li><b>여러 장 이어붙이기</b> 겹치는 사진을 파노라마로 이어 붙이기</li>
-<li><b>워터마크 일괄 추가</b> 일괄로 모든 사진에 텍스트나 로고 삽입</li>
-</ul>
-</div>
-<div class="cat">
-<h3>동영상 &amp; GIF</h3>
-<ul>
-<li><b>자동 리프레임</b> 세로 또는 정사각형, 피사체가 화면에 남아요</li>
-<li><b>자동 자막</b> 말한 내용으로 만드는 자막, 99개 언어 지원</li>
-<li><b>하이라이트 영상</b> 가장 좋았던 순간을 음악에 맞춰 자동으로 편집</li>
-<li><b>동영상 분할</b> 다시 인코딩하지 않고 같은 길이로 나누기</li>
-<li><b>동영상 자르기 및 회전</b> 앞뒤를 자르고 옆으로 찍힌 동영상 바로잡기</li>
-<li><b>무손실 동영상 최적화</b> 빠른 시작을 위해 재패키징, 화질은 그대로</li>
-<li><b>동영상 압축</b> 더 작은 H.264 MP4 파일로 다시 인코딩</li>
-<li><b>동영상 병합</b> 클립을 원하는 순서대로 하나의 동영상으로 이어 붙이기</li>
-<li><b>속도 및 타임랩스</b> 슬로 모션, 빨리 감기, 타임랩스</li>
-<li><b>동영상 소리 제거</b> 영상은 그대로 두고 소리만 없앤 사본</li>
-<li><b>동영상→GIF</b> 적응형 색상의 애니메이션 GIF</li>
-<li><b>GIF 압축</b> 더 작은 GIF: 크기, 프레임 속도, 색상</li>
-<li><b>GIF 최적화</b> GIF 크기를 줄여요. 원하면 크기를 바꾸거나 느리게 할 수 있어요</li>
-<li><b>동영상 손떨림 보정</b> 손으로 찍은 동영상의 흔들림을 없애요</li>
-</ul>
-</div>
-<div class="cat">
-<h3>오디오</h3>
-<ul>
-<li><b>오디오 자르기</b> 원하는 구간만 남기고 페이드를 넣어요</li>
-<li><b>오디오 병합</b> 오디오 파일을 크로스페이드와 함께 이어 붙여요</li>
-<li><b>오디오 변환</b> MP3, M4A, Opus, FLAC, WAV</li>
-<li><b>볼륨 &amp; 노멀라이즈</b> 같은 라우드니스, 더 크게 또는 더 작게</li>
-<li><b>속도 &amp; 피치</b> 더 빠르게 또는 느리게, 더 높게 또는 낮게</li>
-<li><b>오디오 분할</b> 길이 또는 무음 지점에 따라 구간으로 나누기</li>
-<li><b>배경 노이즈 제거</b> 목소리를 선명하게; 쉭쉭거림, 웅웅거림, 노이즈 제거</li>
-<li><b>무음 제거</b> 무음 시작·끝과 긴 일시정지 자르기</li>
-<li><b>음성을 텍스트로</b> 녹음, 음성 메모, 동영상을 받아 적기</li>
-<li><b>텍스트 음성 변환</b> 텍스트를 소리 내어 읽기: 사실적인 목소리 또는 로봇 목소리</li>
-<li><b>음성 복제</b> 녹음으로 사실적인 목소리 만들기</li>
-<li><b>오디오 추출</b> 동영상 소리 저장</li>
-</ul>
-</div>
-<div class="cat">
-<h3>문서</h3>
-<ul>
-<li><b>PDF 편집기</b> PDF 순서 변경, 회전, 서명, 쓰기, 양식 작성</li>
-<li><b>PDF→이미지</b> 모든 페이지를 PNG 또는 JPEG로</li>
-<li><b>이미지→PDF</b> 이미지마다 A4 한 페이지씩, 원하는 순서대로</li>
-<li><b>PDF 병합</b> PDF를 병합하고 텍스트와 링크 유지</li>
-<li><b>PDF 페이지 추출</b> 페이지를 골라 새 PDF나 별도 파일로</li>
-</ul>
-</div>
-<div class="cat">
-<h3>개인정보 보호 및 유틸리티</h3>
-<ul>
-<li><b>얼굴 블러 및 개인 정보</b> 얼굴, 번호판, 텍스트 속 개인 정보, 코드 가리기</li>
-<li><b>블러 및 모자이크</b> 얼굴, 번호판, 개인 정보 가리기</li>
-<li><b>메타데이터 뷰어</b> 파일이 나에 대해 알려 주는 모든 것을 보고 변경하세요</li>
-<li><b>메타데이터 제거</b> 모든 파일에서 위치, 카메라, 작성자, 날짜 정보 제거</li>
-<li><b>PDF 스캐너</b> 카메라나 갤러리의 페이지를 PDF로</li>
-<li><b>인쇄</b> 프린터 앱 없이 Wi-Fi 프린터로 사진과 PDF 인쇄</li>
-<li><b>화면 녹화</b> 화면을 녹화한 뒤 동영상 편집기에서 자르기</li>
-<li><b>QR 코드와 바코드</b> 카메라나 사진으로 코드를 읽고, 만들기도 해요</li>
-<li><b>중복 찾기</b> 사진, 동영상, 음악, 파일의 복사본</li>
-</ul>
-</div>
-<div class="cat">
-<h3>도구 스택</h3>
-<p>도구를 연결해 각 도구가 이전 도구의 결과로 작업하게 하고, 그 연결을 저장해 다시 실행할 수 있습니다. 예를 들어 동영상의 얼굴을 흐리게 하고, 크기를 줄이고, GIF로 만든 다음, GIF를 더 작게 만드는 식입니다.</p>
-</div>
     </div>
-  </details>
+  </div>
 </section>
 
 </main>
 
 <footer>
   <div class="wrap">
-    <p class="row">
-      <span>Media&amp;More!는 MateusGSM이 만듭니다.</span>
-      <a href="/ko/privacy.html">개인정보처리방침</a>
-      <a href="/ko/licenses.html">라이선스</a>
-      <a href="/ko/terms.html">이용약관</a>
-      <a href="/ko/website-privacy.html">웹사이트 개인정보처리방침</a>
-      <a href="/credits.html">사진 출처</a> <span class="en-only">(영어)</span>
-      <a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">문의</a>
-      <span>Google Play: 출시 예정</span>
-    </p>
+    <p class="made"><b>Media&amp;More!는 MateusGSM이 만듭니다.</b> <span>Google Play: 출시 예정</span></p>
+    <ul class="links">
+      <li><a href="/ko/privacy.html">개인정보처리방침</a></li>
+      <li><a href="/ko/licenses.html">라이선스</a></li>
+      <li><a href="/ko/terms.html">이용약관</a></li>
+      <li><a href="/ko/website-privacy.html">웹사이트 개인정보처리방침</a></li>
+      <li><a href="/credits.html">사진 출처</a> <span class="en-only">(영어)</span></li>
+      <li><a href="mailto:mateusgsm100@gmail.com?subject=Media%26More">문의</a></li>
+    </ul>
     <p class="fine" id="people-note"><span aria-hidden="true">*</span> 갤러리 스크린샷 속 유명인은 Media&amp;More!와 관련이 없으며 이를 보증하지 않습니다. 이들의 사진은 공개 라이선스 테스트 세트에서 가져온 것으로, 앱의 기능을 보여 주기 위해서만 사용됩니다. 스크린샷의 모든 사진, 동영상, 녹음은 실제이며 자유 라이선스로 사용되고, <a href="/credits.html">사진 출처</a> <span class="en-only">(영어)</span>에 나와 있습니다.</p>
     <p class="fine machine">이 페이지는 영어에서 자동 번역되었습니다. <a href="/" hreflang="en" data-lang="en">English</a></p>
   </div>
 </footer>
 
+<dialog id="viewer" aria-labelledby="cap-title">
+  <div class="v-screen" id="v-screen" tabindex="0" role="group" aria-label="스크린샷. 스크롤하면 전체 페이지를 볼 수 있습니다."><img id="v-img" alt=""></div>
+  <div class="v-side">
+    <div aria-live="polite">
+      <h2 id="cap-title"></h2>
+      <p id="cap-desc"></p>
+      <p id="cap-credit" class="credit" hidden></p>
+    </div>
+    <div class="v-step">
+      <button type="button" class="round" id="prev" aria-label="이전 화면"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg></button>
+      <button type="button" class="round" id="next" aria-label="다음 화면"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#chevron"/></svg></button>
+    </div>
+  </div>
+  <button type="button" class="round v-close" id="v-close" aria-label="닫기"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg?v=2#close"/></svg></button>
+</dialog>
+
 <script type="application/json" id="strings">{"button": "출시되면 알려 주세요", "on": "알림을 받게 됩니다", "done": "완료되었습니다. 앱이 출시되면 이 기기에 알림이 한 번 표시됩니다.", "off": "끄기", "turnedOff": "껐습니다. 이 사이트에서 알림을 받지 않습니다.", "failed": "알림을 켤 수 없습니다({why}). 나중에 다시 시도해 주세요.", "notYet": "이 사이트의 알림은 아직 켜지지 않았습니다. 곧 다시 확인해 주세요.", "ios": "iPhone과 iPad에서는 먼저 사이트를 홈 화면에 추가해야 알림을 받을 수 있습니다. 공유를 탭한 다음 <strong>홈 화면에 추가<\/strong>를 누르고, 거기서 Media&amp;More!를 열어 이 버튼을 다시 탭하세요.", "unsupported": "이 브라우저는 웹사이트 알림을 표시할 수 없습니다. Chrome, Firefox, Edge 또는 Safari를 사용해 보세요.", "blocked": "이 사이트의 알림이 차단되어 있습니다. 브라우저의 사이트 설정에서 허용한 다음 다시 탭하세요.", "stuck": "브라우저는 허용했지만 OneSignal이 이 기기 등록을 끝내지 못했습니다. 1분 후에 다시 시도해 주세요.", "noProblem": "괜찮습니다. 아무것도 켜지지 않았습니다.", "alt": "{title} 스크린샷: {desc}", "seeCredits": "출처 보기", "aboutPeople": "이 사진 속 인물에 대해"}</script>
-<script src="/assets/explorer.js?v=4" defer></script>
+<script src="/assets/explorer.js?v=5" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
-<script src="/assets/site.js?v=3" defer></script>
+<script src="/assets/site.js?v=4" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>
 </body>
 </html>
