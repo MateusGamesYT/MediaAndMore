@@ -61,6 +61,12 @@
     "alt": "La Chat che propone di aggiungere un promemoria settimanale all'Agenda, con i pulsanti per consentirlo o no"
    },
    {
+    "chip": "Agenda",
+    "title": "Impegni, attività, note e sveglie in un solo posto",
+    "text": "Un calendario, attività con passaggi, abitudini, sveglie e timer, e note da scrivere, disegnare o dettare. Senza creare un account.",
+    "alt": "L'Agenda con il calendario del mese e gli impegni di oggi"
+   },
+   {
     "chip": "Video",
     "title": "Un vero editor video",
     "text": "Una timeline con testi, sottotitoli, musica e sovrapposizioni, e il riquadro per il formato verticale.",
@@ -314,6 +320,30 @@
     "PDF",
     "Trova una parola in un PDF, pagina per pagina."
    ],
+   "planner-calendar": [
+    "Calendario",
+    "I tuoi eventi, attività e abitudini, giorno per giorno."
+   ],
+   "planner-todos": [
+    "Attività",
+    "Elenchi con passaggi, date e promemoria."
+   ],
+   "planner-notes": [
+    "Note",
+    "Scrivi, disegna o detta, con foto, etichette e promemoria."
+   ],
+   "planner-habits": [
+    "Abitudini",
+    "Spunta ogni giorno e guarda la tua serie."
+   ],
+   "planner-alarms": [
+    "Sveglie",
+    "Sveglie e timer in un solo posto."
+   ],
+   "chat": [
+    "Chat",
+    "Fai domande, trova file e crea promemoria, sul tuo telefono."
+   ],
    "phone": [
     "Telefono",
     "Spazio, temperatura e memoria, e cosa va controllato."
@@ -339,6 +369,8 @@
    "Strumenti",
    "Galleria",
    "File",
+   "Agenda",
+   "Chat",
    "Telefono"
   ]
  },

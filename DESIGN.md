@@ -15,7 +15,7 @@ version 26.12.25) set the look for this version, made with the UI/UX Pro Max des
   picture before it starts, and pauses when it is scrolled out of view. It is a 13 MB 1080p copy of the
   original (29 MB, which is over Cloudflare's 25 MiB limit per file), with a WebM copy for browsers
   that can't play the MP4.
-- **Four feature rows**, each a real screenshot beside a short paragraph, alternating sides on a computer and
+- **Five feature rows**, each a real screenshot beside a short paragraph, alternating sides on a computer and
   stacked on a phone.
 - **Bigger touch targets:** every button, tab and menu row is at least 44 px tall. Focus rings show for
   keyboard users, and motion stops when the reader asks for reduced motion.
@@ -35,7 +35,7 @@ This version keeps the parts that were useful and drops the decoration:
 - **Inter**, the app's own font, at normal sizes: one big heading, everything else close to body size.
 - **The screenshots do the talking.** The real app screens sit in a simple rounded frame (no fake phone
   body), and you can scroll inside one like on the phone.
-- **Picking a screen is a plain menu:** four text tabs (Tools, Gallery, Files, Phone), small category
+- **Picking a screen is a plain menu:** six text tabs (Tools, Gallery, Files, Planner, Chat, Phone), small category
   buttons, then a list of screen names. The caption under it says what the screen is and where its photos
   come from.
 - **Words like a person would write them.** Short sentences, no hype, no claims the privacy policy doesn't

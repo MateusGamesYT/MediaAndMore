@@ -114,11 +114,12 @@ Suggested privacy policy section (your wording to change as you like):
 
 ## The screenshots
 
-`assets/screens/` holds 60 screens from the app's screenshot tests (the app repository's
+`assets/screens/` holds 66 screens from the app's screenshot tests (the app repository's
 `docs/screenshots/`), converted to WebP. Six screens are left out because their pictures are drawn by the
 test code rather than real photos: the photo editor's crop, erase and looks screens, Auto enhance,
-Background remover and Stitch screenshots. Two gallery screens are cut short above drawn rows. The Chat tab
-and some tools have no screenshot yet. When the app's screenshots change, convert the new ones and update the
+Background remover and Stitch screenshots. The Gallery's Things screen is cut short above the rows with
+test labels and drawn pictures. Some tools have no screenshot yet. When a picture changes under the same name, raise `SHOTS` in
+`i18n/build.py`, because browsers keep the old one for a week. When the app's screenshots change, convert the new ones and update the
 list of screens in `i18n/site.json`, then run `python3 i18n/build.py`.
 
 ## Publish it free

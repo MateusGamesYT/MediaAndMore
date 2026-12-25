@@ -61,6 +61,12 @@
     "alt": "Le Chat qui propose d'ajouter un rappel hebdomadaire au planning, avec les boutons pour l'autoriser ou non"
    },
    {
+    "chip": "Planning",
+    "title": "Agenda, tâches, notes et alarmes au même endroit",
+    "text": "Un calendrier, des tâches avec étapes, des habitudes, des alarmes et des minuteurs, et des notes à écrire, dessiner ou dicter. Sans créer de compte.",
+    "alt": "Le Planning avec le calendrier du mois et les plans du jour"
+   },
+   {
     "chip": "Vidéo",
     "title": "Un vrai éditeur vidéo",
     "text": "Une timeline avec textes, sous-titres, musique et incrustations, et un recadrage pour le format vertical.",
@@ -314,6 +320,30 @@
     "PDF",
     "Trouvez un mot dans un PDF, page par page."
    ],
+   "planner-calendar": [
+    "Calendrier",
+    "Vos événements, tâches et habitudes, jour après jour."
+   ],
+   "planner-todos": [
+    "À faire",
+    "Des listes avec étapes, dates et rappels."
+   ],
+   "planner-notes": [
+    "Notes",
+    "Écrivez, dessinez ou dictez, avec photos, étiquettes et rappels."
+   ],
+   "planner-habits": [
+    "Habitudes",
+    "Cochez chaque jour et suivez votre série."
+   ],
+   "planner-alarms": [
+    "Alarmes",
+    "Alarmes et minuteurs au même endroit."
+   ],
+   "chat": [
+    "Chat",
+    "Posez des questions, retrouvez des fichiers et créez des rappels, sur votre téléphone."
+   ],
    "phone": [
     "Téléphone",
     "Stockage, température et mémoire, et ce qui mérite un coup d'œil."
@@ -339,6 +369,8 @@
    "Outils",
    "Galerie",
    "Fichiers",
+   "Planning",
+   "Chat",
    "Téléphone"
   ]
  },

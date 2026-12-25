@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=12">
+<link rel="stylesheet" href="/assets/style.css?v=13">
 
 </head>
 <body class="home">
@@ -113,6 +113,14 @@
   </article>
   <article class="feature">
     <div class="feature-text">
+      <span class="chip chip-amber">プランナー</span>
+      <h3>予定も、やることも、メモも、アラームもひとつに</h3>
+      <p>カレンダー、手順付きのやること、習慣、アラームとタイマー、そして書いても描いても話しても残せるメモ。アカウントは不要です。</p>
+    </div>
+    <div class="feature-shot"><img src="/assets/screens/planner-calendar.webp?v=2" width="618" height="1372" alt="今月のカレンダーと今日の予定を表示したプランナー" loading="lazy" decoding="async"></div>
+  </article>
+  <article class="feature">
+    <div class="feature-text">
       <span class="chip chip-pink">動画</span>
       <h3>本格的な動画エディター</h3>
       <p>テキスト、字幕、音楽、オーバーレイを置けるタイムラインに、縦向きへのリフレームも。</p>
@@ -137,6 +145,8 @@
 <button type="button" class="tab" data-tab="tools" aria-pressed="true">ツール</button>
 <button type="button" class="tab" data-tab="gallery" aria-pressed="false">ギャラリー</button>
 <button type="button" class="tab" data-tab="files" aria-pressed="false">ファイル</button>
+<button type="button" class="tab" data-tab="planner" aria-pressed="false">プランナー</button>
+<button type="button" class="tab" data-tab="chat" aria-pressed="false">チャット</button>
 <button type="button" class="tab" data-tab="phone" aria-pressed="false">端末</button>
     </div>
     <div class="panels">
@@ -225,6 +235,20 @@
 <button type="button" class="page" data-shot="reader-pdf" data-title="PDF" data-desc="PDFの中の言葉をページごとに探します。" data-credit="NASA、USDA、EPAのパブリックドメイン文書。" data-credit-href="/credits.html#docs" aria-pressed="false">PDF</button>
 </div>
 </div>
+<div class="panel" data-panel="planner">
+<div class="pages" data-pages="planner" role="group" aria-label="プランナー">
+<button type="button" class="page" data-shot="planner-calendar" data-title="カレンダー" data-desc="予定、やること、習慣を日ごとに。" aria-pressed="false">カレンダー</button>
+<button type="button" class="page" data-shot="planner-todos" data-title="やること" data-desc="手順、日付、リマインダー付きのリスト。" aria-pressed="false">やること</button>
+<button type="button" class="page" data-shot="planner-notes" data-title="メモ" data-desc="書く、描く、話す。写真、ラベル、リマインダーも。" aria-pressed="false">メモ</button>
+<button type="button" class="page" data-shot="planner-habits" data-title="習慣" data-desc="毎日チェックして、続いた日数を確認。" aria-pressed="false">習慣</button>
+<button type="button" class="page" data-shot="planner-alarms" data-title="アラーム" data-desc="アラームとタイマーをひとつの場所に。" aria-pressed="false">アラーム</button>
+</div>
+</div>
+<div class="panel" data-panel="chat">
+<div class="pages" data-pages="chat" role="group" aria-label="チャット">
+<button type="button" class="page" data-shot="chat" data-title="チャット" data-desc="質問したり、ファイルを探したり、リマインダーを作ったり。すべてスマホの中で。" aria-pressed="false">チャット</button>
+</div>
+</div>
 <div class="panel" data-panel="phone">
 <div class="pages" data-pages="phone" role="group" aria-label="端末">
 <button type="button" class="page" data-shot="phone" data-title="端末" data-desc="ストレージ、温度、メモリと、確認が必要なこと。" data-credit="テスト用の仮の数値とファイルで、実際のスマホのものではありません。" aria-pressed="false">端末</button>
@@ -248,8 +272,8 @@
     </div>
   </div>
   <figure class="device" aria-live="polite">
-    <div class="screen" tabindex="0" aria-label="スクリーンショット。スクロールするとページ全体が見られます。" data-first="home-ja">
-      <img id="shot" src="/assets/screens/home-ja.webp" width="618" height="1804" alt="ツールのスクリーンショット：56のツールをカテゴリ別に。検索、ピン留め、最近使ったツールも。">
+    <div class="screen" tabindex="0" aria-label="スクリーンショット。スクロールするとページ全体が見られます。" data-first="home-ja" data-v="2">
+      <img id="shot" src="/assets/screens/home-ja.webp?v=2" width="618" height="2039" alt="ツールのスクリーンショット：56のツールをカテゴリ別に。検索、ピン留め、最近使ったツールも。">
     </div>
   </figure>
 </section>
@@ -397,7 +421,7 @@
 </footer>
 
 <script type="application/json" id="strings">{"button": "公開されたら知らせて", "on": "通知が届きます", "done": "完了です。アプリが公開されたら、この端末に通知が1回届きます。", "off": "オフにする", "turnedOff": "オフにしました。このサイトから通知は届きません。", "failed": "通知をオンにできませんでした（{why}）。しばらくしてからもう一度お試しください。", "notYet": "このサイトの通知はまだオンになっていません。またあとで確認してください。", "ios": "iPhoneとiPadでは、通知を受け取るにはまずサイトをホーム画面に追加する必要があります。共有をタップし、<strong>ホーム画面に追加<\/strong>を選んで、そこからMedia&amp;More!を開き、もう一度このボタンをタップしてください。", "unsupported": "このブラウザはウェブサイトの通知を表示できません。Chrome、Firefox、Edge、Safariをお試しください。", "blocked": "このサイトの通知はブロックされています。ブラウザのサイト設定で許可してから、もう一度タップしてください。", "stuck": "ブラウザは許可しましたが、OneSignalがこの端末の登録を完了できませんでした。1分ほどしてからもう一度お試しください。", "noProblem": "大丈夫です。何もオンになっていません。", "alt": "{title}のスクリーンショット：{desc}", "seeCredits": "クレジットを見る", "aboutPeople": "これらの写真に写っている人について"}</script>
-<script src="/assets/explorer.js?v=3" defer></script>
+<script src="/assets/explorer.js?v=4" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
 <script src="/assets/site.js?v=3" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>

@@ -41,7 +41,7 @@
     reveal(page);
     press(pages, page);
     var d = page.dataset;
-    var src = '/assets/screens/' + d.shot + '.webp';
+    var src = '/assets/screens/' + d.shot + '.webp' + (screen.dataset.v ? '?v=' + screen.dataset.v : '');
     if (shot.getAttribute('src') !== src) {
       shot.classList.add('swap');
       var next = new Image();

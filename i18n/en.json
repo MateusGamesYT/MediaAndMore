@@ -61,6 +61,12 @@
     "alt": "The Chat offering to add a weekly reminder to the planner, with the buttons Allow and Don't allow"
    },
    {
+    "chip": "Planner",
+    "title": "Plans, to-dos, notes and alarms in one place",
+    "text": "A calendar, to-dos with steps, habits, alarms and timers, and notes you can type, draw or say. No account needed.",
+    "alt": "The Planner with the month's calendar and today's plans"
+   },
+   {
     "chip": "Video",
     "title": "A real video editor",
     "text": "A timeline with text, captions, music and overlays, and reframing for portrait.",
@@ -83,6 +89,8 @@
    "Tools",
    "Gallery",
    "Files",
+   "Planner",
+   "Chat",
    "Phone"
   ],
   "groups": [
@@ -319,6 +327,30 @@
    "reader-pdf": [
     "PDF",
     "Find a word in a PDF, page by page."
+   ],
+   "planner-calendar": [
+    "Calendar",
+    "Your events, to-dos and habits, day by day."
+   ],
+   "planner-todos": [
+    "To-dos",
+    "Lists with steps, dates and reminders."
+   ],
+   "planner-notes": [
+    "Notes",
+    "Type, draw or speak, with photos, labels and reminders."
+   ],
+   "planner-habits": [
+    "Habits",
+    "Tick off each day and see your streak."
+   ],
+   "planner-alarms": [
+    "Alarms",
+    "Alarms and timers in one place."
+   ],
+   "chat": [
+    "Chat",
+    "Ask questions, find files and set reminders, on your phone."
    ],
    "phone": [
     "Phone",

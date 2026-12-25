@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=12">
+<link rel="stylesheet" href="/assets/style.css?v=13">
 
 </head>
 <body class="home">
@@ -113,6 +113,14 @@
   </article>
   <article class="feature">
     <div class="feature-text">
+      <span class="chip chip-amber">计划</span>
+      <h3>日程、待办、笔记和闹钟，都在一处</h3>
+      <p>日历、带步骤的待办、习惯、闹钟和计时器，还有可以打字、绘画或口述的笔记。无需注册账号。</p>
+    </div>
+    <div class="feature-shot"><img src="/assets/screens/planner-calendar.webp?v=2" width="618" height="1372" alt="计划功能，显示本月日历和今天的安排" loading="lazy" decoding="async"></div>
+  </article>
+  <article class="feature">
+    <div class="feature-text">
       <span class="chip chip-pink">视频</span>
       <h3>真正的视频编辑器</h3>
       <p>带文字、字幕、音乐和叠加层的时间轴，还能重新构图为竖屏。</p>
@@ -137,6 +145,8 @@
 <button type="button" class="tab" data-tab="tools" aria-pressed="true">工具</button>
 <button type="button" class="tab" data-tab="gallery" aria-pressed="false">图库</button>
 <button type="button" class="tab" data-tab="files" aria-pressed="false">文件</button>
+<button type="button" class="tab" data-tab="planner" aria-pressed="false">计划</button>
+<button type="button" class="tab" data-tab="chat" aria-pressed="false">聊天</button>
 <button type="button" class="tab" data-tab="phone" aria-pressed="false">手机</button>
     </div>
     <div class="panels">
@@ -225,6 +235,20 @@
 <button type="button" class="page" data-shot="reader-pdf" data-title="PDF" data-desc="在 PDF 中逐页查找文字。" data-credit="NASA、USDA 和 EPA 的公有领域文档。" data-credit-href="/credits.html#docs" aria-pressed="false">PDF</button>
 </div>
 </div>
+<div class="panel" data-panel="planner">
+<div class="pages" data-pages="planner" role="group" aria-label="计划">
+<button type="button" class="page" data-shot="planner-calendar" data-title="日历" data-desc="按天查看你的日程、待办和习惯。" aria-pressed="false">日历</button>
+<button type="button" class="page" data-shot="planner-todos" data-title="待办" data-desc="带步骤、日期和提醒的清单。" aria-pressed="false">待办</button>
+<button type="button" class="page" data-shot="planner-notes" data-title="笔记" data-desc="打字、绘画或口述，还能加照片、标签和提醒。" aria-pressed="false">笔记</button>
+<button type="button" class="page" data-shot="planner-habits" data-title="习惯" data-desc="每天打卡，查看连续天数。" aria-pressed="false">习惯</button>
+<button type="button" class="page" data-shot="planner-alarms" data-title="闹钟" data-desc="闹钟和计时器都在一处。" aria-pressed="false">闹钟</button>
+</div>
+</div>
+<div class="panel" data-panel="chat">
+<div class="pages" data-pages="chat" role="group" aria-label="聊天">
+<button type="button" class="page" data-shot="chat" data-title="聊天" data-desc="提问、查找文件、创建提醒，都在你的手机上。" aria-pressed="false">聊天</button>
+</div>
+</div>
 <div class="panel" data-panel="phone">
 <div class="pages" data-pages="phone" role="group" aria-label="手机">
 <button type="button" class="page" data-shot="phone" data-title="手机" data-desc="存储、温度和内存，以及需要留意的地方。" data-credit="测试用的替代数值和文件，并非真实手机的数据。" aria-pressed="false">手机</button>
@@ -248,8 +272,8 @@
     </div>
   </div>
   <figure class="device" aria-live="polite">
-    <div class="screen" tabindex="0" aria-label="截图。滚动查看整个页面。" data-first="home-zh-Hans">
-      <img id="shot" src="/assets/screens/home-zh-Hans.webp" width="618" height="1804" alt="工具的截图：按类别列出全部 56 款工具，带搜索以及你固定和最近使用的工具。">
+    <div class="screen" tabindex="0" aria-label="截图。滚动查看整个页面。" data-first="home-zh-Hans" data-v="2">
+      <img id="shot" src="/assets/screens/home-zh-Hans.webp?v=2" width="618" height="1542" alt="工具的截图：按类别列出全部 56 款工具，带搜索以及你固定和最近使用的工具。">
     </div>
   </figure>
 </section>
@@ -397,7 +421,7 @@
 </footer>
 
 <script type="application/json" id="strings">{"button": "上架时通知我", "on": "你会收到通知", "done": "好了。应用上架时，这台设备会收到一条通知。", "off": "关闭", "turnedOff": "已关闭。你不会收到这个网站的通知。", "failed": "无法开启通知（{why}）。请稍后再试。", "notYet": "这个网站的通知还没有开启。请过段时间再来看看。", "ios": "在 iPhone 和 iPad 上，需要先把网站添加到主屏幕才能收到通知：点按“共享”，再点按<strong>“添加到主屏幕”<\/strong>，从那里打开 Media&amp;More!，然后再点一次这个按钮。", "unsupported": "这个浏览器无法显示网站通知。请试试 Chrome、Firefox、Edge 或 Safari。", "blocked": "这个网站的通知已被屏蔽。你可以在浏览器的网站设置中允许通知，然后再点一次。", "stuck": "浏览器已允许，但 OneSignal 没有完成这台设备的注册。请一分钟后再试。", "noProblem": "没关系，什么都没有开启。", "alt": "{title}的截图：{desc}", "seeCredits": "查看来源", "aboutPeople": "关于这些照片中的人"}</script>
-<script src="/assets/explorer.js?v=3" defer></script>
+<script src="/assets/explorer.js?v=4" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
 <script src="/assets/site.js?v=3" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>

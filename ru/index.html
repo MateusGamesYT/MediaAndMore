@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=12">
+<link rel="stylesheet" href="/assets/style.css?v=13">
 
 </head>
 <body class="home">
@@ -113,6 +113,14 @@
   </article>
   <article class="feature">
     <div class="feature-text">
+      <span class="chip chip-amber">Планы</span>
+      <h3>Планы, дела, заметки и будильники вместе</h3>
+      <p>Календарь, дела с шагами, привычки, будильники и таймеры, а ещё заметки, которые можно написать, нарисовать или надиктовать. Аккаунт не нужен.</p>
+    </div>
+    <div class="feature-shot"><img src="/assets/screens/planner-calendar.webp?v=2" width="618" height="1372" alt="Планы с календарём на месяц и делами на сегодня" loading="lazy" decoding="async"></div>
+  </article>
+  <article class="feature">
+    <div class="feature-text">
       <span class="chip chip-pink">Видео</span>
       <h3>Настоящий видеоредактор</h3>
       <p>Таймлайн с текстом, субтитрами, музыкой и наложениями, а также кадрирование под вертикальный формат.</p>
@@ -137,6 +145,8 @@
 <button type="button" class="tab" data-tab="tools" aria-pressed="true">Инструменты</button>
 <button type="button" class="tab" data-tab="gallery" aria-pressed="false">Галерея</button>
 <button type="button" class="tab" data-tab="files" aria-pressed="false">Файлы</button>
+<button type="button" class="tab" data-tab="planner" aria-pressed="false">Планы</button>
+<button type="button" class="tab" data-tab="chat" aria-pressed="false">Чат</button>
 <button type="button" class="tab" data-tab="phone" aria-pressed="false">Телефон</button>
     </div>
     <div class="panels">
@@ -225,6 +235,20 @@
 <button type="button" class="page" data-shot="reader-pdf" data-title="PDF" data-desc="Найдите слово в PDF, страница за страницей." data-credit="Общедоступные документы NASA, USDA и EPA." data-credit-href="/credits.html#docs" aria-pressed="false">PDF</button>
 </div>
 </div>
+<div class="panel" data-panel="planner">
+<div class="pages" data-pages="planner" role="group" aria-label="Планы">
+<button type="button" class="page" data-shot="planner-calendar" data-title="Календарь" data-desc="Ваши события, дела и привычки по дням." aria-pressed="false">Календарь</button>
+<button type="button" class="page" data-shot="planner-todos" data-title="Дела" data-desc="Списки с шагами, датами и напоминаниями." aria-pressed="false">Дела</button>
+<button type="button" class="page" data-shot="planner-notes" data-title="Заметки" data-desc="Пишите, рисуйте или диктуйте, с фото, ярлыками и напоминаниями." aria-pressed="false">Заметки</button>
+<button type="button" class="page" data-shot="planner-habits" data-title="Привычки" data-desc="Отмечайте каждый день и следите за серией." aria-pressed="false">Привычки</button>
+<button type="button" class="page" data-shot="planner-alarms" data-title="Будильники" data-desc="Будильники и таймеры в одном месте." aria-pressed="false">Будильники</button>
+</div>
+</div>
+<div class="panel" data-panel="chat">
+<div class="pages" data-pages="chat" role="group" aria-label="Чат">
+<button type="button" class="page" data-shot="chat" data-title="Чат" data-desc="Задавайте вопросы, находите файлы и создавайте напоминания на телефоне." aria-pressed="false">Чат</button>
+</div>
+</div>
 <div class="panel" data-panel="phone">
 <div class="pages" data-pages="phone" role="group" aria-label="Телефон">
 <button type="button" class="page" data-shot="phone" data-title="Телефон" data-desc="Память, температура и ОЗУ, и что требует внимания." data-credit="Условные показания и файлы теста, а не настоящего телефона." aria-pressed="false">Телефон</button>
@@ -248,8 +272,8 @@
     </div>
   </div>
   <figure class="device" aria-live="polite">
-    <div class="screen" tabindex="0" aria-label="Снимок экрана. Прокрутите, чтобы увидеть всю страницу." data-first="home-ru">
-      <img id="shot" src="/assets/screens/home-ru.webp" width="618" height="1804" alt="Снимок экрана «Инструменты»: Все 56 инструментов по категориям, с поиском, закреплёнными и недавними инструментами.">
+    <div class="screen" tabindex="0" aria-label="Снимок экрана. Прокрутите, чтобы увидеть всю страницу." data-first="home-ru" data-v="2">
+      <img id="shot" src="/assets/screens/home-ru.webp?v=2" width="618" height="1598" alt="Снимок экрана «Инструменты»: Все 56 инструментов по категориям, с поиском, закреплёнными и недавними инструментами.">
     </div>
   </figure>
 </section>
@@ -397,7 +421,7 @@
 </footer>
 
 <script type="application/json" id="strings">{"button": "Сообщить о выходе", "on": "Вы получите уведомление", "done": "Готово. Вы получите одно уведомление на этом устройстве, когда приложение выйдет.", "off": "Отключить", "turnedOff": "Отключено. Вы не получите уведомлений от этого сайта.", "failed": "Не удалось включить уведомления ({why}). Попробуйте позже.", "notYet": "Уведомления на этом сайте пока не включены. Загляните позже.", "ios": "На iPhone и iPad для уведомлений сайт сначала нужно добавить на экран «Домой»: нажмите «Поделиться», затем <strong>«На экран „Домой“»<\/strong>, откройте Media&amp;More! оттуда и снова нажмите эту кнопку.", "unsupported": "Этот браузер не умеет показывать уведомления от сайтов. Попробуйте Chrome, Firefox, Edge или Safari.", "blocked": "Уведомления для этого сайта заблокированы. Разрешите их в настройках сайта в браузере и нажмите снова.", "stuck": "Браузер разрешил уведомления, но OneSignal не закончил регистрацию устройства. Попробуйте через минуту.", "noProblem": "Хорошо, ничего не включено.", "alt": "Снимок экрана «{title}»: {desc}", "seeCredits": "Источники", "aboutPeople": "О людях на этих фото"}</script>
-<script src="/assets/explorer.js?v=3" defer></script>
+<script src="/assets/explorer.js?v=4" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
 <script src="/assets/site.js?v=3" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>

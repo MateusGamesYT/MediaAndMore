@@ -61,6 +61,12 @@
     "alt": "O Chat oferecendo adicionar um lembrete semanal à Agenda, com os botões para permitir ou não"
    },
    {
+    "chip": "Agenda",
+    "title": "Compromissos, tarefas, notas e alarmes juntos",
+    "text": "Um calendário, tarefas com etapas, hábitos, alarmes e temporizadores, e notas que você digita, desenha ou fala. Sem criar conta.",
+    "alt": "A Agenda com o calendário do mês e os planos de hoje"
+   },
+   {
     "chip": "Vídeo",
     "title": "Um editor de vídeo de verdade",
     "text": "Uma linha do tempo com textos, legendas, músicas e sobreposições, e reenquadramento para o formato vertical.",
@@ -314,6 +320,30 @@
     "PDF",
     "Encontre uma palavra num PDF, página por página."
    ],
+   "planner-calendar": [
+    "Calendário",
+    "Seus eventos, tarefas e hábitos, dia a dia."
+   ],
+   "planner-todos": [
+    "Tarefas",
+    "Listas com etapas, datas e lembretes."
+   ],
+   "planner-notes": [
+    "Notas",
+    "Digite, desenhe ou fale, com fotos, etiquetas e lembretes."
+   ],
+   "planner-habits": [
+    "Hábitos",
+    "Marque cada dia e veja sua sequência."
+   ],
+   "planner-alarms": [
+    "Alarmes",
+    "Alarmes e temporizadores, num só lugar."
+   ],
+   "chat": [
+    "Chat",
+    "Faça perguntas, encontre arquivos e crie lembretes, no seu celular."
+   ],
    "phone": [
     "Celular",
     "Armazenamento, temperatura e memória, e o que precisa de atenção."
@@ -339,6 +369,8 @@
    "Ferramentas",
    "Galeria",
    "Arquivos",
+   "Agenda",
+   "Chat",
    "Celular"
   ]
  },

@@ -120,7 +120,7 @@ a.btn, a.btn:hover { color: var(--on-accent); text-decoration: none; }
 }
 @media (max-width: 480px) { .actions .btn { flex: 1 1 100%; } }
 
-/* What it does: four features, each with a real screen */
+/* What it does: five features, each with a real screen */
 section > h2, .explore h2 { font-size: clamp(24px, 3vw, 30px); letter-spacing: -0.015em; }
 .features { padding-top: 72px; }
 .feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; margin-top: 48px; }
@@ -130,11 +130,13 @@ section > h2, .explore h2 { font-size: clamp(24px, 3vw, 30px); letter-spacing: -
 .chip { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 600; }
 .chip-teal { background: #CCFBF1; color: #115E59; }
 .chip-blue { background: #DBEAFE; color: #1E40AF; }
+.chip-amber { background: #FEF3C7; color: #92400E; }
 .chip-pink { background: #FCE7F3; color: #9D174D; }
 .chip-violet { background: #EDE9FE; color: #5B21B6; }
 @media (prefers-color-scheme: dark) {
   .chip-teal { background: #0F3B37; color: #5EEAD4; }
   .chip-blue { background: #172554; color: #93C5FD; }
+  .chip-amber { background: #451A03; color: #FCD34D; }
   .chip-pink { background: #4A1430; color: #F9A8D4; }
   .chip-violet { background: #2E1A5E; color: #C4B5FD; }
 }

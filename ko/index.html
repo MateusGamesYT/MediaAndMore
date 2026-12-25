@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=12">
+<link rel="stylesheet" href="/assets/style.css?v=13">
 
 </head>
 <body class="home">
@@ -113,6 +113,14 @@
   </article>
   <article class="feature">
     <div class="feature-text">
+      <span class="chip chip-amber">플래너</span>
+      <h3>일정, 할 일, 메모, 알람을 한곳에</h3>
+      <p>캘린더, 단계가 있는 할 일, 습관, 알람과 타이머, 그리고 쓰거나 그리거나 말로 남기는 메모까지. 계정은 필요 없습니다.</p>
+    </div>
+    <div class="feature-shot"><img src="/assets/screens/planner-calendar.webp?v=2" width="618" height="1372" alt="이번 달 캘린더와 오늘의 계획이 보이는 플래너" loading="lazy" decoding="async"></div>
+  </article>
+  <article class="feature">
+    <div class="feature-text">
       <span class="chip chip-pink">동영상</span>
       <h3>제대로 된 동영상 편집기</h3>
       <p>텍스트, 자막, 음악, 오버레이를 넣는 타임라인과 세로 화면용 리프레임까지.</p>
@@ -137,6 +145,8 @@
 <button type="button" class="tab" data-tab="tools" aria-pressed="true">도구</button>
 <button type="button" class="tab" data-tab="gallery" aria-pressed="false">갤러리</button>
 <button type="button" class="tab" data-tab="files" aria-pressed="false">파일</button>
+<button type="button" class="tab" data-tab="planner" aria-pressed="false">플래너</button>
+<button type="button" class="tab" data-tab="chat" aria-pressed="false">채팅</button>
 <button type="button" class="tab" data-tab="phone" aria-pressed="false">휴대전화</button>
     </div>
     <div class="panels">
@@ -225,6 +235,20 @@
 <button type="button" class="page" data-shot="reader-pdf" data-title="PDF" data-desc="PDF에서 단어를 페이지별로 찾기." data-credit="NASA, USDA, EPA의 퍼블릭 도메인 문서." data-credit-href="/credits.html#docs" aria-pressed="false">PDF</button>
 </div>
 </div>
+<div class="panel" data-panel="planner">
+<div class="pages" data-pages="planner" role="group" aria-label="플래너">
+<button type="button" class="page" data-shot="planner-calendar" data-title="캘린더" data-desc="일정, 할 일, 습관을 날짜별로." aria-pressed="false">캘린더</button>
+<button type="button" class="page" data-shot="planner-todos" data-title="할 일" data-desc="단계, 날짜, 알림이 있는 목록." aria-pressed="false">할 일</button>
+<button type="button" class="page" data-shot="planner-notes" data-title="메모" data-desc="쓰고, 그리고, 말하세요. 사진, 라벨, 알림도 함께." aria-pressed="false">메모</button>
+<button type="button" class="page" data-shot="planner-habits" data-title="습관" data-desc="매일 체크하고 이어 온 기록을 확인하세요." aria-pressed="false">습관</button>
+<button type="button" class="page" data-shot="planner-alarms" data-title="알람" data-desc="알람과 타이머를 한곳에." aria-pressed="false">알람</button>
+</div>
+</div>
+<div class="panel" data-panel="chat">
+<div class="pages" data-pages="chat" role="group" aria-label="채팅">
+<button type="button" class="page" data-shot="chat" data-title="채팅" data-desc="질문하고, 파일을 찾고, 알림을 만드세요. 모두 휴대폰에서." aria-pressed="false">채팅</button>
+</div>
+</div>
 <div class="panel" data-panel="phone">
 <div class="pages" data-pages="phone" role="group" aria-label="휴대전화">
 <button type="button" class="page" data-shot="phone" data-title="휴대전화" data-desc="저장 공간, 온도, 메모리, 그리고 확인이 필요한 것." data-credit="테스트용 임시 수치와 파일이며, 실제 휴대폰의 것이 아닙니다." aria-pressed="false">휴대전화</button>
@@ -248,8 +272,8 @@
     </div>
   </div>
   <figure class="device" aria-live="polite">
-    <div class="screen" tabindex="0" aria-label="스크린샷. 스크롤하면 전체 페이지를 볼 수 있습니다." data-first="home">
-      <img id="shot" src="/assets/screens/home.webp" width="618" height="1804" alt="도구 스크린샷: 56가지 도구를 카테고리별로, 검색과 고정한 도구, 최근 도구와 함께.">
+    <div class="screen" tabindex="0" aria-label="스크린샷. 스크롤하면 전체 페이지를 볼 수 있습니다." data-first="home" data-v="2">
+      <img id="shot" src="/assets/screens/home.webp?v=2" width="618" height="1852" alt="도구 스크린샷: 56가지 도구를 카테고리별로, 검색과 고정한 도구, 최근 도구와 함께.">
     </div>
   </figure>
 </section>
@@ -397,7 +421,7 @@
 </footer>
 
 <script type="application/json" id="strings">{"button": "출시되면 알려 주세요", "on": "알림을 받게 됩니다", "done": "완료되었습니다. 앱이 출시되면 이 기기에 알림이 한 번 표시됩니다.", "off": "끄기", "turnedOff": "껐습니다. 이 사이트에서 알림을 받지 않습니다.", "failed": "알림을 켤 수 없습니다({why}). 나중에 다시 시도해 주세요.", "notYet": "이 사이트의 알림은 아직 켜지지 않았습니다. 곧 다시 확인해 주세요.", "ios": "iPhone과 iPad에서는 먼저 사이트를 홈 화면에 추가해야 알림을 받을 수 있습니다. 공유를 탭한 다음 <strong>홈 화면에 추가<\/strong>를 누르고, 거기서 Media&amp;More!를 열어 이 버튼을 다시 탭하세요.", "unsupported": "이 브라우저는 웹사이트 알림을 표시할 수 없습니다. Chrome, Firefox, Edge 또는 Safari를 사용해 보세요.", "blocked": "이 사이트의 알림이 차단되어 있습니다. 브라우저의 사이트 설정에서 허용한 다음 다시 탭하세요.", "stuck": "브라우저는 허용했지만 OneSignal이 이 기기 등록을 끝내지 못했습니다. 1분 후에 다시 시도해 주세요.", "noProblem": "괜찮습니다. 아무것도 켜지지 않았습니다.", "alt": "{title} 스크린샷: {desc}", "seeCredits": "출처 보기", "aboutPeople": "이 사진 속 인물에 대해"}</script>
-<script src="/assets/explorer.js?v=3" defer></script>
+<script src="/assets/explorer.js?v=4" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
 <script src="/assets/site.js?v=3" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>

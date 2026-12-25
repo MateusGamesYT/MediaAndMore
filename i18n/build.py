@@ -24,7 +24,9 @@ PLAY_TEST = 'https://play.google.com/apps/testing/com.mateusgsm.mediaandmore1'
 # opt-in page (join.after, join.afterLink).
 # Set to True once Google approves the test, then run this script again.
 TEST_OPEN = True
-CSS = '/assets/style.css?v=12'
+CSS = '/assets/style.css?v=13'
+# Raise it when pictures in assets/screens/ change under the same name (browsers keep them for a week).
+SHOTS = '2'
 SITE_URL = 'https://mediaandmore.mateusgsmdev.workers.dev'
 # Cloudflare Web Analytics: counts visits, pages and countries without cookies. Also in privacy.html,
 # terms.html and credits.html.
@@ -175,8 +177,8 @@ def explorer(t, code):
     </div>
   </div>
   <figure class="device" aria-live="polite">
-    <div class="screen" tabindex="0" aria-label="{e(x['screenLabel'])}" data-first="{first_shot}">
-      <img id="shot" src="/assets/screens/{first_shot}.webp" width="618" height="1804" alt="{e(alt)}">
+    <div class="screen" tabindex="0" aria-label="{e(x['screenLabel'])}" data-first="{first_shot}" data-v="{SHOTS}">
+      <img id="shot" src="/assets/screens/{first_shot}.webp?v={SHOTS}" width="618" height="{site["homeHeight"][first_shot]}" alt="{e(alt)}">
     </div>
   </figure>
 </section>'''
@@ -185,6 +187,7 @@ def explorer(t, code):
 FEATURES = [  # chip colour, screenshot, its width and height, dark background
     ('teal', '/assets/screens/feature-gallery-search.webp', 618, 1089, False),
     ('blue', '/assets/screens/feature-chat.webp', 530, 934, False),
+    ('amber', f'/assets/screens/planner-calendar.webp?v={SHOTS}', 618, 1372, False),
     ('pink', '/assets/screens/feature-video-editor.webp', 530, 934, True),
     ('violet', '/assets/screens/feature-blur-face.webp', 530, 934, True),
 ]
@@ -400,7 +403,7 @@ def page(code):
 {footer(t, code)}
 
 <script type="application/json" id="strings">{js_strings(t)}</script>
-<script src="/assets/explorer.js?v=3" defer></script>
+<script src="/assets/explorer.js?v=4" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
 <script src="/assets/site.js?v=3" defer></script>
 {BEACON}

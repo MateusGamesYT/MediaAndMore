@@ -67,10 +67,19 @@
   "ja": "home-ja",
   "ru": "home-ru"
  },
+ "homeHeight": {
+  "home": 1852,
+  "home-pt-BR": 1598,
+  "home-zh-Hans": 1542,
+  "home-ja": 2039,
+  "home-ru": 1598
+ },
  "tabs": [
   "tools",
   "gallery",
   "files",
+  "planner",
+  "chat",
   "phone"
  ],
  "groups": [
@@ -389,6 +398,30 @@
    "group": "files",
    "credit": "docs",
    "href": "docs"
+  },
+  {
+   "shot": "planner-calendar",
+   "group": "planner"
+  },
+  {
+   "shot": "planner-todos",
+   "group": "planner"
+  },
+  {
+   "shot": "planner-notes",
+   "group": "planner"
+  },
+  {
+   "shot": "planner-habits",
+   "group": "planner"
+  },
+  {
+   "shot": "planner-alarms",
+   "group": "planner"
+  },
+  {
+   "shot": "chat",
+   "group": "chat"
   },
   {
    "shot": "phone",

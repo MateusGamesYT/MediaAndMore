@@ -61,6 +61,12 @@
     "alt": "El Chat ofreciendo añadir un recordatorio semanal a la Agenda, con los botones para permitirlo o no"
    },
    {
+    "chip": "Agenda",
+    "title": "Planes, tareas, notas y alarmas en un solo lugar",
+    "text": "Un calendario, tareas con pasos, hábitos, alarmas y temporizadores, y notas que puedes escribir, dibujar o dictar. Sin crear una cuenta.",
+    "alt": "La Agenda con el calendario del mes y los planes de hoy"
+   },
+   {
     "chip": "Vídeo",
     "title": "Un editor de vídeo de verdad",
     "text": "Una línea de tiempo con textos, subtítulos, música y superposiciones, y reencuadre para formato vertical.",
@@ -314,6 +320,30 @@
     "PDF",
     "Encuentra una palabra en un PDF, página a página."
    ],
+   "planner-calendar": [
+    "Calendario",
+    "Tus eventos, tareas y hábitos, día a día."
+   ],
+   "planner-todos": [
+    "Tareas",
+    "Listas con pasos, fechas y recordatorios."
+   ],
+   "planner-notes": [
+    "Notas",
+    "Escribe, dibuja o dicta, con fotos, etiquetas y recordatorios."
+   ],
+   "planner-habits": [
+    "Hábitos",
+    "Marca cada día y mira tu racha."
+   ],
+   "planner-alarms": [
+    "Alarmas",
+    "Alarmas y temporizadores en un solo lugar."
+   ],
+   "chat": [
+    "Chat",
+    "Haz preguntas, encuentra archivos y crea recordatorios, en tu teléfono."
+   ],
    "phone": [
     "Teléfono",
     "Almacenamiento, temperatura y memoria, y lo que necesita atención."
@@ -339,6 +369,8 @@
    "Herramientas",
    "Galería",
    "Archivos",
+   "Agenda",
+   "Chat",
    "Teléfono"
   ]
  },

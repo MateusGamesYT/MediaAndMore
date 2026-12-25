@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=12">
+<link rel="stylesheet" href="/assets/style.css?v=13">
 
 </head>
 <body class="home">
@@ -113,6 +113,14 @@
   </article>
   <article class="feature">
     <div class="feature-text">
+      <span class="chip chip-amber">Planning</span>
+      <h3>Agenda, tâches, notes et alarmes au même endroit</h3>
+      <p>Un calendrier, des tâches avec étapes, des habitudes, des alarmes et des minuteurs, et des notes à écrire, dessiner ou dicter. Sans créer de compte.</p>
+    </div>
+    <div class="feature-shot"><img src="/assets/screens/planner-calendar.webp?v=2" width="618" height="1372" alt="Le Planning avec le calendrier du mois et les plans du jour" loading="lazy" decoding="async"></div>
+  </article>
+  <article class="feature">
+    <div class="feature-text">
       <span class="chip chip-pink">Vidéo</span>
       <h3>Un vrai éditeur vidéo</h3>
       <p>Une timeline avec textes, sous-titres, musique et incrustations, et un recadrage pour le format vertical.</p>
@@ -137,6 +145,8 @@
 <button type="button" class="tab" data-tab="tools" aria-pressed="true">Outils</button>
 <button type="button" class="tab" data-tab="gallery" aria-pressed="false">Galerie</button>
 <button type="button" class="tab" data-tab="files" aria-pressed="false">Fichiers</button>
+<button type="button" class="tab" data-tab="planner" aria-pressed="false">Planning</button>
+<button type="button" class="tab" data-tab="chat" aria-pressed="false">Chat</button>
 <button type="button" class="tab" data-tab="phone" aria-pressed="false">Téléphone</button>
     </div>
     <div class="panels">
@@ -225,6 +235,20 @@
 <button type="button" class="page" data-shot="reader-pdf" data-title="PDF" data-desc="Trouvez un mot dans un PDF, page par page." data-credit="Documents du domaine public de la NASA, de l&#x27;USDA et de l&#x27;EPA." data-credit-href="/credits.html#docs" aria-pressed="false">PDF</button>
 </div>
 </div>
+<div class="panel" data-panel="planner">
+<div class="pages" data-pages="planner" role="group" aria-label="Planning">
+<button type="button" class="page" data-shot="planner-calendar" data-title="Calendrier" data-desc="Vos événements, tâches et habitudes, jour après jour." aria-pressed="false">Calendrier</button>
+<button type="button" class="page" data-shot="planner-todos" data-title="À faire" data-desc="Des listes avec étapes, dates et rappels." aria-pressed="false">À faire</button>
+<button type="button" class="page" data-shot="planner-notes" data-title="Notes" data-desc="Écrivez, dessinez ou dictez, avec photos, étiquettes et rappels." aria-pressed="false">Notes</button>
+<button type="button" class="page" data-shot="planner-habits" data-title="Habitudes" data-desc="Cochez chaque jour et suivez votre série." aria-pressed="false">Habitudes</button>
+<button type="button" class="page" data-shot="planner-alarms" data-title="Alarmes" data-desc="Alarmes et minuteurs au même endroit." aria-pressed="false">Alarmes</button>
+</div>
+</div>
+<div class="panel" data-panel="chat">
+<div class="pages" data-pages="chat" role="group" aria-label="Chat">
+<button type="button" class="page" data-shot="chat" data-title="Chat" data-desc="Posez des questions, retrouvez des fichiers et créez des rappels, sur votre téléphone." aria-pressed="false">Chat</button>
+</div>
+</div>
 <div class="panel" data-panel="phone">
 <div class="pages" data-pages="phone" role="group" aria-label="Téléphone">
 <button type="button" class="page" data-shot="phone" data-title="Téléphone" data-desc="Stockage, température et mémoire, et ce qui mérite un coup d&#x27;œil." data-credit="Les mesures et fichiers fictifs du test, pas ceux d&#x27;un vrai téléphone." aria-pressed="false">Téléphone</button>
@@ -248,8 +272,8 @@
     </div>
   </div>
   <figure class="device" aria-live="polite">
-    <div class="screen" tabindex="0" aria-label="Capture d&#x27;écran. Faites défiler pour voir toute la page." data-first="home">
-      <img id="shot" src="/assets/screens/home.webp" width="618" height="1804" alt="Capture d&#x27;écran de Outils : Les 56 outils par catégorie, avec la recherche et vos outils épinglés et récents.">
+    <div class="screen" tabindex="0" aria-label="Capture d&#x27;écran. Faites défiler pour voir toute la page." data-first="home" data-v="2">
+      <img id="shot" src="/assets/screens/home.webp?v=2" width="618" height="1852" alt="Capture d&#x27;écran de Outils : Les 56 outils par catégorie, avec la recherche et vos outils épinglés et récents.">
     </div>
   </figure>
 </section>
@@ -397,7 +421,7 @@
 </footer>
 
 <script type="application/json" id="strings">{"button": "Prévenez-moi à la sortie", "on": "Vous recevrez une notification", "done": "C'est fait. Vous recevrez une notification sur cet appareil à la sortie de l'app.", "off": "Désactiver", "turnedOff": "Désactivé. Vous ne recevrez pas de notification de ce site.", "failed": "Impossible d'activer les notifications ({why}). Réessayez plus tard.", "notYet": "Les notifications ne sont pas encore activées sur ce site. Revenez bientôt.", "ios": "Sur iPhone et iPad, les notifications demandent d'abord d'ajouter le site à l'écran d'accueil : touchez Partager, puis <strong>Sur l'écran d'accueil<\/strong>, ouvrez Media&amp;More! depuis là et touchez à nouveau ce bouton.", "unsupported": "Ce navigateur ne peut pas afficher les notifications des sites. Essayez Chrome, Firefox, Edge ou Safari.", "blocked": "Les notifications sont bloquées pour ce site. Vous pouvez les autoriser dans les réglages du site de votre navigateur, puis toucher à nouveau.", "stuck": "Votre navigateur a dit oui, mais OneSignal n'a pas fini d'inscrire cet appareil. Réessayez dans une minute.", "noProblem": "Pas de souci, rien n'a été activé.", "alt": "Capture d'écran de {title} : {desc}", "seeCredits": "Voir les crédits", "aboutPeople": "À propos des personnes sur ces photos"}</script>
-<script src="/assets/explorer.js?v=3" defer></script>
+<script src="/assets/explorer.js?v=4" defer></script>
 <script src="/assets/notify.js?v=7" defer></script>
 <script src="/assets/site.js?v=3" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b642768c2a3b4302b341dcaefe886ded"}'></script>

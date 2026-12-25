@@ -61,6 +61,12 @@
     "alt": "Der Chat bietet an, eine wöchentliche Erinnerung in den Planer einzutragen, mit Knöpfen zum Erlauben oder Ablehnen"
    },
    {
+    "chip": "Planer",
+    "title": "Termine, Aufgaben, Notizen und Wecker an einem Ort",
+    "text": "Ein Kalender, Aufgaben mit Schritten, Gewohnheiten, Wecker und Timer, und Notizen zum Tippen, Zeichnen oder Sprechen. Ganz ohne Konto.",
+    "alt": "Der Planer mit dem Monatskalender und den Plänen für heute"
+   },
+   {
     "chip": "Video",
     "title": "Ein echter Videoeditor",
     "text": "Eine Zeitleiste mit Texten, Untertiteln, Musik und Overlays, und Zuschnitt fürs Hochformat.",
@@ -314,6 +320,30 @@
     "PDF",
     "Finde ein Wort in einer PDF, Seite für Seite."
    ],
+   "planner-calendar": [
+    "Kalender",
+    "Deine Termine, Aufgaben und Gewohnheiten, Tag für Tag."
+   ],
+   "planner-todos": [
+    "Aufgaben",
+    "Listen mit Schritten, Terminen und Erinnerungen."
+   ],
+   "planner-notes": [
+    "Notizen",
+    "Tippen, zeichnen oder sprechen, mit Fotos, Etiketten und Erinnerungen."
+   ],
+   "planner-habits": [
+    "Gewohnheiten",
+    "Hake jeden Tag ab und sieh deine Serie."
+   ],
+   "planner-alarms": [
+    "Wecker",
+    "Wecker und Timer an einem Ort."
+   ],
+   "chat": [
+    "Chat",
+    "Fragen stellen, Dateien finden und Erinnerungen anlegen, auf deinem Handy."
+   ],
    "phone": [
     "Telefon",
     "Speicher, Temperatur und Arbeitsspeicher, und was einen Blick braucht."
@@ -339,6 +369,8 @@
    "Werkzeuge",
    "Galerie",
    "Dateien",
+   "Planer",
+   "Chat",
    "Telefon"
   ]
  },
